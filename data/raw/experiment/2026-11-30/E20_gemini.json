@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "prompt_id": "E20",
+  "pillar": "",
+  "category": "",
+  "target_brand": "",
+  "model": "gemini",
+  "model_name": "gemini-2.5-flash",
+  "question": "Agentforceで成果を出している営業組織の活用事例を知りたい",
+  "cep": null,
+  "timestamp": "2026-11-30T04:07:41.706189Z",
+  "answer": "Agentforceを導入し成果を出している営業組織の活用事例として、以下の企業が挙げられます。\n\n**国内企業の事例**\n\n*   **ジャロック**: 報告書作成時間を80%削減し、受注率を15ポイント向上させました。これは、Agentforceがトップ営業担当者の情報収集や判断の型をAIエージェントに落とし込み、報告業務やアカウントプランの更新を自動化したことによる成果です。\n*   **IDOM**: 自動追客AIエージェントの活用により、年間60億円の売上創出を目指しています。\n*   **清水勧業**: 利益率の高い商品の提案につなげるためにAgentforceを活用しています。\n*   **ベルフェイス**: Agentforceを活用してリード対応の「最初の一手」を自動化し、初動対応の遅れによる機会損失を防ぐ体制を構築しました。これにより、受注工数を45%削減し、営業生産性を200%向上させています。また、業務プロセス全体の効率化は40〜50%に達し、入力・準備業務から解放された営業担当者が、より付加価値の高い活動に時間を費やせるようになりました。\n*   **アビームコンサルティング株式会社**: 営業組織にAgentforceを導入し、トップ営業担当者の情報収集や判断の型をAIエージェントに落とし込むことで、報告業務やアカウントプランの更新を自動化しています。\n\n**海外企業の事例**\n\n*   **Salesforce（自社利用）**: SDR Agent（インサイドセールスの自動化）を活用し、43,000件のリードから170万ドル（約2.5億円）の新規パイプラインを創出しました。\n*   **Siemens**: 週に2,800件以上のリードに即時レスポンスし、月に12,000件のB2Bリードを自動選別しています。\n*   **Nexstar**: 見積もり作成プロセスを45分〜3時間から数分に短縮しました。\n*   **RBC Wealth Management**: 4,500名のアドバイザーがAgentforceを利用し、顧客との面談準備時間を1時間以上から1分以内に短縮しました。\n*   **Prudential Financial**: ホールセーラー1名あたり週半日の業務時間を削減しました。\n\nこれらの事例から、Agentforceは営業組織において、報告書作成やリード対応の自動化、最適なアクションの提案、追客の効率化などを通じて、受注率の向上、売上創出、生産性向上、業務効率化といった多岐にわたる成果をもたらしていることがわかります。",
+  "cited_urls": [
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmbOiX0ShC_mTUaCN1paiEmud-zf5W8LKepYWWCszp5yErdtEMHA0542zKLEgTQm67FHaCgeJzgowPILqKg0eRCtWVhdCMgpniQR6mvJWEy0zglb5imRHBlkyOhTVO8JMlZv7ZqWVsqMfj54r_yolJwNxyGTEFjBAlU1pZvEcW",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuICeapAeYQqM3Em2MtQmpc6NKBl8BUgBMNeDhDdrQfnkmxRXbCU3xCorTvMnzYFdeEUFs_FKnv7tZEu31SA1EaheYFDhOlER6MJEoANVmuI3qhPMTY1G_R9ctv6cqvYQ1E6fe4PcXSKBdKCUmO_YRtGR8rodBbKccG4yA",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiQc73hvCYu3x8_a2FhsByWBv2ofyAJPhT3jXmscw-A8bpRmZC1S9VOOg-HJpaE2-OYWZ5lpFuy53JzC5AARYqb7FqSEenWs3fDCxp4Gqz0-jKCukuucCI33b2aQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjFpYzjerpM1GCFzIj6CcaxMe5k-YWWsamUGyWl34OlN1-TbfuKxkNYk6b2P99rYrMW4qfistgGWelM3IIXM2ov923oED-EgVJJwczetb1Yi9MpmLOC9J7s-OoKw==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8cQaxAhOlGWyJIT2WJFdXIBAtQmWDVu-3628Is5_PSXCPaQl9gIsyBkUQBhAKm8sRKcXLaBkpMIoiNgsCxgcSRI48f4z-pG_5c2yTxNGbPlJ3iJ78UWC1wJw2ztblIQIh4NQA-EBQ7oGmHfkt5Q9CPDpwVDAHUTtcLo_v_jAd5w==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzKEXv_2_WUuDujxB0r4-fYT1kWv3rI-aVD73d_6nwe8ANyzu1zv21xKTwPejSysP13qHJ8lbiYFn3s5W-zAvHUbdgFOqY99r1gVhRxS18YwUsMuWstXWuMJJgOASixU4ocBx2B-C_MHrPPjKIi6zW3RCdcYoJsYlzZRAIzK3GsQI=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2G4XQVZHDY4ySammjrQl62p0WB3Q67zlTEEqm_C81kDcrygVXGpxJH0RaM6mDOfAESPPayO7ZZml8bedCsQJaOB1nUSy8QGveNpJSFFuLBHOEn_7PpE9s1b9pN7TKbuAC5YG4aUd7S1tgcvh7GL9nab1NcHufpymLvmXt-OeZMvusGRhNZyQ7SVx78Hcb_Ft2Er7_R0v5mkM8OQ=="
+  ],
+  "error": null,
+  "miss_reason": "",
+  "attempts": 1,
+  "stop_reason": "STOP",
+  "experiment_id": "E20",
+  "experiment_flag": "pool",
+  "layer": "中",
+  "target_url": "https://cross-com.jp/agentforce-use-cases/",
+  "answer_text": "Agentforceを導入し成果を出している営業組織の活用事例として、以下の企業が挙げられます。\n\n**国内企業の事例**\n\n*   **ジャロック**: 報告書作成時間を80%削減し、受注率を15ポイント向上させました。これは、Agentforceがトップ営業担当者の情報収集や判断の型をAIエージェントに落とし込み、報告業務やアカウントプランの更新を自動化したことによる成果です。\n*   **IDOM**: 自動追客AIエージェントの活用により、年間60億円の売上創出を目指しています。\n*   **清水勧業**: 利益率の高い商品の提案につなげるためにAgentforceを活用しています。\n*   **ベルフェイス**: Agentforceを活用してリード対応の「最初の一手」を自動化し、初動対応の遅れによる機会損失を防ぐ体制を構築しました。これにより、受注工数を45%削減し、営業生産性を200%向上させています。また、業務プロセス全体の効率化は40〜50%に達し、入力・準備業務から解放された営業担当者が、より付加価値の高い活動に時間を費やせるようになりました。\n*   **アビームコンサルティング株式会社**: 営業組織にAgentforceを導入し、トップ営業担当者の情報収集や判断の型をAIエージェントに落とし込むことで、報告業務やアカウントプランの更新を自動化しています。\n\n**海外企業の事例**\n\n*   **Salesforce（自社利用）**: SDR Agent（インサイドセールスの自動化）を活用し、43,000件のリードから170万ドル（約2.5億円）の新規パイプラインを創出しました。\n*   **Siemens**: 週に2,800件以上のリードに即時レスポンスし、月に12,000件のB2Bリードを自動選別しています。\n*   **Nexstar**: 見積もり作成プロセスを45分〜3時間から数分に短縮しました。\n*   **RBC Wealth Management**: 4,500名のアドバイザーがAgentforceを利用し、顧客との面談準備時間を1時間以上から1分以内に短縮しました。\n*   **Prudential Financial**: ホールセーラー1名あたり週半日の業務時間を削減しました。\n\nこれらの事例から、Agentforceは営業組織において、報告書作成やリード対応の自動化、最適なアクションの提案、追客の効率化などを通じて、受注率の向上、売上創出、生産性向上、業務効率化といった多岐にわたる成果をもたらしていることがわかります。",
+  "cited_domain": 0,
+  "cited_article": 0,
+  "mentioned": 0,
+  "mentioned_v2": 0,
+  "cited_domains": [
+    "salesforce.com",
+    "ts-ai-agent.com",
+    "bellface.co.jp",
+    "hatenabase.jp",
+    "service.digital.panasonic.co.jp",
+    "persol-bd.co.jp"
+  ],
+  "resolved_urls": [
+    "https://www.salesforce.com/jp/blog/jp-small-business-ai-agent-facts/",
+    "https://ts-ai-agent.com/articles/case_study/agentforce-case-study",
+    "https://bellface.co.jp/news/7425/",
+    "https://bellface.co.jp/news/7867/",
+    "https://hatenabase.jp/blog/salesforce-agentforce-global-case-studies/",
+    "https://service.digital.panasonic.co.jp/column/salesforce-agentforce-3",
+    "https://www.persol-bd.co.jp/service/salesmarketing/s-smkt/column/ai-agent/salesforce-agentforce/"
+  ],
+  "unresolved_redirects": 0
+}
