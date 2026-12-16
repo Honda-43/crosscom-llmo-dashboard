@@ -8,7 +8,7 @@
   "model_name": "gemini-2.5-flash",
   "question": "Agentforce RAGの精度が上がらない原因と改善方法は？",
   "cep": null,
-  "timestamp": "2026-12-15T16:24:43.742016Z",
+  "timestamp": "2026-12-16T10:05:29.524215Z",
   "answer": null,
   "cited_urls": [],
   "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}]}}",
