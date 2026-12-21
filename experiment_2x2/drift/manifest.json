@@ -1,1 +1,278 @@
-{}
+{
+ "agentforce-for-sales-sdr-sales-coach": {
+  "url": "https://cross-com.jp/agentforce-for-sales-sdr-sales-coach/",
+  "sha256": "354bf6a8cc2fd638f9d669c4f90994bf366ab4576e52693e7935a0358bc09990",
+  "bytes": 37543,
+  "checked": "2026-12-21"
+ },
+ "agentforce-retention": {
+  "url": "https://cross-com.jp/agentforce-retention/",
+  "sha256": "dbf3343cb729901956321081acb80813053be8ea509df0fec4081aabe059abc9",
+  "bytes": 35179,
+  "checked": "2026-12-21"
+ },
+ "agentic-crm-pipeline-kpi-monitoring": {
+  "url": "https://cross-com.jp/agentic-crm-pipeline-kpi-monitoring/",
+  "sha256": "3ba7374982828a3c602395dad2a973efa9d8c668f38b78fee5d7fec1c8f7c676",
+  "bytes": 48130,
+  "checked": "2026-12-21"
+ },
+ "agentforce-observability": {
+  "url": "https://cross-com.jp/agentforce-observability/",
+  "sha256": "71c967c8558e3e47990d89eab58bf78021bd6e60cfa5d779786e13e4b4f1c160",
+  "bytes": 66351,
+  "checked": "2026-12-21"
+ },
+ "agentforce-roi": {
+  "url": "https://cross-com.jp/agentforce-roi/",
+  "sha256": "b8826e2440200098efdb29be0c4f3780de548403641dff8f4540e2a9c8a5d881",
+  "bytes": 58934,
+  "checked": "2026-12-21"
+ },
+ "agentforce-rag": {
+  "url": "https://cross-com.jp/agentforce-rag/",
+  "sha256": "59203d9bbd28a3696cb14f74b846d373137e9c2bf6f41f8a4372d9e9fbcb7f5a",
+  "bytes": 37597,
+  "checked": "2026-12-21"
+ },
+ "agentforce-einstein-difference": {
+  "url": "https://cross-com.jp/agentforce-einstein-difference/",
+  "sha256": "169c65a010043063b10936bfb0d1f1938e28232b68b6f8f267b007332035ddfc",
+  "bytes": 38183,
+  "checked": "2026-12-21"
+ },
+ "agentforce-small-business": {
+  "url": "https://cross-com.jp/agentforce-small-business/",
+  "sha256": "4a3a7a296026a74f43630b0db27024b1d4c0d47f13f75d8f2466bf3bde7e3b07",
+  "bytes": 35727,
+  "checked": "2026-12-21"
+ },
+ "agentforce-mcp": {
+  "url": "https://cross-com.jp/agentforce-mcp/",
+  "sha256": "ecdd8afd91f00543bb36a7b473574a3e8c5e990f33e1355ca2511044e346c7fc",
+  "bytes": 70391,
+  "checked": "2026-12-21"
+ },
+ "agentforce-service-agent": {
+  "url": "https://cross-com.jp/agentforce-service-agent/",
+  "sha256": "ca90b28746858a6e7a71807cdaecb421791a3571fd2f6f296178bd8a0e782b33",
+  "bytes": 48050,
+  "checked": "2026-12-21"
+ },
+ "agentforce-vibes": {
+  "url": "https://cross-com.jp/agentforce-vibes/",
+  "sha256": "5077b880989d18d3c360e12cd0e5d6228b4e8dcd8e9974979c6edba44661d7fd",
+  "bytes": 35532,
+  "checked": "2026-12-21"
+ },
+ "agentforce-features": {
+  "url": "https://cross-com.jp/agentforce-features/",
+  "sha256": "c78bc8b3e0415b927fedf797e87f097bb9851e8d5296c5aee269a100f3c92d8e",
+  "bytes": 48151,
+  "checked": "2026-12-21"
+ },
+ "agentforce-testing-center": {
+  "url": "https://cross-com.jp/agentforce-testing-center/",
+  "sha256": "019c056063da9bd0b2e7fbe36ed73cb5d6e5a938c0183d8f777b9cc9371c203e",
+  "bytes": 59281,
+  "checked": "2026-12-21"
+ },
+ "agentforce-in-slack": {
+  "url": "https://cross-com.jp/agentforce-in-slack/",
+  "sha256": "81c2d80a62e8895be524eb6ca09d154cf942245123eaa50823dae24fca0cd38d",
+  "bytes": 37176,
+  "checked": "2026-12-21"
+ },
+ "agentforce-certification": {
+  "url": "https://cross-com.jp/agentforce-certification/",
+  "sha256": "9ba79739a7c4f1b8b4a0413547474a2395e7e5bb288bf74a3239e27287007397",
+  "bytes": 37651,
+  "checked": "2026-12-21"
+ },
+ "agentforce-chatgpt-copilot-comparison": {
+  "url": "https://cross-com.jp/agentforce-chatgpt-copilot-comparison/",
+  "sha256": "2c22bfaa7e684982ed152ad2d3a5ef2f6856ff9b8f926557f891b7200a13d2d8",
+  "bytes": 40431,
+  "checked": "2026-12-21"
+ },
+ "agentforce-security-risk-design": {
+  "url": "https://cross-com.jp/agentforce-security-risk-design/",
+  "sha256": "462bb12749647d7fe45172175811be6cbd2bf106860ecf94fc2371786394cd34",
+  "bytes": 44792,
+  "checked": "2026-12-21"
+ },
+ "agentforce-usecase-selection": {
+  "url": "https://cross-com.jp/agentforce-usecase-selection/",
+  "sha256": "aad49b205cb83a02ab0c6d85c29734b6cc53522dd0843e855ce8e5739dd9f302",
+  "bytes": 51220,
+  "checked": "2026-12-21"
+ },
+ "agentforce-usage": {
+  "url": "https://cross-com.jp/agentforce-usage/",
+  "sha256": "956225cb70dda74122a901e97eec6467b5e60732531990edd835b608c92dfcb5",
+  "bytes": 35582,
+  "checked": "2026-12-21"
+ },
+ "agentforce-use-cases": {
+  "url": "https://cross-com.jp/agentforce-use-cases/",
+  "sha256": "f9199244533f0841fbd8d1cb036420a86933089173c65c7e23ac15a6b6ceb8f1",
+  "bytes": 38230,
+  "checked": "2026-12-21"
+ },
+ "agentforce-agent-script": {
+  "url": "https://cross-com.jp/agentforce-agent-script/",
+  "sha256": "3877dbed6dccf5b01942d03b04d2157edbb83f316534413b0638808124569a84",
+  "bytes": 59456,
+  "checked": "2026-12-21"
+ },
+ "agentforce-reasoning-control": {
+  "url": "https://cross-com.jp/agentforce-reasoning-control/",
+  "sha256": "aae9fdaaa04624e8effb1646ea0a765b2c7d0d3194cfd4cc7178358da337911a",
+  "bytes": 72970,
+  "checked": "2026-12-21"
+ },
+ "buyer-enablement": {
+  "url": "https://cross-com.jp/buyer-enablement/",
+  "sha256": "7c4e7f7a82f26d95f1c098ae5ab6c451da6339f9cf2f7bd8ac57cc2b06c89a78",
+  "bytes": 35718,
+  "checked": "2026-12-21"
+ },
+ "salesforce-ai": {
+  "url": "https://cross-com.jp/salesforce-ai/",
+  "sha256": "5e9da0421dad96ec72178b7d7ad6b3d139b7f2aa27e5e669cddfda5d40987fe2",
+  "bytes": 51715,
+  "checked": "2026-12-21"
+ },
+ "agentforce-marketing": {
+  "url": "https://cross-com.jp/agentforce-marketing/",
+  "sha256": "73ecf62b21a73b738cc8fb2931bdbaad6b9c2f342435f1ab340e07dc78ded76d",
+  "bytes": 51838,
+  "checked": "2026-12-21"
+ },
+ "salesforce-data-360": {
+  "url": "https://cross-com.jp/salesforce-data-360/",
+  "sha256": "5c660ba17846fbd30537e7e0d02a43ff63379fe144c84114f74263616fbc93f3",
+  "bytes": 56766,
+  "checked": "2026-12-21"
+ },
+ "hyper-personalization": {
+  "url": "https://cross-com.jp/hyper-personalization/",
+  "sha256": "17152d33974d0fab649da6188341598eb1f02fe58222075eeff192bd5edc4463",
+  "bytes": 34106,
+  "checked": "2026-12-21"
+ },
+ "revops-guide": {
+  "url": "https://cross-com.jp/revops-guide/",
+  "sha256": "22592046eabfd267ee558d0ad3e132b23e892d45a090758f1c806a887e9888bc",
+  "bytes": 46067,
+  "checked": "2026-12-21"
+ },
+ "agentic-ai-guide": {
+  "url": "https://cross-com.jp/agentic-ai-guide/",
+  "sha256": "6db5dea5f79ff7d89775e018c83b41fae07d9eb363ba8ccc47870ef687d4332d",
+  "bytes": 55696,
+  "checked": "2026-12-21"
+ },
+ "einstein-trust-layer": {
+  "url": "https://cross-com.jp/einstein-trust-layer/",
+  "sha256": "7ddd9d8498067471f0723565cadc54e77a95e2ea86a7efa4f48204edcea0a8b0",
+  "bytes": 53567,
+  "checked": "2026-12-21"
+ },
+ "agentforce-employee-agent": {
+  "url": "https://cross-com.jp/agentforce-employee-agent/",
+  "sha256": "4e42fbb7735d27d62cf03040b607256b2d8e264b7e85fb118a80774c2a687b44",
+  "bytes": 47608,
+  "checked": "2026-12-21"
+ },
+ "tableau-ai": {
+  "url": "https://cross-com.jp/tableau-ai/",
+  "sha256": "796436759975b3c1718efa7bcb003c12ffb4b72a01fe2dd113895d3cd7ca3b0c",
+  "bytes": 56942,
+  "checked": "2026-12-21"
+ },
+ "agentforce-sales-roleplay": {
+  "url": "https://cross-com.jp/agentforce-sales-roleplay/",
+  "sha256": "f70f5fdb4ce0b18901769aac1868fa9b9c653e3908498d74d11c28e624212211",
+  "bytes": 47349,
+  "checked": "2026-12-21"
+ },
+ "agentic-crm-pipeline-stagnation-detection": {
+  "url": "https://cross-com.jp/agentic-crm-pipeline-stagnation-detection/",
+  "sha256": "4b9a04a7961576df2cfd22768501a40614694c3f0e3ce235f3d911c62a7fb29e",
+  "bytes": 49658,
+  "checked": "2026-12-21"
+ },
+ "agentforce-deal-notes": {
+  "url": "https://cross-com.jp/agentforce-deal-notes/",
+  "sha256": "66badfba96d0c7b276c77c24953a07ba15945254b9781d7260f8b1b057294039",
+  "bytes": 46058,
+  "checked": "2026-12-21"
+ },
+ "agentforce-voice": {
+  "url": "https://cross-com.jp/agentforce-voice/",
+  "sha256": "28984866837b83ed8a592b0ccd7d6df45f143f6ec85e039ffdebe26e2c41fd05",
+  "bytes": 51446,
+  "checked": "2026-12-21"
+ },
+ "agentforce-subagents": {
+  "url": "https://cross-com.jp/agentforce-subagents/",
+  "sha256": "42d7ca99b55a170f11cbd5c0eafc2dfc89a34325bffb1ce61cfc4253fe1e143d",
+  "bytes": 52858,
+  "checked": "2026-12-21"
+ },
+ "sfa-teichaku": {
+  "url": "https://cross-com.jp/sfa-teichaku/",
+  "sha256": "79cf281b91b721d265b3f7afb006adda7c64c4ae8cbd54c292ff16a4099e8948",
+  "bytes": 44739,
+  "checked": "2026-12-21"
+ },
+ "agentforce-lost-deal-analysis": {
+  "url": "https://cross-com.jp/agentforce-lost-deal-analysis/",
+  "sha256": "8e5f4a6fd4b2c765c5bcac015a55c0083fea12630404e6182aabe40eb17c3129",
+  "bytes": 46090,
+  "checked": "2026-12-21"
+ },
+ "agentforce-sales-dependency": {
+  "url": "https://cross-com.jp/agentforce-sales-dependency/",
+  "sha256": "2a04df85e233506d7ddc61ea954bfd931e99020102d415a146f5b059482cc243",
+  "bytes": 47957,
+  "checked": "2026-12-21"
+ },
+ "agentforce-sales-meeting": {
+  "url": "https://cross-com.jp/agentforce-sales-meeting/",
+  "sha256": "47e5d9195703e61d7a893a29e4bbdda3d88182bf9065c1bcf4868fc7d60f2aaa",
+  "bytes": 45981,
+  "checked": "2026-12-21"
+ },
+ "agentforce-no-code-scope": {
+  "url": "https://cross-com.jp/agentforce-no-code-scope/",
+  "sha256": "1e60a9d9d2e80c460699ead00e72f2510072561232118c9336deb32d95dbc4a1",
+  "bytes": 46473,
+  "checked": "2026-12-21"
+ },
+ "agentforce-data-volume": {
+  "url": "https://cross-com.jp/agentforce-data-volume/",
+  "sha256": "ba7549abc04b9b6d432f0a7d5e8781bae722f22e9a5e471023e6e14caa3eebf6",
+  "bytes": 47509,
+  "checked": "2026-12-21"
+ },
+ "agentforce-data-library": {
+  "url": "https://cross-com.jp/agentforce-data-library/",
+  "sha256": "5d6e63f2da9428bf750a5433c8c080a1333d1b9ad20836d98f87e806934e8c76",
+  "bytes": 51226,
+  "checked": "2026-12-21"
+ },
+ "agentforce-permission-set": {
+  "url": "https://cross-com.jp/agentforce-permission-set/",
+  "sha256": "af3b929557aebedddb866f860e202d5b5c10d776510a095901bdb4a6f0dc3bb2",
+  "bytes": 49680,
+  "checked": "2026-12-21"
+ },
+ "agentforce-proposal-review": {
+  "url": "https://cross-com.jp/agentforce-proposal-review/",
+  "sha256": "f934e1b5af8a312d3c0c669dde600259b2fe4c89a0b4201cc19be9b84b84344b",
+  "bytes": 46703,
+  "checked": "2026-12-21"
+ }
+}
