@@ -1,0 +1,19 @@
+# seo-agent の渡し用の行を dashboard が自動で取り込む設定(2026-12-23・本田さん決定)。src/handoff_ingest.py が読む。
+#
+# 渡し用のファイル(seo-agent と共通の形式)
+#   名前：handoff_YYYYMMDD_HHMMSS_<sessionId の先頭8文字>.csv
+#   列：handoff_id, date, description, scope, executor, touches_pool46, links_to_pool46_before, links_to_pool46_after, note
+#     links_to_pool46_before／after：変更の前後で、対象ページから凍結46本(config/prompts_experiment.csv)へのリンクの本数。
+#     ページでない変更(設定など)は n/a
+#   行ではない報告(確認結果など)は outbox の reports/ に md で置く。報告は判断が要るため、すべて止めて HOLD_REPORT.md に回す
+
+# seo-agent のリポジトリの output/handoff_outbox/(このPC上の場所)
+seo_agent_outbox: 'C:\Users\honda\.cursor\Desktop\crosscom-seo-agent\output\handoff_outbox'
+
+# seo-agent の CLAUDE.md。commit 済みの版(git の HEAD)の「正本：**seo-agent（xxxxxxxx）**」の行を読む
+seo_agent_claude_md: 'C:\Users\honda\.cursor\Desktop\crosscom-seo-agent\CLAUDE.md'
+
+# Slack の送り先(Incoming Webhook の URL)。LLMO Alert の送り先は GitHub の secrets(SLACK_WEBHOOK_URL)にしか無く、
+# このPCには無いため空。空のときは、環境変数 SLACK_WEBHOOK_URL があればそれを使い、無ければ送らない(ログにだけ残す)。
+# URL は秘密の値なので、このファイルには書かない(環境変数で渡す)
+slack: ''

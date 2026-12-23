@@ -2061,6 +2061,46 @@ python scripts/backfill_looker.py --since 2026-08-01 --tabs lk_sov_trend,lk_nega
 
 ---
 
+## seo-agent の渡し用の行の自動取り込み(2026-12-23・本田さん決定)
+
+本田さんが渡し用の行を効果測定チャットへ貼る手間をなくすため、seo-agent が置いた渡し用のファイルを
+`src/handoff_ingest.py` が `output/interventions.csv` に自動で取り込む。設定は `config/handoff.yaml`。
+
+- 置き場所:seo-agent の `output/handoff_outbox/`。ファイル名は `handoff_YYYYMMDD_HHMMSS_<sessionId先頭8文字>.csv`
+- 列:`handoff_id, date, description, scope, executor, touches_pool46, links_to_pool46_before, links_to_pool46_after, note`
+  (links は変更の前後で、対象ページから凍結46本へのリンクの本数。ページでない変更は `n/a`)
+- 行ではない報告は `output/handoff_outbox/reports/` に md で置く
+- 自動実行:Windows のタスク スケジューラ `crosscom_handoff_ingest`(ログイン中に30分ごと)。
+  止めるときは `schtasks /Change /TN crosscom_handoff_ingest /DISABLE`(戻すときは `/ENABLE`)。
+  タスク スケジューラの画面でタスクを右クリック →「無効」でも同じ
+- 試し実行:`python src/handoff_ingest.py --dry-run`(何件あってどう判定されるかだけ。何も書かない・動かさない)
+
+**自動で記録するファイル**(すべて満たすもの)
+- すべての行が `touches_pool46=no`
+- すべての行で links_to_pool46_before と after が同じ(または両方 n/a)
+- executor の sessionId が、seo-agent の commit 済みの CLAUDE.md の「正本：**seo-agent（xxxxxxxx）**」と一致
+  (executor が本田さんの行は可。ファイル名の sessionId も正本と照らす)
+- 列がそろい、date が日付(YYYY-MM-DD)として読める
+
+記録のしかたは手作業の決まりと同じ:ID は既存の最大番号の次から/scope に URL がある行は `scope=site_content` にして
+URL を note の先頭に「対象:〈URL〉。」として移す/`scope=new_article` の行は note の末尾に「実験用プロンプトとの重なり:要確認」を入れ、
+`output/handoff/HOLD_REPORT.md` に確認待ちとして載せる(記録は進める)/元のファイルを `output/handoff/` に写す(バイト単位で同じことを確かめる)/
+日誌に1行ずつ記録する。処理済みは `output/handoff/processed.csv` に handoff_id で残し、二度読まない。
+記録の後に pytest を全部走らせ、通れば触れたファイルだけを commit・push(git pull --rebase してから。衝突したら中止して止める)。
+通らなければ記録を元に戻して止める。
+
+**止めるファイル**(記録せず `output/handoff/hold/` に移す)
+- touches_pool46 が yes または indirect の行がある
+- 凍結46本へのリンクの本数が前後で違う行がある
+- executor の sessionId が正本と合わない
+- 列が足りない・読めない(handoff_id の重なり・処理済みの handoff_id の再利用を含む)
+- `reports/` に置かれた報告(判断が要るため、すべて止める)
+
+止めたときは `output/handoff/HOLD_REPORT.md` に効果測定チャットへそのまま貼れる文(止めた理由・該当行の原文・報告の原文)を書き、
+Slack に「判断待ちあり:HOLD_REPORT.md を効果測定チャットへ」と送る。Slack の送り先(LLMO Alert)は GitHub の secrets にしか無いため、
+このPCで送るには環境変数 `SLACK_WEBHOOK_URL` を設定する(無ければ送らず `output/handoff/ingest.log` に残す)。
+組ごとの数字は一切出さない・読まない。observation_lock の対象ファイルには触れない。
+
 ## Looker Studio 接続手順
 
 ### 1. データソースを追加

@@ -1844,3 +1844,13 @@ seo-agent の ef99696（便NL・2026-09-29 18:25）の報告から転記。
 - 正本の照合（自分の sessionId と CLAUDE.md の正本の行の比較）は、これまで書き込みの経路（apply_gate・共通の書き込み処理）に入っておらず、便ごとの個別スクリプトにだけ書かれていた。12/23 の順序が正しかったのは手順を踏んだ結果で、仕組みが保証していたわけではない
 - 本田さんの判断で、照合を site_write_lock の中へ入れる。commit 済みの CLAUDE.md の正本の行と照らし、合わなければ書き込みを止める。あわせて書き込みの履歴を1行ずつ残す。実装は seo-agent 側で、完了の報告が届いたら追記する
 - サイトの内容は変えないため、interventions.csv には記録しない（2026-10-18 の site_write_lock の導入と同じ扱い）
+
+## 2026-12-24／seo-agent の渡し用の行の自動取り込み（src/handoff_ingest.py）を新設（本田さん決定・2026-12-23）
+- 本田さんの貼り付けをなくすため、seo-agent が output/handoff_outbox/ に置いた渡し用のファイル（handoff_YYYYMMDD_HHMMSS_<sessionId先頭8文字>.csv）を dashboard が自動で interventions.csv に取り込む。設定は config/handoff.yaml。仕組みと止まる条件は README の「seo-agent の渡し用の行の自動取り込み」
+- 自動で記録する条件：すべての行が touches_pool46=no／すべての行で凍結46本へのリンクの本数が前後で同じ（または両方 n/a）／executor の sessionId が seo-agent の commit 済みの CLAUDE.md の正本と一致（本田さんの行は可）／列がそろい date が読める
+- 止める条件（記録せず output/handoff/hold/ へ移し、HOLD_REPORT.md に効果測定チャットへ貼れる文を書き、Slack に知らせる）：touches_pool46 が yes・indirect／リンクの本数が前後で違う／sessionId が正本と合わない／列が足りない・読めない／reports/ の報告（すべて）
+- 記録のしかたは手作業の決まりと同じ（ID は最大番号の次・URL の scope は site_content にして note の先頭へ・新記事は「実験用プロンプトとの重なり：要確認」を入れて HOLD_REPORT.md に確認待ち・元のファイルを output/handoff/ にバイト単位で同じ写し・日誌に1行ずつ）。記録の後に pytest を全部走らせ、通れば触れたファイルだけを commit・push、通らなければ元に戻して止める。二重起動の印あり
+- 組ごとの数字は出さない・読まない。observation_lock の対象ファイルには触れていない
+- Slack：LLMO Alert の送り先は GitHub の secrets（SLACK_WEBHOOK_URL）にしか無く、このPCには無い。環境変数 SLACK_WEBHOOK_URL を設定するまでは送らず、output/handoff/ingest.log に残る
+- 自動実行：Windows のタスク スケジューラ crosscom_handoff_ingest（ログイン中に30分ごと）。止めるときは `schtasks /Change /TN crosscom_handoff_ingest /DISABLE`
+- 最初の試し実行（--dry-run・2026-12-24 00:23）：seo-agent の output/handoff_outbox/ がまだ無く、渡し用のファイル0件・報告0件。正本は seo-agent（0a593b24）と読めた
