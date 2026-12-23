@@ -1,0 +1,12 @@
+ID,操作,状態,張り元,文,語句,張り先,新しい語句,新しい張り先
+M001,張り替える,実行,agentic-crm-abm-implementation-midsize,フェーズ別のKPIを体系的に設計したい場合は、BtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M002,張り替える,実行,agentic-crm-abm-implementation-midsize,指標を体系的にそろえたい場合はBtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M003,張り替える,実行,agentic-crm-abm-revops-integration,フェーズ別のKPIを体系的に設計したい場合は、BtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M004,張り替える,実行,agentic-crm-abm-roi-measurement,フェーズ別のKPIを体系的に設計したい場合は、BtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M005,張り替える,実行,agentic-crm-abm-sales-handoff-scoring,フェーズ別のKPIを体系的に設計したい場合は、BtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M006,張り替える,実行,agentic-crm-customer-experience-design,指標を体系的にそろえたい場合はBtoBマーケティングのKPI設計の記事で扱っています。,BtoBマーケティングのKPI設計,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M007,張り替える,実行,agentic-crm-customer-experience-design,フェーズ別のKPIをさらに体系的に設計したい場合は、BtoBマーケティングのKPI設計ガイドで解説していますので、ぜひ参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M008,文を消す,実行,agentic-crm-lead-follow,相手の属性で送り分ける実務は配信の出し分けの記事で扱っています。,配信の出し分け,email-marketing-segmentation,,
+M009,張り替える,実行,agentic-crm-pipeline-forecast-accuracy,なお、KPIの設計全般はBtoBマーケティングのKPI設計ガイドで解説していますので、あわせて参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M010,張り替える,実行,agentic-crm-pipeline-kpi-monitoring,KPIの設計全般については「BtoBマーケティングのKPI設計ガイド」でも解説していますので、ぜひ参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+M011,張り替える,実行,agentic-crm-pipeline-stagnation-detection,なお、KPIの設計全般については、BtoBマーケティングのKPI設計ガイドでも解説していますので、あわせて参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
