@@ -819,6 +819,38 @@ def test_the_real_move_row_drives_the_note_and_the_confounder_list(capsys):
     assert {"I-48", "I-49"} <= {r["intervention_id"] for r in groups["site_content"]}
 
 
+def test_the_site_changes_of_12_23_are_in_the_long_term_confounder_list(capsys):
+    # 2026-12-23 のサイト変更17件(I-71〜I-87)。46本の表示に及ぶのはフッターの著作権表記(I-71)だけ
+    import datetime as dt
+    import interventions
+    rows = interventions.load()
+    ids = [f"I-{n}" for n in range(71, 88)]
+    new = {r["intervention_id"]: r for r in rows if r["intervention_id"] in ids}
+    assert sorted(new, key=lambda i: int(i[2:])) == ids
+    assert all(str(r["date"]) == "2026-12-23" for r in new.values())
+    assert new["I-71"]["scope"] == "サイト全体" and new["I-71"]["touches_pool46"] == "yes"
+    assert new["I-71"]["executor"] == "本田（管理画面）"
+    assert all(new[i]["touches_pool46"] == "no" for i in ids[1:])
+    assert all(new[i]["executor"] == "seo-agent（0a593b24）" for i in ids[1:16])
+    # 被リンク減の区切りは I-33 のまま(12/23 の行で動かない)
+    assert summarize.link_loss_at(rows) == "2026-10-11 21:25:36"
+
+    overlap, _ = summarize.site_wide_interventions(dt.date(2026, 9, 15), dt.date(2026, 12, 28), rows)
+    assert set(ids) <= {r["intervention_id"] for r in overlap}
+    summarize.print_site_wide_interventions("2026-09-15:2026-09-28", "2026-10-06:2026-12-28", rows)
+    out = capsys.readouterr().out
+    assert f"## {summarize.CONFOUNDER_HEADING}" in out
+    for i in ids:
+        assert f"｜{i}｜" in out, i
+    assert out.count(summarize.FOOTER_COPYRIGHT_NOTE) == 1
+    assert ("全ページに一律にかかる変更。4組に同じようにかかるため、組どうしの比較では打ち消される。"
+            "変更は 16:13 で、その日の観測より後。長期判定の期間のうち 12/24〜12/28 の5日分に入る") in out
+    # 短期判定(〜11/1)には載らず、注記も出ない
+    summarize.print_site_wide_interventions("2026-09-15:2026-09-28", "2026-10-06:2026-11-01", rows)
+    out = capsys.readouterr().out
+    assert "｜I-71｜" not in out and summarize.FOOTER_COPYRIGHT_NOTE not in out
+
+
 def test_the_later_of_the_two_link_removals_is_the_cut_off():
     rows = [_loss_row("2026-10-20"), dict(_loss_row("2026-10-24"), intervention_id="I-91")]
     assert str(summarize.link_loss_date(rows)) == "2026-10-24"

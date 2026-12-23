@@ -106,6 +106,15 @@ def test_oct5_change_after_treatment_is_reported(monkeypatch, tmp_path):
     assert "処置後の基準" in rep and "本文が変わった" in rep
 
 
+def test_the_footer_copyright_is_not_compared():
+    # 2026-12-23 16:13 のフッターの著作権表記の変更(I-71)。週次の比較は <article> の中だけなので差分に出ない
+    page = ('<html><body><article><p>本文</p></article>'
+            '<footer><p class="copyright">{}</p></footer></body></html>')
+    before = drift_check.body_of(page.format("©2023 Cross-com. LLC"))
+    after = drift_check.body_of(page.format("© 2023 Cross-com LLC"))
+    assert before == after and "Cross-com" not in after
+
+
 def test_reading_time_is_not_part_of_the_hash():
     # 2026-09-21 の回：本文が同じでも「読了時間」が 11分→6分 と動き、47本すべてが変化ありになった
     rt = ('<span class="span-reading-time rt-reading-time" style="display: block;">'

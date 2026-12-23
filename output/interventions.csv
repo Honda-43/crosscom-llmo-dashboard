@@ -82,3 +82,20 @@ date,intervention_id,description,scope,executor,touches_pool46,note
 2026-11-08,I-68,20:57:50 JST（リビジョン 9578）post 6102 agentforce-support-company：記事内CTA（サービス資料）の説明文から「導入企業のBefore / After・」を外した（2か所）。サービス資料に該当ページが無く、Agentforce の顧客導入は0件のため。説明文の他・リンク・ボタンは不変,site_content,seo-agent（a2846ad4）,no,対象：https://cross-com.jp/agentforce-support-company/。本田さん OK（2026-11-08 便VK 2）。凍結46本・編集保留の外。apply_gate NG0。公開ページで「Before / After」0件を確認。a・mark・見出しの数は不変
 2026-11-08,I-69,20:59:51 JST（リビジョン 9579）post 9447 it-consulting-agentforce：①H2① 概観文に1文を足し sales-ai-case-study へ「導入前と後の変化」でリンク ②H2⑪ の末尾に1文を足し solution-sales-ai へ「ソリューション営業」でリンク ③図の直前の主張の文2か所を前の文とつなげて言い直した（「ます」の3連続を避ける・意味は同じ）,site_content,seo-agent（a2846ad4）,no,対象：https://cross-com.jp/it-consulting-agentforce/。本田さん OK（2026-11-08 便VK 2・3）。構成案の内部リンク計画の2本。a 21→23（新しい記事2本へ・46本へのリンクは0）。apply_gate NG0
 2026-11-08,I-70,21:00:09 JST（リビジョン 9580）post 9448 building-materials-sales-ai：落とし穴② の最後の段落で、図の直前の主張の文を2文目に移し「〜送りましょう」で締めた（意味は同じ）,site_content,seo-agent（a2846ad4）,no,対象：https://cross-com.jp/building-materials-sales-ai/。本田さん OK（2026-11-08 便VK 3）。apply_gate NG0・リンクと見出しの数は不変
+2026-12-23,I-71,フッターの著作権表記を「©2023 Cross-com. LLC」から「© 2023 Cross-com LLC」に変更,サイト全体,本田（管理画面）,yes,全ページ共通のフッター。全ページ一律。16:13に公開ページで確認。46本の本文は変更なし
+2026-12-23,I-72,単独の「クロスコム」を「合同会社クロスコム」に変更（43か所）。/news/のメタ説明も変更,固定ページ24本＋news一覧,seo-agent（0a593b24）,no,16:31〜16:33
+2026-12-23,I-73,/about/の抜粋（構造化データの説明）を差し替え,page 72,seo-agent（0a593b24）,no,16:34
+2026-12-23,I-74,/about/のFAQの料金の答えを差し替え,page 72,seo-agent（0a593b24）,no,16:35
+2026-12-23,I-75,「累計100社以上」に「フリーランス時代を含め」を追加（3か所）,page 5706・3465,seo-agent（0a593b24）,no,16:35
+2026-12-23,I-76,会員・ログイン・パスワード再設定・配信停止の6ページをnoindexに変更,page 6283・6285・6286・6288・6289・7516,seo-agent（0a593b24）,no,16:36
+2026-12-23,I-77,/blog/のメタ説明を新設,page 3608,seo-agent（0a593b24）,no,16:37
+2026-12-23,I-78,方針ページの「従業員」「社員」を「当社の業務に携わる者」に変更,page 2743・4814,seo-agent（0a593b24）,no,16:37
+2026-12-23,I-79,Agentforceの実績と読める4文を修正,page 72・5706・2231,seo-agent（0a593b24）,no,16:37
+2026-12-23,I-80,期間の表記を「3か月」の形に統一,page 5706・72・6740,seo-agent（0a593b24）,no,16:38
+2026-12-23,I-81,代表の経歴「住宅業界の専門商社」を「双日グループの専門商社」に変更,page 72,seo-agent（0a593b24）,no,16:38
+2026-12-23,I-82,/about/のOGP画像を設定,page 72,seo-agent（0a593b24）,no,16:39
+2026-12-23,I-83,picsumの背景画像を外し、単色の背景に変更,page 72・5706・3465・2231,seo-agent（0a593b24）,no,16:40〜16:41
+2026-12-23,I-84,トップページの抜粋（構造化データの説明）を差し替え,page 83,seo-agent（0a593b24）,no,16:52
+2026-12-23,I-85,OGP画像を/about/と同じロゴ画像に変更,page 5801・5706,seo-agent（0a593b24）,no,16:52
+2026-12-23,I-86,アイキャッチ（構造化データの主画像）をロゴ画像に変更,page 5706,seo-agent（0a593b24）,no,16:53。本文には表示されない
+2026-12-23,I-87,サイトマップから会員関連の6ページを除外し、newsを追加,Google XML Sitemapsの設定,本田（管理画面）,no,16:53に反映を確認。newsのサイトマップは0件のまま

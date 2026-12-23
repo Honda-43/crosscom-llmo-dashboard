@@ -1133,6 +1133,12 @@ def gsc_rank_subgroups(after, before, title="", split=None, today=None):
 # scope を先にする(その中は日付順)。日付が定まらない行(「〜より前」など)は末尾に「日付不確定」として載せる。
 # 表示だけで、判定の数値(差の差・p値・感度分析)には使わない。interventions.csv の scope は書き換えない
 CONFOUNDER_HEADING = "判定期間（ビフォー〜アフター）中のサイト施策一覧（判定の交絡候補）"
+# 2026-12-23 16:13 のフッターの著作権表記の変更(I-71・全ページ一律)。判定期間に入るときは一覧の下に1行の注記を出す。
+# 週次のドリフト検知は <article> の中だけを比べるので、フッターはそもそも差分に出ない
+FOOTER_COPYRIGHT_ID = "I-71"
+FOOTER_COPYRIGHT_NOTE = ("I-71（フッターの著作権表記）：全ページに一律にかかる変更。4組に同じようにかかるため、"
+                         "組どうしの比較では打ち消される。変更は 16:13 で、その日の観測より後。"
+                         "長期判定の期間のうち 12/24〜12/28 の5日分に入る")
 
 
 def scope_key(scope):
@@ -1212,6 +1218,8 @@ def print_site_wide_interventions(before, after, rows=None):
         print("- 日付不確定（期間と重なるか判定できない）")
         for r in undated:
             print(_line(r))
+    if any(r.get("intervention_id") == FOOTER_COPYRIGHT_ID for r in overlap):
+        print(f"※ {FOOTER_COPYRIGHT_NOTE}")
     print("※ 全記事に一様にかかる介入は、組の差ではなく全組共通のベースラインの変化として読む\n")
     return overlap
 
