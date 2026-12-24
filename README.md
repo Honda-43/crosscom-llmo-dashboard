@@ -272,7 +272,9 @@ crosscom-llmo-dashboard/
 - ダッシュボード:Looker 用のタブ(lk_heatgrid・lk_mention_grid 等)とアプリは観測の行から作るので、Claude のセルは7日・28日の窓から外れると消える
   (0 にはならない)。実験の週次集計は Claude の列が0行になり「計画的に停止(欠測ではない)」と注記する。第3観測層のページは 10/03 から Claude 停止を表示済み
 - `output/interventions.csv` I-27・`config/experiment_freeze.yaml` の plan_changes に記録
-- **GitHub Secrets の ANTHROPIC_API_KEY は古いキーの可能性が高い（2026-12-24 記事制作の指摘）。Claude の観測を再開する前に差し替える**（今は差し替えない）
+- **Claude を再開する前に、GitHub の Secrets（ANTHROPIC_API_KEY）と手元の `credentials/anthropic_key.txt` を新しいキーに替える**（2026-12-24 制作管制）。
+  どちらも古いキー（末尾 KQAA・2026-04-16 作成）の可能性が高い。KQAA は 2026-12-24 以降に無効にする予定で、替えずに `planned_stop_from` を null にすると Claude の呼び出しはすべて 401 になる。
+  今は Claude を呼んでいないので差し替えない（日付を決めた差し替えの予定は置かない。2027-01-05 案は取り下げ）。キーは本田さんが Claude Console で作り、Secrets の画面とメモ帳で直接入れる（会話に貼らない）
 
 ### 抽出と週次所見の Gemini への移行(2026-10-06・本田さん承認)
 
