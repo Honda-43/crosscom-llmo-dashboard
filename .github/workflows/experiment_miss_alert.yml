@@ -1,0 +1,46 @@
+name: experiment_miss_alert
+
+# 実験の観測の欠測の見張り(2026-12-24 新設)。experiment.yml(08:00 JST)の後に動く。
+# experiment.yml は 429 だけの欠測では成功(exit 0)で終わるため、12/03〜12/24 の毎日14本の欠測に気づけなかった。
+# その日の llm_experiment の行を読み、欠測が計画の半分以上なら Slack に知らせてこのワークフローを失敗にする。
+# 読むのは行の数と error 列だけ(組ごとの数字・cited_article は読まない)。実験のファイルは変えない。
+on:
+  schedule:
+    # 11:00 JST = 02:00 UTC。実験は 08:00 JST に始まり、日次・月次の待ち(最大90分)と観測(最大1時間)で 10:30 ごろまでに終わる
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '観測日 (YYYY-MM-DD、空なら当日JST)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
+      SHEETS_SPREADSHEET_ID: ${{ secrets.SHEETS_SPREADSHEET_ID }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check today's experiment observations
+        working-directory: src
+        run: |
+          python experiment_miss_alert.py \
+            ${{ inputs.date && format('--date {0}', inputs.date) || '' }}

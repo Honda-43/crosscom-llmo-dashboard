@@ -1854,3 +1854,14 @@ seo-agent の ef99696（便NL・2026-09-29 18:25）の報告から転記。
 - Slack：LLMO Alert の送り先は GitHub の secrets（SLACK_WEBHOOK_URL）にしか無く、このPCには無い。環境変数 SLACK_WEBHOOK_URL を設定するまでは送らず、output/handoff/ingest.log に残る
 - 自動実行：Windows のタスク スケジューラ crosscom_handoff_ingest（ログイン中に30分ごと）。止めるときは `schtasks /Change /TN crosscom_handoff_ingest /DISABLE`
 - 最初の試し実行（--dry-run・2026-12-24 00:23）：seo-agent の output/handoff_outbox/ がまだ無く、渡し用のファイル0件・報告0件。正本は seo-agent（0a593b24）と読めた
+
+## 2026-12-24／実験の観測の欠測（429）：12/24 の14本と、12/03 から続く毎日の全欠測
+- **2026-12-24 実験の観測14本すべて欠測（429・種類不明：本文に quotaId・上限の数値が無い）。決まりどおり取り直しはしない**
+- 欠測は 12/24 だけではない。data/raw/experiment と実験日誌では、**2026-12-03〜12-24 の毎日（12/15 を除く20日）が14本すべて 429**。12/02 と 12/15 は行も実験日誌の記録も無い（ジョブが動かなかった可能性）。最後に観測が取れたのは 12/01（14本）。12/23 も14本すべて欠測で、前日に取れていたわけではない
+- 429 の種類：12/03 以降の429はすべて同じ本文（「You exceeded your current quota, please check your plan and billing details」）で、QuotaFailure の詳細（quotaId・quota_value・retryDelay）が無い。11/17 までの429にはあった `GenerateRequestsPerDayPerProjectPerModel-FreeTier`・上限20 が書かれていないため、1日あたり（PerDay）とも1分あたり（PerMinute）とも決められない。各日とも最初の1本目（03:00 UTC ごろ・試行1回）から当たっており、その日の使用量で枠を使い切った形ではない。モデルは 11/30 以前と同じ gemini-2.5-flash
+- 同じキー（GEMINI_API_KEY）の利用：dashboard で 12月に Gemini を呼んだのは実験の観測と prompt_marketing（12/03〜12/07 の6本ずつ。こちらも全件 429、12/16 に残りを quota_skipped）だけ。日次・週次所見・月次は 10/17 から停止中。GA4 の取り直し（ga4_ai_visits.yml）と取り込み処理（handoff_ingest.py）は Gemini を使わない。seo-agent のコードには Gemini の呼び出しが無い（このPC上で確認。同じキーをほかの場所で使っているかは、この2つのリポジトリからは分からない）
+- 見立て：使用量による枠切れではなく、12/03 からこのキーのプロジェクトで gemini-2.5-flash の無料枠が使えなくなった（上限0・プランや課金の条件の変更）可能性が高い。Google AI Studio の rate-limit の画面で、このプロジェクトの gemini-2.5-flash の上限を確かめる必要がある。何もしなければ 12/25 以降も同じく全欠測になる見込み
+- experiment #101 が「成功」なのは、experiment.yml が 429 だけの欠測を警告（exit 0）にする決まりのため。GitHub Actions のログは、このPCに gh が無いため読めていない（raw に残る API の応答で確かめた）
+- 長期判定のレポートの「観測の欠測」の欄に 12/24 が載ることを、見出しと欠測の欄だけで確かめた（12/25 の日付で欠測の欄を出し、raw の date・experiment_id・model・error の4列だけを使った。組ごとの数字は出していない）。欄には 12/02〜12/24 の23日が並ぶ
+- 欠測の見張りを新設：src/experiment_miss_alert.py と experiment_miss_alert.yml（毎日 11:00 JST）。欠測が計画の半分以上なら Slack に知らせてワークフローを失敗にする。行の数と error 列だけを読む。observation_lock の対象ファイルには触れていない
+- README の「Claude の停止」の節に、GitHub Secrets の ANTHROPIC_API_KEY が古いキーの可能性が高い（記事制作の指摘）ことと、Claude の観測を再開する前に差し替えることを書いた（今は差し替えない）

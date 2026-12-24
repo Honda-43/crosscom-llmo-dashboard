@@ -272,6 +272,7 @@ crosscom-llmo-dashboard/
 - ダッシュボード:Looker 用のタブ(lk_heatgrid・lk_mention_grid 等)とアプリは観測の行から作るので、Claude のセルは7日・28日の窓から外れると消える
   (0 にはならない)。実験の週次集計は Claude の列が0行になり「計画的に停止(欠測ではない)」と注記する。第3観測層のページは 10/03 から Claude 停止を表示済み
 - `output/interventions.csv` I-27・`config/experiment_freeze.yaml` の plan_changes に記録
+- **GitHub Secrets の ANTHROPIC_API_KEY は古いキーの可能性が高い（2026-12-24 記事制作の指摘）。Claude の観測を再開する前に差し替える**（今は差し替えない）
 
 ### 抽出と週次所見の Gemini への移行(2026-10-06・本田さん承認)
 
@@ -2100,6 +2101,16 @@ URL を note の先頭に「対象:〈URL〉。」として移す/`scope=new_art
 Slack に「判断待ちあり:HOLD_REPORT.md を効果測定チャットへ」と送る。Slack の送り先(LLMO Alert)は GitHub の secrets にしか無いため、
 このPCで送るには環境変数 `SLACK_WEBHOOK_URL` を設定する(無ければ送らず `output/handoff/ingest.log` に残す)。
 組ごとの数字は一切出さない・読まない。observation_lock の対象ファイルには触れない。
+
+## 実験の観測の欠測の見張り(2026-12-24 新設)
+
+- `src/experiment_miss_alert.py` と `.github/workflows/experiment_miss_alert.yml`(毎日 11:00 JST・experiment.yml の後)。
+  その日の llm_experiment の行を読み、観測計画(`settings.experiment_plan`)の Gemini の本数に対して答えの取れなかった本数を数える
+- 欠測が計画の半分以上なら Slack に「実験の観測で欠測:計画〇本・欠測〇本・理由〇」と送り、ワークフローを失敗にする。
+  429 は本文の quotaId から「1日あたりの上限」「1分あたりの上限」「種類不明・quotaId なし」を分ける。行が無い日も欠測に数える
+- 読むのは行の数と date・experiment_id・model・error の列だけ(組ごとの数字・cited_article は読まない)
+- 実験のファイル(observation_lock の対象)は変えていない。見張りのファイルも observation_lock の対象に入れない
+- 作った理由:experiment.yml は 429 だけの欠測では成功(exit 0)で終わるため、2026-12-03〜12-24 の毎日14本の欠測に気づけなかった
 
 ## Looker Studio 接続手順
 
