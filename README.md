@@ -2114,6 +2114,14 @@ Slack に「判断待ちあり:HOLD_REPORT.md を効果測定チャットへ」�
 - 実験のファイル(observation_lock の対象)は変えていない。見張りのファイルも observation_lock の対象に入れない
 - 作った理由:experiment.yml は 429 だけの欠測では成功(exit 0)で終わるため、2026-12-03〜12-24 の毎日14本の欠測に気づけなかった
 
+### 観測の本数の日ごとの記録(2026-12-24 新設・制作管制)
+
+- `src/experiment_obs_count.py` と `.github/workflows/experiment_obs_count.yml`(毎日 11:10 JST・experiment_miss_alert の後)。
+  2026-09-15 から今日まで、日ごとに「error が空の experiment_id の数」(Gemini の行)を数え直して `data/experiment_obs_count.csv` に書き、commit する
+- 列:date・got・planned(名目の計画＝settings.experiment_daily_count)・rows・zero(計画があるのに0本)・decreased(前日より減った)・reasons
+- 今日が0本なら Slack に「【本田さんへ】実験の観測が0本でした…0本は〇日続いています」を送る。終了コードは常に 0(失敗にするのは見張りの役目)
+- 読むのは date・experiment_id・model・error の4列だけ。observation_lock の対象には触れない・入れない
+
 ## Looker Studio 接続手順
 
 ### 1. データソースを追加

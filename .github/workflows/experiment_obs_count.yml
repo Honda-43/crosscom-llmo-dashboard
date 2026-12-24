@@ -1,0 +1,59 @@
+name: experiment_obs_count
+
+# 実験の観測の本数を日ごとに数えて data/experiment_obs_count.csv に記録する(2026-12-24 新設・制作管制)。
+# ワークフローの「成功」ではなく、シート llm_experiment に入った答えの数(error が空の experiment_id の数)を数える。
+# 0本の日・前日より減った日に印を付け、今日が0本なら Slack で本田さんに知らせる。
+# observation_lock の外。観測の道具は読むだけで変えない(src/experiment_obs_count.py の docstring)。
+on:
+  schedule:
+    # 11:10 JST = 02:10 UTC。experiment_miss_alert(11:00 JST)の後
+    - cron: '10 2 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'ここまで数える日 (YYYY-MM-DD、空なら当日JST)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write      # data/experiment_obs_count.csv の commit に必要
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
+      SHEETS_SPREADSHEET_ID: ${{ secrets.SHEETS_SPREADSHEET_ID }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Count experiment observations per day
+        working-directory: src
+        run: |
+          python experiment_obs_count.py \
+            ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+
+      - name: Commit the count
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/experiment_obs_count.csv
+          if git diff --cached --quiet; then
+            echo "No change in the count."
+          else
+            git commit -m "data: experiment observation count $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
