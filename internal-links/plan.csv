@@ -10,3 +10,18 @@ M008,文を消す,実行,agentic-crm-lead-follow,相手の属性で送り分け�
 M009,張り替える,実行,agentic-crm-pipeline-forecast-accuracy,なお、KPIの設計全般はBtoBマーケティングのKPI設計ガイドで解説していますので、あわせて参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
 M010,張り替える,実行,agentic-crm-pipeline-kpi-monitoring,KPIの設計全般については「BtoBマーケティングのKPI設計ガイド」でも解説していますので、ぜひ参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
 M011,張り替える,実行,agentic-crm-pipeline-stagnation-detection,なお、KPIの設計全般については、BtoBマーケティングのKPI設計ガイドでも解説していますので、あわせて参考にしてもらえると嬉しいです。,BtoBマーケティングのKPI設計ガイド,btob-marketing-kpi,Agentic CRMの効果を測る指標,agentic-crm-effect-measurement
+W20261224-01,付ける,実行,agentforce-guide,ソリューション営業のように商談が長く、担当者ごとの進め方が違う業務では、影響の出方が変わります。,ソリューション営業,solution-sales-ai,,
+W20261224-02,付ける,実行,agentforce-guide,Agentforceが効きやすいのは、商談前に過去のやり取りと取引状況をまとめる準備の工程、見込み客への初期接触を継続する工程、そして商談後の記録と振り返りの工程の3つです。,見込み客への初期接触,inside-sales-ai,,
+W20261224-03,付ける,実行,agentforce-guide,Agentforceが効きやすいのは、商談前に過去のやり取りと取引状況をまとめる準備の工程、見込み客への初期接触を継続する工程、そして商談後の記録と振り返りの工程の3つです。,商談後の記録と振り返り,agentforce-lost-deal-analysis,,
+W20261224-04,付ける,実行,agentforce-guide,一方で、実際にどの業務から任せたのかという事例は、業種や体制によって前提が大きく変わるため、本記事では扱いません。,どの業務から任せたのかという事例,sales-ai-case-study,,
+W20261224-05,付ける,実行,agentforce-guide,導入したのに使われないという状態は、機能の不足よりも、窓口を整理していないことから起きます。,導入したのに使われない,salesforce-implementation-failure,,
+W20261224-06,付ける,実行,agentforce-guide,営業がSalesforceの画面を開くのは商談を登録するときだけで、顧客からの質問はスマートフォンの社内チャットで受けているため、質問が発生した場所とエージェントがいる場所が離れていたのです。,Salesforceの画面を開くのは商談を登録するときだけ,sfa-teichaku,,
+W20261224-07,付ける,実行,agentforce-guide,もう1つ、つなぐ先として実際に最も使われているのが会話ツールです。,会話ツール,slackbot,,
+W20261224-08,付ける,実行,agentforce-guide,問い合わせ対応にAIを入れると聞くと、すべての問い合わせを無人化する話だと受け取られがちです。,問い合わせ対応にAIを入れる,call-center-ai,,
+W20261224-09,付ける,実行,agentforce-guide,費用の増え方も型によって変わり、実行回数で数える型はアクション単位で費用が積み上がっていくのに対し、人数で数える型は使う担当者が増えたときに増えます。,費用の増え方,agentforce-extra-cost,,
+W20261224-10,付ける,実行,agentic-crm,対象を1つに絞ると、効果の測り方も単純になります。,効果の測り方,agentic-crm-effect-measurement,,
+W20261224-11,付ける,実行,agentic-crm,たとえば、商談の受注確度をAIが数値で表示する機能があれば、その製品はAI CRMと呼べます。,商談の受注確度,agentic-crm-pipeline-forecast-accuracy,,
+W20261224-12,付ける,実行,agentic-crm,判断の基準を整理する作業は、AIを入れるかどうかにかかわらず、業務の属人化を解消する作業でもあります。,判断の基準を整理する作業,agentic-crm-sales-enablement,,
+W20261224-13,付ける,実行,salesforce-operation-maintenance,何を何件、どの形で頼むのかが決まっていれば、複数社の見積を同じ条件で比べられます。,複数社の見積を同じ条件で比べられます,salesforce-agentforce-rfp,,
+W20261224-14,付ける,実行,sales-dx-salesforce-support,当社では2026年の初めから、引合いの受付・現行業務の調査・PoCの設計の3つの業務でAgentforceのエージェントに下書きを作らせています。,引合いの受付・現行業務の調査・PoCの設計,it-consulting-agentforce,,
+W20261224-15,付ける,実行,sales-ai-case-study,たとえば、提案書が営業の担当者ごとのフォルダに分かれ、見積は経理の表計算に残っている会社では、AIに読ませる前に記録を集め直す作業から始めなければなりません。,記録を集め直す作業,sales-dx-salesforce-support,,
