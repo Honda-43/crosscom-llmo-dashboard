@@ -61,6 +61,43 @@ MODELS = ("gemini", "claude")
 GENERALIZATION_NOTE = ("結論は Gemini（検索接続あり）での結果。Claude ではアフター期間の観測がないため、"
                        "他のAIへの一般化は確認できていない")
 
+# 実質のアフター期間（2026-12-24・効果測定チャットの判断）。12/02 から Gemini の観測が取れていない
+# （12/02 は記録なし、12/03 以降はすべての呼び出しが 429）。アフター期間は延ばさず、判定は取れた観測だけで行う。
+# アフター期間の終わりが 12/02 以降の判定（長期判定）では、レポートの冒頭に実際の日数・回数を入れた注記を出す。
+# 欠測は判定に数えない（引用なし＝0 としては扱わない）ので、判定の計算は変わらない
+EFFECTIVE_AFTER_END = "2026-12-01"
+NO_OBSERVATION_FROM = "2026-12-02"
+EFFECTIVE_AFTER_HEADING = "実質のアフター期間"
+
+
+def effective_after(rows, after_span, model="gemini"):
+    """(観測のあった日の数, 観測の回数, 予定の週数, 実質の週数)。数えるのは期間内で答えの取れた行（error が空）。
+    組・引用の値は見ない。"""
+    start, end = after_span
+    stop = min(end, EFFECTIVE_AFTER_END)
+    days, n = set(), 0
+    for r in rows:
+        day = str(r.get("date", ""))[:10]
+        if (str(r.get("model", "")).lower().startswith(model) and start <= day <= stop
+                and not str(r.get("error", "") or "").strip()):
+            days.add(day)
+            n += 1
+    span_days = lambda a, b: (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days + 1  # noqa: E731
+    return len(days), n, span_days(start, end) / 7, span_days(start, stop) / 7
+
+
+def effective_after_note(rows, after_span):
+    """長期判定の冒頭の注記。アフター期間の終わりが 12/01 以前なら None。"""
+    start, end = after_span
+    if end < NO_OBSERVATION_FROM:
+        return None
+    days, n, planned, actual = effective_after(rows, after_span)
+    md = lambda d: f"{int(d[5:7])}/{d[8:10]}"  # noqa: E731
+    return (f"実質のアフター期間は {start}〜{EFFECTIVE_AFTER_END[5:]}（観測のあった日 {days}日・{n}回）。"
+            f"{md(NO_OBSERVATION_FROM)}〜{md(end)} は Gemini の利用枠の問題（12/03 以降、すべての呼び出しが 429）で観測なし。"
+            f"欠測は4組に同じようにかかるため判定の偏りにはならないが、予定の{round(planned)}週分に対して"
+            f"約{round(actual)}週分のため比べる力は下がる")
+
 
 def claude_stop_date():
     from settings import claude_planned_stop_from
@@ -1660,8 +1697,12 @@ def main(argv=None):
         groups = load_allocation()
         if not groups:
             sys.exit("allocation_v1.csv が無い（9/28 の割付の前）。組が決まってから判定する")
+        rows = read_llm_experiment(a.csv)
         if model_excluded("claude", _span(a.after)):
             print(f"**{GENERALIZATION_NOTE}**\n")
+        note = effective_after_note(rows, _span(a.after))
+        if note:
+            print(f"### {EFFECTIVE_AFTER_HEADING}\n**{note}**\n")
         overlap = print_site_wide_interventions(a.before, a.after)
         print_new_article_poaching(overlap, blind, groups)
         print_link_loss_note(a.after)
@@ -1670,7 +1711,6 @@ def main(argv=None):
         print_fact_correction_head(groups, _span(a.after))
         pillar_lines, pillar_parts = pillar.report_lines(_span(a.after))
         print("\n".join(pillar_lines))
-        rows = read_llm_experiment(a.csv)
         pool = pool_slugs()
         late = late_appended_slugs()
         if late:

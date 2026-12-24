@@ -278,8 +278,45 @@ def render(month: str, rep: Dict[str, Any]) -> str:
     return "\n".join(out) + "\n"
 
 
-def report(month: str) -> str:
-    obs = observations(load_rows(month), load_marketing_prompts(), load_what(), load_companies())
+NO_OBS_QUOTA = "観測なし（利用枠の問題）"
+NO_OBS_NONE = "観測なし（その月の行が無い）"
+NO_OBS_OTHER = "観測なし"
+
+
+def no_observation_status(rows: List[Dict[str, Any]]) -> str:
+    """答えの取れた観測が0本の月の見出し。429・quota_skipped(利用枠)の行があれば利用枠の問題(2026-12-24)。"""
+    if not rows:
+        return NO_OBS_NONE
+    errors = [str(r.get("error") or "") for r in rows]
+    if any("429" in e or "RESOURCE_EXHAUSTED" in e or e.startswith("quota_skipped") for e in errors):
+        return NO_OBS_QUOTA
+    return NO_OBS_OTHER
+
+
+def render_no_observation(month: str, rows: List[Dict[str, Any]], b2: Dict[str, Dict[str, str]]) -> str:
+    """答えの取れた観測が0本の月の報告。(1)〜(5) の表は 0 で埋めず出さない(0本を「名前が出なかった」と読ませない)。"""
+    reasons = collections.Counter()
+    days = sorted({str(r.get("date", ""))[:10] for r in rows if r.get("date")})
+    for r in rows:
+        e = str(r.get("error") or "")
+        reasons["429（利用枠切れ）" if ("429" in e or "RESOURCE_EXHAUSTED" in e) else
+                ("quota_skipped（利用枠のため投げていない）" if e.startswith("quota_skipped") else "その他")] += 1
+    out = [f"# 第3観測層の月次報告 {month}（Gemini）", "", f"**{no_observation_status(rows)}**", "",
+           f"Gemini の行 {len(rows)}本・答えの取れた観測 0本"
+           + (f"（{'・'.join(f'{k} {v}本' for k, v in reasons.most_common())}）" if reasons else "") + "。"
+           + (f"行のある日：{days[0]}〜{days[-1]}。" if days else ""),
+           "観測が無いため、(1)〜(5) の表は出さない（0本を「名前が出なかった」と読まないため）。取り直しはしない", "",
+           "### ChatGPT（B-2・手作業）", "",
+           "本田さんが毎月手作業で行う B-2 観測の ChatGPT 欄（output/b2_chatgpt_monthly.csv）。新しい観測は作っていない", ""]
+    out += _b2_table(b2)
+    return "\n".join(out) + "\n"
+
+
+def report(month: str, root: Path = DATA_RAW_MARKETING_DIR) -> str:
+    rows = load_rows(month, root)
+    obs = observations(rows, load_marketing_prompts(), load_what(), load_companies())
+    if not obs:
+        return render_no_observation(month, rows, load_b2(month))
     return render(month, build(obs, load_b2(month)))
 
 
