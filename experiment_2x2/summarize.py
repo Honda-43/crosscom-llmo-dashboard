@@ -79,7 +79,7 @@ def effective_after(rows, after_span, model="gemini"):
     for r in rows:
         day = str(r.get("date", ""))[:10]
         if (str(r.get("model", "")).lower().startswith(model) and start <= day <= stop
-                and not str(r.get("error", "") or "").strip()):
+                and not str(r.get("error", "") or "").strip() and not empty_answer(r)):
             days.add(day)
             n += 1
     span_days = lambda a, b: (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days + 1  # noqa: E731
@@ -167,12 +167,39 @@ def read_llm_experiment(csv_path=None):
     return [dict(zip(head, r + [""] * (len(head) - len(r)))) for r in values[1:]]
 
 
-def counted(row, pool):
-    """判定に数える行か。watch・プール外・欠測は数えない。"""
+# 回答が空の行と、URL を解決できなかった行の扱い（2026-12-24 事前登録・config/experiment_freeze.yaml
+# empty_answer_and_unresolved_redirects）。Gemini の回答が空でもエラーにならなければ error が空のまま保存され、
+# cited_article=0（引用されなかった1回）として記録される。主分析では回答が空の行を欠測として扱う（分母から外す）。
+# 感度分析 a は記録どおり引用なしとして数え、b は URL 解決の失敗（unresolved_redirects が1以上）を含む行を抜く
+SENS_EMPTY_AS_UNCITED = "空回答を引用なしとして数える（記録どおり）"
+SENS_DROP_UNRESOLVED = "URL 解決の失敗を含む行を抜く"
+GAP_EMPTY_ANSWER = "回答が空（欠測として扱う）"
+
+
+def empty_answer(row):
+    """回答本文が空、または空白だけの行か。answer_text の列が無い行（列の無い CSV）は判定しない（False）。"""
+    if "answer_text" not in row:
+        return False
+    return not str(row.get("answer_text") or "").strip()
+
+
+def has_unresolved(row):
+    """転送先を解決できなかった引用元が1つでもある行か（unresolved_redirects が1以上）。"""
+    try:
+        return int(str(row.get("unresolved_redirects") or "0").strip() or 0) > 0
+    except ValueError:
+        return False
+
+
+def counted(row, pool, empty_as_missing=True, drop_unresolved=False):
+    """判定に数える行か。watch・プール外・欠測は数えない。回答が空の行も欠測として数えない（2026-12-24 事前登録）。
+    ``empty_as_missing=False`` は感度分析 a（空回答を引用なしとして数える）、``drop_unresolved`` は感度分析 b。"""
     s = slug(row.get("target_url", ""))
     return (str(row.get("experiment_flag", "")).strip() != WATCH_FLAG
             and s in pool and s not in EXCLUDED
-            and not str(row.get("error", "")).strip())
+            and not str(row.get("error", "")).strip()
+            and not (empty_as_missing and empty_answer(row))
+            and not (drop_unresolved and has_unresolved(row)))
 
 
 def observed_at_jst(row):
@@ -200,7 +227,8 @@ def before_cut(row, until):
     return str(row.get("date", ""))[:10] < until.date().isoformat()
 
 
-def period(rows, span, model, groups, pool, rate=None, until=None, metric="cited_article"):
+def period(rows, span, model, groups, pool, rate=None, until=None, metric="cited_article",
+           empty_as_missing=True, drop_unresolved=False):
     """{slug: (組, 値)}。値は Gemini が「期間中に1回でも cited_article=1 なら1」、
     Claude（RATE_MODELS）が「cited_article=1 の回数 ÷ 観測できた回数」の率（0〜1 の小数）。
     ``rate`` を渡すとモデルに関係なくどちらかに決める。
@@ -216,7 +244,7 @@ def period(rows, span, model, groups, pool, rate=None, until=None, metric="cited
     for r in rows:
         if r.get("model") != model or not (start <= str(r.get("date", ""))[:10] <= end):
             continue
-        if not counted(r, pool) or not before_cut(r, until):
+        if not counted(r, pool, empty_as_missing, drop_unresolved) or not before_cut(r, until):
             continue
         s = slug(r["target_url"])
         limit = baseline_start(s)
@@ -869,7 +897,19 @@ def _pending_row(label, text=FACT_PENDING):
     return [label, text] + [""] * 10
 
 
-def sensitivity_table(after, before, title="", cut=None, span=None):
+def record_variants(rows, before_span, after_span, model, groups, pool):
+    """感度分析 a・b（2026-12-24 事前登録）。[(見出し, アフター, ビフォー)]。長期判定（アフターの終わりが 11/2 以降）だけ。"""
+    if after_span[1] < GROUP_BLIND_UNTIL:
+        return []
+    out = []
+    for label, kw in ((SENS_EMPTY_AS_UNCITED, {"empty_as_missing": False}),
+                      (SENS_DROP_UNRESOLVED, {"drop_unresolved": True})):
+        out.append((label, period(rows, after_span, model, groups, pool, **kw),
+                    period(rows, before_span, model, groups, pool, **kw)))
+    return out
+
+
+def sensitivity_table(after, before, title="", cut=None, span=None, extra=()):
     """感度分析（両方込み／9本抜き／features 抜き／…／事実訂正 A・B／新記事の強の重なり抜き）を1つの表にする。
 
     ``cut`` は fact_cut の結果（感度分析 B）。None か時刻が無ければ B は「記録待ち」の行。
@@ -892,6 +932,8 @@ def sensitivity_table(after, before, title="", cut=None, span=None):
     elif cut["status"] == "cut":
         rows.append(_table_row(cut["label"], cut["after"], before)[0])
     ex = new_article_strong_exclusion(span) if span is not None else None
+    for label, a_x, b_x in extra:
+        rows.append(_table_row(label, a_x, b_x)[0])
     if ex is not None and ex["slugs"]:
         rows.append(_table_row(new_article_strong_label(ex), after, before, ex["slugs"])[0])
     elif ex is not None:
@@ -964,14 +1006,17 @@ def faq_by_multi_paragraph(after, before, title=""):
     return out
 
 
-def both_ways(after, before, title="", cut=None, span=None):
-    """感度分析の表と、各通りの組別の内訳を出す。``cut`` は感度分析 B（fact_cut の結果）。``span`` はアフター期間。"""
-    ex = sensitivity_table(after, before, title, cut, span)
+def both_ways(after, before, title="", cut=None, span=None, extra=()):
+    """感度分析の表と、各通りの組別の内訳を出す。``cut`` は感度分析 B（fact_cut の結果）。``span`` はアフター期間。
+    ``extra`` は record_variants の結果（感度分析 a・b）。"""
+    ex = sensitivity_table(after, before, title, cut, span, extra)
     faq_by_multi_paragraph(after, before, title)
     for label, exclude in variants():
         summarize(after, before, exclude, f"{title}{label}")
     if cut is not None and cut["status"] == "cut":
         summarize(cut["after"], before, (), f"{title}{cut['label']}")
+    for label, a_x, b_x in extra:
+        summarize(a_x, b_x, (), f"{title}{label}")
     if ex is not None and ex["slugs"]:
         summarize(after, before, ex["slugs"], f"{title}{new_article_strong_label(ex)}")
 
@@ -1463,6 +1508,8 @@ def observation_gaps(rows, spans, journal=(), plan=None, today=None):
         err = str(r.get("error", "") or "").strip()
         if err:
             row_errors[key] = err
+        elif empty_answer(r):
+            row_errors[key] = GAP_EMPTY_ANSWER     # 回答が空（2026-12-24 事前登録で欠測として扱う）
         else:
             ok[key[0]].add(key[1])
     logged = {}
@@ -1490,6 +1537,8 @@ def observation_gaps(rows, spans, journal=(), plan=None, today=None):
         for e in missing:
             if (d, e) in logged:
                 reasons[gap_reason(*logged[(d, e)])] += 1
+            elif row_errors.get((d, e)) == GAP_EMPTY_ANSWER:
+                reasons[GAP_EMPTY_ANSWER] += 1
             elif (d, e) in row_errors:
                 err = row_errors[(d, e)]
                 # 投げなかった行(skipped: …・job_timeout: …)は collect_llm.miss_reason では「例外」になるので先に見る
@@ -1509,7 +1558,9 @@ def print_observation_gaps(rows, spans, journal=None, plan=None, today=None):
         print("期間中（今日より前の日）に、計画に対する欠測は無い")
     else:
         lost = sum(n - got for _, n, got, _ in gaps)
+        empty = sum(r.get(GAP_EMPTY_ANSWER, 0) for _, _, _, r in gaps)
         print(f"欠測のある日 {len(gaps)}日・欠測 {lost}本。欠測は判定に数えない（引用なし＝0 としては扱わない）")
+        print(f"うち、回答が空のため欠測にした行 {empty}本（2026-12-24 事前登録。感度分析「{SENS_EMPTY_AS_UNCITED}」では数える）")
         for d, n, got, reasons in gaps:
             parts = "・".join(f"{k} {v}本" for k, v in reasons.items())
             print(f"- {d}：計画 {n}本・観測 {got}本・欠測 {n - got}本（{parts}）")
@@ -1763,7 +1814,8 @@ def main(argv=None):
                 print(f"感度分析・早期解放・ピラーの前後・GSC 補助分析・副指標・週ごとの表示：{until_text}まで出さない\n")
                 continue
             cut = fact_cut(rows, _span(a.after), model, groups, pool)
-            both_ways(after, before, f"{model} ", cut, _span(a.after))
+            both_ways(after, before, f"{model} ", cut, _span(a.after),
+                      record_variants(rows, _span(a.before), _span(a.after), model, groups, pool))
             # ピラー編集が 10/6 以降に完了した場合は、アフターをその前後に分けた結果も並べる
             for label, span in pillar_parts:
                 part = period(rows, span, model, groups, pool)
