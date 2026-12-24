@@ -1,3 +1,5 @@
+2026-12-24 の決まりの追加前に作ったもの。新しい一覧は experiment47_missing_days_20261224_v2.md
+
 # 実験の観測の欠測の日ごとの一覧（アフター期間 2026-10-06〜12-28・Gemini）
 
 2026-12-24 作成。計画は日ごとの観測計画（settings.experiment_plan）、観測と理由は data/raw/experiment の date・experiment_id・model・error の列と実験日誌（data/experiment_journal.csv）から数えた（長期判定のレポートの「観測の欠測」の欄と同じ数え方）。組ごとの数字・引用の値は読んでいない。
