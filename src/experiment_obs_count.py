@@ -18,7 +18,8 @@
   列：date, got, planned, rows, zero, decreased, reasons
     zero      … 計画が1本以上あるのに取得0本なら 1
     decreased … 前日より取得が減ったら 1(前日が無い最初の日は 0)
-  今日が zero なら Slack に「【本田さんへ】…」を送る(SLACK_WEBHOOK_URL。無ければ表示だけ)。終了コードは常に 0
+  Slack には送らない(2026-12-24 効果測定チャットの決定。知らせるのは experiment_miss_alert(毎日 11:00 JST)に一本化)。
+  今日が zero なら表示に印と続いた日数を出すだけ。終了コードは常に 0
   (記録の commit を止めないため。欠測でワークフローを失敗にするのは experiment_miss_alert の役目)。
 
 usage:
@@ -102,29 +103,15 @@ def write_csv(path: str, table: Sequence[Dict[str, object]]) -> None:
         w.writerows(table)
 
 
-def alert_text(table: Sequence[Dict[str, object]]) -> Optional[str]:
-    t = table[-1]
-    if not t["zero"]:
-        return None
-    return (f"【本田さんへ】実験の観測が0本でした（{t['date']}・計画{t['planned']}本）。"
-            f"理由：{t['reasons'] or '不明'}。0本は{zero_streak(table)}日続いています。"
-            "記録：data/experiment_obs_count.csv")
-
-
-def run(end: str, rows: Sequence[Dict[str, str]], plan_of: Callable[[str], int], out: str,
-        send: Callable[[str], bool] = ema.post_slack) -> int:
+def run(end: str, rows: Sequence[Dict[str, str]], plan_of: Callable[[str], int], out: str) -> int:
+    """数えて CSV に書く。Slack には送らない(知らせるのは experiment_miss_alert だけ)。"""
     table = build(end, rows, plan_of)
     write_csv(out, table)
     t = table[-1]
     flags = [s for s, on in (("0本", t["zero"]), ("前日より減少", t["decreased"])) if on]
+    if t["zero"]:
+        flags[0] = f"0本・{zero_streak(table)}日続いている"
     print(f"[count] {t['date']}：取得{t['got']}本・計画{t['planned']}本" + (f"（{'・'.join(flags)}）" if flags else ""))
-    text = alert_text(table)
-    if text:
-        print(f"[alert] {text}")
-        try:
-            send(text)
-        except Exception as e:  # noqa: BLE001  Slack に届かなくても記録は残す
-            print(f"[slack] 送れなかった：{e!r}")
     return 0
 
 

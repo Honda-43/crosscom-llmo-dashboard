@@ -2,7 +2,7 @@ name: experiment_obs_count
 
 # 実験の観測の本数を日ごとに数えて data/experiment_obs_count.csv に記録する(2026-12-24 新設・制作管制)。
 # ワークフローの「成功」ではなく、シート llm_experiment に入った答えの数(error が空の experiment_id の数)を数える。
-# 0本の日・前日より減った日に印を付け、今日が0本なら Slack で本田さんに知らせる。
+# 0本の日・前日より減った日に印を付ける。Slack には送らない(2026-12-24 効果測定チャットの決定。知らせるのは experiment_miss_alert に一本化)。
 # observation_lock の外。観測の道具は読むだけで変えない(src/experiment_obs_count.py の docstring)。
 on:
   schedule:
@@ -25,7 +25,6 @@ jobs:
     env:
       GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
       SHEETS_SPREADSHEET_ID: ${{ secrets.SHEETS_SPREADSHEET_ID }}
-      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

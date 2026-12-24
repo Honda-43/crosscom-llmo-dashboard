@@ -1644,9 +1644,27 @@ def weekly_cells(rows, span, model, groups, pool, held=False):
     return out
 
 
+def last_week_note(rows, span, weeks, pool, held=False, model="gemini"):
+    """最後の週に観測の無い日があれば、表の直後に出す1行（2026-12-24・効果測定チャット）。表の行・ラベル・計算は変えない。
+    例：「最後の週（12/01〜12/07）は 12/01 の1日分のみの観測」。数えるのは weekly_cells と同じ行（日付だけを見る）。"""
+    if not weeks:
+        return None
+    lo, hi, _ = weeks[-1]
+    end = min(span[1], WEEKLY_SEEN_UNTIL) if held else span[1]
+    seen = sorted({str(r.get("date", ""))[:10] for r in rows
+                   if r.get("model") == model and lo <= str(r.get("date", ""))[:10] <= min(hi, end) and counted(r, pool)
+                   and not (baseline_start(slug(r["target_url"])) and str(r.get("date", ""))[:10] < baseline_start(slug(r["target_url"])))})
+    days = (datetime.date.fromisoformat(hi) - datetime.date.fromisoformat(lo)).days + 1
+    if len(seen) >= days:
+        return None
+    md = lambda d: d[5:].replace("-", "/")  # noqa: E731
+    return f"最後の週（{md(lo)}〜{md(hi)}）は {'・'.join(md(d) for d in seen)} の{len(seen)}日分のみの観測"
+
+
 def print_weekly(rows, span, groups, pool, held=False, model="gemini"):
     """レポートの最後に出す探索的表示（表示1・表示2）。"""
     weeks = weekly_cells(rows, span, model, groups, pool, held)
+    tail = last_week_note(rows, span, weeks, pool, held, model)
     pct = lambda a, n: f"{a}/{n}（{a / n:.0%}）" if n else "—"  # noqa: E731
     print(f"## {WEEKLY_HEADING}")
     print(f"**{WEEKLY_NOTE}**")
@@ -1661,6 +1679,8 @@ def print_weekly(rows, span, groups, pool, held=False, model="gemini"):
             days = (datetime.date.fromisoformat(hi) - datetime.date.fromisoformat(lo)).days + 1
             label = f"{lo[5:].replace('-', '/')}〜{hi[5:].replace('-', '/')}" + ("" if days == 7 else f"（{days}日）")
             print(f"| {label} | " + " | ".join(pct(cell[g][idx[0]], cell[g][idx[1]]) for g in GROUP_ORDER) + " |")
+        if tail:
+            print(f"\n※ {tail}")
     print(f"\n※ {WEEKLY_NOTE}\n")
 
 

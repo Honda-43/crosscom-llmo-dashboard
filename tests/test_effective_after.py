@@ -99,3 +99,22 @@ def test_a_month_without_answers_is_reported_as_no_observation(tmp_path):
 def test_a_month_without_rows_says_so(tmp_path):
     assert mbw.no_observation_status([]) == mbw.NO_OBS_NONE
     assert "観測なし（その月の行が無い）" in mbw.report("2027-02", root=tmp_path)
+
+
+def test_the_last_week_gets_a_one_line_note_and_the_table_is_unchanged(capsys):
+    groups = summarize.load_allocation()
+    pool = summarize.pool_slugs()
+    rows = _rows(sorted(groups))
+    summarize.print_weekly(rows, LONG, groups, pool)
+    out = capsys.readouterr().out
+    note = "※ 最後の週（12/01〜12/07）は 12/01 の1日分のみの観測"
+    assert out.count(note) == 2                             # 表示1・表示2 の表のそれぞれの直後
+    lines = out.splitlines()
+    for at in [i for i, x in enumerate(lines) if x == note]:
+        assert lines[at - 1] == "" and lines[at - 2].startswith("| 12/01〜12/07 |")
+    # 表の行・ラベルは注記の有無で変わらない
+    without = "\n".join(x for x in lines if x != note)
+    summarize.print_weekly(rows, ("2026-10-06", "2026-11-30"), groups, pool)
+    assert "最後の週" not in capsys.readouterr().out       # 最後の週が7日とも観測のある期間では出ない
+    assert summarize.weekly_cells(rows, LONG, "gemini", groups, pool)[-1][:2] == ("2026-12-01", "2026-12-07")
+    assert "| 12/01〜12/07 |" in without
