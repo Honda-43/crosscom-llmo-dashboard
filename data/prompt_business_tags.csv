@@ -1,0 +1,47 @@
+﻿プロンプトID,プロンプト文,印,理由
+E01,Agentforce for SalesのSDRエージェントとSales Coachは営業でどう使う？活用事例も知りたい,Agentforce,文面に「Agentforce」が出るため。
+E02,Agentforceを設定したのに現場で使われない。定着させるための3ヶ月のロードマップは？,Agentforce,文面に「Agentforce」が出るため。
+E03,Agentic CRMでパイプライン管理のKPIを自律的にモニタリングする設計はどう作る？,Agentic CRM,文面に「Agentic CRM」が出るため。
+E04,Agentforce Observabilityとは？定着と精度を測る指標はどう設計する？,Agentforce,文面に「Agentforce」が出るため。
+E05,Agentforce導入のROIを稟議で示すには？総コストの内訳と効果の測り方,Agentforce,文面に「Agentforce」が出るため。
+E06,Agentforce RAGの精度が上がらない原因と改善方法は？,Agentforce,文面に「Agentforce」が出るため。
+E07,Salesforce EinsteinとAgentforceの違いは？どちらを使うべきかの判断軸,Agentforce,文面に「Agentforce」が出るため。
+E08,中小企業でもAgentforceは使いこなせる？向いている理由と成果が出やすい業務,Agentforce,文面に「Agentforce」が出るため。
+E09,Salesforce MCPとは？Agentforceと外部システムの接続方式と境界の設計,Agentforce,文面に「Agentforce」が出るため。
+E10,Agentforce Service Agentと従来のチャットボットの違いは？導入設計のポイント,Agentforce,文面に「Agentforce」が出るため。
+E11,Agentforce Vibesとは？使い方・料金・対応IDEを知りたい,Agentforce,文面に「Agentforce」が出るため。
+E12,Agentforceの機能一覧を整理して教えて。360・Coworker・Voiceの違いも,Agentforce,文面に「Agentforce」が出るため。
+E13,Agentforceテストセンターとは？AIエージェントの品質保証はどう設計する？,Agentforce,文面に「Agentforce」が出るため。
+E14,Agentforce in Slackで何ができる？導入手順も知りたい,Agentforce,文面に「Agentforce」が出るため。
+E15,Agentforceスペシャリスト資格の試験内容と勉強法は？,Agentforce,文面に「Agentforce」が出るため。
+E16,AgentforceとChatGPT・Microsoft Copilotは何が違う？営業部門で使うならどれ？,Agentforce,文面に「Agentforce」が出るため。
+E17,AIエージェントのセキュリティリスクとAgentforceでの対策設計は？OWASP対応も含めて,Agentforce,文面に「Agentforce」が出るため。
+E18,Agentforceをどの業務から始めるべき？ユースケースの選び方の判断軸,Agentforce,文面に「Agentforce」が出るため。
+E19,Agentforceで最初のエージェントを1体作るまでの設定手順を教えて,Agentforce,文面に「Agentforce」が出るため。
+E20,Agentforceで成果を出している営業組織の活用事例を知りたい,Agentforce,文面に「Agentforce」が出るため。
+E21,Agent Scriptとは？Agentforceの設定を画面ではなくコードで管理すべきケースは？,Agentforce,文面に「Agentforce」が出るため。
+E22,Agentforceの出力が毎回変わって安定しない。モデル選択と推論制御の設定は？,Agentforce,文面に「Agentforce」が出るため。
+E23,バイヤーイネーブルメントとは？BtoBの購買体験をAIでどう変える？,共通,バイヤーイネーブルメントの説明を聞いており、どちらの事業の語も出ないため。
+E24,Salesforce AIのEinstein・Agentforce・Data 360はどう関係している？使い分けは？,Agentforce,文面に「Agentforce」が出るため（データ基盤のData 360も並んで出る）。
+E25,Agentforce for Marketingで何を任せられる？営業への引き渡しはどう設計する？,Agentforce,文面に「Agentforce」が出るため。
+E26,Salesforce Data 360（旧Data Cloud）はAgentforceに必要？導入すべきかの判断基準,Agentforce,文面に「Agentforce」が出るため（本田さん確認済み。主題はデータ基盤のData 360）。
+E27,BtoBで人手を増やさずに顧客ごとに提案を個別化する方法は？ハイパーパーソナライゼーションの実装,共通,提案の個別化の方法を聞いており、どちらの事業の語も出ないため。
+E28,RevOpsとは？The Modelで部門ごとの数字が合わない問題をどう解消する？,Agentic CRM,RevOpsと部門間の数字のずれの話で、CRM設計に近いため（本田さんの判断）。
+E29,エージェンティックAIとAIエージェントの違いは？営業やCRMで何が変わる？,共通,「CRM」は出るが、主にAIの用語の違いを聞いているため（本田さん確認済み）。
+E30,Einstein Trust Layerとは？AIに任せる範囲と人が承認すべき場面はどう分ける？,共通,Einstein Trust Layerの説明を聞いており、どちらの事業の語も出ないため。
+E31,Agentforce Employee Agentとは？社内問い合わせのどこまでを任せられる？,Agentforce,文面に「Agentforce」が出るため。
+E32,Tableau AIとPulseで何が変わる？ダッシュボードを誰も見ない問題は解決する？,共通,Tableau AIとPulseの話で、どちらの事業の語も出ないため。
+E33,営業ロープレは意味がないと言われるのはなぜ？効果が出る練習場面の選び方は？,共通,営業ロープレの話で、文面にAgentforceもCRMも出ないため。
+E34,CRMでパイプラインの停滞商談を自動で検知して営業に知らせる仕組みは作れる？,Agentic CRM,CRMで停滞商談を検知する仕組みの設計を聞いており、CRM設計に当たるため。
+E35,商談メモが後から読まれない。読まれる商談メモの項目はどう決める？,共通,商談メモの項目の決め方の話で、文面にAgentforceもCRMも出ないため。
+E36,Agentforce Voiceで電話業務のどこまでを任せられる？対応チャネルと費用も知りたい,Agentforce,文面に「Agentforce」が出るため。
+E38,Agentforceのサブエージェントはどういう単位で分ければいい？指示文の書き分け方も,Agentforce,文面に「Agentforce」が出るため。
+E39,Salesforceの定着化が進まない理由と、入力を促す以外の対策は？,Agentforce,文面に「Agentforce」は出ないが、Salesforceの定着化の話として本田さんがAgentforceと判断したため。
+E40,失注分析をしても次の受注につながらない。商談の途中で記録を残す方法を教えて,共通,失注分析と商談の記録の話で、文面にAgentforceもCRMも出ないため。
+E41,営業の属人化を解消したい。手順書やCRM入力以外に、AIで判断を引き継ぐ方法はある？,Agentic CRM,営業の判断の引き継ぎとCRM入力の話で、CRM設計に近いため（本田さんの判断）。
+E42,営業会議が数字の読み上げで長引く。会議の外で数字を確認できるようにする方法は？,共通,営業会議の話で、文面にAgentforceもCRMも出ないため。
+E43,Agentforceの設定は開発者なしで営業部門だけでできる？開発が必要になる範囲はどこから？,Agentforce,文面に「Agentforce」が出るため。
+E44,CRMのデータが少ない会社でもAgentforceは使える？始める前に確認すべき条件,Agentforce,文面に「Agentforce」が出るため（CRMのデータ量の話も含む）。
+E45,Agentforceのデータライブラリに入れる文書はどう選ぶ？社内マニュアルや議事録を読ませたい,Agentforce,文面に「Agentforce」が出るため。
+E46,Agentforceの権限セットは何を設定する？AIエージェントにどこまでデータアクセスを渡していい？,Agentforce,文面に「Agentforce」が出るため。
+E47,提案書のレビューが遅くて商談が止まる。営業部門でレビュー待ちを減らす仕組みの作り方は？,共通,提案書のレビューの話で、文面にAgentforceもCRMも出ないため。
