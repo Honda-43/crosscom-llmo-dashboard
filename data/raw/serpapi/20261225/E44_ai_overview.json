@@ -1,0 +1,244 @@
+{
+  "search_metadata": {
+    "id": "6b2e1fd70ab18d18a8c81b72",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/UqkXxMeFl4Jkaqir4DK9HHFF75G8ly4uX2N37n-p3-w/6b2e1fd70ab18d18a8c81b72.json",
+    "markdown_endpoint": "https://serpapi.com/searches/UqkXxMeFl4Jkaqir4DK9HHFF75G8ly4uX2N37n-p3-w/6b2e1fd70ab18d18a8c81b72.md",
+    "created_at": "2026-12-25 07:48:39 UTC",
+    "processed_at": "2026-12-25 07:48:39 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&sourceid=chrome&hl=ja&source=chrome.ob&yv=3&cs=0&ei=1h8ua7bvKaOJwbkP_uGdiAs&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=CRM%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E5%B0%91%E3%81%AA%E3%81%84%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%88%E3%82%8B%EF%BC%9F%E5%A7%8B%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E6%9D%A1%E4%BB%B6&mlro=0a7qboDcKn3Wf1JyECocUf_yUfrtT9DCnB-ZIuKXNp6SNp7baNCiuI8nI7GO2kG7aPITlVw6iy7SjcZfwJ7KgjMSrEf0UmdUSV_mXhvQiO7Ed_TG6rGVy8d_65dvgGq-NHuqhLM54wPqi5QK6611cxt5UROMN4oR6jGPWh6nr1ChSA&mlros=U6OLcbFGruA&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwi2ssbqiO6YAxWjRDABHf5wB7EQ54gQ&vet=10ahUKEwi2ssbqiO6YAxWjRDABHf5wB7EQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/UqkXxMeFl4Jkaqir4DK9HHFF75G8ly4uX2N37n-p3-w/6b2e1fd70ab18d18a8c81b72.html",
+    "total_time_taken": 15.71
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "jO_-mXicjVJLcptAFFzkIFnBypaExE-qmkrNAMIS1gfJWLY3FAxfCRjxE2brs2SVg2SZA-Q0GRGR8jJVQ01Xd79-DcXH9yTOTr-_wKiqzuVsOGyaZhASEib-AJN06JRthocBScoCR9_CBBzPbEnqAvuxB3BUkNRnI8o6N_bGDYjLthcwYXEJRqwfAy6Sa0dyL4azWTbuaWvXuhfDku3ygR2k1Sx1vOTOjr0ZGi-r1ruzKUFmvsfmQNmtGG3CyBwDtQ7QI90AUjowZtD85pEpIzBoxEy5fgr2Es9o_HVkShmJgRRrvUe65chjGPpZFRD6Or0278bUTzvk3o0Ybd4lzq9bacqV-StxnzwCI08ZWe0DUbeelqY95Gu_f9J0egOoB1dJZKYqA7muBmKQyKZJQcDIkXKXqNjIJoeAW7aaQrAV2K0VFNXTVFUydP-2qI2X9Vncr8-S66yVuF7I2ULSN-OTLjnbxVPy3IhxK-2P-C1olpIRHlf7QgtGVupZ-2c7fYkuZryRNM9-0sVCf25lzxYF7xLq-f36oc6jx5XAN9s8FkxDFDkOv1eCtdus1jzZiUd9e4jErOCUaA-7ziWwxM0jdud6UVOmwECBkA_h2oQHCB2IGrgMETQg2uX0foQIugRB8-EVmmpIHwJNyJbYsf3yAviAH8sO7_GyJHMynrBpWLVnwPNsmRWAY7FT-SEpWlD6Dv2B77kRx158j364yDK0Jh6XpZvHG_EVvh-OOxWih0BokKSZAh-a1FkB7r-sg0H8Axc-3ebZTvXrNPj68w_vAv_l"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "結論から言うと、CRMの蓄積データが少ない会社でもAgentforce（エージェントフォース）は利用できます。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/how-it-works/"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceは過去の大量データから学習するAIではなく、「今あるデータやルール（ナレッジ）を参照して、決められた手順どおりに動くAI」だからです。商談履歴や顧客レコードが少なくても、マニュアル・FAQ・商品資料などの「判断の根拠となる情報」を用意できれば十分に機能します。",
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "導入を始める前に確認・準備すべき条件は以下の4つです。"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. ライセンスとシステム基盤の条件"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは自社環境でAgentforceを起動できる状態にあるかを確認します。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "エディションの確認。 SalesforceのEnterprise Edition以上（またはAgentforce対応のアドオン契約）が必要です。",
+            "snippet_links": [
+              {
+                "text": "Enterprise Edition",
+                "link": "https://help.salesforce.com/s/articleView?id=xcloud.overview_limits_enterprise.htm&language=ja&type=5"
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "Data Cloud（Data 360）の有効化。 外部ドキュメント（PDFなど）をAIに読み込ませる場合や、稼働ログの保存・監視を行うために、Salesforce Data Cloud（現Data 360）の有効化と初期設定が前提となります。",
+            "snippet_links": [
+              {
+                "text": "Salesforce Data Cloud",
+                "link": "https://www.salesforce.com/jp/data/"
+              }
+            ],
+            "reference_indexes": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. データの「量」ではなく「質と置き場所」の条件"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "CRMのデータ量が少なくても問題ありませんが、AIが読み取れる状態になっている必要があります。",
+        "reference_indexes": [
+          1,
+          6
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "根拠となるナレッジの集約。 顧客データが少ない分、製品仕様書・価格表・対応マニュアル・過去の提案書などの「非構造化データ」を1か所に集め、最新の状態に保っておきます。"
+          },
+          {
+            "snippet": "入力ルールの統一。 既存の商談メモや顧客情報に「日付だけ」「一言メモ」のような中身のないレコードが多いと、AIが誤った推測をする原因になります。今後の運用も含め、最低限記録する項目を統一しておくことが重要です。",
+            "reference_indexes": [
+              0,
+              1,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 業務プロセスの切り分け条件"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "最初から営業やサポートの全工程を任せようとすると失敗しやすくなります。",
+        "reference_indexes": [
+          6
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "任せる業務を「1つ」に絞る。 「問い合わせの一次回答」「商談前の企業リサーチと要約」「日程調整」など、手順が明確で人の高度な判断がいらない定型業務を1つだけ選びます。"
+          },
+          {
+            "snippet": "人に引き継ぐ条件（ガードレール）の定義。 「価格の値引き交渉」「クレーム対応」「判断に迷う質問」など、AIが自動で処理せず人間の担当者にエスカレーションする境界線を明確にしておきます。",
+            "reference_indexes": [
+              0,
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. 費用対効果の検証条件"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "従量課金の許容範囲。 Agentforceは会話数やアクション数に応じた従量課金（またはユーザー単位のライセンス）が発生します。最初の1四半期（3か月）など期間を区切り、「削減できた作業時間」と「AIの利用コスト」が見合うかを測る基準を決めておくとスムーズです。",
+            "reference_indexes": [
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "おすすめの始め方\nCRMデータが少ない段階では、既存の顧客データ分析よりも「社内のFAQや商品資料を読み込ませた、問い合わせ一次対応エージェント」や「Web上の公開情報とわずかなCRM情報を組み合わせて商談準備メモを作るエージェント」からスタートするのが最も成功率が高いです。",
+        "reference_indexes": [
+          0,
+          6
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "導入イメージを具体化するために、もしよろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現在ご契約中のSalesforceのエディション（Enterprise、Unlimitedなど）"
+          },
+          {
+            "snippet": "優先して自動化したい業務領域（営業の商談準備、カスタマーサポート、社内問い合わせなど）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "ご状況に合わせて、具体的なスモールスタートの構成案や必要なデータ準備のステップをご提案できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断までを ...",
+        "link": "https://cross-com.jp/agentforce-guide/",
+        "snippet": "Agentforceは任せる業務とナレッジの設計で導入の可否が決まる. Agentforceとは、CRMに蓄積したデータを根拠にAIエージェントが自ら手順を決めて業務を実行する基盤であり、導入の成否を分けるのは機能の選択ではなく、任せる業務を1つに決められるかと、その根拠になるナレッジを索引に載せられるかという2点です。本記...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyAcfpuBw_il_brGxNye3FsMX4N2Xwe3XugJeh6-ouofCIrY6Fw2SRM0BXvpKNDJSoVaSHTQbv8qlfG7r7vEccdxvNQuNySrUYOey9pG0bSgNaaLWk6HYJzWs4WsEpPgc8X-AeogPDjMhx"
+      },
+      {
+        "index": 1,
+        "title": "【これ１つで分かる】Agentforceとは？Salesforce導入企業のための ...",
+        "link": "https://note.com/honda_crosscom/n/n7c0a9df77cf1",
+        "snippet": "スライドには、Agentforceが参照できるデータソースとして、SalesforceのCRMデータ・過去ケース・ナレッジ記事・商談データ、外部のWebサイト、会社のイントラネットやドキュメントなどが挙げられています。 たとえば、顧客からの問い合わせに対して、エージェントは過去の類似ケースや社内のナレッジ記事、担当者が入力し...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQWkwu_COZgPd97FvovBPHC9QS3RGepXImjm9IfOeQ4QYR8NxDbwRbrdMv0guvL-Fp-uNwzbS_ojJe_jmVjfa8iq4g2ODfy42H3s-o67ALhrRfhcMBaFyr8lBad-vIK49ieYk5KLSMtNor1rdL0aEIsh2L-A"
+      },
+      {
+        "index": 2,
+        "title": "Agentforceとは？仕組み・機能・料金・導入事例をわかり ...",
+        "link": "https://unisrv.jp/knowledge/article/agentforce.php",
+        "snippet": "#### 課金の考え方 * 始める業務の設計からAIエージェントの構築まで 最初に、お客様が使っているSalesforceの環境と、問い合わせや営業の業務の流れを把握し、AIエージェントにどの業務から任せるかを一緒に決めます。問い合わせの種類と件数、手順が文書になっているかを洗い出し、効果を確かめやすい業務から始めます。対象...",
+        "source": "ユニファイド・サービス株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAKoZX6kTFvqKv4bMfComvn-nQtWsBWXuL16OCi2sg9huRy3MQ5EOr9c3T_n9zqi3G_mPuijAXHNrcawKtckFK8nQI-2NoSJrKKz_3OVC3Z0juedeINRDAGZVoEkqE15pq4A9ol-BUywWKUawjroTa6xrRMQ"
+      },
+      {
+        "index": 3,
+        "title": "Agentforce SFDX Deployment Prerequisites",
+        "link": "https://help.salesforce.com/s/articleView?id=005237033&language=en_US&type=1",
+        "snippet": "# Agentforce SFDX Deployment Prerequisites 2. Target Org Readiness Checklist Log in to your Target Org (the org you are deploying to) and verify these four feature...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Is Data Cloud Required for Agentforce? The Honest Answer (2026)",
+        "link": "https://cloudnexus.ai/is-data-cloud-required-for-agentforce/",
+        "snippet": "# is Data Cloud required for Agentforce This post explains the difference, when you can honestly skip it, and what activating Data Cloud actually costs when you ca...",
+        "source": "cloudnexus.ai",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://cloudnexus.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD5R26SGFjjFOLIMY_D1h2fs7A9HK3Xnisl_Wspzgr8htd3oktoTQRQKyK1Zi2uQs967DybOOMecTAimJLg9HrBD4bReLnXdwbphPgtnZzI-n38GbR_r-fzfEo1jarqT-HJXkUsFhdW3LUJgHoVYj5Sa3jIw"
+      },
+      {
+        "index": 5,
+        "title": "Why data cloud is mandatory with agentforce? : r/salesforce - Reddit",
+        "link": "https://www.reddit.com/r/salesforce/comments/1sqyuai/why_data_cloud_is_mandatory_with_agentforce/",
+        "snippet": "There are lots of factors here, but the simple answer is - agentforce is built to log using data cloud. That's the true, hard requirement. Even if you have free da...",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 6,
+        "title": "営業のAI活用事例｜自社の営業でAgentforceを使ってわかった ...",
+        "link": "https://cross-com.jp/sales-ai-case-study/",
+        "snippet": "# 営業のAI活用事例｜自社の営業でAgentforceを使ってわかったこと * 営業のAI活用事例で人が持ち続けた3つの判断 判断①顧客に出す文面の最終版は人が直した 判断②価格と値引きは人が決めた 判断③その案件を受けるかは人が決めた * 営業のAI活用事例でつまずいた3つの落とし穴 落とし穴①記録をAIが読める形にそろ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoTj-vtAQRzkyLjpjAtuKT5BDmGS-Zmgh2C-azAoLkWPTfqYh1INVKWVwgmbfnNkKyqKbO-PCGKQJrCT2w1beF5ha9QGP2hVxaBprxpsjw_iq5xma0ZtjdZ-RoHiguFzGEPkNyp9C_zKR-w-Ic6D4jqQE5yw"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "search_metadata": {
+    "id": "6b2e1be37ec029b900affd10",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3GeYOSv0vh98imw7e4uVEhIotSg0vQTRhbe7xwWyHPM/6b2e1be37ec029b900affd10.json",
+    "markdown_endpoint": "https://serpapi.com/searches/3GeYOSv0vh98imw7e4uVEhIotSg0vQTRhbe7xwWyHPM/6b2e1be37ec029b900affd10.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/3GeYOSv0vh98imw7e4uVEhIotSg0vQTRhbe7xwWyHPM/6b2e1be37ec029b900affd10.json_with_pixel_position",
+    "created_at": "2026-12-25 07:31:47 UTC",
+    "processed_at": "2026-12-25 07:31:47 UTC",
+    "google_url": "https://www.google.com/search?q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&oq=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/3GeYOSv0vh98imw7e4uVEhIotSg0vQTRhbe7xwWyHPM/6b2e1be37ec029b900affd10.html",
+    "total_time_taken": 11.21
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Agentforce RAGの精度が上がらない原因と改善方法は？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Agentforce RAGの精度が上がらない原因と改善方法は？",
+    "total_results": 3100,
+    "time_taken_displayed": 0.17,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "--9YuHicjVLLctowFJ3pb3Qtb5qAjY0fzGg6EjUGTGJMAoRsGGPLD2wjsPyIWeZbuurH9AO66aI_UkGTTpdd6OrMOefec0ej169Zckh_fPgZl-WRDbrdpmk6EaVRRjo-zbseaw9-N6QZK_z4M6NV4RPoxwXNSYfuhD9EErxRQpzBvSdEvB6Ftoay4DMoCiSB2oJVnjZMHW22S-eTebprbeYqwnU-3IZ5Oci9ILvZJsEA96ZlG9xsOUEHJBBOEEXkUIaUR31aIAuYMtAlgExgagD3AOagDzACSH2T9CEwFYB1oKN_GA56QDfe2_9KyqVdN4ExugADAyS-e3RgqsDgo4yrpF7N6gVcGF5lYPTfzbx9BPCQzxHyrKBQ9LRmtX7chH11lBhHPDdC92ntPI1qI6FOa2kuahWzckPHrw0L35F6bldkWK_oPGR1cphZbrI3xneKE0wyFBzHz3lea1450-XpiB0rXzGtg7gij9lJ5ylTemeljUF6qXw_dqfKs7i3rEBqnc15pPpn8pLahW0tm8xZzRZ19biMTTtMzPRhXo3ls3vdmcGHg5mWqGXLiDOFD4cIKRG6d9EaIQ_hBk0jjGyEFyd-zxBGO4qRO94g90vED0UuEpjvbQmroRIqPd1TAkXXdEn3ZSGPyvYIDVFghwJKgu-VJKJFCxnx-Pe6lURJqEnAHy5e2mazb86n2_uYqBv0sm5nS3cyXlhkUm3cvsK3q0kJpf-ydjrJN78gPC3YeuX3tPPx12-y4-8v",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=--9YuHicjVLLctowFJ3pb3Qtb5qAjY0fzGg6EjUGTGJMAoRsGGPLD2wjsPyIWeZbuurH9AO66aI_UkGTTpdd6OrMOefec0ej169Zckh_fPgZl-WRDbrdpmk6EaVRRjo-zbseaw9-N6QZK_z4M6NV4RPoxwXNSYfuhD9EErxRQpzBvSdEvB6Ftoay4DMoCiSB2oJVnjZMHW22S-eTebprbeYqwnU-3IZ5Oci9ILvZJsEA96ZlG9xsOUEHJBBOEEXkUIaUR31aIAuYMtAlgExgagD3AOagDzACSH2T9CEwFYB1oKN_GA56QDfe2_9KyqVdN4ExugADAyS-e3RgqsDgo4yrpF7N6gVcGF5lYPTfzbx9BPCQzxHyrKBQ9LRmtX7chH11lBhHPDdC92ntPI1qI6FOa2kuahWzckPHrw0L35F6bldkWK_oPGR1cphZbrI3xneKE0wyFBzHz3lea1450-XpiB0rXzGtg7gij9lJ5ylTemeljUF6qXw_dqfKs7i3rEBqnc15pPpn8pLahW0tm8xZzRZ19biMTTtMzPRhXo3ls3vdmcGHg5mWqGXLiDOFD4cIKRG6d9EaIQ_hBk0jjGyEFyd-zxBGO4qRO94g90vED0UuEpjvbQmroRIqPd1TAkXXdEn3ZSGPyvYIDVFghwJKgu-VJKJFCxnx-Pe6lURJqEnAHy5e2mazb86n2_uYqBv0sm5nS3cyXlhkUm3cvsK3q0kJpf-ydjrJN78gPC3YeuX3tPPx12-y4-8v"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "RAGを導入したのに回答精度が上がらない理由｜文書分割・ ...",
+      "link": "https://catorce.jp/st/knowledge-rag-accuracy",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://catorce.jp/st/knowledge-rag-accuracy&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECCMQAQ&usg=AOvVaw0JUsr997G277Em4uW8wOhn",
+      "displayed_link": "https://catorce.jp › AI記事",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEwAbGoAbGoAbGoAbGoAbGoAamkAaGUAYV-LgVGkhUcZcm5Fe26Jrq20y8r6nCfclTPS4eD____m7-71-voAWljA1dX_3LtRjIuov7uCD3yZAAAABnRSTlMAV8L3_9Xtx4y7AAAAyUlEQVR4AX3TwXaEIAyFYdRMkg6q9SIU3v9FqxwWNVP5l_mOxyyCOxvGiUzTOLjai_7tZc3qQI8NbnzG0U30EXPbyt2moirMX29PtT_IOi_rutB7277ZoPgdYVl2bGf-juwPhCgS08_nl7oDWYhYUWamG0oGINdQ11XpjlqAow6ZPFtMQLiwcgfJohQADcViXSjXsS5ikOIOpMjEsQS1yBKA1atPsNtequXAWbL_bKpzzqJMFlsilVpuosem7pl0D6x3mv2j7j6HX2w8EbgiuulnAAAAAElFTkSuQmCC.png",
+      "date": "2026/07/12",
+      "snippet": "RAGの回答精度を改善する7ステップ · 1. 質問と正解データを集める · 2. 検索結果を確認する · 3. 原文と抽出テキストを比較する · 4. チャンク分割を見直す ...",
+      "snippet_highlighted_words": [
+        "RAGの回答精度を改善する7ステップ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの回答精度を改善する7ステップ · 1. 質問と正解データを集める · 2. 検索結果を確認する · 3. 原文と抽出テキストを比較する · 4. チャンク分割を見直す ...",
+          "source_info_link": "https://catorce.jp/st/knowledge-rag-accuracy",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEwAbGoAbGoAbGoAbGoAbGoAamkAaGUAYV-LgVGkhUcZcm5Fe26Jrq20y8r6nCfclTPS4eD____m7-71-voAWljA1dX_3LtRjIuov7uCD3yZAAAABnRSTlMAV8L3_9Xtx4y7AAAAyUlEQVR4AX3TwXaEIAyFYdRMkg6q9SIU3v9FqxwWNVP5l_mOxyyCOxvGiUzTOLjai_7tZc3qQI8NbnzG0U30EXPbyt2moirMX29PtT_IOi_rutB7277ZoPgdYVl2bGf-juwPhCgS08_nl7oDWYhYUWamG0oGINdQ11XpjlqAow6ZPFtMQLiwcgfJohQADcViXSjXsS5ikOIOpMjEsQS1yBKA1atPsNtequXAWbL_bKpzzqJMFlsilVpuosem7pl0D6x3mv2j7j6HX2w8EbgiuulnAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL2NhdG9yY2UuanAvc3Qva25vd2xlZGdlLXJhZy1hY2N1cmFjeRIEGgIIABrhBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC9BQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVAAAAABoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFeTT00AaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVM7TCQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokV2EOcQBoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFRe_t0AaBueEoeOBhCoNCgbljp_lm6AV2QvmPyoKCgPjgagVAAAAACoVCgbmlLnlloQVp0NtQBoG5a--562WKhoKBuaWueazlRXMwSlAGgblr77nrZYaA-azlSoPCgPjga8VZqM_QBoD5rOVMixodHRwczovL2NhdG9yY2UuanAvc3Qva25vd2xlZGdlLXJhZy1hY2N1cmFjeTpdPGI-UkFHPC9iPuOCkuWwjuWFpeOBl-OBn-OBruOBq-WbnuetlDxiPueyvuW6puOBjOS4iuOBjOOCieOBquOBhDwvYj7nkIbnlLHvvZzmlofmm7jliIblibIgLi4uQvkBPGI-UkFH44Gu5Zue562U57K-5bqm44KS5pS55ZaE44GZ44KLN-OCueODhuODg-ODlzwvYj4gJm1pZGRvdDsgMS4g6LOq5ZWP44Go5q2j6Kej44OH44O844K_44KS6ZuG44KB44KLICZtaWRkb3Q7IDIuIOaknOe0oue1kOaenOOCkueiuuiqjeOBmeOCiyAmbWlkZG90OyAzLiDljp_mlofjgajmir3lh7rjg4bjgq3jgrnjg4jjgpLmr5TovIPjgZnjgosgJm1pZGRvdDsgNC4g44OB44Oj44Oz44Kv5YiG5Ymy44KS6KaL55u044GZJm5ic3A7Li4uSgPjgYxKA-OBrkoD44GoIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL2NhdG9yY2UuanAvc3Qva25vd2xlZGdlLXJhZy1hY2N1cmFjeRIEGgIIABrhBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC9BQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVAAAAABoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFeTT00AaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVM7TCQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokV2EOcQBoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFRe_t0AaBueEoeOBhCoNCgbljp_lm6AV2QvmPyoKCgPjgagVAAAAACoVCgbmlLnlloQVp0NtQBoG5a--562WKhoKBuaWueazlRXMwSlAGgblr77nrZYaA-azlSoPCgPjga8VZqM_QBoD5rOVMixodHRwczovL2NhdG9yY2UuanAvc3Qva25vd2xlZGdlLXJhZy1hY2N1cmFjeTpdPGI-UkFHPC9iPuOCkuWwjuWFpeOBl-OBn-OBruOBq-WbnuetlDxiPueyvuW6puOBjOS4iuOBjOOCieOBquOBhDwvYj7nkIbnlLHvvZzmlofmm7jliIblibIgLi4uQvkBPGI-UkFH44Gu5Zue562U57K-5bqm44KS5pS55ZaE44GZ44KLN-OCueODhuODg-ODlzwvYj4gJm1pZGRvdDsgMS4g6LOq5ZWP44Go5q2j6Kej44OH44O844K_44KS6ZuG44KB44KLICZtaWRkb3Q7IDIuIOaknOe0oue1kOaenOOCkueiuuiqjeOBmeOCiyAmbWlkZG90OyAzLiDljp_mlofjgajmir3lh7rjg4bjgq3jgrnjg4jjgpLmr5TovIPjgZnjgosgJm1pZGRvdDsgNC4g44OB44Oj44Oz44Kv5YiG5Ymy44KS6KaL55u044GZJm5ic3A7Li4uSgPjgYxKA-OBrkoD44GoIgIQAUgAWABoAA",
+      "source": "カトルセ"
+    },
+    {
+      "position": 2,
+      "title": "【Agentforce RAG精度向上】プロンプト改善の前に見直したい ...",
+      "link": "https://note.com/honda_crosscom/n/n65f076b18e76",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/honda_crosscom/n/n65f076b18e76&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECCUQAQ&usg=AOvVaw23cIygqE0uK0qtnjyKOifK",
+      "displayed_link": "高評価 6 件",
+      "date": "7 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "つまり、回答精度が悪い場合には、大きく2つの原因が考えられます。 必要な情報を見つけられていない. 見つかった情報を正しく使えていない. この2つを ...",
+      "snippet_highlighted_words": [
+        "必要な情報を見つけられていない"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "つまり、回答精度が悪い場合には、大きく2つの原因が考えられます。 必要な情報を見つけられていない. 見つかった情報を正しく使えていない. この2つを ...",
+          "source_info_link": "https://note.com/honda_crosscom/n/n65f076b18e76",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25vdGUuY29tL2hvbmRhX2Nyb3NzY29tL24vbjY1ZjA3NmIxOGU3NhIEGgIIABrHBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCjBQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVQhWXQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFSrzaUAaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVDspVQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokVAAAAABoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFaDyWD8aBueEoeOBhCoNCgbljp_lm6AV3cTkPioKCgPjgagVAAAAACoVCgbmlLnlloQVSJtGQBoG5a--562WKhoKBuaWueazlRXJaow_Ggblr77nrZYaA-azlSoPCgPjga8VOyMRQBoD5rOVMi9odHRwczovL25vdGUuY29tL2hvbmRhX2Nyb3NzY29tL24vbjY1ZjA3NmIxOGU3NjpZ44CQPGI-QWdlbnRmb3JjZSBSQUfnsr7luqY8L2I-5ZCR5LiK44CR44OX44Ot44Oz44OX44OIPGI-5pS55ZaEPC9iPuOBruWJjeOBq-imi-ebtOOBlyAuLi5C4AHjgaTjgb7jgorjgIHlm57nrZTnsr7luqbjgYzmgqrjgYTloLTlkIjjgavjga_jgIHlpKfjgY3jgY8y44Gk44Gu5Y6f5Zug44GM6ICD44GI44KJ44KM44G-44GZ44CCIDxiPuW_heimgeOBquaDheWgseOCkuimi-OBpOOBkeOCieOCjOOBpuOBhOOBquOBhDwvYj4uIOimi-OBpOOBi-OBo-OBn-aDheWgseOCkuato-OBl-OBj-S9v-OBiOOBpuOBhOOBquOBhC4g44GT44GuMuOBpOOCkiZuYnNwOy4uLkoD44GMSgPjga5KA-OBqCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL25vdGUuY29tL2hvbmRhX2Nyb3NzY29tL24vbjY1ZjA3NmIxOGU3NhIEGgIIABrHBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCjBQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVQhWXQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFSrzaUAaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVDspVQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokVAAAAABoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFaDyWD8aBueEoeOBhCoNCgbljp_lm6AV3cTkPioKCgPjgagVAAAAACoVCgbmlLnlloQVSJtGQBoG5a--562WKhoKBuaWueazlRXJaow_Ggblr77nrZYaA-azlSoPCgPjga8VOyMRQBoD5rOVMi9odHRwczovL25vdGUuY29tL2hvbmRhX2Nyb3NzY29tL24vbjY1ZjA3NmIxOGU3NjpZ44CQPGI-QWdlbnRmb3JjZSBSQUfnsr7luqY8L2I-5ZCR5LiK44CR44OX44Ot44Oz44OX44OIPGI-5pS55ZaEPC9iPuOBruWJjeOBq-imi-ebtOOBlyAuLi5C4AHjgaTjgb7jgorjgIHlm57nrZTnsr7luqbjgYzmgqrjgYTloLTlkIjjgavjga_jgIHlpKfjgY3jgY8y44Gk44Gu5Y6f5Zug44GM6ICD44GI44KJ44KM44G-44GZ44CCIDxiPuW_heimgeOBquaDheWgseOCkuimi-OBpOOBkeOCieOCjOOBpuOBhOOBquOBhDwvYj4uIOimi-OBpOOBi-OBo-OBn-aDheWgseOCkuato-OBl-OBj-S9v-OBiOOBpuOBhOOBquOBhC4g44GT44GuMuOBpOOCkiZuYnNwOy4uLkoD44GMSgPjga5KA-OBqCICEAFIAFgAaAA",
+      "source": "note · 本田正憲｜クロスコム代表"
+    },
+    {
+      "position": 3,
+      "title": "RAGの精度が上がらない理由と改善の手順―疑うべきは生成 ...",
+      "link": "https://services.connecto-data.com/media/System-Development/a103",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://services.connecto-data.com/media/System-Development/a103&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECCAQAQ&usg=AOvVaw2dRvdNblapcyAk_37Hg_0a",
+      "displayed_link": "https://services.connecto-data.com › ... › システム開発",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____7_P709vm8xNZPXIRJU3xxfJva3-iwuc4OJmNOZZODkrAlQHdebJHi5u02UobS1uAAJ2zBxdFia40fO3Tq7fJZaI4AAFmzusvGy9d4g6BEWIVseJkxSHs-Tn2PlawAAFQAGl0AElqnsMQAIGCJlbEAF1wADFh1hqgqSYE6SXc3TX8AF2FoeZ-SnrgAAE8SLGd3_L9HAAAAtElEQVR4Ac3PQwIDQQAEwF7bts3_fy46BZNzUosxGr9H0fiKYTleAJkoyYqq6SDSDMC0bBA5MmC6n4OeaXqeH4RRnHwcaqaZmmp54bpJ9JGALauqDhrKjATq85rtTd1RIOjau96gieEfK4cO3qhOnfeecOirvuxMa-b5LNHfkqRJnsbLes8h5Bte0WbkQaxF3OwrCMzavBfNAQL67O5FbIFEue-7BzuIxj4YJAVf6Puu429dAZmfDi4nFgc9AAAAAElFTkSuQmCC.png",
+      "date": "2026/12/15",
+      "snippet": "RAGの精度問題は、生成AI（モデル）側より検索側に原因があることが多い。モデルの乗り換えは最後の手段 · 改善は元の文書→チャンク分割→検索の工夫→ ...",
+      "snippet_highlighted_words": [
+        "RAGの精度",
+        "原因",
+        "改善"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの精度問題は、生成AI（モデル）側より検索側に原因があることが多い。モデルの乗り換えは最後の手段 · 改善\nは元の文書→チャンク分割→検索の工夫→ ...",
+          "source_info_link": "https://services.connecto-data.com/media/System-Development/a103",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____7_P709vm8xNZPXIRJU3xxfJva3-iwuc4OJmNOZZODkrAlQHdebJHi5u02UobS1uAAJ2zBxdFia40fO3Tq7fJZaI4AAFmzusvGy9d4g6BEWIVseJkxSHs-Tn2PlawAAFQAGl0AElqnsMQAIGCJlbEAF1wADFh1hqgqSYE6SXc3TX8AF2FoeZ-SnrgAAE8SLGd3_L9HAAAAtElEQVR4Ac3PQwIDQQAEwF7bts3_fy46BZNzUosxGr9H0fiKYTleAJkoyYqq6SDSDMC0bBA5MmC6n4OeaXqeH4RRnHwcaqaZmmp54bpJ9JGALauqDhrKjATq85rtTd1RIOjau96gieEfK4cO3qhOnfeecOirvuxMa-b5LNHfkqRJnsbLes8h5Bte0WbkQaxF3OwrCMzavBfNAQL67O5FbIFEue-7BzuIxj4YJAVf6Puu429dAZmfDi4nFgc9AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkBodHRwczovL3NlcnZpY2VzLmNvbm5lY3RvLWRhdGEuY29tL21lZGlhL1N5c3RlbS1EZXZlbG9wbWVudC9hMTAzEgQaAggAGvUFEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNEFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVJvaxQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phX0vKpAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRViw5FAGgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVVv2yQBoG54Sh44GEKg0KBuWOn-WboBWT-xBAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBV9sLtAGgblr77nrZYqGgoG5pa55rOVFQAAAAAaBuWvvuetlhoD5rOVKg8KA-OBrxVwY5FAGgPms5UyQGh0dHBzOi8vc2VydmljZXMuY29ubmVjdG8tZGF0YS5jb20vbWVkaWEvU3lzdGVtLURldmVsb3BtZW50L2ExMDM6YDxiPlJBR-OBrueyvuW6puOBjOS4iuOBjOOCieOBquOBhDwvYj7nkIbnlLHjgag8Yj7mlLnlloQ8L2I-44Gu5omL6aCG4oCV55aR44GG44G544GN44Gv55Sf5oiQIC4uLkL2ATxiPlJBR-OBrueyvuW6pjwvYj7llY_poYzjga_jgIHnlJ_miJBBSe-8iOODouODh-ODq--8ieWBtOOCiOOCiuaknOe0ouWBtOOBqzxiPuWOn-WboDwvYj7jgYzjgYLjgovjgZPjgajjgYzlpJrjgYTjgILjg6Ljg4fjg6vjga7kuZfjgormj5vjgYjjga_mnIDlvozjga7miYvmrrUgJm1pZGRvdDsgPGI-5pS55ZaEPC9iPuOBr-WFg-OBruaWh-abuOKGkuODgeODo-ODs-OCr-WIhuWJsuKGkuaknOe0ouOBruW3peWkq-KGkiZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkBodHRwczovL3NlcnZpY2VzLmNvbm5lY3RvLWRhdGEuY29tL21lZGlhL1N5c3RlbS1EZXZlbG9wbWVudC9hMTAzEgQaAggAGvUFEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNEFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVJvaxQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phX0vKpAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRViw5FAGgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVVv2yQBoG54Sh44GEKg0KBuWOn-WboBWT-xBAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBV9sLtAGgblr77nrZYqGgoG5pa55rOVFQAAAAAaBuWvvuetlhoD5rOVKg8KA-OBrxVwY5FAGgPms5UyQGh0dHBzOi8vc2VydmljZXMuY29ubmVjdG8tZGF0YS5jb20vbWVkaWEvU3lzdGVtLURldmVsb3BtZW50L2ExMDM6YDxiPlJBR-OBrueyvuW6puOBjOS4iuOBjOOCieOBquOBhDwvYj7nkIbnlLHjgag8Yj7mlLnlloQ8L2I-44Gu5omL6aCG4oCV55aR44GG44G544GN44Gv55Sf5oiQIC4uLkL2ATxiPlJBR-OBrueyvuW6pjwvYj7llY_poYzjga_jgIHnlJ_miJBBSe-8iOODouODh-ODq--8ieWBtOOCiOOCiuaknOe0ouWBtOOBqzxiPuWOn-WboDwvYj7jgYzjgYLjgovjgZPjgajjgYzlpJrjgYTjgILjg6Ljg4fjg6vjga7kuZfjgormj5vjgYjjga_mnIDlvozjga7miYvmrrUgJm1pZGRvdDsgPGI-5pS55ZaEPC9iPuOBr-WFg-OBruaWh-abuOKGkuODgeODo-ODs-OCr-WIhuWJsuKGkuaknOe0ouOBruW3peWkq-KGkiZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "source": "株式会社コネクトデータ"
+    },
+    {
+      "position": 4,
+      "title": "RAGの精度が低い原因とは？ 的外れな回答やハルシ ...",
+      "link": "https://www.fronteo.com/ai-learning/low-rag-accuracy",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.fronteo.com/ai-learning/low-rag-accuracy&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECCYQAQ&usg=AOvVaw0YGNjbLvoL79fbfvyhA357",
+      "displayed_link": "https://www.fronteo.com › AI Learning",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABfklEQVR4AYWSA2ylQRSF17a9G6xte2Os7Ua1bduMats2Yxexatv93_TcZJo8TP5O8o3uPWe4RrZ8LnsIwsVBseAKeA22Cg1oHvHVTNyAvrIB7--leYrL6nliMTimZuAMTJTytoGN1Dm69XfhR7SJ4CbFaHzJLLE2rsXAxLPEwoGM1n8tzePC9ZQH_Em74nYG_OXbz7BJ9_In4fxSUDVT1DPq0xxizyjOxWeEJ-BG7xYXO5iC9YNhRn0yw7wpuKIusFHj-MiU24QktTPGpsES6GaLUsIMxTTyaVsEnZtA_8TojHGZJLVA2AeGQBvrGgmqJwOlvGeE6Ajvz5sk13WPeElMUcKYopotLIWzj0ERsYhFgRMi0VrwhL9E8GGd7HPfo3yD2we06rsm_jfQJR7RybxGdwOy-JMeUjZ4Bmyp5eM3IIb_ifP8P2Qq_UZ94fZ5wnZQCE7z947g8z5ASyQRvYqV4CsfAqXgjKyeb3-HkkGkUuyV5j-QN7sLfOVSlgGX-hB4_1O0dQAAAABJRU5ErkJggg.png",
+      "date": "2026/11/27",
+      "snippet": "RAGの精度が低くなる6つの原因 · 原因① 【検索が原因】必要な情報が検索対象に含まれていない · 原因② 【検索が原因】社内文書がAIで読み取れる状態になっ ...",
+      "snippet_highlighted_words": [
+        "RAGの精度",
+        "原因",
+        "原因",
+        "原因",
+        "ない",
+        "原因",
+        "原因"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの精度が低くなる6つの原因 · 原因① 【検索が原因】必要な情報が検索対象に含まれていない · 原因② 【検索が原因\n】社内文書がAIで読み取れる状態になっ ...",
+          "source_info_link": "https://www.fronteo.com/ai-learning/low-rag-accuracy",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABfklEQVR4AYWSA2ylQRSF17a9G6xte2Os7Ua1bduMats2Yxexatv93_TcZJo8TP5O8o3uPWe4RrZ8LnsIwsVBseAKeA22Cg1oHvHVTNyAvrIB7--leYrL6nliMTimZuAMTJTytoGN1Dm69XfhR7SJ4CbFaHzJLLE2rsXAxLPEwoGM1n8tzePC9ZQH_Em74nYG_OXbz7BJ9_In4fxSUDVT1DPq0xxizyjOxWeEJ-BG7xYXO5iC9YNhRn0yw7wpuKIusFHj-MiU24QktTPGpsES6GaLUsIMxTTyaVsEnZtA_8TojHGZJLVA2AeGQBvrGgmqJwOlvGeE6Ajvz5sk13WPeElMUcKYopotLIWzj0ERsYhFgRMi0VrwhL9E8GGd7HPfo3yD2we06rsm_jfQJR7RybxGdwOy-JMeUjZ4Bmyp5eM3IIb_ifP8P2Qq_UZ94fZ5wnZQCE7z947g8z5ASyQRvYqV4CsfAqXgjKyeb3-HkkGkUuyV5j-QN7sLfOVSlgGX-hB4_1O0dQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3d3dy5mcm9udGVvLmNvbS9haS1sZWFybmluZy9sb3ctcmFnLWFjY3VyYWN5EgQaAggAGo4GEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOoFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVWsrHQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phWpm59AKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRW7cII-GgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVdGs0QBoG54Sh44GEKg0KBuWOn-WboBV8BUtAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBVi7ztAGgblr77nrZYqGgoG5pa55rOVFUZeqD8aBuWvvuetlhoD5rOVKg8KA-OBrxWyhppAGgPms5UyNGh0dHBzOi8vd3d3LmZyb250ZW8uY29tL2FpLWxlYXJuaW5nL2xvdy1yYWctYWNjdXJhY3k6XzxiPlJBR-OBrueyvuW6pjwvYj7jgYzkvY7jgYQ8Yj7ljp_lm6A8L2I-44Go44Gv77yfIOeahOWkluOCjOOBquWbnuetlOOChOODj-ODq-OCtyAuLi4gLSBGcm9udGVvQpwCPGI-UkFH44Gu57K-5bqmPC9iPuOBjOS9juOBj-OBquOCizbjgaTjga48Yj7ljp_lm6A8L2I-ICZtaWRkb3Q7IDxiPuWOn-WboDwvYj7ikaAg44CQ5qSc57Si44GMPGI-5Y6f5ZugPC9iPuOAkeW_heimgeOBquaDheWgseOBjOaknOe0ouWvvuixoeOBq-WQq-OBvuOCjOOBpuOBhDxiPuOBquOBhDwvYj4gJm1pZGRvdDsgPGI-5Y6f5ZugPC9iPuKRoSDjgJDmpJzntKLjgYw8Yj7ljp_lm6A8L2I-44CR56S-5YaF5paH5pu444GMQUnjgafoqq3jgb_lj5bjgozjgovnirbmhYvjgavjgarjgaMmbmJzcDsuLi5KA-OBjEoD44GuSgPjgagiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3d3dy5mcm9udGVvLmNvbS9haS1sZWFybmluZy9sb3ctcmFnLWFjY3VyYWN5EgQaAggAGo4GEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOoFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVWsrHQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phWpm59AKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRW7cII-GgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVdGs0QBoG54Sh44GEKg0KBuWOn-WboBV8BUtAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBVi7ztAGgblr77nrZYqGgoG5pa55rOVFUZeqD8aBuWvvuetlhoD5rOVKg8KA-OBrxWyhppAGgPms5UyNGh0dHBzOi8vd3d3LmZyb250ZW8uY29tL2FpLWxlYXJuaW5nL2xvdy1yYWctYWNjdXJhY3k6XzxiPlJBR-OBrueyvuW6pjwvYj7jgYzkvY7jgYQ8Yj7ljp_lm6A8L2I-44Go44Gv77yfIOeahOWkluOCjOOBquWbnuetlOOChOODj-ODq-OCtyAuLi4gLSBGcm9udGVvQpwCPGI-UkFH44Gu57K-5bqmPC9iPuOBjOS9juOBj-OBquOCizbjgaTjga48Yj7ljp_lm6A8L2I-ICZtaWRkb3Q7IDxiPuWOn-WboDwvYj7ikaAg44CQ5qSc57Si44GMPGI-5Y6f5ZugPC9iPuOAkeW_heimgeOBquaDheWgseOBjOaknOe0ouWvvuixoeOBq-WQq-OBvuOCjOOBpuOBhDxiPuOBquOBhDwvYj4gJm1pZGRvdDsgPGI-5Y6f5ZugPC9iPuKRoSDjgJDmpJzntKLjgYw8Yj7ljp_lm6A8L2I-44CR56S-5YaF5paH5pu444GMQUnjgafoqq3jgb_lj5bjgozjgovnirbmhYvjgavjgarjgaMmbmJzcDsuLi5KA-OBjEoD44GuSgPjgagiAhABSABYAGgA",
+      "source": "株式会社FRONTEO"
+    },
+    {
+      "position": 5,
+      "title": "RAGの精度が上がらないとき、まず見直すべき3つの箇所",
+      "link": "https://www.edgeout.co.jp/news/rag-accuracy-checkpoints/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.edgeout.co.jp/news/rag-accuracy-checkpoints/&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECB8QAQ&usg=AOvVaw2hD8sLwWg3ntlFbLdhDZUz",
+      "displayed_link": "https://www.edgeout.co.jp › お知らせ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEX___-RkZFnZ2dra2tcXFyEhIShoaHy8vJkZGTHx8cAAAAHBwdISEh-fn7t7e25ubkYGBhOTk4ODg44ODhUVFR1dXWvr6___PH_2jv_3Ej_8cP_3VT_20X_43z_5YX_9NDi4uL_-eb_4Wz_4nbV1dXDw8P_9tv29vapqalz1R30AAAAy0lEQVR4AbWRBQKDMBAEF4ejirvb_19YHOo-8Uw8-B8My_GAwLIMwHOsCInnZGWULKkEbIhkoK1usWvz_Sg59dDKo6Z28tDLwyx5olbqRAbQVs1WEln4FpmIsMZ2XMc7O9Baur7vra5yLgPfnSQjy8a5DKMwxgvskiQB0jS1gba663Pp7BGyIAhXj3D-fLnvR-fPt7pn5rq3ZhaKUgJVHFdAqSgF6lIpd3iB0rIaYG9ZJdBYloK6sZrkbM8NEX-256efPcm65SrH_zgBLL4SVKSxFowAAAAASUVORK5CYII.png",
+      "date": "2026/05/19",
+      "snippet": "RAGの精度が上がらないとき、まず見直すべき3つの箇所 · 1. RAGの基本構成を理解する · 2. 回答精度を左右する3つのポイント · 3. 検索と回答生成を分けて ...",
+      "snippet_highlighted_words": [
+        "RAGの精度が上がらない",
+        "RAG",
+        "精度"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの精度が上がらないとき、まず見直すべき3つの箇所 · 1. RAGの基本構成を理解する · 2. 回答精度を左右する3つのポイント · 3. 検索と回答生成を分けて ...",
+          "source_info_link": "https://www.edgeout.co.jp/news/rag-accuracy-checkpoints/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEX___-RkZFnZ2dra2tcXFyEhIShoaHy8vJkZGTHx8cAAAAHBwdISEh-fn7t7e25ubkYGBhOTk4ODg44ODhUVFR1dXWvr6___PH_2jv_3Ej_8cP_3VT_20X_43z_5YX_9NDi4uL_-eb_4Wz_4nbV1dXDw8P_9tv29vapqalz1R30AAAAy0lEQVR4AbWRBQKDMBAEF4ejirvb_19YHOo-8Uw8-B8My_GAwLIMwHOsCInnZGWULKkEbIhkoK1usWvz_Sg59dDKo6Z28tDLwyx5olbqRAbQVs1WEln4FpmIsMZ2XMc7O9Baur7vra5yLgPfnSQjy8a5DKMwxgvskiQB0jS1gba663Pp7BGyIAhXj3D-fLnvR-fPt7pn5rq3ZhaKUgJVHFdAqSgF6lIpd3iB0rIaYG9ZJdBYloK6sZrkbM8NEX-256efPcm65SrH_zgBLL4SVKSxFowAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5lZGdlb3V0LmNvLmpwL25ld3MvcmFnLWFjY3VyYWN5LWNoZWNrcG9pbnRzLxIEGgIIABrlBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDBBQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVAAAAABoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFXbTvUAaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVW2ehQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokVRC1XQBoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFdyFjkAaBueEoeOBhCoNCgbljp_lm6AVP8CwPyoKCgPjgagVAAAAACoVCgbmlLnlloQVHWSJPxoG5a--562WKhoKBuaWueazlRWcxI8_Ggblr77nrZYaA-azlSoPCgPjga8VpXk3QBoD5rOVMjhodHRwczovL3d3dy5lZGdlb3V0LmNvLmpwL25ld3MvcmFnLWFjY3VyYWN5LWNoZWNrcG9pbnRzLzpQPGI-UkFH44Gu57K-5bqm44GM5LiK44GM44KJ44Gq44GEPC9iPuOBqOOBjeOAgeOBvuOBmuimi-ebtOOBmeOBueOBjTPjgaTjga7nrofmiYBC_gE8Yj5SQUfjga7nsr7luqbjgYzkuIrjgYzjgonjgarjgYQ8L2I-44Go44GN44CB44G-44Ga6KaL55u044GZ44G544GNM-OBpOOBrueuh-aJgCAmbWlkZG90OyAxLiA8Yj5SQUc8L2I-44Gu5Z-65pys5qeL5oiQ44KS55CG6Kej44GZ44KLICZtaWRkb3Q7IDIuIOWbnuetlDxiPueyvuW6pjwvYj7jgpLlt6blj7PjgZnjgosz44Gk44Gu44Od44Kk44Oz44OIICZtaWRkb3Q7IDMuIOaknOe0ouOBqOWbnuetlOeUn-aIkOOCkuWIhuOBkeOBpiZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3d3dy5lZGdlb3V0LmNvLmpwL25ld3MvcmFnLWFjY3VyYWN5LWNoZWNrcG9pbnRzLxIEGgIIABrlBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDBBQgIEAAYACAAKkIKCmFnZW50Zm9yY2UVAAAAABoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiBoLYWdlbnQgZm9yY2UaB2FnZW50aWMqEgoDcmFnFXbTvUAaBuODqeOCsCoKCgPjga4VAAAAACoNCgbnsr7luqYVW2ehQCoKCgPjgYwVAAAAAComCgnkuIrjgYzjgokVRC1XQBoJ44GC44GM44KJGgnkuIrjgYzjgosqFQoG44Gq44GEFdyFjkAaBueEoeOBhCoNCgbljp_lm6AVP8CwPyoKCgPjgagVAAAAACoVCgbmlLnlloQVHWSJPxoG5a--562WKhoKBuaWueazlRWcxI8_Ggblr77nrZYaA-azlSoPCgPjga8VpXk3QBoD5rOVMjhodHRwczovL3d3dy5lZGdlb3V0LmNvLmpwL25ld3MvcmFnLWFjY3VyYWN5LWNoZWNrcG9pbnRzLzpQPGI-UkFH44Gu57K-5bqm44GM5LiK44GM44KJ44Gq44GEPC9iPuOBqOOBjeOAgeOBvuOBmuimi-ebtOOBmeOBueOBjTPjgaTjga7nrofmiYBC_gE8Yj5SQUfjga7nsr7luqbjgYzkuIrjgYzjgonjgarjgYQ8L2I-44Go44GN44CB44G-44Ga6KaL55u044GZ44G544GNM-OBpOOBrueuh-aJgCAmbWlkZG90OyAxLiA8Yj5SQUc8L2I-44Gu5Z-65pys5qeL5oiQ44KS55CG6Kej44GZ44KLICZtaWRkb3Q7IDIuIOWbnuetlDxiPueyvuW6pjwvYj7jgpLlt6blj7PjgZnjgosz44Gk44Gu44Od44Kk44Oz44OIICZtaWRkb3Q7IDMuIOaknOe0ouOBqOWbnuetlOeUn-aIkOOCkuWIhuOBkeOBpiZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "source": "エッジアウト株式会社"
+    },
+    {
+      "position": 6,
+      "title": "RAGの検索が当たらない原因と改善｜チャンク分割・語彙ズレ・ ...",
+      "link": "https://www.asteria.com/jp/warp/blog/166071.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.asteria.com/jp/warp/blog/166071.html&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECD0QAQ&usg=AOvVaw3f235wU2NOcVIZWoV_u-NL",
+      "displayed_link": "https://www.asteria.com › warp › blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEX____S4PePs-3D1vUAcuBvoOktfuIad-GwyfIceOGUt-7Z5fgPdeCZuu6DrOspfeJ8qOr4_Pnh9OaAzpMAqR2z4b4ArTAAsDw3ulwAqybX790ArzhKvmgitU50yom-5ceX1qYAqyjn9uuj27DL6tMot1Jdw3eP05_v-vOw4LxFvWVFXDgAAAAA10lEQVR4AWKgJgDQRQ4IAMMwAJxtpOts_f9_s5G614YkRf9DimH_Icfxv0zgRVH6YbLCkDxDf_9TGIGgGUZ9-6npoiJMG3pSbZy_TcsiCJXRxfVKFjnGOKDtOO7vT0DI-7PpThD7u7fi3VsvCKMg_o7TwpCkkJlbhpRbDHaQETmG4jO3MKsMg-irKi5kkzMJZCXxFi-o5gUF9ZtZOGhyy8rjALcvaAcoyCaZluYFAUG2CKDgyTqApF1k3j3dQejU0d-Z7-D0sJ451g0mTXP4mDdNMo4qyRsAumAQumGEK28AAAAASUVORK5CYII.png",
+      "date": "2026/08/10",
+      "snippet": "RAGの精度は「検索」で決まる · 原因1：チャンク分割の粒度が合っていない · 原因2：質問と文書の語彙がズレている · 原因3：メタデータ・絞り込みの設計不足.",
+      "snippet_highlighted_words": [
+        "RAGの精度",
+        "原因",
+        "ない",
+        "原因",
+        "原因"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの精度は「検索」で決まる · 原因1：チャンク分割の粒度が合っていない · 原因2：質問と文書の語彙がズレている · 原因\n3：メタデータ・絞り込みの設計不足.",
+          "source_info_link": "https://www.asteria.com/jp/warp/blog/166071.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEX____S4PePs-3D1vUAcuBvoOktfuIad-GwyfIceOGUt-7Z5fgPdeCZuu6DrOspfeJ8qOr4_Pnh9OaAzpMAqR2z4b4ArTAAsDw3ulwAqybX790ArzhKvmgitU50yom-5ceX1qYAqyjn9uuj27DL6tMot1Jdw3eP05_v-vOw4LxFvWVFXDgAAAAA10lEQVR4AWKgJgDQRQ4IAMMwAJxtpOts_f9_s5G614YkRf9DimH_Icfxv0zgRVH6YbLCkDxDf_9TGIGgGUZ9-6npoiJMG3pSbZy_TcsiCJXRxfVKFjnGOKDtOO7vT0DI-7PpThD7u7fi3VsvCKMg_o7TwpCkkJlbhpRbDHaQETmG4jO3MKsMg-irKi5kkzMJZCXxFi-o5gUF9ZtZOGhyy8rjALcvaAcoyCaZluYFAUG2CKDgyTqApF1k3j3dQejU0d-Z7-D0sJ451g0mTXP4mDdNMo4qyRsAumAQumGEK28AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3d3dy5hc3RlcmlhLmNvbS9qcC93YXJwL2Jsb2cvMTY2MDcxLmh0bWwSBBoCCAAagAYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA3AUICBAAGAAgACpCCgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gaC2FnZW50IGZvcmNlGgdhZ2VudGljKhIKA3JhZxUQKJdAGgbjg6njgrAqCgoD44GuFQAAAAAqDQoG57K-5bqmFXjZlj8qCgoD44GMFQAAAAAqJgoJ5LiK44GM44KJFQAAAAAaCeOBguOBjOOCiRoJ5LiK44GM44KLKhUKBuOBquOBhBXZt5FAGgbnhKHjgYQqDQoG5Y6f5ZugFSDqm0AqCgoD44GoFQAAAAAqFQoG5pS55ZaEFSB2lEAaBuWvvuetlioaCgbmlrnms5UVeDgpPhoG5a--562WGgPms5UqDwoD44GvFc7xHUAaA-azlTIwaHR0cHM6Ly93d3cuYXN0ZXJpYS5jb20vanAvd2FycC9ibG9nLzE2NjA3MS5odG1sOmM8Yj5SQUc8L2I-44Gu5qSc57Si44GM5b2T44Gf44KJPGI-44Gq44GE5Y6f5Zug44Go5pS55ZaEPC9iPu-9nOODgeODo-ODs-OCr-WIhuWJsuODu-iqnuW9meOCuuODrCAuLi5CjgI8Yj5SQUfjga7nsr7luqY8L2I-44Gv44CM5qSc57Si44CN44Gn5rG644G-44KLICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4x77ya44OB44Oj44Oz44Kv5YiG5Ymy44Gu57KS5bqm44GM5ZCI44Gj44Gm44GEPGI-44Gq44GEPC9iPiAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-Mu-8muizquWVj-OBqOaWh-abuOOBruiqnuW9meOBjOOCuuODrOOBpuOBhOOCiyAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-M--8muODoeOCv-ODh-ODvOOCv-ODu-e1nuOCiui-vOOBv-OBruioreioiOS4jei2sy5KA-OBqEoD44GuSgPjgYwiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3d3dy5hc3RlcmlhLmNvbS9qcC93YXJwL2Jsb2cvMTY2MDcxLmh0bWwSBBoCCAAagAYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA3AUICBAAGAAgACpCCgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gaC2FnZW50IGZvcmNlGgdhZ2VudGljKhIKA3JhZxUQKJdAGgbjg6njgrAqCgoD44GuFQAAAAAqDQoG57K-5bqmFXjZlj8qCgoD44GMFQAAAAAqJgoJ5LiK44GM44KJFQAAAAAaCeOBguOBjOOCiRoJ5LiK44GM44KLKhUKBuOBquOBhBXZt5FAGgbnhKHjgYQqDQoG5Y6f5ZugFSDqm0AqCgoD44GoFQAAAAAqFQoG5pS55ZaEFSB2lEAaBuWvvuetlioaCgbmlrnms5UVeDgpPhoG5a--562WGgPms5UqDwoD44GvFc7xHUAaA-azlTIwaHR0cHM6Ly93d3cuYXN0ZXJpYS5jb20vanAvd2FycC9ibG9nLzE2NjA3MS5odG1sOmM8Yj5SQUc8L2I-44Gu5qSc57Si44GM5b2T44Gf44KJPGI-44Gq44GE5Y6f5Zug44Go5pS55ZaEPC9iPu-9nOODgeODo-ODs-OCr-WIhuWJsuODu-iqnuW9meOCuuODrCAuLi5CjgI8Yj5SQUfjga7nsr7luqY8L2I-44Gv44CM5qSc57Si44CN44Gn5rG644G-44KLICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4x77ya44OB44Oj44Oz44Kv5YiG5Ymy44Gu57KS5bqm44GM5ZCI44Gj44Gm44GEPGI-44Gq44GEPC9iPiAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-Mu-8muizquWVj-OBqOaWh-abuOOBruiqnuW9meOBjOOCuuODrOOBpuOBhOOCiyAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-M--8muODoeOCv-ODh-ODvOOCv-ODu-e1nuOCiui-vOOBv-OBruioreioiOS4jei2sy5KA-OBqEoD44GuSgPjgYwiAhABSABYAGgA",
+      "source": "Asteria Corporation"
+    },
+    {
+      "position": 7,
+      "title": "RAG導入で精度が出ない3つの原因と改善手順【2026年版】",
+      "link": "https://eques.co.jp/column/rag-implementation/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://eques.co.jp/column/rag-implementation/&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECDoQAQ&usg=AOvVaw0T0IqlHO7wc6DWL9RjYa0N",
+      "displayed_link": "https://eques.co.jp › column",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX____h7PUddb01f8FYm89oqtdnqdZyrtgAZbcRb7tEkctWoNMXcbwAUaIYX6lGgrxZksVlncx_tdvj5OsAAE8bB14UAFtSTYdpZJhhXJRiWJCin70AAFYbFGQVDGEaEmEAAHsoKYVbXKBxca2Cg7ioqc-qrM8ME4ouMZMiK5BgYqtzdbZucLR8frkACIccJo7aEIBOAAAAbklEQVR4AWNkwAOIkGRkBNMIBuNPJEl2uCRU01dkSRYw_Rcm-fsXXSUxHcSD5FqwgncISWGY98DgKWogCHPC_M7IwMg0KCSZwfR_rJK8aP5kvIUkKYIcryDJy9glwYBpoCWlf4Nptt9okjgAZZIACkYpHb0WQ8sAAAAASUVORK5CYII.png",
+      "snippet": "原因1：データ前処理の手抜きにより、元の文書が壊れた状態で取り込まれている · 原因2：ベクトル検索への過信と、キーワード検索の欠如 · 原因3：感覚的な評価による、改善 ...",
+      "snippet_highlighted_words": [
+        "原因",
+        "原因",
+        "原因",
+        "改善"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "原因1：データ前処理の手抜きにより、元の文書が壊れた状態で取り込まれている · 原因2：ベクトル検索への過信と、キーワード検索の欠如 · 原因\n3：感覚的な評価による、改善 ...",
+          "source_info_link": "https://eques.co.jp/column/rag-implementation/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX____h7PUddb01f8FYm89oqtdnqdZyrtgAZbcRb7tEkctWoNMXcbwAUaIYX6lGgrxZksVlncx_tdvj5OsAAE8bB14UAFtSTYdpZJhhXJRiWJCin70AAFYbFGQVDGEaEmEAAHsoKYVbXKBxca2Cg7ioqc-qrM8ME4ouMZMiK5BgYqtzdbZucLR8frkACIccJo7aEIBOAAAAbklEQVR4AWNkwAOIkGRkBNMIBuNPJEl2uCRU01dkSRYw_Rcm-fsXXSUxHcSD5FqwgncISWGY98DgKWogCHPC_M7IwMg0KCSZwfR_rJK8aP5kvIUkKYIcryDJy9glwYBpoCWlf4Nptt9okjgAZZIACkYpHb0WQ8sAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL2VxdWVzLmNvLmpwL2NvbHVtbi9yYWctaW1wbGVtZW50YXRpb24vEgQaAggAGpMGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO8FCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVmLHGQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phWqT5hAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRWKtZY_GgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVYrevQBoG54Sh44GEKg0KBuWOn-WboBUKMZRAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBX8v5tAGgblr77nrZYqGgoG5pa55rOVFR06rT8aBuWvvuetlhoD5rOVKg8KA-OBrxVP0jBAGgPms5UyLmh0dHBzOi8vZXF1ZXMuY28uanAvY29sdW1uL3JhZy1pbXBsZW1lbnRhdGlvbi86ZjxiPlJBRzwvYj7lsI7lhaXjgac8Yj7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GEPC9iPjPjgaTjga48Yj7ljp_lm6DjgajmlLnlloQ8L2I-5omL6aCG44CQMjAyNuW5tOeJiOOAkUKgAjxiPuWOn-WboDwvYj4x77ya44OH44O844K_5YmN5Yem55CG44Gu5omL5oqc44GN44Gr44KI44KK44CB5YWD44Gu5paH5pu444GM5aOK44KM44Gf54q25oWL44Gn5Y-W44KK6L6844G-44KM44Gm44GE44KLICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4y77ya44OZ44Kv44OI44Or5qSc57Si44G444Gu6YGO5L-h44Go44CB44Kt44O844Ov44O844OJ5qSc57Si44Gu5qyg5aaCICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4z77ya5oSf6Kaa55qE44Gq6KmV5L6h44Gr44KI44KL44CBPGI-5pS55ZaEPC9iPiZuYnNwOy4uLkoD44GMSgPjga5KA-OBqCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL2VxdWVzLmNvLmpwL2NvbHVtbi9yYWctaW1wbGVtZW50YXRpb24vEgQaAggAGpMGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO8FCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVmLHGQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phWqT5hAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRWKtZY_GgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVYrevQBoG54Sh44GEKg0KBuWOn-WboBUKMZRAKgoKA-OBqBUAAAAAKhUKBuaUueWWhBX8v5tAGgblr77nrZYqGgoG5pa55rOVFR06rT8aBuWvvuetlhoD5rOVKg8KA-OBrxVP0jBAGgPms5UyLmh0dHBzOi8vZXF1ZXMuY28uanAvY29sdW1uL3JhZy1pbXBsZW1lbnRhdGlvbi86ZjxiPlJBRzwvYj7lsI7lhaXjgac8Yj7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GEPC9iPjPjgaTjga48Yj7ljp_lm6DjgajmlLnlloQ8L2I-5omL6aCG44CQMjAyNuW5tOeJiOOAkUKgAjxiPuWOn-WboDwvYj4x77ya44OH44O844K_5YmN5Yem55CG44Gu5omL5oqc44GN44Gr44KI44KK44CB5YWD44Gu5paH5pu444GM5aOK44KM44Gf54q25oWL44Gn5Y-W44KK6L6844G-44KM44Gm44GE44KLICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4y77ya44OZ44Kv44OI44Or5qSc57Si44G444Gu6YGO5L-h44Go44CB44Kt44O844Ov44O844OJ5qSc57Si44Gu5qyg5aaCICZtaWRkb3Q7IDxiPuWOn-WboDwvYj4z77ya5oSf6Kaa55qE44Gq6KmV5L6h44Gr44KI44KL44CBPGI-5pS55ZaEPC9iPiZuYnNwOy4uLkoD44GMSgPjga5KA-OBqCICEAFIAFgAaAA",
+      "source": "eques.co.jp"
+    },
+    {
+      "position": 8,
+      "title": "RAGの回答精度が上がらない原因は？社内文書の整え方と ...",
+      "link": "https://japan-solution.jp/ax-dx/column/rag-seido/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://japan-solution.jp/ax-dx/column/rag-seido/&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECDQQAQ&usg=AOvVaw1meansDT4HTkudP2lkAKg0",
+      "displayed_link": "https://japan-solution.jp › ... › AI活用・業務効率化コラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAyVBMVEVHcEzgAhDNCBzZAxLlAAnpAAcyntPlABDmABHmABHmABHnAA7gAQ85mc8hp-EundVIir1wZo-wHjfbAAvRBRnOBRvPCh3mABHmABLnAAsbregfqOMiqeS5ECnGAhblABHmABHnABLnAAoUrekhqeRTgLG-CyPEBx7mABIkp-Enp-EiqePDCB3kAAoAzvQkp-HFCB4lqOKGUHTYAAknp-HmABE5ls3mABHBABvECR9Ug7ScNVTmABEvn9Y5lMgnqOPmABCRQ2VsZ5CXXmNSAAAAQ3RSTlMAGjlAMxMUb9P0-cYqSabm__3pnFYJY-X_TRuH5f-5jtwhejf_9tPf7SzG060DA8v18_-D77V5qf95zpvul_-4S_-XY9t3mAAAARRJREFUeAHF0QOWA0EABNCKM7btjW3n_ofa2M-LGs9vN345uXyhWDo8y5fng1SqBEmSBEUzLMcLoiQrN1M1_RRCpinDtGxOcNzcxTz9Eh8BoYeI7DhJs8LNbvil6xXU6o3ESZWDGfoLkkUwcSy4TaBVfUWdQpvtsGKXRkF_w0PVqBf3u3kM3lGvwBzGidTE6ANKaFvsOO2i-gFHAGvzThfUB5wA9ZifzjD5gB7Kjd58IKPyAVWYY2uRqaCJN1zmsIrXTqYA0ht6qA3j_lQGEGg3rCJYHoqU2ptYOAwHT4s7QYHUiSLYmwHbQ11tOzpsNSq6X4w6_K6ZxzXBhAzRyikIqlIuWu1VGo8pysdvpXD-28b_5Rvjci-iKFvc2wAAAABJRU5ErkJggg.png",
+      "date": "2026/10/13",
+      "snippet": "RAGの答えがずれる原因の多くは、読ませている社内文書の側にあります。古い版の混在、表や図、用語のゆれなど6つの原因と、文書の整え方、検証用の ...",
+      "snippet_highlighted_words": [
+        "RAGの答えがずれる原因の多くは、読ませている社内文書の側にあります"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGの答えがずれる原因の多くは、読ませている社内文書の側にあります。古い版の混在、表や図、用語のゆれなど6つの原因と、文書の整え方、検証用の ...",
+          "source_info_link": "https://japan-solution.jp/ax-dx/column/rag-seido/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAyVBMVEVHcEzgAhDNCBzZAxLlAAnpAAcyntPlABDmABHmABHmABHnAA7gAQ85mc8hp-EundVIir1wZo-wHjfbAAvRBRnOBRvPCh3mABHmABLnAAsbregfqOMiqeS5ECnGAhblABHmABHnABLnAAoUrekhqeRTgLG-CyPEBx7mABIkp-Enp-EiqePDCB3kAAoAzvQkp-HFCB4lqOKGUHTYAAknp-HmABE5ls3mABHBABvECR9Ug7ScNVTmABEvn9Y5lMgnqOPmABCRQ2VsZ5CXXmNSAAAAQ3RSTlMAGjlAMxMUb9P0-cYqSabm__3pnFYJY-X_TRuH5f-5jtwhejf_9tPf7SzG060DA8v18_-D77V5qf95zpvul_-4S_-XY9t3mAAAARRJREFUeAHF0QOWA0EABNCKM7btjW3n_ofa2M-LGs9vN345uXyhWDo8y5fng1SqBEmSBEUzLMcLoiQrN1M1_RRCpinDtGxOcNzcxTz9Eh8BoYeI7DhJs8LNbvil6xXU6o3ESZWDGfoLkkUwcSy4TaBVfUWdQpvtsGKXRkF_w0PVqBf3u3kM3lGvwBzGidTE6ANKaFvsOO2i-gFHAGvzThfUB5wA9ZifzjD5gB7Kjd58IKPyAVWYY2uRqaCJN1zmsIrXTqYA0ht6qA3j_lQGEGg3rCJYHoqU2ptYOAwHT4s7QYHUiSLYmwHbQ11tOzpsNSq6X4w6_K6ZxzXBhAzRyikIqlIuWu1VGo8pysdvpXD-28b_5Rvjci-iKFvc2wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL2phcGFuLXNvbHV0aW9uLmpwL2F4LWR4L2NvbHVtbi9yYWctc2VpZG8vEgQaAggAGsoFEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKYFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVpS7IQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phXLwLVAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRWhw5JAGgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVkAmqQBoG54Sh44GEKg0KBuWOn-WboBXvs61AKgoKA-OBqBUAAAAAKhUKBuaUueWWhBUAAAAAGgblr77nrZYqGgoG5pa55rOVFRouXD8aBuWvvuetlhoD5rOVKg8KA-OBrxVjDapAGgPms5UyMWh0dHBzOi8vamFwYW4tc29sdXRpb24uanAvYXgtZHgvY29sdW1uL3JhZy1zZWlkby86XTxiPlJBRzwvYj7jga7lm57nrZQ8Yj7nsr7luqbjgYzkuIrjgYzjgonjgarjgYTljp_lm6A8L2I-44Gv77yf56S-5YaF5paH5pu444Gu5pW044GI5pa544GoIC4uLkLdATxiPlJBR-OBruetlOOBiOOBjOOBmuOCjOOCi-WOn-WboOOBruWkmuOBj-OBr-OAgeiqreOBvuOBm-OBpuOBhOOCi-ekvuWGheaWh-abuOOBruWBtOOBq-OBguOCiuOBvuOBmTwvYj7jgILlj6TjgYTniYjjga7mt7flnKjjgIHooajjgoTlm7PjgIHnlKjoqp7jga7jgobjgozjgarjgak244Gk44Gu5Y6f5Zug44Go44CB5paH5pu444Gu5pW044GI5pa544CB5qSc6Ki855So44GuJm5ic3A7Li4uSgPjgahKA-OBrkoD44GMIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL2phcGFuLXNvbHV0aW9uLmpwL2F4LWR4L2NvbHVtbi9yYWctc2VpZG8vEgQaAggAGsoFEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKYFCAgQABgAIAAqQgoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoS44Ko44O844K444Kn44Oz44OIGgthZ2VudCBmb3JjZRoHYWdlbnRpYyoSCgNyYWcVpS7IQBoG44Op44KwKgoKA-OBrhUAAAAAKg0KBueyvuW6phXLwLVAKgoKA-OBjBUAAAAAKiYKCeS4iuOBjOOCiRWhw5JAGgnjgYLjgYzjgokaCeS4iuOBjOOCiyoVCgbjgarjgYQVkAmqQBoG54Sh44GEKg0KBuWOn-WboBXvs61AKgoKA-OBqBUAAAAAKhUKBuaUueWWhBUAAAAAGgblr77nrZYqGgoG5pa55rOVFRouXD8aBuWvvuetlhoD5rOVKg8KA-OBrxVjDapAGgPms5UyMWh0dHBzOi8vamFwYW4tc29sdXRpb24uanAvYXgtZHgvY29sdW1uL3JhZy1zZWlkby86XTxiPlJBRzwvYj7jga7lm57nrZQ8Yj7nsr7luqbjgYzkuIrjgYzjgonjgarjgYTljp_lm6A8L2I-44Gv77yf56S-5YaF5paH5pu444Gu5pW044GI5pa544GoIC4uLkLdATxiPlJBR-OBruetlOOBiOOBjOOBmuOCjOOCi-WOn-WboOOBruWkmuOBj-OBr-OAgeiqreOBvuOBm-OBpuOBhOOCi-ekvuWGheaWh-abuOOBruWBtOOBq-OBguOCiuOBvuOBmTwvYj7jgILlj6TjgYTniYjjga7mt7flnKjjgIHooajjgoTlm7PjgIHnlKjoqp7jga7jgobjgozjgarjgak244Gk44Gu5Y6f5Zug44Go44CB5paH5pu444Gu5pW044GI5pa544CB5qSc6Ki855So44GuJm5ic3A7Li4uSgPjgahKA-OBrkoD44GMIgIQAUgAWABoAA",
+      "source": "株式会社JAPAN SOLUTIONS"
+    },
+    {
+      "position": 9,
+      "title": "RAGの精度が出ない原因と改善策｜社内文書AIのつまずき ...",
+      "link": "https://overx.co.jp/media/rag-accuracy/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://overx.co.jp/media/rag-accuracy/&sa=U&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQFnoECDUQAQ&usg=AOvVaw3K4aUBb9WzptjJftgxbon4",
+      "displayed_link": "https://overx.co.jp › オウンドメディア",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAE3RSTlMALmF-bw6NTf-xGbvuHjwGm8zdCvh69AAAAMJJREFUeAHFkYeRwzAMBFfMObj_Yl-Yh-RUgHcCkYEb8kMOY503wUYQvD05QLBJMBw5FYR6ug2ht_RPgSEhonrQ04UkjgCI4xCamGZCWQswB_kMbAQnuQlCjECNz4g0RpQwwaQ74sXkom-QSFaBp1m5kTsuFTC-k7pRhTy42cB1q2ryKHHCeKokP_czOzDis76IuRC8AZjs5yqbhOVsbkhO5VlVnpQCRACnnn6CYKDsifB41WBqS5VY03gKlMFPJr-HP2K0CKzv5_1CAAAAAElFTkSuQmCC.png",
+      "date": "2026/10/26",
+      "snippet": "RAGとは、「精度が出ない」とはどういう状態か · 原因1：文書の状態が整っていない · 原因2：探し方が合っていない · 文書の区切り方（チャンク）が合ってい ...",
+      "snippet_highlighted_words": [
+        "RAG",
+        "精度",
+        "ない",
+        "原因",
+        "ない",
+        "原因",
+        "ない"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAGとは、「精度が出ない」とはどういう状態か · 原因1：文書の状態が整っていない · 原因2：探し方が合っていない · 文書の区切り方（チャンク）が合ってい ...",
+          "source_info_link": "https://overx.co.jp/media/rag-accuracy/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAE3RSTlMALmF-bw6NTf-xGbvuHjwGm8zdCvh69AAAAMJJREFUeAHFkYeRwzAMBFfMObj_Yl-Yh-RUgHcCkYEb8kMOY503wUYQvD05QLBJMBw5FYR6ug2ht_RPgSEhonrQ04UkjgCI4xCamGZCWQswB_kMbAQnuQlCjECNz4g0RpQwwaQ74sXkom-QSFaBp1m5kTsuFTC-k7pRhTy42cB1q2ryKHHCeKokP_czOzDis76IuRC8AZjs5yqbhOVsbkhO5VlVnpQCRACnnn6CYKDsifB41WBqS5VY03gKlMFPJr-HP2K0CKzv5_1CAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CidodHRwczovL292ZXJ4LmNvLmpwL21lZGlhL3JhZy1hY2N1cmFjeS8SBBoCCAAahQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QUICBAAGAAgACpCCgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gaC2FnZW50IGZvcmNlGgdhZ2VudGljKhIKA3JhZxXq8r1AGgbjg6njgrAqCgoD44GuFQAAAAAqDQoG57K-5bqmFXuzqUAqCgoD44GMFQAAAAAqJgoJ5LiK44GM44KJFQAAAAAaCeOBguOBjOOCiRoJ5LiK44GM44KLKhUKBuOBquOBhBWB2rBAGgbnhKHjgYQqDQoG5Y6f5ZugFbV4rEAqCgoD44GoFQAAAAAqFQoG5pS55ZaEFXqYpUAaBuWvvuetlioaCgbmlrnms5UVVSQ2QBoG5a--562WGgPms5UqDwoD44GvFQIhQEAaA-azlTInaHR0cHM6Ly9vdmVyeC5jby5qcC9tZWRpYS9yYWctYWNjdXJhY3kvOlw8Yj5SQUfjga7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GE5Y6f5Zug44Go5pS55ZaEPC9iPuetlu-9nOekvuWGheaWh-abuEFJ44Gu44Gk44G-44Ga44GNIC4uLkKjAjxiPlJBRzwvYj7jgajjga_jgIHjgIw8Yj7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GEPC9iPuOAjeOBqOOBr-OBqeOBhuOBhOOBhueKtuaFi-OBiyAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-Me-8muaWh-abuOOBrueKtuaFi-OBjOaVtOOBo-OBpuOBhDxiPuOBquOBhDwvYj4gJm1pZGRvdDsgPGI-5Y6f5ZugPC9iPjLvvJrmjqLjgZfmlrnjgYzlkIjjgaPjgabjgYQ8Yj7jgarjgYQ8L2I-ICZtaWRkb3Q7IOaWh-abuOOBruWMuuWIh-OCiuaWue-8iOODgeODo-ODs-OCr--8ieOBjOWQiOOBo-OBpuOBhCZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CidodHRwczovL292ZXJ4LmNvLmpwL21lZGlhL3JhZy1hY2N1cmFjeS8SBBoCCAAahQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QUICBAAGAAgACpCCgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gaC2FnZW50IGZvcmNlGgdhZ2VudGljKhIKA3JhZxXq8r1AGgbjg6njgrAqCgoD44GuFQAAAAAqDQoG57K-5bqmFXuzqUAqCgoD44GMFQAAAAAqJgoJ5LiK44GM44KJFQAAAAAaCeOBguOBjOOCiRoJ5LiK44GM44KLKhUKBuOBquOBhBWB2rBAGgbnhKHjgYQqDQoG5Y6f5ZugFbV4rEAqCgoD44GoFQAAAAAqFQoG5pS55ZaEFXqYpUAaBuWvvuetlioaCgbmlrnms5UVVSQ2QBoG5a--562WGgPms5UqDwoD44GvFQIhQEAaA-azlTInaHR0cHM6Ly9vdmVyeC5jby5qcC9tZWRpYS9yYWctYWNjdXJhY3kvOlw8Yj5SQUfjga7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GE5Y6f5Zug44Go5pS55ZaEPC9iPuetlu-9nOekvuWGheaWh-abuEFJ44Gu44Gk44G-44Ga44GNIC4uLkKjAjxiPlJBRzwvYj7jgajjga_jgIHjgIw8Yj7nsr7luqY8L2I-44GM5Ye6PGI-44Gq44GEPC9iPuOAjeOBqOOBr-OBqeOBhuOBhOOBhueKtuaFi-OBiyAmbWlkZG90OyA8Yj7ljp_lm6A8L2I-Me-8muaWh-abuOOBrueKtuaFi-OBjOaVtOOBo-OBpuOBhDxiPuOBquOBhDwvYj4gJm1pZGRvdDsgPGI-5Y6f5ZugPC9iPjLvvJrmjqLjgZfmlrnjgYzlkIjjgaPjgabjgYQ8Yj7jgarjgYQ8L2I-ICZtaWRkb3Q7IOaWh-abuOOBruWMuuWIh-OCiuaWue-8iOODgeODo-ODs-OCr--8ieOBjOWQiOOBo-OBpuOBhCZuYnNwOy4uLkoD44GoSgPjga5KA-OBjCICEAFIAFgAaAA",
+      "source": "株式会社オーバーエックス"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDiumYJFgs-Nhmd1o_tNKN1wgI-58w:1798183917978&ei=7Rsua7CkO7LbkPIPkbyKsQ4&start=10&sa=N&sstk=AYl2yk9I7yFZA4j4lxE8jklhBaJ5GCN6Fe762-MMhB4wGy6rG9sMygAQl8LIaJyJBbIZeDPUbuWWHcmvb-zydhjaoU57uQVcBnnLCw&ved=2ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQ8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&start=10"
+  }
+}

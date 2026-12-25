@@ -1,0 +1,370 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c3ce6dcec5534cd6a4d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dbDBRr6Pf1QApqQTWEjCwInn2Q-s0_JPNKuUqbF3XGA/6b2e1c3ce6dcec5534cd6a4d.json",
+    "markdown_endpoint": "https://serpapi.com/searches/dbDBRr6Pf1QApqQTWEjCwInn2Q-s0_JPNKuUqbF3XGA/6b2e1c3ce6dcec5534cd6a4d.md",
+    "created_at": "2026-12-25 07:33:16 UTC",
+    "processed_at": "2026-12-25 07:33:16 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&hl=ja&gl=jp&source=chrome.ob&yv=3&cs=0&ei=Oxwua5LvFeqymtkP5Z670QQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Salesforce+MCP%E3%81%A8%E3%81%AF%EF%BC%9FAgentforce%E3%81%A8%E5%A4%96%E9%83%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%8E%A5%E7%B6%9A%E6%96%B9%E5%BC%8F%E3%81%A8%E5%A2%83%E7%95%8C%E3%81%AE%E8%A8%AD%E8%A8%88&mlro=0a4B_3YR-3LOJSWDkCzYefuAAtXnxkvtIBw8563THi____lA0gdTb8Tx5aYSRe4fUuC4B6CvB-Kw2HDPlFtsV1pdywNga3ZT2Kjf8dw7aoR7YqTtXg5uhL1gL-2UAXzkvkkwLPS_iob2i0PjRjOLvuX6-lOo5iQzYt027Ihmy6zHssmV&mlros=sAWK_GC-PEY&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjS-KKyhe6YAxVqmSYFHWXPLkoQ54gQ&vet=10ahUKEwjS-KKyhe6YAxVqmSYFHWXPLkoQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/dbDBRr6Pf1QApqQTWEjCwInn2Q-s0_JPNKuUqbF3XGA/6b2e1c3ce6dcec5534cd6a4d.html",
+    "total_time_taken": 10.06
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "jrVHRXicjVJLjtowGF5U6im6tRftAHljkKLKCaHMkBkIMAOZTWQSk4QkGBKTEJY9S1c9TA_Q0zTQQZruavnx6f-_h2X5-4803iW_P3yMON8X_U6nqqp2yFiY0rbPsg4p6p3f2bC0yP3oa8GOuU_jQPejnGUURqm-JTBs9j3823vrtNka1qUuQ7_QBUhjfXKqjkS1yyE91BlPpuqr1hUcB179dW-T8X5GgvTOi4O-IT3wOrjzmgLr0wAe9DlJabFhjf-XR3MKLBkgEWB0A0NgDYFhgt4Qh3THr8R3JBVgBfQ0YPUAkm8yCRjdG-hdQTO1N4CFm9wClgaQBbAKrC4wNNDDl0rjdlGpl1Q0_DdLujg05J4KkPnOB10IePAGEIJZmjNdIIrhye6sJduTh_lykJhnl26OGPPV7pSU_N6okKrJi1HsNSPFQhgs1mhxUok7n1Fl83w0FUMzS6M1rqTRYJoOefEi7oO6egqJ_LqQxtsNCqouYbOue1jwVageI1sM7Zb0jFfnpEySyp7OvZitpViYbmfbiV0eV1ornTA1ds4uF6TufZTV2nlUFNnL9daFXuDl2PtmtqaWC7Pc102MlRA_OXiJMcFGhR9CA4-xMTs0p40NvGYGdkYudgZhsxh2MCx84tGi1JWNIiGiBArqIhH5MsxCXu_1ngCLXa6L0Cechiyv9YKS5he2REGEJQ2ap4uex1a1nbfG4zqimotPL4ds7g5Hy9XUTpijKqHTMLku_he13Y5_-jlt0gKP8F9J-9PnP8Je9n4"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforce MCPは、 [ハイライトの開始] AIエージェントとSalesforce（および外部システム）を標準規格のModel Context Protocol（MCP）でつなぐ仕組み [ハイライトの終了] であり、Agentforceをハブにした双方向の接続方式と、認証・権限・データ・課金の境界設計が鍵になります。",
+        "snippet_links": [
+          {
+            "text": "Salesforce MCP",
+            "link": "https://www.salesforce.com/jp/agentforce/mcp-support/model-context-protocol/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] AIエージェントとSalesforce（および外部システム）を標準規格のModel Context Protocol（MCP）でつなぐ仕組み [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "検索結果にあるリンク先もあわせて押さえると理解が深まります（AgentforceのMCP対応、セキュリティ境界の解説記事、A2Aプロトコルとの比較記事）。",
+        "snippet_links": [
+          {
+            "text": "AgentforceのMCP対応",
+            "link": "https://www.salesforce.com/jp/agentforce/mcp-support/"
+          },
+          {
+            "text": "セキュリティ境界の解説記事",
+            "link": "https://qiita.com/orange006/items/c666de7d8755a89a7562"
+          },
+          {
+            "text": "A2Aプロトコルとの比較記事",
+            "link": "https://zenn.dev/pacific_creator/articles/f310cdf6119294"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Salesforce MCPとは何か"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "MCPはAIモデルやエージェントがリソース・ツール・プロンプトをやり取りするためのオープンスタンダードです。Salesforceの文脈では、主に次の2つの役割を持ちます。",
+        "reference_indexes": [
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Salesforce MCPサーバー（入口側）：ClaudeやMicrosoft Copilot、ChatGPTなどの外部MCPクライアントからSalesforceのオブジェクトやアクションへアクセスするための単一窓口です。内部では Discover・Describe・Dispatch・Dispatch read-only といった操作体系を通じて、スキル探索から実行までを扱います。",
+            "reference_indexes": [
+              0,
+              3
+            ]
+          },
+          {
+            "snippet": "AgentforceのMCPクライアント（呼び出し側）：Agentforce自身が外部のMCPサーバー（物流、決済、社内DBなど）に接続し、リアルタイムな情報取得や外部アクションを実行します。",
+            "reference_indexes": [
+              1,
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agentforceと外部システムの接続方式"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "実務では「誰が・どちら向きに・どの粒度でつなぐか」で接続方式を分けます。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "接続パターン",
+            "方向",
+            "主な用途",
+            "押さえるポイント"
+          ],
+          [
+            "Agentforce → 外部MCPサーバー",
+            "アウトバウンド",
+            "配送状況の参照、外部SaaSでの請求書作成など",
+            "Agentforce側のゲートウェイ・認証設定で外部ツールを限定する"
+          ],
+          [
+            "外部AIクライアント → Salesforce MCPサーバー",
+            "インバウンド",
+            "従業員が普段使うAIからSalesforceの参照・更新を行う",
+            "ユーザー権限、UIルール、エージェントID単位のスコープを効かせる"
+          ],
+          [
+            "従来のAPI / 統合基盤併用",
+            "双方向",
+            "定型のバッチ連携や高頻度インテグレーション",
+            "探索・推論を伴うMCP経由と切り分け、API枠や設計を混在させない"
+          ],
+          [
+            "A2A（Agent-to-Agent）併用",
+            "エージェント間",
+            "別基盤のAIエージェントへタスクを委任・オーケストレーション",
+            "ツール呼び出し標準のMCPと、エージェント間委任のA2Aを役割分担する"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "接続パターン"
+            },
+            {
+              "snippet": "方向"
+            },
+            {
+              "snippet": "主な用途"
+            },
+            {
+              "snippet": "押さえるポイント"
+            }
+          ],
+          [
+            {
+              "snippet": "Agentforce → 外部MCPサーバー"
+            },
+            {
+              "snippet": "アウトバウンド"
+            },
+            {
+              "snippet": "配送状況の参照、外部SaaSでの請求書作成など"
+            },
+            {
+              "snippet": "Agentforce側のゲートウェイ・認証設定で外部ツールを限定する"
+            }
+          ],
+          [
+            {
+              "snippet": "外部AIクライアント → Salesforce MCPサーバー"
+            },
+            {
+              "snippet": "インバウンド"
+            },
+            {
+              "snippet": "従業員が普段使うAIからSalesforceの参照・更新を行う"
+            },
+            {
+              "snippet": "ユーザー権限、UIルール、エージェントID単位のスコープを効かせる"
+            }
+          ],
+          [
+            {
+              "snippet": "従来のAPI / 統合基盤併用"
+            },
+            {
+              "snippet": "双方向"
+            },
+            {
+              "snippet": "定型のバッチ連携や高頻度インテグレーション"
+            },
+            {
+              "snippet": "探索・推論を伴うMCP経由と切り分け、API枠や設計を混在させない"
+            }
+          ],
+          [
+            {
+              "snippet": "A2A（Agent-to-Agent）併用"
+            },
+            {
+              "snippet": "エージェント間"
+            },
+            {
+              "snippet": "別基盤のAIエージェントへタスクを委任・オーケストレーション"
+            },
+            {
+              "snippet": "ツール呼び出し標準のMCPと、エージェント間委任のA2Aを役割分担する"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "接続パターン": "Agentforce → 外部MCPサーバー",
+            "方向": "アウトバウンド",
+            "主な用途": "配送状況の参照、外部SaaSでの請求書作成など",
+            "押さえるポイント": "Agentforce側のゲートウェイ・認証設定で外部ツールを限定する"
+          },
+          {
+            "接続パターン": "外部AIクライアント → Salesforce MCPサーバー",
+            "方向": "インバウンド",
+            "主な用途": "従業員が普段使うAIからSalesforceの参照・更新を行う",
+            "押さえるポイント": "ユーザー権限、UIルール、エージェントID単位のスコープを効かせる"
+          },
+          {
+            "接続パターン": "従来のAPI / 統合基盤併用",
+            "方向": "双方向",
+            "主な用途": "定型のバッチ連携や高頻度インテグレーション",
+            "押さえるポイント": "探索・推論を伴うMCP経由と切り分け、API枠や設計を混在させない"
+          },
+          {
+            "接続パターン": "A2A（Agent-to-Agent）併用",
+            "方向": "エージェント間",
+            "主な用途": "別基盤のAIエージェントへタスクを委任・オーケストレーション",
+            "押さえるポイント": "ツール呼び出し標準のMCPと、エージェント間委任のA2Aを役割分担する"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "境界の設計（5つのレイヤー）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "MCPは「つなぎやすさ」を上げる反面、境界があいまいだと過剰権限や意図しない更新につながります。最低限、次の5つを分離して設計します。",
+        "reference_indexes": [
+          1,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "認証とアイデンティティ境界：外部クライアントからの接続では「ユーザー本人として動くのか（パーソナル利用）」、それとも「登録済みエージェントIDで動くのか」を分け、トークンやスコープを最小化します。"
+          },
+          {
+            "snippet": "認可・UIルール境界：API直叩き前提の設計を避け、ページレイアウトや入力規則、オブジェクト／項目／リレーションの権限が組織側のガードレールとして働く前提に置きます。"
+          },
+          {
+            "snippet": "ツール・データ境界（Read / Write分離）：参照系（読み取り専用）と更新・自動化系（フローやApexを伴う処理）を分け、外部MCPサーバー側でも公開ツールを業務単位で絞ります。"
+          },
+          {
+            "snippet": "ネットワーク・ゲートウェイ境界：外部MCPサーバーとの通信はゲートウェイや認証機構を通し、信頼できるエンドポイント・プロンプト／リソースのみを許可します。"
+          },
+          {
+            "snippet": "クォータ・課金境界：従来のAPI制限とエージェント実行のカウント（Agent ActionやFlex Creditsの考え方）は別枠で管理されるため、共有プールの枯渇や予期せぬトリガー連鎖（レコード更新からフロー／Apex起動）を見越した設計が必要です。",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的な設計に落とし込むために、次の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "接続の向き（Agentforceから外部MCPを呼ぶか、外部AIからSalesforceに入るか、両方か）"
+          },
+          {
+            "snippet": "対象となる業務・外部システム（読み取り中心か、更新・Apex/Flow連携を含むか）"
+          },
+          {
+            "snippet": "利用形態（従業員ごとのパーソナル利用か、システム／部門横断の共有エージェントか）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "これらに合わせて、推奨アーキテクチャ図の構成や権限・スコープの切り分け案をまとめます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【Salesforce】AgentforceとMCPのセキュリティ境界 - Qiita",
+        "link": "https://qiita.com/orange006/items/c666de7d8755a89a7562",
+        "snippet": "MCPサーバー連携のセキュリティ境界. MCPは、AIクライアントが外部システムのデータや機能を使うための標準的な接続方式です。 Salesforce Hosted MCP Serverを使うと、MCP対応クライアントからSalesforceのデータや機能にアクセスできます。たとえば、次のような使い方が考えられます。",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyf_DYYVCv0bfURw9CTbVS5ziArU0sNjgFJCjtNZxskCPE5h0GJGvtcbI5sgSEuvyEnjv8vkqZSYr_J6ZYE20jWf1f_76EO_cojtJhmJ5ngyri0a1jT29ps-xnTzvxfwW60lHAnLP2fZJvsvR5KNr_yHCuKQ"
+      },
+      {
+        "index": 1,
+        "title": "AIエージェントにつながる力を与える！「MCPサポート」とは？",
+        "link": "https://www.youtube.com/watch?v=x12xvKdxpEU",
+        "snippet": "# AIエージェントにつながる力を与える！「MCPサポート」とは？ 皆さんこんにちはセールスフォースの洋介です今日はAIエージェントに繋がる力を与える仕組みエージェントフォースのMCPサポートについて紹介しますそれでは行きましょう。 レッツ。 aiエージェントに本気で仕事をしてもらうには様々なシステムやサービスとスムーズにつ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeyxHkoA1vyPHNJF-aXFi_jYLi92Cdf9hUoEgZ4WA0_rCtNAbnGJ6Wuf_qRdgqvYMK02ozFuo7eXtwsguX-UxD1kbTKRiKvkJIbWvCSyXwAYQ9BcjCc93ZpxkcaKIF41aYO6M_4pejlQSD5QGld92rlRzY0Q"
+      },
+      {
+        "index": 2,
+        "title": "AgentforceがMCPに対応 | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/agentforce/mcp-support/",
+        "snippet": "## Agentforceで、サイロ化されたデータとAIエージェントを活用 Agentforceは、モデルコンテキストプロトコル（MCP）を活用して、エンタープライズレベルの安全なエージェント相互運用性を提供します。 システムをまたいでエージェントを連携させ、データを活用・統合できるようになりました。 他社と一線を画す、より...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWnnxyPY5wQt56_cHaA2UL-9pXoNg3kpY4YFFJOBGLlZCFL81kK7SjQEmAMVjaA89gYA2GV9ZsUvF9oevpkrxyC_0UnMlztWd5qtdHUXzmq6UG6eZrogF-7_bNOC65OOxbODRnm11K4tPISkcJTThbxxzspg"
+      },
+      {
+        "index": 3,
+        "title": "AIエージェントがSalesforceと連携する方法とその価格",
+        "link": "https://www.salesforce.com/jp/news/stories/agents-pricing-packaging-update/",
+        "snippet": "## すべてのAIエージェントの入り口は1つ：Salesforce MCPサーバー * Salesforce全体への単一サーバー：製品やタスクごとに別々のサーバーを設定・管理する代わりに、AIエージェントは1つの入り口を使います。AIエージェントは作業に必要なものを探し、その仕組みを学び、実行します。Salesforceのあ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPQRsVWyuj5zKdg0cqJBL0L8k-2ZpHrrVeNkreTeIP9VyMBC2iMAUTTEwwiiX5xgrxH4R8sr0eAX4Zs_VKDSJdhPktB0Ng9ji4pW7bt8_KVfXw8-cd_d-gbsaHkRkA42veWin6NmuPj_wh-A-juQAHbUtOnA"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce A2Aプロトコル｜Salesforce外のAIエージェントと ...",
+        "link": "https://zenn.dev/pacific_creator/articles/f310cdf6119294",
+        "snippet": "### １. Agent Card： エージェントが「自分が何をできるか」を外部に宣言するメタデータファイルです。 対応可能なタスク、エンドポイント URL、認証要件、入出力フォーマットなどが記載されます。 別のエージェントはこのカードを参照して「このタスクは誰に頼めばいいか」 を判断します。 ### 2. Task： 作業...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwIkM2CUTFV0zScnflr-EnWzePhvDp1L-t7pt8tJ9sLLusQiWcmBy5j97FNaqXJQww9SXQth4mBRQJ8f1YMSyl64Amx9kHB9doqUObeLxxxK9sh3g-jdAvUKKvabxZKgIw5eYHKtWTHoLLzMXJagWYzB7BLw"
+      },
+      {
+        "index": 5,
+        "title": "モデルコンテキストプロトコル： 生成AI向けMCPとは？ - Salesforce",
+        "link": "https://www.salesforce.com/jp/agentforce/mcp-support/model-context-protocol/",
+        "snippet": "モデルコンテキストプロトコル（MCP）は、生成AIシステムが外部のツールやデータソース、サービスと安全かつシームレスに接続できるようにするオープンスタンダードです。 AIモデルは多くの場合、孤立して動作しており、トレーニングに使用されたデータに限定されています。",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM-WOsqywgGpteKgavqaiFYYx2qE8DC0dBfhV1wlegYH2_4IqYX7MiKBjaDwXDvam2h7HRuszJEKP33stobIKOwrBoBdVhQ_rMGkgM53VJ5lIg23aUjInR8p-twE0leIVKZVoH51rrwqkq"
+      },
+      {
+        "index": 6,
+        "title": "MCPとは？仕組みと使いどころ・企業が押さえる注意点【2026年版】",
+        "link": "https://exawizards.com/column/article/ai-article/mcp-guide/",
+        "snippet": "MCPとは何か MCP（Model Context Protocol）は、AIと外部のツールやデータを接続するための、誰でも使える共通のルールです。 AI開発企業のAnthropicが2024年11月に公開しました。 この作法に沿えば、AIが外部のシステムや情報にアクセスするときの手順がそろいます。",
+        "source": "株式会社エクサウィザーズ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://exawizards.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz1F4-Kvj7vVtKIT2J0XdROVs94vo6e_ZlAJ1Sj8G6Q6tmCPBNJDPH2ohL1UoSXKcCFp0LOOCwntMXLw0CdE0ODA8AHIDEqsJs7M72iFBr18go8uv2hhisg2tDYB0kpSYZUvw3SaUAF7zXSnh8Ud5Uk2AohQ"
+      },
+      {
+        "index": 7,
+        "title": "MCP（Model Context Protocol）とは？仕組み・メリット・活用事例を ...",
+        "link": "https://japan-ai.co.jp/media/6154/",
+        "snippet": "MCPを通じて社内データベースや最新のAPIに接続することで、AIは学習データの制約を超えた正確な情報に基づいて回答を生成できます。 たとえば、「直近の在庫状況を教えて」という質問に対して、MCPサーバー経由で在庫管理システムのリアルタイムデータを取得し、正確な数値を回答に反映できます。",
+        "source": "JAPAN AI株式会社",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://japan-ai.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRX1sC9AKJnieytFfIZJNEl5c0OQoLzyotJ575klz3zuiwAfw7FL1hSb80apb0LYj7zx38wnWKHzl3TpubEksQ6UiJeDpaHSPPz6ek6YmiQm-_gWavtMMvtl2IansToR0-lQv6JYq1gEqBddidPwkoS2Lalg"
+      }
+    ]
+  }
+}

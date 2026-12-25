@@ -1,0 +1,328 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e695e3c5c2eaa1e779b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PAh9KTmTtGw0JOZl3kEQcW8PZ6kmIHOFYSeg1TlJ8qM/6b2e1e695e3c5c2eaa1e779b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/PAh9KTmTtGw0JOZl3kEQcW8PZ6kmIHOFYSeg1TlJ8qM/6b2e1e695e3c5c2eaa1e779b.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/PAh9KTmTtGw0JOZl3kEQcW8PZ6kmIHOFYSeg1TlJ8qM/6b2e1e695e3c5c2eaa1e779b.json_with_pixel_position",
+    "created_at": "2026-12-25 07:42:33 UTC",
+    "processed_at": "2026-12-25 07:42:33 UTC",
+    "google_url": "https://www.google.com/search?q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&oq=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/PAh9KTmTtGw0JOZl3kEQcW8PZ6kmIHOFYSeg1TlJ8qM/6b2e1e695e3c5c2eaa1e779b.html",
+    "total_time_taken": 11.5
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Einstein Trust Layerとは？AIに任せる範囲と人が承認すべき場面はどう分ける？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Einstein Trust Layerとは？AIに任せる範囲と人が承認すべき場面はどう分ける？",
+    "total_results": 2110,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Einstein Trust Layerとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "QtezQHicNZNLjqNIFEUHvRbnpLIrCRunP1KqBEUE-EPYQETwmVj8TBgHATY4bTyrvfR2egO9mqZKVYPz7tWT3uTq3R__iJM8__fXv7zrmnb59na_378WdV2I_GtaV29x28v07ViL0_FbLq7px_emNmwTKg6F46R0ffZ01Nhwb3a5mmBy7hlyr6HPnC3h37MnEtsAVa7yaF3YOVRpH7aAKjtzJ4brIwOLPoUK8CFbJ4Ltc_rY4XHnEAhKQvDUFuidWusbUxbck6vJlqLIFeuVw8QlnQhJLP1Cx80lJVxkwVpNZLSJFHecAk6T6tHFAF-Y4qghY2ZO5w9P4V5Es1PidzKu8D4sxTo1EMlkCti5O0eMh66Cm4RmD2yyLnuueoL4mJQ89k1ebanzpEZmEg8cI8oukYi4LYRpG26QUazmfnNKAq2LZGakZ6jEflfHZhcnEKO0EpJSVbEBBzmcRomCzYy4e5-5NZG8SjwgqUl7-mSdC_kKS8bwE69Cv34mkoXBJAqTiq8I49STumr76yHz8E6k3qe07b0nb_xAUIe5Ux-5TUQBZRbCvsU2tshar1LAkAsIZWbFEm1Smvb43FiROb2SMw4YWG9IUPdM4Do3QZeW_JyVsHPN7mYz_umawPNN4GyZvsnLbB8_mYjQkE-pWzuDWwlrBIYNiQRmcZB6aOx62GJ8R_DFCfR9JpGSAl3FgahTBX2aRQczIk62IZDnAew5L5cPeJJtl5_kF3K9td2Xbdzn1xGcjOZgpM3_GDSC6kg3Rovpn83st1ksfpu5Ppqgl-rnu2ordXpfO5qv6bGm37VQ07Wo0LXNoJtBt4Nua10rVvCuQb0fUAooXV_c0okrYl8tmLUG6cQpiImmUbAti7gcOJw_o2DQY1lEsizC9jDWoKYO9-8D84G_B15-FejjcKy6ZRVn4vUwzHqZZ6-HU7b81atD5qq3eDEptWb3eena_WPa81arD-D18Givx6Vm7We347u531Ia3uIKnaqqmRnout8ZM6r07D6aaGC2mIO5On2fjt_V_wFUQEXw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=QtezQHicNZNLjqNIFEUHvRbnpLIrCRunP1KqBEUE-EPYQETwmVj8TBgHATY4bTyrvfR2egO9mqZKVYPz7tWT3uTq3R__iJM8__fXv7zrmnb59na_378WdV2I_GtaV29x28v07ViL0_FbLq7px_emNmwTKg6F46R0ffZ01Nhwb3a5mmBy7hlyr6HPnC3h37MnEtsAVa7yaF3YOVRpH7aAKjtzJ4brIwOLPoUK8CFbJ4Ltc_rY4XHnEAhKQvDUFuidWusbUxbck6vJlqLIFeuVw8QlnQhJLP1Cx80lJVxkwVpNZLSJFHecAk6T6tHFAF-Y4qghY2ZO5w9P4V5Es1PidzKu8D4sxTo1EMlkCti5O0eMh66Cm4RmD2yyLnuueoL4mJQ89k1ebanzpEZmEg8cI8oukYi4LYRpG26QUazmfnNKAq2LZGakZ6jEflfHZhcnEKO0EpJSVbEBBzmcRomCzYy4e5-5NZG8SjwgqUl7-mSdC_kKS8bwE69Cv34mkoXBJAqTiq8I49STumr76yHz8E6k3qe07b0nb_xAUIe5Ux-5TUQBZRbCvsU2tshar1LAkAsIZWbFEm1Smvb43FiROb2SMw4YWG9IUPdM4Do3QZeW_JyVsHPN7mYz_umawPNN4GyZvsnLbB8_mYjQkE-pWzuDWwlrBIYNiQRmcZB6aOx62GJ8R_DFCfR9JpGSAl3FgahTBX2aRQczIk62IZDnAew5L5cPeJJtl5_kF3K9td2Xbdzn1xGcjOZgpM3_GDSC6kg3Rovpn83st1ksfpu5Ppqgl-rnu2ordXpfO5qv6bGm37VQ07Wo0LXNoJtBt4Nua10rVvCuQb0fUAooXV_c0okrYl8tmLUG6cQpiImmUbAti7gcOJw_o2DQY1lEsizC9jDWoKYO9-8D84G_B15-FejjcKy6ZRVn4vUwzHqZZ6-HU7b81atD5qq3eDEptWb3eena_WPa81arD-D18Givx6Vm7We347u531Ia3uIKnaqqmRnout8ZM6r07D6aaGC2mIO5On2fjt_V_wFUQEXw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWk1UbFpWekZrYVhRdFJWbFZXRnBJWW5CamVHNW5iRXh1T1ZCU2RqQnZMVTl4UjBkT2JraEVPRUZ6VGxZd1owVjRRbWRrU2xSR2RVbEtiMWR6ZVVVd1VXVnpjVEI0YmpaSFgwWlpjakUwVFZKT1dIRk5NRXBLZFRsU1VSSVhaRkkwZFdFNU0ycEJjRTkyY1hSelVIZzFlV2h6UVc4YUlrRklUakJGTjBWNVlYaHZkMlp5VVhaaFpuazBVRUZFZVdwcU9WUnNWWE40VjNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtUEtTODNNS3k0QkVnb2xSYVhGSlFvNWlaV3BSUXFQRzFjQThYcUZ4RXdndFZyaHllN2RqeHRuUDI3cVZuaS12dVhwN0UxZy1TZTdkZ0hwSG9Wbm5mdGZyT29GTW1jQzhjN0hqYjBLVHhkc2VUbDNFZGlBeDQwckh6ZTJLVHp0YUh2Y09CRm9nQUJIYlZxY3V6MEEiLCJxdWVzdGlvbiI6IkVpbnN0ZWluIFRydXN0IExheWVy44Go44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiYzVPU1NjM01LeTRCRWdvbFJhWEZKUW81aVpXcFJRcVBHMWNBOFhvQSIsImJzIjoiYy1QeTVGSjN6Y3dyTGtuTnpGTUlLU290TGxId1NheE1MWHJjdU9KeDRfb25lNmMtYmx6LXVISG00OFp1ZXlNNUtabFVtTklTc05JY2tGSUZvRm9nWGlfQUNBQSIsImlkIjoiZmNfZFI0dWE5M2pBcE92cXRzUHg1eWhzQW9fMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWk1UbFpWekZrYVhRdFJWbFZXRnBJWW5CamVHNW5iRXh1T1ZCU2RqQnZMVTl4UjBkT2JraEVPRUZ6VGxZd1owVjRRbWRrU2xSR2RVbEtiMWR6ZVVVd1VXVnpjVEI0YmpaSFgwWlpjakUwVFZKT1dIRk5NRXBLZFRsU1VSSVhaRkkwZFdFNU0ycEJjRTkyY1hSelVIZzFlV2h6UVc4YUlrRklUakJGTjBWNVlYaHZkMlp5VVhaaFpuazBVRUZFZVdwcU9WUnNWWE40VjNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtUEtTODNNS3k0QkVnb2xSYVhGSlFvNWlaV3BSUXFQRzFjQThYcUZ4RXdndFZyaHllN2RqeHRuUDI3cVZuaS12dVhwN0UxZy1TZTdkZ0hwSG9Wbm5mdGZyT29GTW1jQzhjN0hqYjBLVHhkc2VUbDNFZGlBeDQwckh6ZTJLVHp0YUh2Y09CRm9nQUJIYlZxY3V6MEEiLCJxdWVzdGlvbiI6IkVpbnN0ZWluIFRydXN0IExheWVy44Go44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiYzVPU1NjM01LeTRCRWdvbFJhWEZKUW81aVpXcFJRcVBHMWNBOFhvQSIsImJzIjoiYy1QeTVGSjN6Y3dyTGtuTnpGTUlLU290TGxId1NheE1MWHJjdU9KeDRfb25lNmMtYmx6LXVISG00OFp1ZXlNNUtabFVtTklTc05JY2tGSUZvRm9nWGlfQUNBQSIsImlkIjoiZmNfZFI0dWE5M2pBcE92cXRzUHg1eWhzQW9fMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "tim-r3icjVLLctowFF30P7qTNgngF0RmRtORjF0egcRAcMyGcWxhO5ERsQQOLPstXfVj-gH9mpoQOll25t7RmXPPPfdKox8_eb55-fNFy5Taym6rVVVVMxUi5awZi6IVycMmbq0Fl2WcfZNiV8YMx1kpCtYUTzDj-DmCZzpPPgowrdktPOyxCWOJNchynEytXWSbz2R7t39V8v6tfcgkEfDdH6_WheoWUcKvV3nSpcZQHZLrVU2ILkvgK3bzjVQs31zNy51UV7fRgZXANQHSAUEX4AHXA9QBtkcGF44C1wKUnuLM2GdgAFSDm1MTsoDbPvHU-GRZd5FTnBnkALcDkA1oPQQBQgDqXQztD0Av4FRqA6IBWjvbwO4BYnza8Qz-iTsnMULv4Gyof9rw40Kw4KXAWnQTo-fU9IfI3x_HE-YXfNgTge8s-O4-i9qOt-PzecKHxSDv9xP1GHbScmxOimD5na_z5XJq6DN7hhZ8elyJlEweQ3ucDUSG-mNP7fiaLUeheEuFDIcvpWho3-dWI5kthh1m9B6UO4sEo4upWSwX3vHOXQTcawfFytpsA30yY06lKnOwmepPjn7U_PelJV7E0-PYQiQQISzKGDuEWPVonwSERoRWZJlSMiJ0-lqft4SSJ0GJ3w-J30vrFMQnUMbRisk9ttaWgSIrsdAN0lFswiJVhy22NSg3JdZhHCmWivKAJYvq_9rQNR3uWVK_XPYwcqs8QftHmjU6IXkL5twQXv8huXNGod-2Ur9WKqz_l7TZzH_FJaunJatI_X5pfs3_AoKn_rw",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=tim-r3icjVLLctowFF30P7qTNgngF0RmRtORjF0egcRAcMyGcWxhO5ERsQQOLPstXfVj-gH9mpoQOll25t7RmXPPPfdKox8_eb55-fNFy5Taym6rVVVVMxUi5awZi6IVycMmbq0Fl2WcfZNiV8YMx1kpCtYUTzDj-DmCZzpPPgowrdktPOyxCWOJNchynEytXWSbz2R7t39V8v6tfcgkEfDdH6_WheoWUcKvV3nSpcZQHZLrVU2ILkvgK3bzjVQs31zNy51UV7fRgZXANQHSAUEX4AHXA9QBtkcGF44C1wKUnuLM2GdgAFSDm1MTsoDbPvHU-GRZd5FTnBnkALcDkA1oPQQBQgDqXQztD0Av4FRqA6IBWjvbwO4BYnza8Qz-iTsnMULv4Gyof9rw40Kw4KXAWnQTo-fU9IfI3x_HE-YXfNgTge8s-O4-i9qOt-PzecKHxSDv9xP1GHbScmxOimD5na_z5XJq6DN7hhZ8elyJlEweQ3ucDUSG-mNP7fiaLUeheEuFDIcvpWho3-dWI5kthh1m9B6UO4sEo4upWSwX3vHOXQTcawfFytpsA30yY06lKnOwmepPjn7U_PelJV7E0-PYQiQQISzKGDuEWPVonwSERoRWZJlSMiJ0-lqft4SSJ0GJ3w-J30vrFMQnUMbRisk9ttaWgSIrsdAN0lFswiJVhy22NSg3JdZhHCmWivKAJYvq_9rQNR3uWVK_XPYwcqs8QftHmjU6IXkL5twQXv8huXNGod-2Ur9WKqz_l7TZzH_FJaunJatI_X5pfs3_AoKn_rw"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Einstein Trust Layerとは？AIに一任する範囲と人が承認 ...",
+      "link": "https://cross-com.jp/einstein-trust-layer/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/einstein-trust-layer/&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECCAQAQ&usg=AOvVaw0pzOGfaQ43nPpnS8uDYKLj",
+      "displayed_link": "https://cross-com.jp › einstein-trust-layer",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/08/21",
+      "snippet": "AIエージェントに一任してよい業務かどうかは、実行の結果を取り消せるかどうかで判定します。 人の承認を挟むべき場面はAIエージェントの実行結果が ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "承認",
+        "べき場面",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIエージェントに一任してよい業務かどうかは、実行の結果を取り消せるかどうかで判定します。 人の承認を挟むべき場面はAIエージェントの実行結果が ...",
+          "source_info_link": "https://cross-com.jp/einstein-trust-layer/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CipodHRwczovL2Nyb3NzLWNvbS5qcC9laW5zdGVpbi10cnVzdC1sYXllci8SBBoCCAAa_wYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA2wYICBAAGAAgACopCghlaW5zdGVpbhVQ2sFAGhjjgqLjgqTjg7Pjgrfjg6Xjgr_jgqTjg7MqGgoFdHJ1c3QVagPDQBoM44OI44Op44K544OIKiUKBWxheWVyFWoDw0AaCeODrOOCpOODpBoM44Os44Kk44Ok44O8KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg4KAmFpFSrSwUAaA-aEmyoKCgPjgasVAAAAAComCgnku7vjgZvjgosVuLfAPxoM44G-44GL44Gb44KLGgbku7vjgZsqDQoG56-E5ZuyFRaSqUAqCgoD44GoFQAAAAAqCgoD5Lq6FeZvp0AqCgoD44GMFQAAAAAqFQoG5om_6KqNFT2Ug0AaBuiqjeiovCoSCgPjgZkVOardPhoG44GZ44KLKg0KBuOBueOBjRWuQKg_KhgKBuWgtOmdohWb42RAGgnjgrfjg7zjg7MqCgoD44GvFQAAAAAqKwoG44Gp44GGFQl2kj0aCuWIhuOBkSDmlrkaA-WLlRoG5rOi5YuVGgPpgZMqLAoJ5YiG44GR44KLFT7PijwaBuWIhuOBkRoK5YiG44GRIOaWuRoG5YiG5YmyMipodHRwczovL2Nyb3NzLWNvbS5qcC9laW5zdGVpbi10cnVzdC1sYXllci86WzxiPkVpbnN0ZWluIFRydXN0IExheWVy44Go44Gv77yfQUk8L2I-44Gr5LiA5Lu7PGI-44GZ44KL56-E5Zuy44Go5Lq644GM5om_6KqN44GZ44KLPC9iPiAuLi5C8wE8Yj5BSTwvYj7jgqjjg7zjgrjjgqfjg7Pjg4jjgavkuIDku7vjgZfjgabjgojjgYTmpa3li5njgYvjganjgYbjgYvjga_jgIHlrp_ooYzjga7ntZDmnpzjgpLlj5bjgormtojjgZvjgovjgYvjganjgYbjgYvjgafliKTlrprjgZfjgb7jgZnjgIIg5Lq644GuPGI-5om_6KqNPC9iPuOCkuaMn-OCgDxiPuOBueOBjeWgtOmdojwvYj7jga88Yj5BSTwvYj7jgqjjg7zjgrjjgqfjg7Pjg4jjga7lrp_ooYzntZDmnpzjgYwmbmJzcDsuLi5KA-OBq0oD44GoSgPjga9KA-OBjFIG44GZ44KLIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CipodHRwczovL2Nyb3NzLWNvbS5qcC9laW5zdGVpbi10cnVzdC1sYXllci8SBBoCCAAa_wYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA2wYICBAAGAAgACopCghlaW5zdGVpbhVQ2sFAGhjjgqLjgqTjg7Pjgrfjg6Xjgr_jgqTjg7MqGgoFdHJ1c3QVagPDQBoM44OI44Op44K544OIKiUKBWxheWVyFWoDw0AaCeODrOOCpOODpBoM44Os44Kk44Ok44O8KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg4KAmFpFSrSwUAaA-aEmyoKCgPjgasVAAAAAComCgnku7vjgZvjgosVuLfAPxoM44G-44GL44Gb44KLGgbku7vjgZsqDQoG56-E5ZuyFRaSqUAqCgoD44GoFQAAAAAqCgoD5Lq6FeZvp0AqCgoD44GMFQAAAAAqFQoG5om_6KqNFT2Ug0AaBuiqjeiovCoSCgPjgZkVOardPhoG44GZ44KLKg0KBuOBueOBjRWuQKg_KhgKBuWgtOmdohWb42RAGgnjgrfjg7zjg7MqCgoD44GvFQAAAAAqKwoG44Gp44GGFQl2kj0aCuWIhuOBkSDmlrkaA-WLlRoG5rOi5YuVGgPpgZMqLAoJ5YiG44GR44KLFT7PijwaBuWIhuOBkRoK5YiG44GRIOaWuRoG5YiG5YmyMipodHRwczovL2Nyb3NzLWNvbS5qcC9laW5zdGVpbi10cnVzdC1sYXllci86WzxiPkVpbnN0ZWluIFRydXN0IExheWVy44Go44Gv77yfQUk8L2I-44Gr5LiA5Lu7PGI-44GZ44KL56-E5Zuy44Go5Lq644GM5om_6KqN44GZ44KLPC9iPiAuLi5C8wE8Yj5BSTwvYj7jgqjjg7zjgrjjgqfjg7Pjg4jjgavkuIDku7vjgZfjgabjgojjgYTmpa3li5njgYvjganjgYbjgYvjga_jgIHlrp_ooYzjga7ntZDmnpzjgpLlj5bjgormtojjgZvjgovjgYvjganjgYbjgYvjgafliKTlrprjgZfjgb7jgZnjgIIg5Lq644GuPGI-5om_6KqNPC9iPuOCkuaMn-OCgDxiPuOBueOBjeWgtOmdojwvYj7jga88Yj5BSTwvYj7jgqjjg7zjgrjjgqfjg7Pjg4jjga7lrp_ooYzntZDmnpzjgYwmbmJzcDsuLi5KA-OBq0oD44GoSgPjga9KA-OBjFIG44GZ44KLIgIQAUgAWABoAA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 2,
+      "title": "Einstein Trust Layer の制限 | Salesforce ヘルプ",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_limits.htm&language=ja&type=5",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://help.salesforce.com/s/articleView%3Fid%3Dai.generative_ai_trust_limits.htm%26language%3Dja%26type%3D5&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECCUQAQ&usg=AOvVaw30c2Rt1OgjCuQhxWZVT1Ak",
+      "displayed_link": "https://help.salesforce.com › articleView › id=ai.generat...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEVHcEwiouIio-QiouMio-UiouMhoeIio-Qio-QioeIipegioODJWEBTAAAAC3RSTlMA8WrPEbYxjyPlS9gQKLgAAAB7SURBVCiRxZJLDsAgCERBxB_3v2-LDY0acess1OSFAQGAS4q5IgV9pRYX1qQLIehFEy4yC1-DZJBlpXrwZ7AyU9FqPCinSNH6yYMEkN1IsU_uoWuqtofAAOiyuumPCd8WJQfl3r2wSzZMk9ljXVYWD9NaZ0rOqvybclkPeuUQqAftPesAAAAASUVORK5CYII.png",
+      "snippet": "安全なデータ取得、システム ポリシー、データ マスキング、有害性検出などのTrust Layer機能は、生成AI機能を安全にテストするのに役立ちます。 メモ データ ...",
+      "snippet_highlighted_words": [
+        "Trust Layer",
+        "AI",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "安全なデータ取得、システム ポリシー、データ マスキング、有害性検出などのTrust Layer機能は、生成AI機能を安全にテストするのに役立ちます。 メモ データ ...",
+          "source_info_link": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_limits.htm&language=ja&type=5",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEVHcEwiouIio-QiouMio-UiouMhoeIio-Qio-QioeIipegioODJWEBTAAAAC3RSTlMA8WrPEbYxjyPlS9gQKLgAAAB7SURBVCiRxZJLDsAgCERBxB_3v2-LDY0acess1OSFAQGAS4q5IgV9pRYX1qQLIehFEy4yC1-DZJBlpXrwZ7AyU9FqPCinSNH6yYMEkN1IsU_uoWuqtofAAOiyuumPCd8WJQfl3r2wSzZMk9ljXVYWD9NaZ0rOqvybclkPeuUQqAftPesAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmFodHRwczovL2hlbHAuc2FsZXNmb3JjZS5jb20vcy9hcnRpY2xlVmlldz9pZD1haS5nZW5lcmF0aXZlX2FpX3RydXN0X2xpbWl0cy5odG0mbGFuZ3VhZ2U9amEmdHlwZT01EgQaAggAGpYHEgAaACIAKgAyBggDEgJqcDoAQgQIARAISgBaAHIAegCCQPIGCAgQABgAIAAqKQoIZWluc3RlaW4VpJV5QBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FZpJR0AaDOODiOODqeOCueODiColCgVsYXllchXAThRAGgnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX0sWFAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshUbMl49KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRUoLS89Ggboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VAAAAACoYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhUAAAAAGgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjJhaHR0cHM6Ly9oZWxwLnNhbGVzZm9yY2UuY29tL3MvYXJ0aWNsZVZpZXc_aWQ9YWkuZ2VuZXJhdGl2ZV9haV90cnVzdF9saW1pdHMuaHRtJmxhbmd1YWdlPWphJnR5cGU9NTo8PGI-RWluc3RlaW4gVHJ1c3QgTGF5ZXI8L2I-IOOBruWItumZkCB8IFNhbGVzZm9yY2Ug44OY44Or44OXQvIB5a6J5YWo44Gq44OH44O844K_5Y-W5b6X44CB44K344K544OG44OgIOODneODquOCt-ODvOOAgeODh-ODvOOCvyDjg57jgrnjgq3jg7PjgrDjgIHmnInlrrPmgKfmpJzlh7rjgarjganjga48Yj5UcnVzdCBMYXllcjwvYj7mqZ_og73jga_jgIHnlJ_miJA8Yj5BSTwvYj7mqZ_og73jgpLlronlhajjgavjg4bjgrnjg4g8Yj7jgZnjgos8L2I-44Gu44Gr5b2556uL44Gh44G-44GZ44CCIOODoeODoiDjg4fjg7zjgr8mbmJzcDsuLi5KA-OBjEoD44GvSgPjgahKA-OBq1IG44GZ44KLIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmFodHRwczovL2hlbHAuc2FsZXNmb3JjZS5jb20vcy9hcnRpY2xlVmlldz9pZD1haS5nZW5lcmF0aXZlX2FpX3RydXN0X2xpbWl0cy5odG0mbGFuZ3VhZ2U9amEmdHlwZT01EgQaAggAGpYHEgAaACIAKgAyBggDEgJqcDoAQgQIARAISgBaAHIAegCCQPIGCAgQABgAIAAqKQoIZWluc3RlaW4VpJV5QBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FZpJR0AaDOODiOODqeOCueODiColCgVsYXllchXAThRAGgnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX0sWFAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshUbMl49KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRUoLS89Ggboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VAAAAACoYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhUAAAAAGgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjJhaHR0cHM6Ly9oZWxwLnNhbGVzZm9yY2UuY29tL3MvYXJ0aWNsZVZpZXc_aWQ9YWkuZ2VuZXJhdGl2ZV9haV90cnVzdF9saW1pdHMuaHRtJmxhbmd1YWdlPWphJnR5cGU9NTo8PGI-RWluc3RlaW4gVHJ1c3QgTGF5ZXI8L2I-IOOBruWItumZkCB8IFNhbGVzZm9yY2Ug44OY44Or44OXQvIB5a6J5YWo44Gq44OH44O844K_5Y-W5b6X44CB44K344K544OG44OgIOODneODquOCt-ODvOOAgeODh-ODvOOCvyDjg57jgrnjgq3jg7PjgrDjgIHmnInlrrPmgKfmpJzlh7rjgarjganjga48Yj5UcnVzdCBMYXllcjwvYj7mqZ_og73jga_jgIHnlJ_miJA8Yj5BSTwvYj7mqZ_og73jgpLlronlhajjgavjg4bjgrnjg4g8Yj7jgZnjgos8L2I-44Gu44Gr5b2556uL44Gh44G-44GZ44CCIOODoeODoiDjg4fjg7zjgr8mbmJzcDsuLi5KA-OBjEoD44GvSgPjgahKA-OBq1IG44GZ44KLIgIQAUgAWABoAA",
+      "source": "Salesforce"
+    },
+    {
+      "position": 3,
+      "title": "Einstein Trust Layerとは？Salesforce生成AIで顧客データを ...",
+      "link": "https://www.strh.co.jp/knowledge/einstein-trust-layer",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.strh.co.jp/knowledge/einstein-trust-layer&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECCQQAQ&usg=AOvVaw27zcjjKGAOwp-Q66i-gXCG",
+      "displayed_link": "https://www.strh.co.jp › ... › Salesforce › Agentforce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX____r6uqLiIfj4uK5uLfKycgAAACZl5YSAACPjItdWFfz8vIZCAAdDwsXAACurKva2dlnYmHPzc3DwcE6MjGfnZxNSEYvJiTv7-_29vYqIB2loqI1LSucmZlzb26Cf35DPTtBOjhKupTIAAAAoklEQVR4Ab3QwRbBMABE0UfSqbZQbUMC1P__pEO6iZPucLfvzGb4m8WSD8YWTAqRKldVrYaXar3Z7pKoFvYdb_2G1DDsDJN-zQd30NFPcUsidMCpyi-DzjSyUxSp4iSVRK0ullm-a8hzNfOumegJfi62crrFuHdSer3RncjJ0qpPoye6jsBwTmMgKmvg8fVYHYCjI8ubEIJpyHKPcRwHyw89AdLiCGFSRWpmAAAAAElFTkSuQmCC.png",
+      "date": "1 日前",
+      "snippet": "Einstein Trust Layerの役割はSalesforceで生成AIを利用する一連の流れにデータ保護と安全対策、運用統制を組み込むことです。Salesforce内の情報を参照 ...",
+      "snippet_highlighted_words": [
+        "Einstein Trust Layer",
+        "AI",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Einstein Trust Layerの役割はSalesforceで生成AIを利用する\n一連の流れにデータ保護と安全対策、運用統制を組み込むことです。Salesforce内の情報を参照 ...",
+          "source_info_link": "https://www.strh.co.jp/knowledge/einstein-trust-layer",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX____r6uqLiIfj4uK5uLfKycgAAACZl5YSAACPjItdWFfz8vIZCAAdDwsXAACurKva2dlnYmHPzc3DwcE6MjGfnZxNSEYvJiTv7-_29vYqIB2loqI1LSucmZlzb26Cf35DPTtBOjhKupTIAAAAoklEQVR4Ab3QwRbBMABE0UfSqbZQbUMC1P__pEO6iZPucLfvzGb4m8WSD8YWTAqRKldVrYaXar3Z7pKoFvYdb_2G1DDsDJN-zQd30NFPcUsidMCpyi-DzjSyUxSp4iSVRK0ullm-a8hzNfOumegJfi62crrFuHdSer3RncjJ0qpPoye6jsBwTmMgKmvg8fVYHYCjI8ubEIJpyHKPcRwHyw89AdLiCGFSRWpmAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5zdHJoLmNvLmpwL2tub3dsZWRnZS9laW5zdGVpbi10cnVzdC1sYXllchIEGgIIABryBhIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwGCAgQABgAIAAqKQoIZWluc3RlaW4V1Cy2QBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FckwtUAaDOODiOODqeOCueODiColCgVsYXllchXJMLVAGgnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRXG3aBAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshVsQCM_KgoKA-OBqBUAAAAAKgoKA-S6uhVXe1Q-KgoKA-OBjBUAAAAAKhUKBuaJv-iqjRWw4Rw-Ggboqo3oqLwqEgoD44GZFVHdnT8aBuOBmeOCiyoNCgbjgbnjgY0VpRmFPyoYCgbloLTpnaIVBBx-PRoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhV39iY9GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI1aHR0cHM6Ly93d3cuc3RyaC5jby5qcC9rbm93bGVkZ2UvZWluc3RlaW4tdHJ1c3QtbGF5ZXI6VjxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBqOOBr--8n1NhbGVzZm9yY2XnlJ_miJA8Yj5BSTwvYj7jgafpoaflrqLjg4fjg7zjgr_jgpIgLi4uQt4BPGI-RWluc3RlaW4gVHJ1c3QgTGF5ZXI8L2I-44Gu5b255Ymy44GvU2FsZXNmb3JjZeOBp-eUn-aIkDxiPkFJPC9iPuOCkuWIqeeUqDxiPuOBmeOCizwvYj7kuIDpgKPjga7mtYHjgozjgavjg4fjg7zjgr_kv53orbfjgajlronlhajlr77nrZbjgIHpgYvnlKjntbHliLbjgpLntYTjgb_ovrzjgoDjgZPjgajjgafjgZnjgIJTYWxlc2ZvcmNl5YaF44Gu5oOF5aCx44KS5Y-C54WnJm5ic3A7Li4uSgPjgYxKA-OBr0oD44GoSgPjgatSBuOBmeOCiyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3d3dy5zdHJoLmNvLmpwL2tub3dsZWRnZS9laW5zdGVpbi10cnVzdC1sYXllchIEGgIIABryBhIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwGCAgQABgAIAAqKQoIZWluc3RlaW4V1Cy2QBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FckwtUAaDOODiOODqeOCueODiColCgVsYXllchXJMLVAGgnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRXG3aBAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshVsQCM_KgoKA-OBqBUAAAAAKgoKA-S6uhVXe1Q-KgoKA-OBjBUAAAAAKhUKBuaJv-iqjRWw4Rw-Ggboqo3oqLwqEgoD44GZFVHdnT8aBuOBmeOCiyoNCgbjgbnjgY0VpRmFPyoYCgbloLTpnaIVBBx-PRoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhV39iY9GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI1aHR0cHM6Ly93d3cuc3RyaC5jby5qcC9rbm93bGVkZ2UvZWluc3RlaW4tdHJ1c3QtbGF5ZXI6VjxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBqOOBr--8n1NhbGVzZm9yY2XnlJ_miJA8Yj5BSTwvYj7jgafpoaflrqLjg4fjg7zjgr_jgpIgLi4uQt4BPGI-RWluc3RlaW4gVHJ1c3QgTGF5ZXI8L2I-44Gu5b255Ymy44GvU2FsZXNmb3JjZeOBp-eUn-aIkDxiPkFJPC9iPuOCkuWIqeeUqDxiPuOBmeOCizwvYj7kuIDpgKPjga7mtYHjgozjgavjg4fjg7zjgr_kv53orbfjgajlronlhajlr77nrZbjgIHpgYvnlKjntbHliLbjgpLntYTjgb_ovrzjgoDjgZPjgajjgafjgZnjgIJTYWxlc2ZvcmNl5YaF44Gu5oOF5aCx44KS5Y-C54WnJm5ic3A7Li4uSgPjgYxKA-OBr0oD44GoSgPjgatSBuOBmeOCiyICEAFIAFgAaAA",
+      "source": "Strh株式会社"
+    },
+    {
+      "position": 4,
+      "title": "Tableau の AI と Einstein Trust Layer",
+      "link": "https://help.tableau.com/current/tableau/ja-jp/tableau_gai_einstein_trust_layer.htm",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://help.tableau.com/current/tableau/ja-jp/tableau_gai_einstein_trust_layer.htm&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECCgQAQ&usg=AOvVaw0riPjlK3c87aOOoBWxKEt3",
+      "displayed_link": "https://help.tableau.com › current › tableau › ja-jp › tab...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABIklEQVR4AcXUIcgCQRCG4b-n7eHHaDCKwSxcsV7RbDfJJKvZKGZ72J7tvYMgXJJjw4H6wYTjE-FmbtXwICzKy83N-les52brwymA57feYAOfDiI0fSo1CCXOsgSv-6EABSNCJLa_s9gdBTzBGoxPiGACd9D4DhGsoFNQx1i_IbylNMaksbuq9Ex6BYkj6BjpZTMag2Ok7uAN6Lz30ggYgrZroSsfec0tQbZc7YuniM-XYOt-lZmDTTuIUNAQC60FuXU01lDQEAtfD35tpL9fGnYeTASswf_ZVoDPuwQTOII1eIIVWP_aTEEdY9LYXVV6xmPiMdZvSO8g1hscQd9IseqQ-x0m4DVXjSogV1CAghEhEntdC2Z7QuYIWt9h9iBvqdUDcRM_iVvYzwoAAAAASUVORK5CYII.png",
+      "snippet": "Einstein Trust Layer は、Salesforce プラットフォームに組み込まれた安全な AI アーキテクチャです。これは、生成 AI ソリューションを探索する際に企業を安全に保つ ...",
+      "snippet_highlighted_words": [
+        "Einstein Trust Layer",
+        "AI",
+        "AI",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Einstein Trust Layer は、Salesforce プラットフォームに組み込まれた安全な AI アーキテクチャです。これは、生成 AI ソリューションを探索する際に企業を安全に保つ ...",
+          "source_info_link": "https://help.tableau.com/current/tableau/ja-jp/tableau_gai_einstein_trust_layer.htm",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABIklEQVR4AcXUIcgCQRCG4b-n7eHHaDCKwSxcsV7RbDfJJKvZKGZ72J7tvYMgXJJjw4H6wYTjE-FmbtXwICzKy83N-les52brwymA57feYAOfDiI0fSo1CCXOsgSv-6EABSNCJLa_s9gdBTzBGoxPiGACd9D4DhGsoFNQx1i_IbylNMaksbuq9Ex6BYkj6BjpZTMag2Ok7uAN6Lz30ggYgrZroSsfec0tQbZc7YuniM-XYOt-lZmDTTuIUNAQC60FuXU01lDQEAtfD35tpL9fGnYeTASswf_ZVoDPuwQTOII1eIIVWP_aTEEdY9LYXVV6xmPiMdZvSO8g1hscQd9IseqQ-x0m4DVXjSogV1CAghEhEntdC2Z7QuYIWt9h9iBvqdUDcRM_iVvYzwoAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClNodHRwczovL2hlbHAudGFibGVhdS5jb20vY3VycmVudC90YWJsZWF1L2phLWpwL3RhYmxlYXVfZ2FpX2VpbnN0ZWluX3RydXN0X2xheWVyLmh0bRIEGgIIABqKBxIAGgAiACoAMgYIAxICanA6AEIECAEQCEoAWgByAHoAgkDmBggIEAAYACAAKikKCGVpbnN0ZWluFXlfkEAaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBVZeI9AGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVE8yOQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkVPKDAQBoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVAAAAACoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VAAAAABoG6KqN6Ki8KhIKA-OBmRUAAAAAGgbjgZnjgosqDQoG44G544GNFQAAAAAqGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVAAAAABoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVAAAAABoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyU2h0dHBzOi8vaGVscC50YWJsZWF1LmNvbS9jdXJyZW50L3RhYmxlYXUvamEtanAvdGFibGVhdV9nYWlfZWluc3RlaW5fdHJ1c3RfbGF5ZXIuaHRtOjVUYWJsZWF1IOOBriA8Yj5BSTwvYj4g44GoIDxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPkL7ATxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPiDjga_jgIFTYWxlc2ZvcmNlIOODl-ODqeODg-ODiOODleOCqeODvOODoOOBq-e1hOOBv-i-vOOBvuOCjOOBn-WuieWFqOOBqiA8Yj5BSTwvYj4g44Ki44O844Kt44OG44Kv44OB44Oj44Gn44GZ44CC44GT44KM44Gv44CB55Sf5oiQIDxiPkFJPC9iPiDjgr3jg6rjg6Xjg7zjgrfjg6fjg7PjgpLmjqLntKI8Yj7jgZnjgos8L2I-6Zqb44Gr5LyB5qWt44KS5a6J5YWo44Gr5L-d44GkJm5ic3A7Li4uSgPjgatKA-OBqEoD44GvSgPjgYxSBuOBmeOCiyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClNodHRwczovL2hlbHAudGFibGVhdS5jb20vY3VycmVudC90YWJsZWF1L2phLWpwL3RhYmxlYXVfZ2FpX2VpbnN0ZWluX3RydXN0X2xheWVyLmh0bRIEGgIIABqKBxIAGgAiACoAMgYIAxICanA6AEIECAEQCEoAWgByAHoAgkDmBggIEAAYACAAKikKCGVpbnN0ZWluFXlfkEAaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBVZeI9AGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVE8yOQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkVPKDAQBoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVAAAAACoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VAAAAABoG6KqN6Ki8KhIKA-OBmRUAAAAAGgbjgZnjgosqDQoG44G544GNFQAAAAAqGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVAAAAABoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVAAAAABoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyU2h0dHBzOi8vaGVscC50YWJsZWF1LmNvbS9jdXJyZW50L3RhYmxlYXUvamEtanAvdGFibGVhdV9nYWlfZWluc3RlaW5fdHJ1c3RfbGF5ZXIuaHRtOjVUYWJsZWF1IOOBriA8Yj5BSTwvYj4g44GoIDxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPkL7ATxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPiDjga_jgIFTYWxlc2ZvcmNlIOODl-ODqeODg-ODiOODleOCqeODvOODoOOBq-e1hOOBv-i-vOOBvuOCjOOBn-WuieWFqOOBqiA8Yj5BSTwvYj4g44Ki44O844Kt44OG44Kv44OB44Oj44Gn44GZ44CC44GT44KM44Gv44CB55Sf5oiQIDxiPkFJPC9iPiDjgr3jg6rjg6Xjg7zjgrfjg6fjg7PjgpLmjqLntKI8Yj7jgZnjgos8L2I-6Zqb44Gr5LyB5qWt44KS5a6J5YWo44Gr5L-d44GkJm5ic3A7Li4uSgPjgatKA-OBqEoD44GvSgPjgYxSBuOBmeOCiyICEAFIAFgAaAA",
+      "source": "Tableau"
+    },
+    {
+      "position": 5,
+      "title": "Agentforceのデータはどう守られる？Einstein Trust Layerの ...",
+      "link": "https://note.com/bsai_bizpla/n/nede79da2b0a1",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/bsai_bizpla/n/nede79da2b0a1&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECB8QAQ&usg=AOvVaw1AIG8Va2ZiI--L9uJJtFj5",
+      "displayed_link": "1 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "Trust Layerは、AIとの行き帰りを点検します · 外部のAIモデルには、データを残させません · 個人情報のマスキングは、エージェントでは無効です.",
+      "snippet_highlighted_words": [
+        "Trust Layer",
+        "AI",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Trust Layerは、AIとの行き帰りを点検します · 外部のAIモデルには、データを残させません · 個人情報のマスキングは、エージェントでは無効です.",
+          "source_info_link": "https://note.com/bsai_bizpla/n/nede79da2b0a1",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL25vdGUuY29tL2JzYWlfYml6cGxhL24vbmVkZTc5ZGEyYjBhMRIEGgIIABruBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDKBggIEAAYACAAKikKCGVpbnN0ZWluFU62g0AaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBUejplAGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVEN-YQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkVL5d4QBoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVhCngPSoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VVocPPRoG6KqN6Ki8KhIKA-OBmRUAAAAAGgbjgZnjgosqDQoG44G544GNFQAAAAAqGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVgjIxQBoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVfpz0PBoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyLGh0dHBzOi8vbm90ZS5jb20vYnNhaV9iaXpwbGEvbi9uZWRlNzlkYTJiMGExOldBZ2VudGZvcmNl44Gu44OH44O844K_44GvPGI-44Gp44GGPC9iPuWuiOOCieOCjOOCi--8nzxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBriAuLi5C5AE8Yj5UcnVzdCBMYXllcjwvYj7jga_jgIE8Yj5BSTwvYj7jgajjga7ooYzjgY3luLDjgorjgpLngrnmpJzjgZfjgb7jgZkgJm1pZGRvdDsg5aSW6YOo44GuPGI-QUk8L2I-44Oi44OH44Or44Gr44Gv44CB44OH44O844K_44KS5q6L44GV44Gb44G-44Gb44KTICZtaWRkb3Q7IOWAi-S6uuaDheWgseOBruODnuOCueOCreODs-OCsOOBr-OAgeOCqOODvOOCuOOCp-ODs-ODiOOBp-OBr-eEoeWKueOBp-OBmS5KA-OBjEoD44GvSgPjgahKA-OBq1IG44GZ44KLIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL25vdGUuY29tL2JzYWlfYml6cGxhL24vbmVkZTc5ZGEyYjBhMRIEGgIIABruBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDKBggIEAAYACAAKikKCGVpbnN0ZWluFU62g0AaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBUejplAGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVEN-YQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkVL5d4QBoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVhCngPSoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VVocPPRoG6KqN6Ki8KhIKA-OBmRUAAAAAGgbjgZnjgosqDQoG44G544GNFQAAAAAqGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVgjIxQBoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVfpz0PBoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyLGh0dHBzOi8vbm90ZS5jb20vYnNhaV9iaXpwbGEvbi9uZWRlNzlkYTJiMGExOldBZ2VudGZvcmNl44Gu44OH44O844K_44GvPGI-44Gp44GGPC9iPuWuiOOCieOCjOOCi--8nzxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBriAuLi5C5AE8Yj5UcnVzdCBMYXllcjwvYj7jga_jgIE8Yj5BSTwvYj7jgajjga7ooYzjgY3luLDjgorjgpLngrnmpJzjgZfjgb7jgZkgJm1pZGRvdDsg5aSW6YOo44GuPGI-QUk8L2I-44Oi44OH44Or44Gr44Gv44CB44OH44O844K_44KS5q6L44GV44Gb44G-44Gb44KTICZtaWRkb3Q7IOWAi-S6uuaDheWgseOBruODnuOCueOCreODs-OCsOOBr-OAgeOCqOODvOOCuOOCp-ODs-ODiOOBp-OBr-eEoeWKueOBp-OBmS5KA-OBjEoD44GvSgPjgahKA-OBq1IG44GZ44KLIgIQAUgAWABoAA",
+      "source": "note · Agentforce研究所"
+    },
+    {
+      "position": 6,
+      "title": "AIエージェントに顧客データを渡す前に。Salesforceに学ぶ ...",
+      "link": "https://partneroptimize.com/blog-ai-agent-security.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://partneroptimize.com/blog-ai-agent-security.html&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECDwQAQ&usg=AOvVaw3HU54wCAVI7Ofm3sFRwWqS",
+      "displayed_link": "https://partneroptimize.com › blog-ai-agent-security",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEzCGy3BGizAHC3CFyrAGyy-HC2_Gy3CGy2_Gyy_HC3AGy3DHC2_HC0vf4Fbb3JlaW1laGxmaW1ka27AGyzFHC1maW07nJxlaW1maW3AGyxflmzMAAAAG3RSTlMAIHRXZYb_5zHKvdVC8hdK0__ub5wRJgjEpKX7QQc-AAAA-UlEQVR4AY3TBZaEMBAE0AKSig8uy_0Pugmvx_Wjccedqq4rvNIoQJM1UDd4YEgLR3pY0uCeIxmYlR-PGxHQzIxzhlldooRmUIlJAacTkH-NCqxxqFhotF3f90M3YmIxozgCCjlpRLaMa31kFin_9v0GsaBmwsHayIRO0kQ1zSiYqbbvVzyLzLD1f3hh9qRB37d4qaLLiQtesu8TK08mqfb3Dn0ZikwC0fXdXeQ-QyROGG6nTzNB7CTrY-LX68RPt0u2o93Kkm0t9tslq-kaQ9YA1hKiaQIVhJVtkkJIsk3s4wbzlJfDvUBW8LI1Ax7EBrKpVYT4dBz-AaHHDIjxu5zwAAAAAElFTkSuQmCC.png",
+      "date": "2026/10/18",
+      "snippet": "Einstein Trust Layer は、ユーザーと大規模言語モデル（LLM）の間に入る仕組みです。 AIへの依頼（プロンプト）は、LLMに届くまでに次の処理を通ります。",
+      "snippet_highlighted_words": [
+        "Einstein Trust Layer",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Einstein Trust Layer は、ユーザーと大規模言語モデル（LLM）の間に入る仕組みです。 AI\nへの依頼（プロンプト）は、LLMに届くまでに次の処理を通ります。",
+          "source_info_link": "https://partneroptimize.com/blog-ai-agent-security.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEzCGy3BGizAHC3CFyrAGyy-HC2_Gy3CGy2_Gyy_HC3AGy3DHC2_HC0vf4Fbb3JlaW1laGxmaW1ka27AGyzFHC1maW07nJxlaW1maW3AGyxflmzMAAAAG3RSTlMAIHRXZYb_5zHKvdVC8hdK0__ub5wRJgjEpKX7QQc-AAAA-UlEQVR4AY3TBZaEMBAE0AKSig8uy_0Pugmvx_Wjccedqq4rvNIoQJM1UDd4YEgLR3pY0uCeIxmYlR-PGxHQzIxzhlldooRmUIlJAacTkH-NCqxxqFhotF3f90M3YmIxozgCCjlpRLaMa31kFin_9v0GsaBmwsHayIRO0kQ1zSiYqbbvVzyLzLD1f3hh9qRB37d4qaLLiQtesu8TK08mqfb3Dn0ZikwC0fXdXeQ-QyROGG6nTzNB7CTrY-LX68RPt0u2o93Kkm0t9tslq-kaQ9YA1hKiaQIVhJVtkkJIsk3s4wbzlJfDvUBW8LI1Ax7EBrKpVYT4dBz-AaHHDIjxu5zwAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3BhcnRuZXJvcHRpbWl6ZS5jb20vYmxvZy1haS1hZ2VudC1zZWN1cml0eS5odG1sEgQaAggAGusGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMcGCAgQABgAIAAqKQoIZWluc3RlaW4VDqaOPxoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FUUT2j8aDOODiOODqeOCueODiColCgVsYXllchVFE9o_Ggnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX-NZFAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshWAqbE9KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRVY23s-Ggboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VAAAAACoYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhWmOEQ_GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI3aHR0cHM6Ly9wYXJ0bmVyb3B0aW1pemUuY29tL2Jsb2ctYWktYWdlbnQtc2VjdXJpdHkuaHRtbDpWPGI-QUk8L2I-44Ko44O844K444Kn44Oz44OI44Gr6aGn5a6i44OH44O844K_44KS5rih44GZ5YmN44Gr44CCU2FsZXNmb3JjZeOBq-WtpuOBtiAuLi5C1wE8Yj5FaW5zdGVpbiBUcnVzdCBMYXllcjwvYj4g44Gv44CB44Om44O844K244O844Go5aSn6KaP5qih6KiA6Kqe44Oi44OH44Or77yITExN77yJ44Gu6ZaT44Gr5YWl44KL5LuV57WE44G_44Gn44GZ44CCIDxiPkFJPC9iPuOBuOOBruS-nemgvO-8iOODl-ODreODs-ODl-ODiO-8ieOBr-OAgUxMTeOBq-WxiuOBj-OBvuOBp-OBq-asoeOBruWHpueQhuOCkumAmuOCiuOBvuOBmeOAgkoD44GMSgPjga9KA-OBqEoD44GrUgbjgZnjgosiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3BhcnRuZXJvcHRpbWl6ZS5jb20vYmxvZy1haS1hZ2VudC1zZWN1cml0eS5odG1sEgQaAggAGusGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMcGCAgQABgAIAAqKQoIZWluc3RlaW4VDqaOPxoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FUUT2j8aDOODiOODqeOCueODiColCgVsYXllchVFE9o_Ggnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX-NZFAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshWAqbE9KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRVY23s-Ggboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VAAAAACoYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhWmOEQ_GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixUAAAAAGgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI3aHR0cHM6Ly9wYXJ0bmVyb3B0aW1pemUuY29tL2Jsb2ctYWktYWdlbnQtc2VjdXJpdHkuaHRtbDpWPGI-QUk8L2I-44Ko44O844K444Kn44Oz44OI44Gr6aGn5a6i44OH44O844K_44KS5rih44GZ5YmN44Gr44CCU2FsZXNmb3JjZeOBq-WtpuOBtiAuLi5C1wE8Yj5FaW5zdGVpbiBUcnVzdCBMYXllcjwvYj4g44Gv44CB44Om44O844K244O844Go5aSn6KaP5qih6KiA6Kqe44Oi44OH44Or77yITExN77yJ44Gu6ZaT44Gr5YWl44KL5LuV57WE44G_44Gn44GZ44CCIDxiPkFJPC9iPuOBuOOBruS-nemgvO-8iOODl-ODreODs-ODl-ODiO-8ieOBr-OAgUxMTeOBq-WxiuOBj-OBvuOBp-OBq-asoeOBruWHpueQhuOCkumAmuOCiuOBvuOBmeOAgkoD44GMSgPjga9KA-OBqEoD44GrUgbjgZnjgosiAhABSABYAGgA",
+      "source": "株式会社PartnerOptimize"
+    },
+    {
+      "position": 7,
+      "title": "Salesforce Einsteinとは？予測AI・生成AIの主要機能と ...",
+      "link": "https://unisrv.jp/knowledge/article/salesforce-einstein.php",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://unisrv.jp/knowledge/article/salesforce-einstein.php&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECDsQAQ&usg=AOvVaw1X4OE3nbXr_XrK11VqhJEk",
+      "displayed_link": "https://unisrv.jp › 記事コンテンツ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAG1BMVEVHcEx3rt13rt12rtx3rt13rt13rt13rt13rt3kXgErAAAACXRSTlMAP3ISsP_lKE0uuzfLAAAAVUlEQVR4AWOgLmCEUAJQLpMBiGRWgHEdQCQLnBsEIlXh3FBnBgaTUAQ3NMUtFIkLBPTgskO4BTAvpYJ4YXAftoK4EXAuE0QrHLSFhiYiB0hFO-WBCgCnZB5kagy7zwAAAABJRU5ErkJggg.png",
+      "date": "2026/10/27",
+      "snippet": "Einstein Trust Layer：企業データを守る安全装置. 生成AIの導入で情報システム部門や法務が最も懸念するのは、「顧客情報がLLMに送られて ...",
+      "snippet_highlighted_words": [
+        "Einstein Trust Layer",
+        "AI",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Einstein Trust Layer：企業データを守る安全装置. 生成AIの導入で情報システム部門や法務が最も懸念する\nのは、「顧客情報がLLMに送られて ...",
+          "source_info_link": "https://unisrv.jp/knowledge/article/salesforce-einstein.php",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAG1BMVEVHcEx3rt13rt12rtx3rt13rt13rt13rt13rt3kXgErAAAACXRSTlMAP3ISsP_lKE0uuzfLAAAAVUlEQVR4AWOgLmCEUAJQLpMBiGRWgHEdQCQLnBsEIlXh3FBnBgaTUAQ3NMUtFIkLBPTgskO4BTAvpYJ4YXAftoK4EXAuE0QrHLSFhiYiB0hFO-WBCgCnZB5kagy7zwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjtodHRwczovL3VuaXNydi5qcC9rbm93bGVkZ2UvYXJ0aWNsZS9zYWxlc2ZvcmNlLWVpbnN0ZWluLnBocBIEGgIIABrwBhICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoGCAgQABgAIAAqKQoIZWluc3RlaW4VMgayQBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FYlvxT8aDOODiOODqeOCueODiColCgVsYXllchWJb8U_Ggnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX0CrpAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshUwkSA-KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRUAAAAAGgboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VbgBOPioYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhXz97k8GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixVLpWk9GgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI7aHR0cHM6Ly91bmlzcnYuanAva25vd2xlZGdlL2FydGljbGUvc2FsZXNmb3JjZS1laW5zdGVpbi5waHA6WlNhbGVzZm9yY2UgPGI-RWluc3RlaW48L2I-44Go44Gv77yf5LqI5risPGI-QUk8L2I-44O755Sf5oiQPGI-QUk8L2I-44Gu5Li76KaB5qmf6IO944GoIC4uLkLSATxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPu-8muS8gealreODh-ODvOOCv-OCkuWuiOOCi-WuieWFqOijhee9ri4g55Sf5oiQPGI-QUk8L2I-44Gu5bCO5YWl44Gn5oOF5aCx44K344K544OG44Og6YOo6ZaA44KE5rOV5YuZ44GM5pyA44KC5oe45b-1PGI-44GZ44KLPC9iPuOBruOBr-OAgeOAjOmhp-WuouaDheWgseOBjExMTeOBq-mAgeOCieOCjOOBpiZuYnNwOy4uLkoD44GrSgPjgahKA-OBr0oD44GMUgbjgZnjgosiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjtodHRwczovL3VuaXNydi5qcC9rbm93bGVkZ2UvYXJ0aWNsZS9zYWxlc2ZvcmNlLWVpbnN0ZWluLnBocBIEGgIIABrwBhICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoGCAgQABgAIAAqKQoIZWluc3RlaW4VMgayQBoY44Ki44Kk44Oz44K344Ol44K_44Kk44OzKhoKBXRydXN0FYlvxT8aDOODiOODqeOCueODiColCgVsYXllchWJb8U_Ggnjg6zjgqTjg6QaDOODrOOCpOODpOODvCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoOCgJhaRX0CrpAGgPmhJsqCgoD44GrFQAAAAAqJgoJ5Lu744Gb44KLFQAAAAAaDOOBvuOBi-OBm-OCixoG5Lu744GbKg0KBuevhOWbshUwkSA-KgoKA-OBqBUAAAAAKgoKA-S6uhUAAAAAKgoKA-OBjBUAAAAAKhUKBuaJv-iqjRUAAAAAGgboqo3oqLwqEgoD44GZFQAAAAAaBuOBmeOCiyoNCgbjgbnjgY0VbgBOPioYCgbloLTpnaIVAAAAABoJ44K344O844OzKgoKA-OBrxUAAAAAKisKBuOBqeOBhhXz97k8GgrliIbjgZEg5pa5GgPli5UaBuazouWLlRoD6YGTKiwKCeWIhuOBkeOCixVLpWk9GgbliIbjgZEaCuWIhuOBkSDmlrkaBuWIhuWJsjI7aHR0cHM6Ly91bmlzcnYuanAva25vd2xlZGdlL2FydGljbGUvc2FsZXNmb3JjZS1laW5zdGVpbi5waHA6WlNhbGVzZm9yY2UgPGI-RWluc3RlaW48L2I-44Go44Gv77yf5LqI5risPGI-QUk8L2I-44O755Sf5oiQPGI-QUk8L2I-44Gu5Li76KaB5qmf6IO944GoIC4uLkLSATxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPu-8muS8gealreODh-ODvOOCv-OCkuWuiOOCi-WuieWFqOijhee9ri4g55Sf5oiQPGI-QUk8L2I-44Gu5bCO5YWl44Gn5oOF5aCx44K344K544OG44Og6YOo6ZaA44KE5rOV5YuZ44GM5pyA44KC5oe45b-1PGI-44GZ44KLPC9iPuOBruOBr-OAgeOAjOmhp-WuouaDheWgseOBjExMTeOBq-mAgeOCieOCjOOBpiZuYnNwOy4uLkoD44GrSgPjgahKA-OBr0oD44GMUgbjgZnjgosiAhABSABYAGgA",
+      "source": "ユニファイド・サービス株式会社"
+    },
+    {
+      "position": 8,
+      "title": "Salesforce Einsteinとは？できることと2026年時点の現在地",
+      "link": "https://upward.jp/weblog/salesforce-einstein/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://upward.jp/weblog/salesforce-einstein/&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECEEQAQ&usg=AOvVaw19Cg8j8MDyvDc2NEVm2RcT",
+      "displayed_link": "https://upward.jp › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png",
+      "date": "2026/09/16",
+      "snippet": "生成AIを組織で使うとき、セキュリティの確認で必ず通るのがTrust Layerです。ここで表記が二系統あるため、資料ごとに名前が変わって見えます。 Help・ ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "Trust Layer"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "生成AIを組織で使うとき、セキュリティの確認で必ず通るのがTrust Layerです。ここで表記が二系統あるため、資料ごとに名前が変わって見えます。 Help・ ...",
+          "source_info_link": "https://upward.jp/weblog/salesforce-einstein/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1laW5zdGVpbi8SBBoCCAAa5QYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAwQYICBAAGAAgACopCghlaW5zdGVpbhU9NaZAGhjjgqLjgqTjg7Pjgrfjg6Xjgr_jgqTjg7MqGgoFdHJ1c3QVqCDkPxoM44OI44Op44K544OIKiUKBWxheWVyFagg5D8aCeODrOOCpOODpBoM44Os44Kk44Ok44O8KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg4KAmFpFeH_LUAaA-aEmyoKCgPjgasVAAAAAComCgnku7vjgZvjgosVAAAAABoM44G-44GL44Gb44KLGgbku7vjgZsqDQoG56-E5ZuyFREWhD4qCgoD44GoFQAAAAAqCgoD5Lq6FfyN3T0qCgoD44GMFQAAAAAqFQoG5om_6KqNFQAAAAAaBuiqjeiovCoSCgPjgZkVAAAAABoG44GZ44KLKg0KBuOBueOBjRUXYO88KhgKBuWgtOmdohUAAAAAGgnjgrfjg7zjg7MqCgoD44GvFQAAAAAqKwoG44Gp44GGFQAAAAAaCuWIhuOBkSDmlrkaA-WLlRoG5rOi5YuVGgPpgZMqLAoJ5YiG44GR44KLFQAAAAAaBuWIhuOBkRoK5YiG44GRIOaWuRoG5YiG5YmyMi1odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1laW5zdGVpbi86TlNhbGVzZm9yY2UgPGI-RWluc3RlaW48L2I-44Go44Gv77yf44Gn44GN44KL44GT44Go44GoMjAyNuW5tOaZgueCueOBruePvuWcqOWcsELjAeeUn-aIkDxiPkFJPC9iPuOCkue1hOe5lOOBp-S9v-OBhuOBqOOBjeOAgeOCu-OCreODpeODquODhuOCo-OBrueiuuiqjeOBp-W_heOBmumAmuOCi-OBruOBjDxiPlRydXN0IExheWVyPC9iPuOBp-OBmeOAguOBk-OBk-OBp-ihqOiomOOBjOS6jOezu-e1seOBguOCi-OBn-OCgeOAgeizh-aWmeOBlOOBqOOBq-WQjeWJjeOBjOWkieOCj-OBo-OBpuimi-OBiOOBvuOBmeOAgiBIZWxw44O7Jm5ic3A7Li4uSgPjgYxKA-OBr0oD44GoSgPjgatSBuOBmeOCiyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci1odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1laW5zdGVpbi8SBBoCCAAa5QYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAwQYICBAAGAAgACopCghlaW5zdGVpbhU9NaZAGhjjgqLjgqTjg7Pjgrfjg6Xjgr_jgqTjg7MqGgoFdHJ1c3QVqCDkPxoM44OI44Op44K544OIKiUKBWxheWVyFagg5D8aCeODrOOCpOODpBoM44Os44Kk44Ok44O8KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg4KAmFpFeH_LUAaA-aEmyoKCgPjgasVAAAAAComCgnku7vjgZvjgosVAAAAABoM44G-44GL44Gb44KLGgbku7vjgZsqDQoG56-E5ZuyFREWhD4qCgoD44GoFQAAAAAqCgoD5Lq6FfyN3T0qCgoD44GMFQAAAAAqFQoG5om_6KqNFQAAAAAaBuiqjeiovCoSCgPjgZkVAAAAABoG44GZ44KLKg0KBuOBueOBjRUXYO88KhgKBuWgtOmdohUAAAAAGgnjgrfjg7zjg7MqCgoD44GvFQAAAAAqKwoG44Gp44GGFQAAAAAaCuWIhuOBkSDmlrkaA-WLlRoG5rOi5YuVGgPpgZMqLAoJ5YiG44GR44KLFQAAAAAaBuWIhuOBkRoK5YiG44GRIOaWuRoG5YiG5YmyMi1odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1laW5zdGVpbi86TlNhbGVzZm9yY2UgPGI-RWluc3RlaW48L2I-44Go44Gv77yf44Gn44GN44KL44GT44Go44GoMjAyNuW5tOaZgueCueOBruePvuWcqOWcsELjAeeUn-aIkDxiPkFJPC9iPuOCkue1hOe5lOOBp-S9v-OBhuOBqOOBjeOAgeOCu-OCreODpeODquODhuOCo-OBrueiuuiqjeOBp-W_heOBmumAmuOCi-OBruOBjDxiPlRydXN0IExheWVyPC9iPuOBp-OBmeOAguOBk-OBk-OBp-ihqOiomOOBjOS6jOezu-e1seOBguOCi-OBn-OCgeOAgeizh-aWmeOBlOOBqOOBq-WQjeWJjeOBjOWkieOCj-OBo-OBpuimi-OBiOOBvuOBmeOAgiBIZWxw44O7Jm5ic3A7Li4uSgPjgYxKA-OBr0oD44GoSgPjgatSBuOBmeOCiyICEAFIAFgAaAA",
+      "source": "upward.jp"
+    },
+    {
+      "position": 9,
+      "title": "Agentforce Einstein Trust Layerの設定ガイド｜本番環境で ...",
+      "link": "https://zenn.dev/pacific_creator/articles/010e09d58c8e2b",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://zenn.dev/pacific_creator/articles/010e09d58c8e2b&sa=U&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQFnoECDgQAQ&usg=AOvVaw1BmfXYzpbMaeBz0Qf5cq4o",
+      "displayed_link": "https://zenn.dev › pacific_creator › articles",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX___-Wyv9Cqf9JrP8vpP_y-P_f7v8foP8-qP-Bwf9WsP82pv_2-v-z2P_W6f-Kxf-m0v8pov-93f9fs_92vP_o8v_M5P96vv_G4f8Snv9ot__t9v-gz__l8f-Uyf_b7P8FaHJIAAAAwklEQVR4Ac1SRRaEMAwdqBd3h_vfcl5SHLInG-Rr5ffJ8XzGGBckLpXWmhvawAZACEk84oBHJB4CHlg6wECAkiQeQ8MgoQ2YhgY0nkKDLCdxgQEFbVBiw4rE6wwKeLSBhglcWGOMador7mFD97PkQRB01-2osGHvwtRLWIENhyNMX_EcG45HmKqvhAA0Pr5OGFZe8QQD6uNGZOEB3kSvNwJFSuCNyPBGvF2j9LTf0wHuInbagvnWEPaNL2tYECD3S_MHmqgJrQ_ETWcAAAAASUVORK5CYII.png",
+      "date": "2026/06/20",
+      "snippet": "一言でいうと、Einstein Trust Layerは「AgentforceがLLMを使うときに、データを安全に扱うための保護レイヤー」です。 Excelの「保護ビュー」みたいな ...",
+      "snippet_highlighted_words": [
+        "Einstein Trust Layer",
+        "レイヤー"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "一言でいうと、Einstein Trust Layerは「AgentforceがLLMを使うときに、データを安全に扱うための保護レイヤー」です。 Excelの「保護ビュー」みたいな ...",
+          "source_info_link": "https://zenn.dev/pacific_creator/articles/010e09d58c8e2b",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX___-Wyv9Cqf9JrP8vpP_y-P_f7v8foP8-qP-Bwf9WsP82pv_2-v-z2P_W6f-Kxf-m0v8pov-93f9fs_92vP_o8v_M5P96vv_G4f8Snv9ot__t9v-gz__l8f-Uyf_b7P8FaHJIAAAAwklEQVR4Ac1SRRaEMAwdqBd3h_vfcl5SHLInG-Rr5ffJ8XzGGBckLpXWmhvawAZACEk84oBHJB4CHlg6wECAkiQeQ8MgoQ2YhgY0nkKDLCdxgQEFbVBiw4rE6wwKeLSBhglcWGOMador7mFD97PkQRB01-2osGHvwtRLWIENhyNMX_EcG45HmKqvhAA0Pr5OGFZe8QQD6uNGZOEB3kSvNwJFSuCNyPBGvF2j9LTf0wHuInbagvnWEPaNL2tYECD3S_MHmqgJrQ_ETWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3plbm4uZGV2L3BhY2lmaWNfY3JlYXRvci9hcnRpY2xlcy8wMTBlMDlkNThjOGUyYhIEGgIIABrnBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDDBggIEAAYACAAKikKCGVpbnN0ZWluFSKZl0AaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBVm2plAGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVMpWXQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkV-6doPxoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVAAAAACoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VAAAAABoG6KqN6Ki8KhIKA-OBmRVq89g-GgbjgZnjgosqDQoG44G544GNFWrz2D4qGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVng-uPhoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVAAAAABoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyOGh0dHBzOi8vemVubi5kZXYvcGFjaWZpY19jcmVhdG9yL2FydGljbGVzLzAxMGUwOWQ1OGM4ZTJiOlFBZ2VudGZvcmNlIDxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBruioreWumuOCrOOCpOODie-9nOacrOeVqueSsOWig-OBp-OBriAuLi5C1wHkuIDoqIDjgafjgYTjgYbjgajjgIE8Yj5FaW5zdGVpbiBUcnVzdCBMYXllcjwvYj7jga_jgIxBZ2VudGZvcmNl44GMTExN44KS5L2_44GG44Go44GN44Gr44CB44OH44O844K_44KS5a6J5YWo44Gr5omx44GG44Gf44KB44Gu5L-d6K23PGI-44Os44Kk44Ok44O8PC9iPuOAjeOBp-OBmeOAgiBFeGNlbOOBruOAjOS_neitt-ODk-ODpeODvOOAjeOBv-OBn-OBhOOBqiZuYnNwOy4uLkoD44GrSgPjgahKA-OBr0oD44GMUgbjgZnjgosiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3plbm4uZGV2L3BhY2lmaWNfY3JlYXRvci9hcnRpY2xlcy8wMTBlMDlkNThjOGUyYhIEGgIIABrnBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDDBggIEAAYACAAKikKCGVpbnN0ZWluFSKZl0AaGOOCouOCpOODs-OCt-ODpeOCv-OCpOODsyoaCgV0cnVzdBVm2plAGgzjg4jjg6njgrnjg4gqJQoFbGF5ZXIVMpWXQBoJ44Os44Kk44OkGgzjg6zjgqTjg6Tjg7wqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDgoCYWkV-6doPxoD5oSbKgoKA-OBqxUAAAAAKiYKCeS7u-OBm-OCixUAAAAAGgzjgb7jgYvjgZvjgosaBuS7u-OBmyoNCgbnr4Tlm7IVAAAAACoKCgPjgagVAAAAACoKCgPkuroVAAAAACoKCgPjgYwVAAAAACoVCgbmib_oqo0VAAAAABoG6KqN6Ki8KhIKA-OBmRVq89g-GgbjgZnjgosqDQoG44G544GNFWrz2D4qGAoG5aC06Z2iFQAAAAAaCeOCt-ODvOODsyoKCgPjga8VAAAAACorCgbjganjgYYVng-uPhoK5YiG44GRIOaWuRoD5YuVGgbms6Lli5UaA-mBkyosCgnliIbjgZHjgosVAAAAABoG5YiG44GRGgrliIbjgZEg5pa5GgbliIblibIyOGh0dHBzOi8vemVubi5kZXYvcGFjaWZpY19jcmVhdG9yL2FydGljbGVzLzAxMGUwOWQ1OGM4ZTJiOlFBZ2VudGZvcmNlIDxiPkVpbnN0ZWluIFRydXN0IExheWVyPC9iPuOBruioreWumuOCrOOCpOODie-9nOacrOeVqueSsOWig-OBp-OBriAuLi5C1wHkuIDoqIDjgafjgYTjgYbjgajjgIE8Yj5FaW5zdGVpbiBUcnVzdCBMYXllcjwvYj7jga_jgIxBZ2VudGZvcmNl44GMTExN44KS5L2_44GG44Go44GN44Gr44CB44OH44O844K_44KS5a6J5YWo44Gr5omx44GG44Gf44KB44Gu5L-d6K23PGI-44Os44Kk44Ok44O8PC9iPuOAjeOBp-OBmeOAgiBFeGNlbOOBruOAjOS_neitt-ODk-ODpeODvOOAjeOBv-OBn-OBhOOBqiZuYnNwOy4uLkoD44GrSgPjgahKA-OBr0oD44GMUgbjgZnjgosiAhABSABYAGgA",
+      "source": "Zenn"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDho2bf3p_wfP_gs4f9AxZpiph0-UQ:1798184565053&ei=dR4ua93jApOvqtsPx5yhsAo&start=10&sa=N&sstk=AYl2yk-r4F27gsq-NDz9xKeGXQ9n3Z5KaZPG8SjoiVeJssbxf1_ba8O1tWsypXJesHXG7hV-MFSUbQiha9phCgVc51rsTH-R3Sxziw&ved=2ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQ8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&start=10"
+  }
+}

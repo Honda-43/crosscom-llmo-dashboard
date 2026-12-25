@@ -1,0 +1,283 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e1591b263be1632dbf3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/i1QJyd0qyHCw_rO-qK42O7PAII8i4j2r1TVNSOVMA8E/6b2e1e1591b263be1632dbf3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/i1QJyd0qyHCw_rO-qK42O7PAII8i4j2r1TVNSOVMA8E/6b2e1e1591b263be1632dbf3.md",
+    "created_at": "2026-12-25 07:41:09 UTC",
+    "processed_at": "2026-12-25 07:41:09 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&gl=jp&source=chrome.ob&hl=ja&yv=3&cs=0&ei=FB4ua8PQHJLLkPIPsN310QI&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&mlro=0a7p0wxFAn96CZNLO4Jqp_c4yvAs33oBfPAN0BY4UDbzCk5Dw1fYwqFkrpUzgOFHnFlD8qd-MOjJzeyFL0CDMoj0fGhCHK0DRlN2654lKMWgMZVcr-zZ_4zmqTIXqrW5hIad6JkJdWwEJ7GMHbi4UzToUrjzQ-aEvWZFbL48YLM5Wbk&mlros=IzBVf_-hA40&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ54gQ&vet=10ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/i1QJyd0qyHCw_rO-qK42O7PAII8i4j2r1TVNSOVMA8E/6b2e1e1591b263be1632dbf3.html",
+    "total_time_taken": 7.06
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "uZi9pXicjZLNctowEMdn2lNfojfp0gB2LBvDjKYjYTtgDMFJCIWLR_gTbCP8AY597LP01IfpA_Rpaki496DVzm_3_98djX7-SnaH-O_nT1FZHothr1dVVTfkPEz8rsvTHivqg9sLeFLkbvS94Kfc9XcedqOcpz4ME7w_wnf6wbp8C6MWM1ifsQTdAgvQ32GDohNTF_bYtKx4MVkUc0kU7Am8-mMnSMthyrzkztl5Q3pvlrV357SAD30PZviZJX4R8HbKN42V7JukCEA3AB0BVQW6AgZ9QPrXyijhJ-9WGwBdAqoIiEFC_1BeDW6IAl0G1ACqDHQVEOUC32UD41oSgKpfkraByB-qwc2R3hJVuyX05vyuaj3RdTUFEO1CWltKLqSNAwWmSc6xwPpHoXozyGGgjDZz6xGZ2dFxUX0mhSRxGizIXKBrtNS2zSiWtUoM1lVmxPlx2YSPxvhgJJqaeZ3Z495s_NqwhJE243sheIhG46mgPSXze0VGyXS2CmebVzfvNBsHNWn2MvmR5Ss5mjBPMWPTW1W62X-Yjbc7tGxe-DLfN3aH6efVxthaSF1bM3m1ja9LF3jS0NfA6UQECTDNXTwiBIVkbpMVIYzQipghJVNCn7L2tgglW06JPV4TWwvbw4lNYOEyxy_OGAXoXmXIQ2pfFVVXgmlY1keMECwOORahy0o_5HmNC5-1P7AjCiI8-177ctFyqld7LTt1XqKOsiZvq2dzaU_GW3paPHNbRqHddpZY_K_Wbnf32839dprnsPJP3P365R8CIPSp"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "[ハイライトの開始] Agentforceのすべての機能にData 360（旧Data Cloud）が必須というわけではありません [ハイライトの終了] 。 まずはSalesforce標準のCRMデータとフローだけでスモールスタートし、外部データや社内ドキュメント（PDFなど）をAIに参照させたい段階になってからData 360を導入するのが最も現実的で無駄のない進め方です。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] Agentforceのすべての機能にData 360（旧Data Cloud）が必須というわけではありません [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Salesforceの公式戦略としてはData 360（旧Data Cloud）がAgentforceの重要なデータ基盤として位置づけられていますが、ライセンスは別建ての従量課金制です。自社のやりたいことに合わせて要否を見極める必要があります。",
+        "snippet_links": [
+          {
+            "text": "Data 360（旧Data Cloud）",
+            "link": "https://www.salesforce.com/jp/data/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Data 360の要否・判断基準"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "判断の軸",
+            "Data 360が「不要」なケース",
+            "Data 360が「必要」なケース"
+          ],
+          [
+            "参照するデータの種類",
+            "Salesforce内の標準・カスタムオブジェクト（取引先、商談、ケースなど）の構造化データのみで完結する",
+            "PDFマニュアル、メール、通話の書き起こしなどの非構造化データをAIの回答根拠（RAG）にしたい"
+          ],
+          [
+            "データの保管場所",
+            "必要なデータがすべて単一のSalesforce組織内に収まっている",
+            "Snowflake、BigQuery、AWSなどの外部DWHや、基幹システム・ECサイトに散在するデータをリアルタイムに統合したい"
+          ],
+          [
+            "データ量と顧客プロファイル",
+            "既存のCRMデータだけで顧客の状況を十分に把握できる",
+            "Web行動履歴や購買履歴などを名寄せし、統合顧客プロファイル（Customer 360）を作って高度なパーソナライズを行いたい"
+          ],
+          [
+            "コスト・運用体制",
+            "まずは低コストで特定の定型業務（社内ヘルプデスクや簡単なレコード更新など）から試したい",
+            "従量課金（クレジット消費）の予算を確保でき、データモデリングやガバナンスを設計できる専門人材・パートナーがいる"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "判断の軸"
+            },
+            {
+              "snippet": "Data 360が「不要」なケース"
+            },
+            {
+              "snippet": "Data 360が「必要」なケース"
+            }
+          ],
+          [
+            {
+              "snippet": "参照するデータの種類"
+            },
+            {
+              "snippet": "Salesforce内の標準・カスタムオブジェクト（取引先、商談、ケースなど）の構造化データのみで完結する"
+            },
+            {
+              "snippet": "PDFマニュアル、メール、通話の書き起こしなどの非構造化データをAIの回答根拠（RAG）にしたい"
+            }
+          ],
+          [
+            {
+              "snippet": "データの保管場所"
+            },
+            {
+              "snippet": "必要なデータがすべて単一のSalesforce組織内に収まっている"
+            },
+            {
+              "snippet": "Snowflake、BigQuery、AWSなどの外部DWHや、基幹システム・ECサイトに散在するデータをリアルタイムに統合したい"
+            }
+          ],
+          [
+            {
+              "snippet": "データ量と顧客プロファイル"
+            },
+            {
+              "snippet": "既存のCRMデータだけで顧客の状況を十分に把握できる"
+            },
+            {
+              "snippet": "Web行動履歴や購買履歴などを名寄せし、統合顧客プロファイル（Customer 360）を作って高度なパーソナライズを行いたい"
+            }
+          ],
+          [
+            {
+              "snippet": "コスト・運用体制"
+            },
+            {
+              "snippet": "まずは低コストで特定の定型業務（社内ヘルプデスクや簡単なレコード更新など）から試したい"
+            },
+            {
+              "snippet": "従量課金（クレジット消費）の予算を確保でき、データモデリングやガバナンスを設計できる専門人材・パートナーがいる"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "判断の軸": "参照するデータの種類",
+            "data_360が_不要_なケース": "Salesforce内の標準・カスタムオブジェクト（取引先、商談、ケースなど）の構造化データのみで完結する",
+            "data_360が_必要_なケース": "PDFマニュアル、メール、通話の書き起こしなどの非構造化データをAIの回答根拠（RAG）にしたい"
+          },
+          {
+            "判断の軸": "データの保管場所",
+            "data_360が_不要_なケース": "必要なデータがすべて単一のSalesforce組織内に収まっている",
+            "data_360が_必要_なケース": "Snowflake、BigQuery、AWSなどの外部DWHや、基幹システム・ECサイトに散在するデータをリアルタイムに統合したい"
+          },
+          {
+            "判断の軸": "データ量と顧客プロファイル",
+            "data_360が_不要_なケース": "既存のCRMデータだけで顧客の状況を十分に把握できる",
+            "data_360が_必要_なケース": "Web行動履歴や購買履歴などを名寄せし、統合顧客プロファイル（Customer 360）を作って高度なパーソナライズを行いたい"
+          },
+          {
+            "判断の軸": "コスト・運用体制",
+            "data_360が_不要_なケース": "まずは低コストで特定の定型業務（社内ヘルプデスクや簡単なレコード更新など）から試したい",
+            "data_360が_必要_なケース": "従量課金（クレジット消費）の予算を確保でき、データモデリングやガバナンスを設計できる専門人材・パートナーがいる"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入を検討する際の注意点"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「入れれば自動で賢くなる」わけではない。 Data 360はあくまで散らばったデータを接続して整える基盤です。「どのシステムを正とするか」「どのデータを誰に見せてよいか」といったデータガバナンスの設計は人間が行う必要があります。",
+            "reference_indexes": [
+              0,
+              6
+            ]
+          },
+          {
+            "snippet": "コスト管理が重要になる。 Data 360はデータの取り込み量やインデックス化、検索クエリの実行などに応じてクレジットを消費する従量課金制です。対象データを絞らずに連携すると想定以上のコストがかかるリスクがあります。",
+            "reference_indexes": [
+              2,
+              4
+            ]
+          },
+          {
+            "snippet": "無償枠での検証から始める。 エディションによってはData 360の無償プロビジョニング枠が付帯している場合があります。本格契約の前に、自社の環境で利用できる枠があるか担当営業に確認し、スモールスタートで費用対効果を検証することをおすすめします。",
+            "reference_indexes": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "もしよろしければ、以下の点を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Agentforceに任せたい具体的な業務（カスタマーサポート、営業支援、社内問い合わせなど）"
+          },
+          {
+            "snippet": "AIに参照させたいデータの場所（Salesforce内のみ、PDF資料、外部データベースなど）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "ご状況に合わせて、最適な構成やスモールスタートの手順をご提案できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【Salesforce】Agentforceは本当に「まだ使えない」のか？データ ...",
+        "link": "https://qiita.com/orange006/items/6dd4fff90ec2ed7c1137",
+        "snippet": "ここで重要になるのがData 360です。 Data 360は、Salesforce内外に分散したデータを接続し、同じ顧客の情報として関連付け、Agentforceが利用しやすい形に整える基盤です。 data-360-role-and-limit.png. ただし、Data 360を導入すれば、すべてが自動的に解決するわけで...",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCSXviyXeBIU_7J4AUQiY1P7jVeQX04ULE-9n3CF4I7Y61yqjM11vHoEqreYU4WGtGzj62rWuX6SP03MRkwi5f5M_f8A"
+      },
+      {
+        "index": 1,
+        "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断までを ...",
+        "link": "https://cross-com.jp/agentforce-guide/",
+        "snippet": "Agentforceのすべての機能にData 360が必要になるわけではありません。日本市場では2025年11月20日から提供が始まっており、Data 360が要るかどうかは使う機能ごとに判断します。ただし、資料を検索インデックスに載せて回答の根拠として使うRAGの機能や、Agentforce Data Libraryのよう...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGKkS3YkWOYhFTMJCKULdwbSJHL9lL614EufkOV2cvIzZ9Zdl_3mPBslNgM-tThrkYFNnISOVgFSJErMGZPRa0XWtjZQ"
+      },
+      {
+        "index": 2,
+        "title": "Data 360（旧Data Cloud） | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/data/",
+        "snippet": "Data 360（旧Data Cloud）: Salesforceのリアルタイムデータエンジン・データプラットフォーム（ゼロコピー統合、200種以上のコネクター、非構造化データ強化、Agentforce基盤、データモデリング機能なし）。 機能: ヘッドレスデータプラットフォーム（Data 360 Headless、外部拡張）",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq4yB3cFMolQJGQEt8ze6y8W6Bn31uXnys5FCsA3JbEu0YWxdfcEgYidOpzyEtOwrZWZSjUri7hsou06UZmAUiw5NmpImhWdtj_laBMyQ"
+      },
+      {
+        "index": 3,
+        "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+        "link": "https://upward.jp/weblog/salesforce-agentforce/",
+        "snippet": "Q: Data 360は必要ですか. Salesforceは、Data 360をAgentforceのデータ基盤として位置づけています。料金の上では別建ての従量課金にあたり、AgentExchangeのセマンティック検索のようにData 360を前提とする機能もあります。要否は参照させたいデータの所在で変わるため、対象業務を...",
+        "source": "upward.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://upward.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSWCLPTaLsrS1eog6VnEQbg4bRYwpYWvEnxkbF-Hj1gbgi_KwF4cX4kqCH0a1KcTHauD67NvL9Vew-dpiglZqzhrOhBeJJtu6DS8hL8fo"
+      },
+      {
+        "index": 4,
+        "title": "Agentforceを使うならData360も使うべき - ITreview",
+        "link": "https://www.itreview.jp/products/data360/reviews/253575",
+        "snippet": "...",
+        "source": "ITreview",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.itreview.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtEeb45WillNbNqJJzOKzaH4IogE3l1QLbRNhTUVWuHDHoRTjDXqwatO4gZW35GYSJyVEmKL6IDYpT_leV4gUzV8BugA"
+      },
+      {
+        "index": 5,
+        "title": "Salesforce Data 360（旧Data Cloud）とは？主要機能・活用 ...",
+        "link": "https://tobem.jp/pardot_blog/salesforce/202405161802.html",
+        "snippet": "Salesforce Data 360（旧Data Cloud）は、単なる大規模なデータ連携ツールではなく、企業のデータ・AI（Agentforce）・MAをつなぎ、次世代の顧客体験（CX）を作り出すための「心臓部」です。 「自社に複数あるSalesforce組織のデータをまとめたい」「MAの精度をもっと高めたい」という課題...",
+        "source": "toBeマーケティング株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tobem.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyfxHnompiwD9Dc5fyTpTzk62IFlXqSR_jZEvJrlneauxyY0EKKo8evsL18scMh_B7ll65waTUoAMxPCGwqNo369Inp0W3TfWOYc47VhQ"
+      },
+      {
+        "index": 6,
+        "title": "Salesforce Data 360（旧 Data Cloud）とは？ Agentforce時代 ...",
+        "link": "https://promotion.jsol.co.jp/salesforce/blog/about_SalesforceDataCloud.html",
+        "snippet": "Salesforce Data 360の注意点. 多くのメリットがある一方で、Data 360の導入と運用には注意すべき点もあります。 導入と運用には専門知識が必要になる. Data 360は非常に高機能なプラットフォームであるため、その価値を最大限に引き出すには、データモデリング、システム連携、データガバナンスといった領域...",
+        "source": "promotion.jsol.co.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://promotion.jsol.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 7,
+        "title": "Data 360 の概要：C360 と Agentforce の使い方 - サクセスナビ",
+        "link": "https://successjp.salesforce.com/article/NAI-001148",
+        "snippet": "Data 360 の概要：C360 と Agentforce の使い方. 公開日 : 2025.10.21. Share: 2025 年 10 月 14 日以降、Data Cloud は Data 360 にブランド変更されました。 この記事では、Data 360 とは何か、その必要性、Salesforce 製品群における位...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoqLTwcDxVwKVALc8BUCA3Y66WWRRxSz47rHrIeYF-K49EiCxuJiatHUMfk9AyhRHNfL5ZaTtJWLcYto0"
+      }
+    ]
+  }
+}

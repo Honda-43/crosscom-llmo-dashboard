@@ -1,0 +1,359 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c0412ba3622ed5bcaa9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oeoDW2QlMejQQwtAVsjh8zNjI1E9hJbF3t1M0jeAiHI/6b2e1c0412ba3622ed5bcaa9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/oeoDW2QlMejQQwtAVsjh8zNjI1E9hJbF3t1M0jeAiHI/6b2e1c0412ba3622ed5bcaa9.md",
+    "created_at": "2026-12-25 07:32:20 UTC",
+    "processed_at": "2026-12-25 07:32:20 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&sourceid=chrome&hl=ja&yv=3&cs=0&ei=Axwua9m8O73Q5NoPhr2fuQo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Salesforce+Einstein%E3%81%A8Agentforce%E3%81%AE%E9%81%95%E3%81%84%E3%81%AF%EF%BC%9F%E3%81%A9%E3%81%A1%E3%82%89%E3%82%92%E4%BD%BF%E3%81%86%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E8%BB%B8&mlro=0a6DgVNmqggbrhY8TMZQAbqg8SSZQwieIY_iJkVFsONqaU4IOlUxL5QSGMkI_9oKk2ndkJgBAYULBS6oj771dZCy_5ZO9Zn_aayO3k8VFc3pCX2mx-J2Vl1WwzaMhJaAYD8oUIEZVcqfgoHGEz9u2Xhj8okQpkkZrVT6-4Mls6_ROvI&mlros=09LxQaSE0_Y&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwiZyu6Xhe6YAxU9KFkFHYbeJ6cQ54gQ&vet=10ahUKEwiZyu6Xhe6YAxU9KFkFHYbeJ6cQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/oeoDW2QlMejQQwtAVsjh8zNjI1E9hJbF3t1M0jeAiHI/6b2e1c0412ba3622ed5bcaa9.html",
+    "total_time_taken": 7.94
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "DEZ0GHicjZLNjpswFIWlvkbX9qYzSSCEmEioshOYyX-ZTDKBDXLAMQw_ToCEMMs-S1d9mD5An2SWZdIgddmF5U_nHt9zZfv7jzhMo9-f3oOiOOSDdrssyxYXgses5YmkTfMq9dp7EeeZF3zNxSnzmO4FmUhYS-wgj_XXA_wrh_6tAINapbA6613o5XoHslDHl_JEtQQt-12rtxDfgkzenywBr_11d58Ug4T68Z0b-gMiT4rKv3NrQQyYD4_6isYs34s65IsRpnnBwhQYXYAkgBHmLC2utUYygKF9gNa7KUhpSiYwTECGQDMbRWtAuoIMkHYDTQaGAsgIkMaM1BuQ5hQaNUD-Se8BhACuQ1WgqQDXHgQIAQTBJM6E3qHqiG8WyZHzXRbY6HnuWHh35Gi1cqwyZGPbDSfRxsyXiyNdK-NlvL7MetbqYR6NXU1MIzn1owkn2F7PyEoVr_2-5DvDyu05S81JXUqrZTdCG9PrHoZbObncT-RNLL2Ub3QeTCi2R0isx4az8Y57Lh4fjDftJG-DVyQi6xBFTrZ5Vu-VeZyr7tPyPL4OXT-jNrtYdGV0XBsmmacPMVY4Xlj4BWOKSYk_Jppi8nSs9xkmeCcIth5tbI14vQS2MMw96rL8rCt7RUZU8RXURxLyujDhRXXQtQ7M00yXoEcLxkVW6Tmj9b-7lzoSPDO_vrlgPTXK0KlO6jZgqo0va21qRuajvWMT1bN6CrdqZ6FL_2VttcKfXsbqNN-lxa-o9fn9D3qv9b8"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforceの [ハイライトの開始] Einsteinは「予測・分析や下書きで人の判断を支えるAI基盤・機能群」、Agentforceは「その基盤の上で自ら計画・判断し、業務を自律実行するAIエージェント」 [ハイライトの終了] です。",
+        "snippet_links": [
+          {
+            "text": "Einstein",
+            "link": "https://partners.salesforce.com/s/education/general/Einstein?language=en"
+          },
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/eu/agentforce/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] Einsteinは「予測・分析や下書きで人の判断を支えるAI基盤・機能群」、Agentforceは「その基盤の上で自ら計画・判断し、業務を自律実行するAIエージェント」 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "競合する別物というより、「教える・支えるAI（Einstein）」と「動くAI（Agentforce）」というレイヤーの違いがあります。",
+        "reference_indexes": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "主な違い"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "比較項目",
+            "Einstein",
+            "Agentforce"
+          ],
+          [
+            "位置づけ",
+            "SalesforceのAI機能・推論基盤の総称",
+            "EinsteinやLLM、外部連携を束ねて動くAIエージェント"
+          ],
+          [
+            "得意な動き",
+            "予測・スコアリング・要約・下書き提示",
+            "文脈理解・手順の組み立て・タスクの自動実行"
+          ],
+          [
+            "代表例",
+            "リードスコアリング、商談予測、通話/ケース要約",
+            "24時間365日の問い合わせ対応、検索〜アクション実行"
+          ],
+          [
+            "課金・契約感",
+            "エディション付帯やアドオンが中心",
+            "従量課金（Flexクレジット/会話単位）やユーザーライセンス等"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "比較項目"
+            },
+            {
+              "snippet": "Einstein"
+            },
+            {
+              "snippet": "Agentforce"
+            }
+          ],
+          [
+            {
+              "snippet": "位置づけ"
+            },
+            {
+              "snippet": "SalesforceのAI機能・推論基盤の総称"
+            },
+            {
+              "snippet": "EinsteinやLLM、外部連携を束ねて動くAIエージェント"
+            }
+          ],
+          [
+            {
+              "snippet": "得意な動き"
+            },
+            {
+              "snippet": "予測・スコアリング・要約・下書き提示"
+            },
+            {
+              "snippet": "文脈理解・手順の組み立て・タスクの自動実行"
+            }
+          ],
+          [
+            {
+              "snippet": "代表例"
+            },
+            {
+              "snippet": "リードスコアリング、商談予測、通話/ケース要約"
+            },
+            {
+              "snippet": "24時間365日の問い合わせ対応、検索〜アクション実行"
+            }
+          ],
+          [
+            {
+              "snippet": "課金・契約感"
+            },
+            {
+              "snippet": "エディション付帯やアドオンが中心"
+            },
+            {
+              "snippet": "従量課金（Flexクレジット/会話単位）やユーザーライセンス等"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "比較項目": "位置づけ",
+            "einstein": "SalesforceのAI機能・推論基盤の総称",
+            "agentforce": "EinsteinやLLM、外部連携を束ねて動くAIエージェント"
+          },
+          {
+            "比較項目": "得意な動き",
+            "einstein": "予測・スコアリング・要約・下書き提示",
+            "agentforce": "文脈理解・手順の組み立て・タスクの自動実行"
+          },
+          {
+            "比較項目": "代表例",
+            "einstein": "リードスコアリング、商談予測、通話/ケース要約",
+            "agentforce": "24時間365日の問い合わせ対応、検索〜アクション実行"
+          },
+          {
+            "比較項目": "課金・契約感",
+            "einstein": "エディション付帯やアドオンが中心",
+            "agentforce": "従量課金（Flexクレジット/会話単位）やユーザーライセンス等"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※名称整理の補足として、旧「Einstein Copilot」はAgentforce系へ統合・改称され、包括プラン側も「Agentforce 1 Edition（旧Einstein 1 Edition）」のように整理されています。",
+        "reference_indexes": [
+          0,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "どちらを使うべきかの判断軸"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "ゴールが「判断材料」か「完遂」か",
+            "list": [
+              {
+                "snippet": "担当者が最終判断する前提で、優先順位や要約・文案が欲しいなら Einstein 向き。"
+              },
+              {
+                "snippet": "一次対応、データ照会、フロー/Apex連携を含む一連の作業を任せたいなら Agentforce 向き。",
+                "reference_indexes": [
+                  0,
+                  1,
+                  2,
+                  4
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "snippet": "データと業務フローの成熟度",
+            "list": [
+              {
+                "snippet": "CRMデータが未整備・件数が少ない段階では、まず予測やスコアリング・ナレッジ整備で土台を作る方が手戻りが少ないです。"
+              },
+              {
+                "snippet": "実行させる権限範囲（外部やり取り、更新処理、例外時のエスカレーション）を定義できるならAgentforceの効果が出やすいです。",
+                "reference_indexes": [
+                  0,
+                  1,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "snippet": "コスト構造と予測可能性",
+            "list": [
+              {
+                "snippet": "固定の社内ユーザー中心で分析・補助がメインなら、現行エディションに含まれる枠やアドオンで収まるかを確認。"
+              },
+              {
+                "snippet": "問い合わせやアクション量に応じて変動する従量課金（クレジット/会話）を許容できるか、またプロンプト・フロー整備などの構築工数を見込めるかが鍵になります。",
+                "reference_indexes": [
+                  0,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "snippet": "画面・既存資産の制約",
+            "list": [
+              {
+                "snippet": "既存のボット運用や画面環境（例：Agentforce Service AgentはLightning Experience前提など）との整合性を先に確認します。",
+                "reference_indexes": [
+                  0
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "実務では「Einsteinで予測・ナレッジを磨き、定型〜準定型の実行部分をAgentforceへ段階的に寄せる」構成が現実的です。詳しい比較や料金の考え方は サンブリッジのAgentforceとEinstein比較記事 や FSIのSalesforce AI比較コラム も参考になります。",
+        "snippet_links": [
+          {
+            "text": "サンブリッジのAgentforceとEinstein比較記事",
+            "link": "https://www.sunbridge.com/blog/column/agentforce_einstein/"
+          },
+          {
+            "text": "FSIのSalesforce AI比較コラム",
+            "link": "https://www.fsi.co.jp/Salesforce/column/column18.html"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の状況に合わせて優先度や概算の検討ポイントを整理するため、以下を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象となる業務領域（営業、カスタマーサポート、社内問い合わせなど）"
+          },
+          {
+            "snippet": "現在のエディションと画面環境（Enterprise/Unlimited、Lightning Experienceの有無など）"
+          },
+          {
+            "snippet": "想定する月間ボリューム（ユーザー数、問い合わせやアクションの目安）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【比較表つき】AgentforceとEinsteinの違い・料金・選び方",
+        "link": "https://www.sunbridge.com/blog/column/agentforce_einstein/",
+        "snippet": "#### Agentforceに関するご相談・お問い合わせ * AgentforceとEinsteinの違い：全体像と位置づけの比較 Einsteinとは？予測と生成で人の判断を支えるAI機能の総称 Agentforceとは？自ら判断して業務を実行するAIエージェント Einstein Copilotから名称変更？新旧名称の...",
+        "source": "株式会社サンブリッジ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.sunbridge.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ0VNTMKO8LD28z2OfftJ1QRqtV2b7j0q0HN4Xwyx4fSedFU-rmTLHNnrRVpbjOnIbWuBnhpl9s1-wKZ2MYyJjgQ3q3qd8UZLQ2l99EfI"
+      },
+      {
+        "index": 1,
+        "title": "SalesforceのAI比較！AgentforceとEinsteinの違いとは？",
+        "link": "https://www.fsi.co.jp/Salesforce/column/column18.html",
+        "snippet": "## AgentforceとEinsteinのAI比較 AgentforceとEinsteinは、どちらもSalesforce AIの重要な構成要素ですが、アプローチと得意分野が大きく異なります。 両者を適切に比較することで、自社のニーズに最適なソリューションを選択できます。 ### AgentforceとEinsteinの...",
+        "source": "富士ソフト",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.fsi.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyHk8sRGtS2IVlC6soVm2MD3r88WYWsDIDs1urWgViRSJeVqJcwZ9NjnMSY3uBQMrwfxk_huOgUm-2UVRzrIqWQlWLkerN8x_fMCda8Fg"
+      },
+      {
+        "index": 2,
+        "title": "AgentforceとEinsteinの違いは？それぞれの機能やユースケースも解説 - Key Technology｜CTC - 伊藤忠テクノソリューションズ",
+        "link": "https://www.ctc-g.co.jp/keys/blog/detail/agentforce-einstein",
+        "snippet": "SalesforceのEinsteinとAgentforceの違い: EinsteinはCRMデータ等の予測分析・回答を行う推論アルゴリズム・AI機能群（Einstein 1 Platform、Einstein Copilot）; AgentforceはEinsteinやLLM、他システムと連携しタスクを自律実行するAIエー...",
+        "source": "CTC - 伊藤忠テクノソリューションズ",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.ctc-g.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk-C6dr5OVzj5ar4kuKXMIHb15j--sHJf5wYlXn5phl5FklSbZUdTyzA77com05LwgpSwNPJCyMExHBEFc-5kbI0FuLObHfn2WMLIyTBk"
+      },
+      {
+        "index": 3,
+        "title": "Salesforce Einsteinとは？予測AI・生成AIの主要機能と ...",
+        "link": "https://unisrv.jp/knowledge/article/salesforce-einstein.php",
+        "snippet": "### 役割分担：Einsteinは予測・分析・基盤、Agentforceは自律実行 * Einsteinは単体で購入する製品ではなく、契約中のSalesforce製品に付随するか、アドオンとして追加する形で利用します。金額は構成によって変わるため、ここでは条件の決まり方だけを整理します。 * 標準搭載とアドオンの境目 Ei...",
+        "source": "ユニファイド・サービス株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfj8g4U1y4laWeMr1Vk3ddahh1Rf8__JLCuYVSKBO0oNVZ_9Zgz-WTDOJ9YAwdlrgy6SK45oCYwF2RVuTBybZFQDOs46v4Wk16yOhBPZk"
+      },
+      {
+        "index": 4,
+        "title": "Agentforceとは？Einsteinとの違いを3分で理解する",
+        "link": "https://hatenabase.jp/blog/salesforce-agentforce-vs-einstein/",
+        "snippet": "## 料金の違い | 項目 | Einstein | Agentforce | | --- | --- | --- | | 基本利用 | Enterprise Edition以上に標準搭載 | 別途ライセンスが必要 | | 追加費用の目安 | 多くの機能が追加費用なし | 月額$2/会話（従量課金）または月額$125/ユーザ...",
+        "source": "はてなベース株式会社",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://hatenabase.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoVTLa5Zx1bR-9xp6ZiSwou4cXQekp-Rcratf2C7IVhw0qX0IERvIWL2QtBoPX2zV5iM9al-SPRA9oYdXpCYo-t_VA9WXcWZZ2WOhmSRQ"
+      },
+      {
+        "index": 5,
+        "title": "AgentforceとEinsteinの違いをわかりやすく解説！できること ...",
+        "link": "https://www.strh.co.jp/knowledge/difference-agentforce-einstein",
+        "snippet": "#### FAQ・ナレッジをEinsteinが自動生成 Einsteinは過去の問い合わせ履歴や解決事例、チャットログなどを分析し、FAQや回答候補を自動生成できます。 これにより担当者が毎回ゼロから情報を探し、回答を組み立てる負担が軽減されます。 従来は経験豊富な担当者の頭の中にある知識に依存しがちでした。 しかしEins...",
+        "source": "Strh株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.strh.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwzG89oXnAj9OWspQZkaGSEtUFgQwrPYdx5QmNCfyAA4hY2dliPV4WBA4_XFynkLAuzQSlyWr-CT_z6spsJkTeTaXoXmE58unXZeg5acM"
+      }
+    ]
+  }
+}

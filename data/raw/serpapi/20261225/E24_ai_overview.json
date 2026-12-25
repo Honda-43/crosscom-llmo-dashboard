@@ -1,0 +1,268 @@
+{
+  "search_metadata": {
+    "id": "6b2e1dd52c2f13230c0101c7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/2v2IRjqmLlBRrFkbWxN3RNg8_N0GESeeaV8C9SMznIQ/6b2e1dd52c2f13230c0101c7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/2v2IRjqmLlBRrFkbWxN3RNg8_N0GESeeaV8C9SMznIQ/6b2e1dd52c2f13230c0101c7.md",
+    "created_at": "2026-12-25 07:40:05 UTC",
+    "processed_at": "2026-12-25 07:40:05 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&gl=jp&hl=ja&source=chrome.ob&yv=3&cs=0&ei=1B0ua4HNKs6SwbkP5_XZ2QE&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Salesforce+AI%E3%81%AEEinstein%E3%83%BBAgentforce%E3%83%BBData+360%E3%81%AF%E3%81%A9%E3%81%86%E9%96%A2%E4%BF%82%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%EF%BC%9F%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91%E3%81%AF%EF%BC%9F&mlro=0a7XAQhD0bFWKvnnhm5Obg8RsLLxcScydxldaY3Lm4SOvKbp4c_M5V2ExyHJsUTuYjR-Cng37AkiqC0KIQfiwxdalcigHAkvmbx1xyaAS83iK0ucUSz7Ola6AUmv79SMiU69FNnHTJKe7bHieVTzTmEHJ2QjeZcjtyfbWc8IB__HPCE&mlros=D01ug_CaRmc&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwiBh7v1hu6YAxVOSTABHed6NhsQ54gQ&vet=10ahUKEwiBh7v1hu6YAxVOSTABHed6NhsQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/2v2IRjqmLlBRrFkbWxN3RNg8_N0GESeeaV8C9SMznIQ/6b2e1dd52c2f13230c0101c7.html",
+    "total_time_taken": 16.13
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "nnS1XHicjVJLctowGJ5pz9GlvEkCfuEHM5qOBGYcTCDGkIRsPLIsbIMfYBmDs-xZuupNuukBepq6BNouu5D0zff6NRp9-Zom-fbnxw9xVe14v9s9Ho-dqCiilHVokXUJb3LaXRcpL2n8mReHkrIkhDQui4wJUQo3OyFudyK8axelUwRCU0NFoByKAkughMUDUe2pwzXvGGwfe_7Lq-xawrkf-uus6mckTG_9JOxjeVw14a3fEkWfhcIeeiRlfF20_TfoHlgKMCSALCvJecWS_EwoAGMUsbw62_5QQ1KRG0UTr6HRFZgXYGjAMoGpASQDSwV4BAz5Ipn61axdzeoZyMDAwBoBPADm6Jwa_g7-9fSAYZyb33ukf6ZfUkKWlgUUif6C3HgoBqNnp87zOOvNgsiY88nkRD3ahKc0JCtlkqnerHaCnUr9h96TbJ0ae8yXi8NqM78b5JGio22yH4jOvbtOjqeQpDSJbLSts-AknRqCPENJHPFAl96bPkuJhpZZrZveQ7LUzNE0txdjh-mBnbCnxdsis-yx7G7YK91UzTp4psY99n37cWCdL83hUJQOkT8g84wKWUnhACE1QlMXPSNEED6icYSRg_B8354ThFFQYOTaK-QOo3YVyEUCp8RnvIbqWpUNooaqoRuSQRUhi6pmB01R4HkJJYGSikVF2UDOSPsD7yRREmoWti8XLx3rmOBYr6X4oK3Q6WnmLRC2WahNY-721MhtnRWU_sva6STfaMnaaaFPqh_bzqfvvwAwlPef"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforce AIの3つは対立する別製品ではなく、Data 360がデータ基盤、Einsteinが予測・生成・信頼性の土台、Agentforceが自律実行を担う積層（レイヤー）関係にあります（Salesforce公式のData CloudとAgentforce解説記事）。なお、旧称のData CloudはData 360へ改称・整理されており、古い資料と突き合わせる際は注意が必要です。",
+        "snippet_links": [
+          {
+            "text": "Salesforce公式のData CloudとAgentforce解説記事",
+            "link": "https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3つの関係性（三層アーキテクチャ）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Data 360（データ層・文脈の土台）：CRM内外の構造化・非構造化データや外部データを統合し、リアルタイムの顧客プロファイルやRAG・ゼロコピー参照の基盤を作ります。"
+          },
+          {
+            "snippet": "Einstein（予測・生成・ガバナンス層）：受注確度などの予測AI、下書き生成などの生成AI基盤、そしてマスキングやゼロリテンションを担うEinstein Trust Layerを提供します。"
+          },
+          {
+            "snippet": "Agentforce（自律実行層）：Data 360の文脈とAtlas推論エンジンを使い、目的から手順を組み立てて検索・入力・ワークフロー実行まで自律的に進めます。",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "使い分けの目安"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "要素",
+            "主な役割",
+            "出力・関与のスタイル",
+            "最初に選びやすいケース"
+          ],
+          [
+            "Data 360",
+            "データ統合・検索基盤",
+            "統合プロファイル・文脈の供給",
+            "部門や外部システムに散らばる顧客データ・ナレッジをAI向けに束ねたいとき"
+          ],
+          [
+            "Einstein",
+            "予測・分析・生成・Trust Layer",
+            "スコアや下書きを出し、人が確認・判断",
+            "商談スコアの可視化、メール草案作成、セキュリティ要件を満たしたAI利用から始めたいとき"
+          ],
+          [
+            "Agentforce",
+            "自律型AIエージェント",
+            "目的から計画・参照・処理実行まで代行",
+            "問い合わせ対応、ヘルプデスク、営業フォローなど一連の業務を任せて回したいとき"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "要素"
+            },
+            {
+              "snippet": "主な役割"
+            },
+            {
+              "snippet": "出力・関与のスタイル"
+            },
+            {
+              "snippet": "最初に選びやすいケース"
+            }
+          ],
+          [
+            {
+              "snippet": "Data 360"
+            },
+            {
+              "snippet": "データ統合・検索基盤"
+            },
+            {
+              "snippet": "統合プロファイル・文脈の供給"
+            },
+            {
+              "snippet": "部門や外部システムに散らばる顧客データ・ナレッジをAI向けに束ねたいとき"
+            }
+          ],
+          [
+            {
+              "snippet": "Einstein"
+            },
+            {
+              "snippet": "予測・分析・生成・Trust Layer"
+            },
+            {
+              "snippet": "スコアや下書きを出し、人が確認・判断"
+            },
+            {
+              "snippet": "商談スコアの可視化、メール草案作成、セキュリティ要件を満たしたAI利用から始めたいとき"
+            }
+          ],
+          [
+            {
+              "snippet": "Agentforce"
+            },
+            {
+              "snippet": "自律型AIエージェント"
+            },
+            {
+              "snippet": "目的から計画・参照・処理実行まで代行"
+            },
+            {
+              "snippet": "問い合わせ対応、ヘルプデスク、営業フォローなど一連の業務を任せて回したいとき"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "要素": "Data 360",
+            "主な役割": "データ統合・検索基盤",
+            "出力_関与のスタイル": "統合プロファイル・文脈の供給",
+            "最初に選びやすいケース": "部門や外部システムに散らばる顧客データ・ナレッジをAI向けに束ねたいとき"
+          },
+          {
+            "要素": "Einstein",
+            "主な役割": "予測・分析・生成・Trust Layer",
+            "出力_関与のスタイル": "スコアや下書きを出し、人が確認・判断",
+            "最初に選びやすいケース": "商談スコアの可視化、メール草案作成、セキュリティ要件を満たしたAI利用から始めたいとき"
+          },
+          {
+            "要素": "Agentforce",
+            "主な役割": "自律型AIエージェント",
+            "出力_関与のスタイル": "目的から計画・参照・処理実行まで代行",
+            "最初に選びやすいケース": "問い合わせ対応、ヘルプデスク、営業フォローなど一連の業務を任せて回したいとき"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入・検討の進め方"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "予測・補助から入るならEinstein：まずはCRM上のデータ品質を整え、人の判断を助けるスコアや生成からスモールスタートします。"
+          },
+          {
+            "snippet": "業務代行を狙うならAgentforce＋Data 360：エージェントに任せてよい範囲とガードレールを設計し、必要なナレッジや外部データをData 360経由でつなぎます。",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の状況に合わせて導入ステップや要件を整理するため、以下を教えてください："
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用中の Salesforceエディション と対象業務（営業・サポート・社内ヘルプデスクなど）"
+          },
+          {
+            "snippet": "外部データ連携 や非構造化ドキュメントの有無"
+          },
+          {
+            "snippet": "人が承認する 運用ルール の希望"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforceの原動力：Data CloudがCustomer 360と次世代AIを変革 - Salesforce",
+        "link": "https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/",
+        "snippet": "Salesforce Data CloudとAgentforce: Data CloudはAgentforceの中核であり、構造化データ・非構造化データを統合して文脈や顧客プロファイルを提供し、RAGやハイブリッド検索、ノーコード検索（レトリーバー）、Atlas推論エンジンと連携。 課題とアクション: データサイロ化や非構造...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW5YNoLyurrTNGuklmg6KRQ1nCbwRwey_gekqIEda5dD9qTBW0-NO02IiMpUrWv2TtLzkVrdq0sMqirhFXZTCc8gtgrSTdTROf-cYuJEA"
+      },
+      {
+        "index": 1,
+        "title": "Salesforce Einsteinとは？予測AI・生成AIの主要機能と ...",
+        "link": "https://unisrv.jp/knowledge/article/salesforce-einstein.php",
+        "snippet": "### 役割分担：Einsteinは予測・分析・基盤、Agentforceは自律実行 * データ整備からAI活用まで一気通貫 Data 360による統合、定着支援、KPI設計とPoCの運営、効果測定と展開までを、Salesforceの三層アーキテクチャを踏まえたロードマップとして提供します。SalesforceのAI活用に課...",
+        "source": "ユニファイド・サービス株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfj8g4U1y4laWeMr1Vk3ddahh1Rf8__JLCuYVSKBO0oNVZ_9Zgz-WTDOJ9YAwdlrgy6SK45oCYwF2RVuTBybZFQDOs46v4Wk16yOhBPZk"
+      },
+      {
+        "index": 2,
+        "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+        "link": "https://upward.jp/weblog/salesforce-agentforce/",
+        "snippet": "#### Agentforceとは、自律型AIエージェントを構築・運用するプラットフォーム * Einsteinとの関係は、判断材料を出す側と実行する側 Einsteinは、商談の受注確度をスコアで示したり、メールの下書きを作ったりする機能群です。出力を受け取るのは人で、次に何をするかは人が決めます。 Agentforceは...",
+        "source": "upward.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://upward.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSWCLPTaLsrS1eog6VnEQbg4bRYwpYWvEnxkbF-Hj1gbgi_KwF4cX4kqCH0a1KcTHauD67NvL9Vew-dpiglZqzhrOhBeJJtu6DS8hL8fo"
+      },
+      {
+        "index": 3,
+        "title": "Agentforce導入・活用 支援サービス （Salesforce AIエージェント）｜三菱総研ＤＣＳ",
+        "link": "https://www.dcs.co.jp/solution/crm/agentforce/",
+        "snippet": "三菱総研ＤＣＳのAgentforce導入・活用 支援サービス: Salesforce自律型AIエージェントプラットフォームをCRMやData 360と連携し、自然言語での検索・入力・分析・業務実行を支援。 特長: 基幹・周辺システムのデータ統合型導入; 金融実績に基づくセキュリティとEinstein Trust Layer（",
+        "source": "三菱総研ＤＣＳ",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.dcs.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9S4wH7_AC5Ixm6kC14uQoRLntjx0zGVF3Q6a5UBpCuTJUSIhtbAbWFpD0k2-dDhCGjktvEh1LUWGhobEfN7TN89-JYFfkfnn5qD9ddwM"
+      },
+      {
+        "index": 4,
+        "title": "SalesforceのAI機能 ～EinsteinとAgentforce～",
+        "link": "https://base.terrasky.co.jp/articles/8pSGd",
+        "snippet": "## はじめに ・知識検索 (RAG): 検索拡張生成（Retrieval Augmentation Generation, RAG）を含む複数の技術を採用し、複数の言語モデルを反復的に使用してクエリ品質を最適化し、最も関連性の高い高品質な応答を提供します。 データ・推論・アクションの連携は、「信頼できるデータ」「推論」「ア...",
+        "source": "TerraSkyBase",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://base.terrasky.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2sTEf56N14J0G4V3s8AqAUDPku0GTkcwpanp96ah3bL3dM4A-94Oy4NUT0HyR7WgxVJqkXscFIs1LS2U70G4d6SsUAXZSADX-lHPzPEQ"
+      },
+      {
+        "index": 5,
+        "title": "EinsteinとData Cloudで ビジネスに使えるAIを｜#SalesforceAI",
+        "link": "https://www.youtube.com/watch?t=189&v=FZcRRBZ_pgI",
+        "snippet": "EinsteinとData Cloudで ビジネスに使えるAIを｜#SalesforceAI 約一人一人にパーソナライズされた結果が得られるのですこのように優れたAIには優れたデータが必要です。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl3WQj1TAUFIglJhavmHeKA04KmqbzZbqWTHfZgPh8FWiwoR9WwLavubnVizLNLg3GHz3_RK4Ad-fJRa6zwhH__6pJiiQNPKEtADI9ADA"
+      }
+    ]
+  }
+}

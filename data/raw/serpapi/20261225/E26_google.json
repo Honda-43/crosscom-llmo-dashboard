@@ -1,0 +1,380 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e09636cb09b34a0afb3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FAGPu9Na-Rkv130zaCUOFc639rBi5qjsWzHRnkEjnm0/6b2e1e09636cb09b34a0afb3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/FAGPu9Na-Rkv130zaCUOFc639rBi5qjsWzHRnkEjnm0/6b2e1e09636cb09b34a0afb3.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FAGPu9Na-Rkv130zaCUOFc639rBi5qjsWzHRnkEjnm0/6b2e1e09636cb09b34a0afb3.json_with_pixel_position",
+    "created_at": "2026-12-25 07:40:57 UTC",
+    "processed_at": "2026-12-25 07:40:57 UTC",
+    "google_url": "https://www.google.com/search?q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&oq=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FAGPu9Na-Rkv130zaCUOFc639rBi5qjsWzHRnkEjnm0/6b2e1e09636cb09b34a0afb3.html",
+    "total_time_taken": 11.38
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Salesforce Data 360（旧Data Cloud）はAgentforceに必要？導入すべきかの判断基準",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Salesforce Data 360（旧Data Cloud）はAgentforceに必要？導入すべきかの判断基準",
+    "total_results": 838,
+    "time_taken_displayed": 0.24,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "uZi9pXicjZLNctowEMdn2lNfojfp0gB2LBvDjKYjYTtgDMFJCIWLR_gTbCP8AY597LP01IfpA_Rpaki496DVzm_3_98djX7-SnaH-O_nT1FZHothr1dVVTfkPEz8rsvTHivqg9sLeFLkbvS94Kfc9XcedqOcpz4ME7w_wnf6wbp8C6MWM1ifsQTdAgvQ32GDohNTF_bYtKx4MVkUc0kU7Am8-mMnSMthyrzkztl5Q3pvlrV357SAD30PZviZJX4R8HbKN42V7JukCEA3AB0BVQW6AgZ9QPrXyijhJ-9WGwBdAqoIiEFC_1BeDW6IAl0G1ACqDHQVEOUC32UD41oSgKpfkraByB-qwc2R3hJVuyX05vyuaj3RdTUFEO1CWltKLqSNAwWmSc6xwPpHoXozyGGgjDZz6xGZ2dFxUX0mhSRxGizIXKBrtNS2zSiWtUoM1lVmxPlx2YSPxvhgJJqaeZ3Z495s_NqwhJE243sheIhG46mgPSXze0VGyXS2CmebVzfvNBsHNWn2MvmR5Ss5mjBPMWPTW1W62X-Yjbc7tGxe-DLfN3aH6efVxthaSF1bM3m1ja9LF3jS0NfA6UQECTDNXTwiBIVkbpMVIYzQipghJVNCn7L2tgglW06JPV4TWwvbw4lNYOEyxy_OGAXoXmXIQ2pfFVVXgmlY1keMECwOORahy0o_5HmNC5-1P7AjCiI8-177ctFyqld7LTt1XqKOsiZvq2dzaU_GW3paPHNbRqHddpZY_K_Wbnf32839dprnsPJP3P365R8CIPSp",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uZi9pXicjZLNctowEMdn2lNfojfp0gB2LBvDjKYjYTtgDMFJCIWLR_gTbCP8AY597LP01IfpA_Rpaki496DVzm_3_98djX7-SnaH-O_nT1FZHothr1dVVTfkPEz8rsvTHivqg9sLeFLkbvS94Kfc9XcedqOcpz4ME7w_wnf6wbp8C6MWM1ifsQTdAgvQ32GDohNTF_bYtKx4MVkUc0kU7Am8-mMnSMthyrzkztl5Q3pvlrV357SAD30PZviZJX4R8HbKN42V7JukCEA3AB0BVQW6AgZ9QPrXyijhJ-9WGwBdAqoIiEFC_1BeDW6IAl0G1ACqDHQVEOUC32UD41oSgKpfkraByB-qwc2R3hJVuyX05vyuaj3RdTUFEO1CWltKLqSNAwWmSc6xwPpHoXozyGGgjDZz6xGZ2dFxUX0mhSRxGizIXKBrtNS2zSiWtUoM1lVmxPlx2YSPxvhgJJqaeZ3Z495s_NqwhJE243sheIhG46mgPSXze0VGyXS2CmebVzfvNBsHNWn2MvmR5Ss5mjBPMWPTW1W62X-Yjbc7tGxe-DLfN3aH6efVxthaSF1bM3m1ja9LF3jS0NfA6UQECTDNXTwiBIVkbpMVIYzQipghJVNCn7L2tgglW06JPV4TWwvbw4lNYOEyxy_OGAXoXmXIQ2pfFVVXgmlY1keMECwOORahy0o_5HmNC5-1P7AjCiI8-177ctFyqld7LTt1XqKOsiZvq2dzaU_GW3paPHNbRqHddpZY_K_Wbnf32839dprnsPJP3P365R8CIPSp"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Data 360（旧Data Cloud） | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/data/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.salesforce.com/jp/data/&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECCgQAQ&usg=AOvVaw3xwDNKRtSPlVcovttBKoRE",
+      "displayed_link": "https://www.salesforce.com › data",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "snippet": "Data 360（旧Data Cloud）で、すべての顧客データを統合。必要なリアルタイムインサイトを取得し、すべての顧客体験をパーソナライズします。",
+      "snippet_highlighted_words": [
+        "Data 360",
+        "旧Data Cloud",
+        "データ",
+        "必要"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Data 360（旧Data Cloud）で、すべての顧客データを統合。必要なリアルタイムインサイトを取得し、すべての顧客体験をパーソナライズします。",
+          "source_info_link": "https://www.salesforce.com/jp/data/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9kYXRhLxIEGgIIABqlBhICCAEaACIAKgAyBggBEgJqcDoAQgQIARAISgBaEggBEg5zYWxlc2ZvcmNlLmNvbXIAegCCQO0FCAgQABgAIAAqLAoKc2FsZXNmb3JjZRUa6fNAGhnjgrvjg7zjg6vjgrkg44OV44Kp44O844K5Kh8KBGRhdGEV0KywQBoJ44OH44O844K_GgdkYXRhMzYwKhMKAzM2MBVXX6VAGgdkYXRhMzYwKhIKA-aXpxUnuWBAGgblj6TjgYQqHwoEZGF0YRXQrLBAGgnjg4fjg7zjgr8aB2RhdGEzNjAqGgoFY2xvdWQVDolYQBoM44Kv44Op44Km44OJKgoKA-OBrxUAAAAAKhEKCmFnZW50Zm9yY2UVhrCMPyoKCgPjgasVAAAAACoNCgblv4XopoEVQt22PSoNCgblsI7lhaUVOWoPPyosCgbjgZnjgbkVAAAAABoK44GZIOOBueOBjRoJ44GZ44G544GmGgblhajjgaYqGQoG44GN44GLFQAAAAAaCuOBmSDjgbnjgY0qCgoD44GuFQAAAAAqDQoG5Yik5patFQAAAAAqFQoG5Z-65rqWFQAAAAAaBuebruWuiTIjaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vanAvZGF0YS86WjxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJIHwgPGI-44K744O844Or44K544OV44Kp44O844K5PC9iPuODu-OCuOODo-ODkeODs0LZATxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJ44Gn44CB44GZ44G544Gm44Gu6aGn5a6iPGI-44OH44O844K_PC9iPuOCkue1seWQiOOAgjxiPuW_heimgTwvYj7jgarjg6rjgqLjg6vjgr_jgqTjg6DjgqTjg7PjgrXjgqTjg4jjgpLlj5blvpfjgZfjgIHjgZnjgbnjgabjga7poaflrqLkvZPpqJPjgpLjg5Hjg7zjgr3jg4rjg6njgqTjgrrjgZfjgb7jgZnjgIJKA-OBrkoD44GvSgPjgasiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiNodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9kYXRhLxIEGgIIABqlBhICCAEaACIAKgAyBggBEgJqcDoAQgQIARAISgBaEggBEg5zYWxlc2ZvcmNlLmNvbXIAegCCQO0FCAgQABgAIAAqLAoKc2FsZXNmb3JjZRUa6fNAGhnjgrvjg7zjg6vjgrkg44OV44Kp44O844K5Kh8KBGRhdGEV0KywQBoJ44OH44O844K_GgdkYXRhMzYwKhMKAzM2MBVXX6VAGgdkYXRhMzYwKhIKA-aXpxUnuWBAGgblj6TjgYQqHwoEZGF0YRXQrLBAGgnjg4fjg7zjgr8aB2RhdGEzNjAqGgoFY2xvdWQVDolYQBoM44Kv44Op44Km44OJKgoKA-OBrxUAAAAAKhEKCmFnZW50Zm9yY2UVhrCMPyoKCgPjgasVAAAAACoNCgblv4XopoEVQt22PSoNCgblsI7lhaUVOWoPPyosCgbjgZnjgbkVAAAAABoK44GZIOOBueOBjRoJ44GZ44G544GmGgblhajjgaYqGQoG44GN44GLFQAAAAAaCuOBmSDjgbnjgY0qCgoD44GuFQAAAAAqDQoG5Yik5patFQAAAAAqFQoG5Z-65rqWFQAAAAAaBuebruWuiTIjaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vanAvZGF0YS86WjxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJIHwgPGI-44K744O844Or44K544OV44Kp44O844K5PC9iPuODu-OCuOODo-ODkeODs0LZATxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJ44Gn44CB44GZ44G544Gm44Gu6aGn5a6iPGI-44OH44O844K_PC9iPuOCkue1seWQiOOAgjxiPuW_heimgTwvYj7jgarjg6rjgqLjg6vjgr_jgqTjg6DjgqTjg7PjgrXjgqTjg4jjgpLlj5blvpfjgZfjgIHjgZnjgbnjgabjga7poaflrqLkvZPpqJPjgpLjg5Hjg7zjgr3jg4rjg6njgqTjgrrjgZfjgb7jgZnjgIJKA-OBrkoD44GvSgPjgasiAhABSABYAGgA",
+      "source": "Salesforce"
+    },
+    {
+      "position": 2,
+      "title": "AgentforceでData Cloudが必須なのはなぜ？ : r/salesforce",
+      "link": "https://www.reddit.com/r/salesforce/comments/1sqyuai/why_data_cloud_is_mandatory_with_agentforce/?tl=ja",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/salesforce/comments/1sqyuai/why_data_cloud_is_mandatory_with_agentforce/%3Ftl%3Dja&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECCoQAQ&usg=AOvVaw3zXOSLl5QHnSnaKAhWlnrN",
+      "displayed_link": "20 件以上のコメント",
+      "date": "8 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "こんにちは、 TrailheadでAgentforceの勉強を始めたのですが、モジュールでData Cloud（360）への言及がよく出てくるのはな ...",
+      "about_this_result": {
+        "source": {
+          "description": "Agentforceには根拠となるコンテキスト層が必要で、Salesforceはその保存先としてData Cloud\nを使うからです。実際、エージェントに推論させたいものは、 ...",
+          "source_info_link": "https://www.reddit.com/r/salesforce/comments/1sqyuai/why_data_cloud_is_mandatory_with_agentforce/?tl=ja",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmdodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc2FsZXNmb3JjZS9jb21tZW50cy8xc3F5dWFpL3doeV9kYXRhX2Nsb3VkX2lzX21hbmRhdG9yeV93aXRoX2FnZW50Zm9yY2UvP3RsPWphEgQaAggAGuMGEgAaACIAKgAyBggDEgJqcDoAQgQIARAISgBaAHIAegCCQL8GCAgQABgAIAAqLAoKc2FsZXNmb3JjZRUy3qZAGhnjgrvjg7zjg6vjgrkg44OV44Kp44O844K5Kh8KBGRhdGEVUlW_QBoJ44OH44O844K_GgdkYXRhMzYwKhMKAzM2MBV5CAlAGgdkYXRhMzYwKhIKA-aXpxUAAAAAGgblj6TjgYQqHwoEZGF0YRWCuLtAGgnjg4fjg7zjgr8aB2RhdGEzNjAqGgoFY2xvdWQV9My7QBoM44Kv44Op44Km44OJKgoKA-OBrxUAAAAAKhEKCmFnZW50Zm9yY2UVdJ29QCoKCgPjgasVAAAAACoNCgblv4XopoEV6G5LQCoNCgblsI7lhaUVeXCxPyosCgbjgZnjgbkVAAAAABoK44GZIOOBueOBjRoJ44GZ44G544GmGgblhajjgaYqGQoG44GN44GLFQAAAAAaCuOBmSDjgbnjgY0qCgoD44GuFQAAAAAqDQoG5Yik5patFQAAAAAqFQoG5Z-65rqWFQAAAAAaBuebruWuiTJnaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3NhbGVzZm9yY2UvY29tbWVudHMvMXNxeXVhaS93aHlfZGF0YV9jbG91ZF9pc19tYW5kYXRvcnlfd2l0aF9hZ2VudGZvcmNlLz90bD1qYTpWPGI-QWdlbnRmb3JjZTwvYj7jgac8Yj5EYXRhIENsb3VkPC9iPuOBjOW_hemgiOOBquOBruOBr-OBquOBnO-8nyA6IHIvPGI-c2FsZXNmb3JjZTwvYj5C6wE8Yj5BZ2VudGZvcmNlPC9iPuOBq-OBr-agueaLoOOBqOOBquOCi-OCs-ODs-ODhuOCreOCueODiOWxpOOBjDxiPuW_heimgTwvYj7jgafjgIE8Yj5TYWxlc2ZvcmNlPC9iPuOBr-OBneOBruS_neWtmOWFiOOBqOOBl-OBpjxiPkRhdGEgQ2xvdWQ8L2I-44KS5L2_44GG44GL44KJ44Gn44GZ44CC5a6f6Zqb44CB44Ko44O844K444Kn44Oz44OI44Gr5o6o6KuW44GV44Gb44Gf44GE44KC44Gu44Gv44CBJm5ic3A7Li4uSgPjga5KA-OBr0oD44GrIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmdodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc2FsZXNmb3JjZS9jb21tZW50cy8xc3F5dWFpL3doeV9kYXRhX2Nsb3VkX2lzX21hbmRhdG9yeV93aXRoX2FnZW50Zm9yY2UvP3RsPWphEgQaAggAGuMGEgAaACIAKgAyBggDEgJqcDoAQgQIARAISgBaAHIAegCCQL8GCAgQABgAIAAqLAoKc2FsZXNmb3JjZRUy3qZAGhnjgrvjg7zjg6vjgrkg44OV44Kp44O844K5Kh8KBGRhdGEVUlW_QBoJ44OH44O844K_GgdkYXRhMzYwKhMKAzM2MBV5CAlAGgdkYXRhMzYwKhIKA-aXpxUAAAAAGgblj6TjgYQqHwoEZGF0YRWCuLtAGgnjg4fjg7zjgr8aB2RhdGEzNjAqGgoFY2xvdWQV9My7QBoM44Kv44Op44Km44OJKgoKA-OBrxUAAAAAKhEKCmFnZW50Zm9yY2UVdJ29QCoKCgPjgasVAAAAACoNCgblv4XopoEV6G5LQCoNCgblsI7lhaUVeXCxPyosCgbjgZnjgbkVAAAAABoK44GZIOOBueOBjRoJ44GZ44G544GmGgblhajjgaYqGQoG44GN44GLFQAAAAAaCuOBmSDjgbnjgY0qCgoD44GuFQAAAAAqDQoG5Yik5patFQAAAAAqFQoG5Z-65rqWFQAAAAAaBuebruWuiTJnaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3NhbGVzZm9yY2UvY29tbWVudHMvMXNxeXVhaS93aHlfZGF0YV9jbG91ZF9pc19tYW5kYXRvcnlfd2l0aF9hZ2VudGZvcmNlLz90bD1qYTpWPGI-QWdlbnRmb3JjZTwvYj7jgac8Yj5EYXRhIENsb3VkPC9iPuOBjOW_hemgiOOBquOBruOBr-OBquOBnO-8nyA6IHIvPGI-c2FsZXNmb3JjZTwvYj5C6wE8Yj5BZ2VudGZvcmNlPC9iPuOBq-OBr-agueaLoOOBqOOBquOCi-OCs-ODs-ODhuOCreOCueODiOWxpOOBjDxiPuW_heimgTwvYj7jgafjgIE8Yj5TYWxlc2ZvcmNlPC9iPuOBr-OBneOBruS_neWtmOWFiOOBqOOBl-OBpjxiPkRhdGEgQ2xvdWQ8L2I-44KS5L2_44GG44GL44KJ44Gn44GZ44CC5a6f6Zqb44CB44Ko44O844K444Kn44Oz44OI44Gr5o6o6KuW44GV44Gb44Gf44GE44KC44Gu44Gv44CBJm5ic3A7Li4uSgPjga5KA-OBr0oD44GrIgIQAUgAWABoAA",
+      "source": "Reddit · r/salesforce"
+    },
+    {
+      "position": 3,
+      "title": "Salesforce Data 360（旧 Data Cloud）とは？ Agentforce時代 ...",
+      "link": "https://promotion.jsol.co.jp/salesforce/blog/about_SalesforceDataCloud.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://promotion.jsol.co.jp/salesforce/blog/about_SalesforceDataCloud.html&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECCAQAQ&usg=AOvVaw1g-3npD5QMyl2cQf3PJZrq",
+      "displayed_link": "https://promotion.jsol.co.jp › salesforce › blog › about_...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX____y8vK7ubl9eXial5bj4uLV1NSloqGHg4K-vLz29vadmpqPjItjXl3s6-t2cnGxr64oHRtMRUTOzMze3dweEQ1eWVjl5eQAAAA8NDLDwcFCOzlqZmQwJyUsIiCNiolVT054dHPDIbXCAAAAiElEQVR4Ae3NxQHDQBAEwRYzw41kzj9IM2MAVv0Wh8lPlu24nh-EEcRJkGY2eVCUOWeVTQ0NbQ1YXY8RV0OEGkA5gKcxvxvObFIV-Drvpk9DbM2bcytz74eDDeTKNQKg9j5zYVvAkpVyIHC4H6qx6jJtoVw6QVqSB13gFmsfIBafbVo-anz-wA5eLAbSYdjr5AAAAABJRU5ErkJggg.png",
+      "date": "2026/07/24",
+      "snippet": "Salesforce Data 360の注意点. 多くのメリットがある一方で、Data 360の導入と運用には注意すべき点もあります。 導入と運用には専門知識が必要になる.",
+      "snippet_highlighted_words": [
+        "Salesforce Data 360",
+        "Data 360",
+        "導入",
+        "すべき",
+        "導入",
+        "必要"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Salesforce Data 360の注意点. 多くのメリットがある一方で、Data 360の導入と運用には注意すべき点もあります。 導入\nと運用には専門知識が必要になる.",
+          "source_info_link": "https://promotion.jsol.co.jp/salesforce/blog/about_SalesforceDataCloud.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX____y8vK7ubl9eXial5bj4uLV1NSloqGHg4K-vLz29vadmpqPjItjXl3s6-t2cnGxr64oHRtMRUTOzMze3dweEQ1eWVjl5eQAAAA8NDLDwcFCOzlqZmQwJyUsIiCNiolVT054dHPDIbXCAAAAiElEQVR4Ae3NxQHDQBAEwRYzw41kzj9IM2MAVv0Wh8lPlu24nh-EEcRJkGY2eVCUOWeVTQ0NbQ1YXY8RV0OEGkA5gKcxvxvObFIV-Drvpk9DbM2bcytz74eDDeTKNQKg9j5zYVvAkpVyIHC4H6qx6jJtoVw6QVqSB13gFmsfIBafbVo-anz-wA5eLAbSYdjr5AAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CktodHRwczovL3Byb21vdGlvbi5qc29sLmNvLmpwL3NhbGVzZm9yY2UvYmxvZy9hYm91dF9TYWxlc2ZvcmNlRGF0YUNsb3VkLmh0bWwSBBoCCAAazgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAqgYICBAAGAAgACosCgpzYWxlc2ZvcmNlFWXzBEEaGeOCu-ODvOODq-OCuSDjg5Xjgqnjg7zjgrkqHwoEZGF0YRWoUQBBGgnjg4fjg7zjgr8aB2RhdGEzNjAqEwoDMzYwFeWE5kAaB2RhdGEzNjAqEgoD5penFWaSs0AaBuWPpOOBhCofCgRkYXRhFahRAEEaCeODh-ODvOOCvxoHZGF0YTM2MCoaCgVjbG91ZBUoM75AGgzjgq_jg6njgqbjg4kqCgoD44GvFQAAAAAqEQoKYWdlbnRmb3JjZRU6E6ZAKgoKA-OBqxUAAAAAKg0KBuW_heimgRUYGfk-Kg0KBuWwjuWFpRWijHhAKiwKBuOBmeOBuRUAAAAAGgrjgZkg44G544GNGgnjgZnjgbnjgaYaBuWFqOOBpioZCgbjgY3jgYsVAAAAABoK44GZIOOBueOBjSoKCgPjga4VAAAAACoNCgbliKTmlq0Vne8HPSoVCgbln7rmupYVAAAAABoG55uu5a6JMktodHRwczovL3Byb21vdGlvbi5qc29sLmNvLmpwL3NhbGVzZm9yY2UvYmxvZy9hYm91dF9TYWxlc2ZvcmNlRGF0YUNsb3VkLmh0bWw6WjxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-77yIPGI-5penIERhdGEgQ2xvdWQ8L2I-77yJ44Go44Gv77yfIDxiPkFnZW50Zm9yY2U8L2I-5pmC5LujIC4uLkLuATxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-44Gu5rOo5oSP54K5LiDlpJrjgY_jga7jg6Hjg6rjg4Pjg4jjgYzjgYLjgovkuIDmlrnjgafjgIE8Yj5EYXRhIDM2MDwvYj7jga48Yj7lsI7lhaU8L2I-44Go6YGL55So44Gr44Gv5rOo5oSPPGI-44GZ44G544GNPC9iPueCueOCguOBguOCiuOBvuOBmeOAgiA8Yj7lsI7lhaU8L2I-44Go6YGL55So44Gr44Gv5bCC6ZaA55-l6K2Y44GMPGI-5b-F6KaBPC9iPuOBq-OBquOCiy5KA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CktodHRwczovL3Byb21vdGlvbi5qc29sLmNvLmpwL3NhbGVzZm9yY2UvYmxvZy9hYm91dF9TYWxlc2ZvcmNlRGF0YUNsb3VkLmh0bWwSBBoCCAAazgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAqgYICBAAGAAgACosCgpzYWxlc2ZvcmNlFWXzBEEaGeOCu-ODvOODq-OCuSDjg5Xjgqnjg7zjgrkqHwoEZGF0YRWoUQBBGgnjg4fjg7zjgr8aB2RhdGEzNjAqEwoDMzYwFeWE5kAaB2RhdGEzNjAqEgoD5penFWaSs0AaBuWPpOOBhCofCgRkYXRhFahRAEEaCeODh-ODvOOCvxoHZGF0YTM2MCoaCgVjbG91ZBUoM75AGgzjgq_jg6njgqbjg4kqCgoD44GvFQAAAAAqEQoKYWdlbnRmb3JjZRU6E6ZAKgoKA-OBqxUAAAAAKg0KBuW_heimgRUYGfk-Kg0KBuWwjuWFpRWijHhAKiwKBuOBmeOBuRUAAAAAGgrjgZkg44G544GNGgnjgZnjgbnjgaYaBuWFqOOBpioZCgbjgY3jgYsVAAAAABoK44GZIOOBueOBjSoKCgPjga4VAAAAACoNCgbliKTmlq0Vne8HPSoVCgbln7rmupYVAAAAABoG55uu5a6JMktodHRwczovL3Byb21vdGlvbi5qc29sLmNvLmpwL3NhbGVzZm9yY2UvYmxvZy9hYm91dF9TYWxlc2ZvcmNlRGF0YUNsb3VkLmh0bWw6WjxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-77yIPGI-5penIERhdGEgQ2xvdWQ8L2I-77yJ44Go44Gv77yfIDxiPkFnZW50Zm9yY2U8L2I-5pmC5LujIC4uLkLuATxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-44Gu5rOo5oSP54K5LiDlpJrjgY_jga7jg6Hjg6rjg4Pjg4jjgYzjgYLjgovkuIDmlrnjgafjgIE8Yj5EYXRhIDM2MDwvYj7jga48Yj7lsI7lhaU8L2I-44Go6YGL55So44Gr44Gv5rOo5oSPPGI-44GZ44G544GNPC9iPueCueOCguOBguOCiuOBvuOBmeOAgiA8Yj7lsI7lhaU8L2I-44Go6YGL55So44Gr44Gv5bCC6ZaA55-l6K2Y44GMPGI-5b-F6KaBPC9iPuOBq-OBquOCiy5KA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "source": "株式会社JSOL"
+    },
+    {
+      "position": 4,
+      "title": "Agentforceの原動力：Data CloudがCustomer 360と次世代AI ...",
+      "link": "https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECB8QAQ&usg=AOvVaw2ouksajv4AeMZYOJkuQNBz",
+      "displayed_link": "https://www.salesforce.com › Home › News Explorer",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "date": "2024/12/16",
+      "snippet": "Data Cloudは、Agentforceが顧客情報に基づく実用的なインサイトを得るために必要なすべてのデータおよびメタデータを提供します。 … 機能の中心であり、 ...",
+      "snippet_highlighted_words": [
+        "Data Cloud",
+        "Agentforce",
+        "必要",
+        "データ",
+        "データ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Data Cloudは、Agentforceが顧客情報に基づく実用的なインサイトを得るために必要なすべてのデータおよびメタデータを提供します。 …",
+          "source_info_link": "https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9uZXdzL3N0b3JpZXMvdGhlLWZvcmNlLWJlaGluZC1hZ2VudGZvcmNlLxIEGgIIABrmBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWhIIARIOc2FsZXNmb3JjZS5jb21yAHoAgkCwBggIEAAYACAAKiwKCnNhbGVzZm9yY2UVIv0FQRoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFUTZjEAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVqsuWQBoHZGF0YTM2MCoSCgPml6cVUIFmPRoG5Y-k44GEKh8KBGRhdGEVRNmMQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFSAvbUAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFVszv0AqCgoD44GrFQAAAAAqDQoG5b-F6KaBFWPjjz4qDQoG5bCO5YWlFZ0s-D4qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUPbB88KhUKBuWfuua6lhUAAAAAGgbnm67lrokyR2h0dHBzOi8vd3d3LnNhbGVzZm9yY2UuY29tL2pwL25ld3Mvc3Rvcmllcy90aGUtZm9yY2UtYmVoaW5kLWFnZW50Zm9yY2UvOlk8Yj5BZ2VudGZvcmNlPC9iPuOBruWOn-WLleWKm--8mjxiPkRhdGEgQ2xvdWQ8L2I-44GMQ3VzdG9tZXIgPGI-MzYwPC9iPuOBqOasoeS4luS7o0FJIC4uLkL5ATxiPkRhdGEgQ2xvdWQ8L2I-44Gv44CBPGI-QWdlbnRmb3JjZTwvYj7jgYzpoaflrqLmg4XloLHjgavln7rjgaXjgY_lrp_nlKjnmoTjgarjgqTjg7PjgrXjgqTjg4jjgpLlvpfjgovjgZ_jgoHjgas8Yj7lv4XopoE8L2I-44Gq44GZ44G544Gm44GuPGI-44OH44O844K_PC9iPuOBiuOCiOOBs-ODoeOCvzxiPuODh-ODvOOCvzwvYj7jgpLmj5DkvpvjgZfjgb7jgZnjgIIg4oCmIOapn-iDveOBruS4reW_g-OBp-OBguOCiuOAgSZuYnNwOy4uLkoD44GrSgPjga9KA-OBriICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9uZXdzL3N0b3JpZXMvdGhlLWZvcmNlLWJlaGluZC1hZ2VudGZvcmNlLxIEGgIIABrmBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWhIIARIOc2FsZXNmb3JjZS5jb21yAHoAgkCwBggIEAAYACAAKiwKCnNhbGVzZm9yY2UVIv0FQRoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFUTZjEAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVqsuWQBoHZGF0YTM2MCoSCgPml6cVUIFmPRoG5Y-k44GEKh8KBGRhdGEVRNmMQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFSAvbUAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFVszv0AqCgoD44GrFQAAAAAqDQoG5b-F6KaBFWPjjz4qDQoG5bCO5YWlFZ0s-D4qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUPbB88KhUKBuWfuua6lhUAAAAAGgbnm67lrokyR2h0dHBzOi8vd3d3LnNhbGVzZm9yY2UuY29tL2pwL25ld3Mvc3Rvcmllcy90aGUtZm9yY2UtYmVoaW5kLWFnZW50Zm9yY2UvOlk8Yj5BZ2VudGZvcmNlPC9iPuOBruWOn-WLleWKm--8mjxiPkRhdGEgQ2xvdWQ8L2I-44GMQ3VzdG9tZXIgPGI-MzYwPC9iPuOBqOasoeS4luS7o0FJIC4uLkL5ATxiPkRhdGEgQ2xvdWQ8L2I-44Gv44CBPGI-QWdlbnRmb3JjZTwvYj7jgYzpoaflrqLmg4XloLHjgavln7rjgaXjgY_lrp_nlKjnmoTjgarjgqTjg7PjgrXjgqTjg4jjgpLlvpfjgovjgZ_jgoHjgas8Yj7lv4XopoE8L2I-44Gq44GZ44G544Gm44GuPGI-44OH44O844K_PC9iPuOBiuOCiOOBs-ODoeOCvzxiPuODh-ODvOOCvzwvYj7jgpLmj5DkvpvjgZfjgb7jgZnjgIIg4oCmIOapn-iDveOBruS4reW_g-OBp-OBguOCiuOAgSZuYnNwOy4uLkoD44GrSgPjga9KA-OBriICEAFIAFgAaAA",
+      "source": "Salesforce"
+    },
+    {
+      "position": 5,
+      "title": "Salesforce Data 360（旧Data Cloud）とは？主要機能・活用 ...",
+      "link": "https://tobem.jp/pardot_blog/salesforce/202405161802.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://tobem.jp/pardot_blog/salesforce/202405161802.html&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECCQQAQ&usg=AOvVaw3yxTpwwbeA4b_gkV7dxl0Y",
+      "displayed_link": "https://tobem.jp › pardot_blog › salesforce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAmVBMVEVHcEymywGpzACrzQJ4omQup-Aup-Aup-Aup-CrzQOszQKpzRcup-Aup-CrzQM6j7qrzQI_sedoxMJKwvNJuuwNod4hpd_e667H3W-Fy63T6_mq1vCkygDw9tm_2VrE4-hlyPT___96wenT5JHp9fwAnN6Sy-0up-C20zeoywEup-BmZGRmZGRmZGRmZGRmZGRmZGRmZGRmZGSXVFWXAAAAM3RSTlMAHf-4C1-evNSi_2__O_Ab1Pn6__n_____9v_-_____P______-P_t_0SIh0BmqnZXxJltlrDjAAABXklEQVR4AcyRVYLDMAwFXaWoMDOoTvn-91vZgeLn0oTjMT2J_8ACjOX9a7lab7bbzXp1_7dDRFMMrLbWzMYWAw4yYHIPVzff2bpawBHP9K1X7PsIgBiEYcROHMfJk-Gp9jQDzENFVBRFmcyeOyyyqtMGsC2KLuyoLGmfKG_PxlYIUwskK0lp3bMQHfp93LfHkmI9yVILsgJZVw0FHTH-XVgLYWgBlJAR5NR1xCP0wxTWiaO8Cw1VZwpDJRynzegsQZJqJUpZYPzkSEysR9BRVIBQnZtzdT4DB-JbSTIlrisEUmap5JtM1TP3X8IUi6bJpDxnWcOnTPFelZUYMQAAQYPNhQt3ZefEFZ25ODjB7R-57DwHHcMUP8Htq7jpNgAYBmGk7D4EhIz-_y11SptDr5KbRcTHFm4ZBHpFoqGpC8qkd0c6aVUmS5GMYkao7zWcXgJBO2XOO-18JJ3pZ1kBZsstwVVXf5UAAAAASUVORK5CYII.png",
+      "date": "2026/09/15",
+      "snippet": "toBeマーケティング株式会社では、Data 360の初期導入支援から、Agentforce ... 必要かを判断するポイントまで紹介します。 事例Salesforce ...",
+      "snippet_highlighted_words": [
+        "Data 360",
+        "導入",
+        "Agentforce",
+        "必要",
+        "判断",
+        "Salesforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "toBeマーケティング株式会社では、Data 360の初期導入支援から、Agentforce ... 必要かを判断するポイントまで紹介します。 事例\nSalesforce ...",
+          "source_info_link": "https://tobem.jp/pardot_blog/salesforce/202405161802.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAmVBMVEVHcEymywGpzACrzQJ4omQup-Aup-Aup-Aup-CrzQOszQKpzRcup-Aup-CrzQM6j7qrzQI_sedoxMJKwvNJuuwNod4hpd_e667H3W-Fy63T6_mq1vCkygDw9tm_2VrE4-hlyPT___96wenT5JHp9fwAnN6Sy-0up-C20zeoywEup-BmZGRmZGRmZGRmZGRmZGRmZGRmZGRmZGSXVFWXAAAAM3RSTlMAHf-4C1-evNSi_2__O_Ab1Pn6__n_____9v_-_____P______-P_t_0SIh0BmqnZXxJltlrDjAAABXklEQVR4AcyRVYLDMAwFXaWoMDOoTvn-91vZgeLn0oTjMT2J_8ACjOX9a7lab7bbzXp1_7dDRFMMrLbWzMYWAw4yYHIPVzff2bpawBHP9K1X7PsIgBiEYcROHMfJk-Gp9jQDzENFVBRFmcyeOyyyqtMGsC2KLuyoLGmfKG_PxlYIUwskK0lp3bMQHfp93LfHkmI9yVILsgJZVw0FHTH-XVgLYWgBlJAR5NR1xCP0wxTWiaO8Cw1VZwpDJRynzegsQZJqJUpZYPzkSEysR9BRVIBQnZtzdT4DB-JbSTIlrisEUmap5JtM1TP3X8IUi6bJpDxnWcOnTPFelZUYMQAAQYPNhQt3ZefEFZ25ODjB7R-57DwHHcMUP8Htq7jpNgAYBmGk7D4EhIz-_y11SptDr5KbRcTHFm4ZBHpFoqGpC8qkd0c6aVUmS5GMYkao7zWcXgJBO2XOO-18JJ3pZ1kBZsstwVVXf5UAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nL3NhbGVzZm9yY2UvMjAyNDA1MTYxODAyLmh0bWwSBBoCCAAarQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQYICBAAGAAgACosCgpzYWxlc2ZvcmNlFQo94UAaGeOCu-ODvOODq-OCuSDjg5Xjgqnjg7zjgrkqHwoEZGF0YRUeIO1AGgnjg4fjg7zjgr8aB2RhdGEzNjAqEwoDMzYwFQyry0AaB2RhdGEzNjAqEgoD5penFehTs0AaBuWPpOOBhCofCgRkYXRhFR4g7UAaCeODh-ODvOOCvxoHZGF0YTM2MCoaCgVjbG91ZBWqHMxAGgzjgq_jg6njgqbjg4kqCgoD44GvFQAAAAAqEQoKYWdlbnRmb3JjZRX728c_KgoKA-OBqxUAAAAAKg0KBuW_heimgRXUfoU_Kg0KBuWwjuWFpRWI0uo_KiwKBuOBmeOBuRUAAAAAGgrjgZkg44G544GNGgnjgZnjgbnjgaYaBuWFqOOBpioZCgbjgY3jgYsVAAAAABoK44GZIOOBueOBjSoKCgPjga4VAAAAACoNCgbliKTmlq0Vj0t6PioVCgbln7rmupYVAAAAABoG55uu5a6JMjlodHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nL3NhbGVzZm9yY2UvMjAyNDA1MTYxODAyLmh0bWw6VjxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-77yIPGI-5penRGF0YSBDbG91ZDwvYj7vvInjgajjga_vvJ_kuLvopoHmqZ_og73jg7vmtLvnlKggLi4uQuMBdG9CZeODnuODvOOCseODhuOCo-ODs-OCsOagquW8j-S8muekvuOBp-OBr-OAgTxiPkRhdGEgMzYwPC9iPuOBruWIneacnzxiPuWwjuWFpTwvYj7mlK_mj7TjgYvjgonjgIE8Yj5BZ2VudGZvcmNlPC9iPiAuLi4gPGI-5b-F6KaBPC9iPuOBi-OCkjxiPuWIpOaWrTwvYj7jgZnjgovjg53jgqTjg7Pjg4jjgb7jgafntLnku4vjgZfjgb7jgZnjgIIg5LqL5L6LPGI-U2FsZXNmb3JjZTwvYj4mbmJzcDsuLi5KA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nL3NhbGVzZm9yY2UvMjAyNDA1MTYxODAyLmh0bWwSBBoCCAAarQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQYICBAAGAAgACosCgpzYWxlc2ZvcmNlFQo94UAaGeOCu-ODvOODq-OCuSDjg5Xjgqnjg7zjgrkqHwoEZGF0YRUeIO1AGgnjg4fjg7zjgr8aB2RhdGEzNjAqEwoDMzYwFQyry0AaB2RhdGEzNjAqEgoD5penFehTs0AaBuWPpOOBhCofCgRkYXRhFR4g7UAaCeODh-ODvOOCvxoHZGF0YTM2MCoaCgVjbG91ZBWqHMxAGgzjgq_jg6njgqbjg4kqCgoD44GvFQAAAAAqEQoKYWdlbnRmb3JjZRX728c_KgoKA-OBqxUAAAAAKg0KBuW_heimgRXUfoU_Kg0KBuWwjuWFpRWI0uo_KiwKBuOBmeOBuRUAAAAAGgrjgZkg44G544GNGgnjgZnjgbnjgaYaBuWFqOOBpioZCgbjgY3jgYsVAAAAABoK44GZIOOBueOBjSoKCgPjga4VAAAAACoNCgbliKTmlq0Vj0t6PioVCgbln7rmupYVAAAAABoG55uu5a6JMjlodHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nL3NhbGVzZm9yY2UvMjAyNDA1MTYxODAyLmh0bWw6VjxiPlNhbGVzZm9yY2UgRGF0YSAzNjA8L2I-77yIPGI-5penRGF0YSBDbG91ZDwvYj7vvInjgajjga_vvJ_kuLvopoHmqZ_og73jg7vmtLvnlKggLi4uQuMBdG9CZeODnuODvOOCseODhuOCo-ODs-OCsOagquW8j-S8muekvuOBp-OBr-OAgTxiPkRhdGEgMzYwPC9iPuOBruWIneacnzxiPuWwjuWFpTwvYj7mlK_mj7TjgYvjgonjgIE8Yj5BZ2VudGZvcmNlPC9iPiAuLi4gPGI-5b-F6KaBPC9iPuOBi-OCkjxiPuWIpOaWrTwvYj7jgZnjgovjg53jgqTjg7Pjg4jjgb7jgafntLnku4vjgZfjgb7jgZnjgIIg5LqL5L6LPGI-U2FsZXNmb3JjZTwvYj4mbmJzcDsuLi5KA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "source": "toBeマーケティング株式会社"
+    },
+    {
+      "position": 6,
+      "title": "Data 360 利用開始に必要な初期設定 - サクセスナビ - Salesforce",
+      "link": "https://successjp.salesforce.com/article/NAI-001319",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://successjp.salesforce.com/article/NAI-001319&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECEYQAQ&usg=AOvVaw0OevGD-MUAOelUbpJYY1z6",
+      "displayed_link": "https://successjp.salesforce.com › article › NAI-001319",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "date": "2026/08/20",
+      "snippet": "Data 360を導入直後のシステム管理者向けに、初期設定やデータ接続の手順を解説します。クレジット消費の防止策や利用機能の選定が学べます。",
+      "snippet_highlighted_words": [
+        "Data 360",
+        "導入",
+        "データ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Data 360を導入直後のシステム管理者向けに、初期設定やデータ接続の手順を解説します。クレジット消費の防止策や利用機能の選定が学べます。",
+          "source_info_link": "https://successjp.salesforce.com/article/NAI-001319",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9hcnRpY2xlL05BSS0wMDEzMTkSBBoCCAAapAYSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-BQgIEAAYACAAKiwKCnNhbGVzZm9yY2UVKK8EQRoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFb8VnEAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVuVifQBoHZGF0YTM2MCoSCgPml6cVf9XDPBoG5Y-k44GEKh8KBGRhdGEVvxWcQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFbmJ7j8aDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFeZ2xz8qCgoD44GrFQAAAAAqDQoG5b-F6KaBFRqyI0AqDQoG5bCO5YWlFYXl1T4qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyM2h0dHBzOi8vc3VjY2Vzc2pwLnNhbGVzZm9yY2UuY29tL2FydGljbGUvTkFJLTAwMTMxOTpdPGI-RGF0YSAzNjA8L2I-IOWIqeeUqOmWi-Wni-OBqzxiPuW_heimgTwvYj7jgarliJ3mnJ_oqK3lrpogLSDjgrXjgq_jgrvjgrnjg4rjg5MgLSBTYWxlc2ZvcmNlQtcBPGI-RGF0YSAzNjA8L2I-44KSPGI-5bCO5YWlPC9iPuebtOW-jOOBruOCt-OCueODhuODoOeuoeeQhuiAheWQkeOBkeOBq-OAgeWIneacn-ioreWumuOChDxiPuODh-ODvOOCvzwvYj7mjqXntprjga7miYvpoIbjgpLop6PoqqzjgZfjgb7jgZnjgILjgq_jg6zjgrjjg4Pjg4jmtojosrvjga7pmLLmraLnrZbjgoTliKnnlKjmqZ_og73jga7pgbjlrprjgYzlrabjgbnjgb7jgZnjgIJKA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9hcnRpY2xlL05BSS0wMDEzMTkSBBoCCAAapAYSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-BQgIEAAYACAAKiwKCnNhbGVzZm9yY2UVKK8EQRoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFb8VnEAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVuVifQBoHZGF0YTM2MCoSCgPml6cVf9XDPBoG5Y-k44GEKh8KBGRhdGEVvxWcQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFbmJ7j8aDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFeZ2xz8qCgoD44GrFQAAAAAqDQoG5b-F6KaBFRqyI0AqDQoG5bCO5YWlFYXl1T4qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyM2h0dHBzOi8vc3VjY2Vzc2pwLnNhbGVzZm9yY2UuY29tL2FydGljbGUvTkFJLTAwMTMxOTpdPGI-RGF0YSAzNjA8L2I-IOWIqeeUqOmWi-Wni-OBqzxiPuW_heimgTwvYj7jgarliJ3mnJ_oqK3lrpogLSDjgrXjgq_jgrvjgrnjg4rjg5MgLSBTYWxlc2ZvcmNlQtcBPGI-RGF0YSAzNjA8L2I-44KSPGI-5bCO5YWlPC9iPuebtOW-jOOBruOCt-OCueODhuODoOeuoeeQhuiAheWQkeOBkeOBq-OAgeWIneacn-ioreWumuOChDxiPuODh-ODvOOCvzwvYj7mjqXntprjga7miYvpoIbjgpLop6PoqqzjgZfjgb7jgZnjgILjgq_jg6zjgrjjg4Pjg4jmtojosrvjga7pmLLmraLnrZbjgoTliKnnlKjmqZ_og73jga7pgbjlrprjgYzlrabjgbnjgb7jgZnjgIJKA-OBq0oD44GvSgPjga4iAhABSABYAGgA",
+      "source": "Salesforce サクセスナビ"
+    },
+    {
+      "position": 7,
+      "title": "Data 360（旧Data Cloud）の導入支援",
+      "link": "https://www.sunbridge.com/service/salesforce-data-cloud/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.sunbridge.com/service/salesforce-data-cloud/&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECEAQAQ&usg=AOvVaw0whcDh-SsnuE960DW_va5b",
+      "displayed_link": "https://www.sunbridge.com › service › salesforce-data-c...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA4VBMVEVHcEzuhY78zzn2rmDugZr2to7yl276w1jzoKTqZpvzqK3ympn_3wDsbI_mHnLoUpj5wVjzp6z-0wD0q8ToU5T0pY7ymW71qFfoUpjzqq_zqa7oR3rmABLmAADmAA3qVXbmDiDrbZvoUpruiJznJBzznHjxjZD0qq_ymZznMW7pSFPrX1XvfDLpNBTrYTj_2wH2uLr61NbueHb2pgD_4QDvgoPrZ4nscZjlDYDoLzj2rkDrTRv4w8XoR4ntaBrwhmrzjwLlAHHmHEnmBELnPo_xjzztbi_nOIvsWw7oU5L7yADup_R1AAAAHHRSTlMA3j-dZwlq_v0viyxW0fpUbUCtAu4Z-T2-yrbRV58OBAAAAX1JREFUOI2tkudygkAUhVFRiSWJYknZXUroLUACiF2jprz_A2VRRJp_Mvlmlhk4Z84tLEH8N9VOp3pVHI77r0f69RK1XmtO3zA_7xGdgn7fxPp6OTPN2dKyDvtGUW-uTYBABGJnljW4ybSG9S-QQrB0_i5lwPkmAFnHN59k0NWpkdMBEhh-kATUjCXKGQDU-KQIbRhCXsfs-Ick4FAIwBGbBR8bRGOWfE0eAH1MYsNY3JsAQojw8fCBbvQGETv5PHXQEEcClOYUpGzPkShFcjxbclwIJrenhIYoYoPj2pSmzBXMXLIVR8eGRT0xRPEXkM1GJTb-aVVtcRVmp0AQRU3ugniXo5VWNuZtwNFxEyudLTFwXPe86oquwYK-5Tgy-VuuLuSKIFYNOII-Ox5dnc04EFAXXOrKtGXKC1NVIKuqfuZKtWRZ1gBE6Dgk3Krqc-5mYwfFaCGehg0ZhvErl_oxPQo7IvwXTIUoodd66vrBUSbL9LhdkiSH1-W_8AvBW0ox68i-PgAAAABJRU5ErkJggg.png",
+      "snippet": "統合したデータを何に使うかから逆算して、データモデルやセグメントを設計します。AgentforceやMarketing Cloudの導入支援とあわせて、データを成果につなげるところまで ...",
+      "snippet_highlighted_words": [
+        "データ",
+        "データ",
+        "Agentforce",
+        "Cloud",
+        "導入",
+        "データ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "統合したデータを何に使うかから逆算して、データモデルやセグメントを設計します。AgentforceやMarketing Cloudの導入支援とあわせて、\nデータを成果につなげるところまで ...",
+          "source_info_link": "https://www.sunbridge.com/service/salesforce-data-cloud/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA4VBMVEVHcEzuhY78zzn2rmDugZr2to7yl276w1jzoKTqZpvzqK3ympn_3wDsbI_mHnLoUpj5wVjzp6z-0wD0q8ToU5T0pY7ymW71qFfoUpjzqq_zqa7oR3rmABLmAADmAA3qVXbmDiDrbZvoUpruiJznJBzznHjxjZD0qq_ymZznMW7pSFPrX1XvfDLpNBTrYTj_2wH2uLr61NbueHb2pgD_4QDvgoPrZ4nscZjlDYDoLzj2rkDrTRv4w8XoR4ntaBrwhmrzjwLlAHHmHEnmBELnPo_xjzztbi_nOIvsWw7oU5L7yADup_R1AAAAHHRSTlMA3j-dZwlq_v0viyxW0fpUbUCtAu4Z-T2-yrbRV58OBAAAAX1JREFUOI2tkudygkAUhVFRiSWJYknZXUroLUACiF2jprz_A2VRRJp_Mvlmlhk4Z84tLEH8N9VOp3pVHI77r0f69RK1XmtO3zA_7xGdgn7fxPp6OTPN2dKyDvtGUW-uTYBABGJnljW4ybSG9S-QQrB0_i5lwPkmAFnHN59k0NWpkdMBEhh-kATUjCXKGQDU-KQIbRhCXsfs-Ick4FAIwBGbBR8bRGOWfE0eAH1MYsNY3JsAQojw8fCBbvQGETv5PHXQEEcClOYUpGzPkShFcjxbclwIJrenhIYoYoPj2pSmzBXMXLIVR8eGRT0xRPEXkM1GJTb-aVVtcRVmp0AQRU3ugniXo5VWNuZtwNFxEyudLTFwXPe86oquwYK-5Tgy-VuuLuSKIFYNOII-Ox5dnc04EFAXXOrKtGXKC1NVIKuqfuZKtWRZ1gBE6Dgk3Krqc-5mYwfFaCGehg0ZhvErl_oxPQo7IvwXTIUoodd66vrBUSbL9LhdkiSH1-W_8AvBW0ox68i-PgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5zdW5icmlkZ2UuY29tL3NlcnZpY2Uvc2FsZXNmb3JjZS1kYXRhLWNsb3VkLxIEGgIIABrcBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC4BggIEAAYACAAKiwKCnNhbGVzZm9yY2UVUle1QBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFeZK4UAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVNaSxQBoHZGF0YTM2MCoSCgPml6cV4FKvQBoG5Y-k44GEKh8KBGRhdGEV5krhQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFQFO0kAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFdAmpD8qCgoD44GrFQAAAAAqDQoG5b-F6KaBFfCUNT8qDQoG5bCO5YWlFZbNsEAqLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyOGh0dHBzOi8vd3d3LnN1bmJyaWRnZS5jb20vc2VydmljZS9zYWxlc2ZvcmNlLWRhdGEtY2xvdWQvOlQ8Yj5EYXRhIDM2MDwvYj7vvIg8Yj7ml6dEYXRhIENsb3VkPC9iPu-8ieOBrjxiPuWwjuWFpTwvYj7mlK_mj7QgLSDjgrXjg7Pjg5bjg6rjg4PjgrhClQLntbHlkIjjgZfjgZ88Yj7jg4fjg7zjgr88L2I-44KS5L2V44Gr5L2_44GG44GL44GL44KJ6YCG566X44GX44Gm44CBPGI-44OH44O844K_PC9iPuODouODh-ODq-OChOOCu-OCsOODoeODs-ODiOOCkuioreioiOOBl-OBvuOBmeOAgjxiPkFnZW50Zm9yY2U8L2I-44KETWFya2V0aW5nIDxiPkNsb3VkPC9iPuOBrjxiPuWwjuWFpTwvYj7mlK_mj7TjgajjgYLjgo_jgZvjgabjgIE8Yj7jg4fjg7zjgr88L2I-44KS5oiQ5p6c44Gr44Gk44Gq44GS44KL44Go44GT44KN44G-44GnJm5ic3A7Li4uSgPjga5KA-OBr0oD44GrIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3d3dy5zdW5icmlkZ2UuY29tL3NlcnZpY2Uvc2FsZXNmb3JjZS1kYXRhLWNsb3VkLxIEGgIIABrcBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC4BggIEAAYACAAKiwKCnNhbGVzZm9yY2UVUle1QBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFeZK4UAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVNaSxQBoHZGF0YTM2MCoSCgPml6cV4FKvQBoG5Y-k44GEKh8KBGRhdGEV5krhQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFQFO0kAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFdAmpD8qCgoD44GrFQAAAAAqDQoG5b-F6KaBFfCUNT8qDQoG5bCO5YWlFZbNsEAqLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyOGh0dHBzOi8vd3d3LnN1bmJyaWRnZS5jb20vc2VydmljZS9zYWxlc2ZvcmNlLWRhdGEtY2xvdWQvOlQ8Yj5EYXRhIDM2MDwvYj7vvIg8Yj7ml6dEYXRhIENsb3VkPC9iPu-8ieOBrjxiPuWwjuWFpTwvYj7mlK_mj7QgLSDjgrXjg7Pjg5bjg6rjg4PjgrhClQLntbHlkIjjgZfjgZ88Yj7jg4fjg7zjgr88L2I-44KS5L2V44Gr5L2_44GG44GL44GL44KJ6YCG566X44GX44Gm44CBPGI-44OH44O844K_PC9iPuODouODh-ODq-OChOOCu-OCsOODoeODs-ODiOOCkuioreioiOOBl-OBvuOBmeOAgjxiPkFnZW50Zm9yY2U8L2I-44KETWFya2V0aW5nIDxiPkNsb3VkPC9iPuOBrjxiPuWwjuWFpTwvYj7mlK_mj7TjgajjgYLjgo_jgZvjgabjgIE8Yj7jg4fjg7zjgr88L2I-44KS5oiQ5p6c44Gr44Gk44Gq44GS44KL44Go44GT44KN44G-44GnJm5ic3A7Li4uSgPjga5KA-OBr0oD44GrIgIQAUgAWABoAA",
+      "source": "株式会社サンブリッジ"
+    },
+    {
+      "position": 8,
+      "title": "【第1回】Agentforceの特徴と活用例を解説／使い始めるため ...",
+      "link": "https://note.dcs.co.jp/n/n523920ec361a",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.dcs.co.jp/n/n523920ec361a&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECD4QAQ&usg=AOvVaw1x0akmhYQnfFQx32e4vt41",
+      "displayed_link": "https://note.dcs.co.jp › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAd0lEQVR4AWP4jwcMTck_b9--evUECN5-xZS8ry4mISzMxcWlELbpK7rkbQYE2IRN0tDd3d0QSId9xSI5__bt2ycyGRjEXmGR3AtibAIy7mOR3AVi7AIybg92yfvCDGJgr-wVYxBD98ofYJiDA-YrkPFniKYhPAAAmV2ubao71l8AAAAASUVORK5CYII.png",
+      "date": "2026/05/19",
+      "snippet": "Agentforceが効果的に機能するためには、まずSalesforce上の顧客データを統合・管理する基盤である「Data 360」を有効化する必要があります。 ここでは、 ...",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "Salesforce",
+        "データ",
+        "Data 360",
+        "必要"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforceが効果的に機能するためには、まずSalesforce上の顧客データを統合・管理する基盤である「Data 360」を有効化する必要があります。 ここでは、 ...",
+          "source_info_link": "https://note.dcs.co.jp/n/n523920ec361a",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAd0lEQVR4AWP4jwcMTck_b9--evUECN5-xZS8ry4mISzMxcWlELbpK7rkbQYE2IRN0tDd3d0QSId9xSI5__bt2ycyGRjEXmGR3AtibAIy7mOR3AVi7AIybg92yfvCDGJgr-wVYxBD98ofYJiDA-YrkPFniKYhPAAAmV2ubao71l8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL25vdGUuZGNzLmNvLmpwL24vbjUyMzkyMGVjMzYxYRIEGgIIABqtBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCJBggIEAAYACAAKiwKCnNhbGVzZm9yY2UVvNoEQBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFRqDBkAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVmvX5PxoHZGF0YTM2MCoSCgPml6cVAAAAABoG5Y-k44GEKh8KBGRhdGEVGoMGQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFeq_OD8aDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFSkRskAqCgoD44GrFQAAAAAqDQoG5b-F6KaBFfvITj8qDQoG5bCO5YWlFQBg7z4qLAoG44GZ44G5FQDF-z4aCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAxfs-GgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUilac9KhUKBuWfuua6lhUAAAAAGgbnm67lrokyJmh0dHBzOi8vbm90ZS5kY3MuY28uanAvbi9uNTIzOTIwZWMzNjFhOljjgJDnrKwx5Zue44CRPGI-QWdlbnRmb3JjZTwvYj7jga7nibnlvrTjgajmtLvnlKjkvovjgpLop6PoqqzvvI_kvb_jgYTlp4vjgoHjgovjgZ_jgoEgLi4uQvQBPGI-QWdlbnRmb3JjZTwvYj7jgYzlirnmnpznmoTjgavmqZ_og73jgZnjgovjgZ_jgoHjgavjga_jgIHjgb7jgZo8Yj5TYWxlc2ZvcmNlPC9iPuS4iuOBrumhp-WuojxiPuODh-ODvOOCvzwvYj7jgpLntbHlkIjjg7vnrqHnkIbjgZnjgovln7rnm6TjgafjgYLjgovjgIw8Yj5EYXRhIDM2MDwvYj7jgI3jgpLmnInlirnljJbjgZnjgos8Yj7lv4XopoE8L2I-44GM44GC44KK44G-44GZ44CCIOOBk-OBk-OBp-OBr-OAgSZuYnNwOy4uLkoD44GuSgPjga9KA-OBqyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL25vdGUuZGNzLmNvLmpwL24vbjUyMzkyMGVjMzYxYRIEGgIIABqtBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCJBggIEAAYACAAKiwKCnNhbGVzZm9yY2UVvNoEQBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFRqDBkAaCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVmvX5PxoHZGF0YTM2MCoSCgPml6cVAAAAABoG5Y-k44GEKh8KBGRhdGEVGoMGQBoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFeq_OD8aDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFSkRskAqCgoD44GrFQAAAAAqDQoG5b-F6KaBFfvITj8qDQoG5bCO5YWlFQBg7z4qLAoG44GZ44G5FQDF-z4aCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAxfs-GgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUilac9KhUKBuWfuua6lhUAAAAAGgbnm67lrokyJmh0dHBzOi8vbm90ZS5kY3MuY28uanAvbi9uNTIzOTIwZWMzNjFhOljjgJDnrKwx5Zue44CRPGI-QWdlbnRmb3JjZTwvYj7jga7nibnlvrTjgajmtLvnlKjkvovjgpLop6PoqqzvvI_kvb_jgYTlp4vjgoHjgovjgZ_jgoEgLi4uQvQBPGI-QWdlbnRmb3JjZTwvYj7jgYzlirnmnpznmoTjgavmqZ_og73jgZnjgovjgZ_jgoHjgavjga_jgIHjgb7jgZo8Yj5TYWxlc2ZvcmNlPC9iPuS4iuOBrumhp-WuojxiPuODh-ODvOOCvzwvYj7jgpLntbHlkIjjg7vnrqHnkIbjgZnjgovln7rnm6TjgafjgYLjgovjgIw8Yj5EYXRhIDM2MDwvYj7jgI3jgpLmnInlirnljJbjgZnjgos8Yj7lv4XopoE8L2I-44GM44GC44KK44G-44GZ44CCIOOBk-OBk-OBp-OBr-OAgSZuYnNwOy4uLkoD44GuSgPjga9KA-OBqyICEAFIAFgAaAA",
+      "source": "三菱総研ＤＣＳ"
+    },
+    {
+      "position": 9,
+      "title": "データ検索の効率化！SalesforceのAgentforceを活用する",
+      "link": "https://www.n-sysdes.co.jp/blog/47612/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.n-sysdes.co.jp/blog/47612/&sa=U&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQFnoECEIQAQ&usg=AOvVaw2ccAlu3S2dwami8OSN33uV",
+      "displayed_link": "https://www.n-sysdes.co.jp › ブログ › セールスフォース",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwQm9UAmtkAnNsAm95prKsANk0AlM8Am9sAnNsAnNoAmeCSuoygvoK2xXkAmNpgrLUJm9lLruGPyetxvOdbtOQbouB8spyr1vD___8AldnV6_j_3ADj8vv-_v7x-f3c5s0AluT_9cj_6Hsqocr_75n32ibRzFPA4PQ6qeDIyFCRuJRfKBXTAAAAEnRSTlMAgtr589UCJ____________9bpj1tQAAABgElEQVR4AV2S16KDMAxDQ-kwScteCXTv9v__70pOn-4pQ0XIOAYDkkX6n-UqWdPaSBaxerC6u62TjTFr4Z__uJ3LZG2SX0rRIipyl2WJWSAoBYGFKiqlRDKrTIrb6ga0hUY66j4fYKYGF4rRExFUDROlm0sHg2bYe3BoCpvZcITcD3OJJ9CU4JUpsCOq0zzvziJq1v4AvO9Fis4fLtcZ7G5WYBaNhwOaMAz5_fqYlWe-gxleNLHvg4P2_sLg2Tln0MMexnTE4S1Rf-btGcu3LMvUOPIQCg_G_HHOiGE_oOXxGN68sc2_Tjguw37AWxfYtdT98yYxadEDCDomLX4IHwTjEDQyBXmz7sR-AqeuZeNMxoKNRsbbQFNgFp32U1jOgvhuuMHBSsTE-bxRpacAskUQWCRjPzD5tg5cjyh85q-fTGdMXtRKairtga9SJI4fWgA_k6QFfCSiHXWvFbklZl0AKL2gmiFdyvr3UVuxSlxD7GdjwDqp0l_vCs_pIkHuD6VaMiRIvlTwAAAAAElFTkSuQmCC.png",
+      "date": "2025/12/26",
+      "snippet": "Data 360（旧Data Cloud）. Data 360はあらゆるデータをリアルタイムで統合し、AIや業務アクションに直結させるプラットフォームです。企業内の様々な ...",
+      "snippet_highlighted_words": [
+        "Data 360",
+        "旧Data Cloud",
+        "Data 360",
+        "データ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Data 360（旧Data Cloud）. Data 360はあらゆるデータ\nをリアルタイムで統合し、AIや業務アクションに直結させるプラットフォームです。企業内の様々な ...",
+          "source_info_link": "https://www.n-sysdes.co.jp/blog/47612/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwQm9UAmtkAnNsAm95prKsANk0AlM8Am9sAnNsAnNoAmeCSuoygvoK2xXkAmNpgrLUJm9lLruGPyetxvOdbtOQbouB8spyr1vD___8AldnV6_j_3ADj8vv-_v7x-f3c5s0AluT_9cj_6Hsqocr_75n32ibRzFPA4PQ6qeDIyFCRuJRfKBXTAAAAEnRSTlMAgtr589UCJ____________9bpj1tQAAABgElEQVR4AV2S16KDMAxDQ-kwScteCXTv9v__70pOn-4pQ0XIOAYDkkX6n-UqWdPaSBaxerC6u62TjTFr4Z__uJ3LZG2SX0rRIipyl2WJWSAoBYGFKiqlRDKrTIrb6ga0hUY66j4fYKYGF4rRExFUDROlm0sHg2bYe3BoCpvZcITcD3OJJ9CU4JUpsCOq0zzvziJq1v4AvO9Fis4fLtcZ7G5WYBaNhwOaMAz5_fqYlWe-gxleNLHvg4P2_sLg2Tln0MMexnTE4S1Rf-btGcu3LMvUOPIQCg_G_HHOiGE_oOXxGN68sc2_Tjguw37AWxfYtdT98yYxadEDCDomLX4IHwTjEDQyBXmz7sR-AqeuZeNMxoKNRsbbQFNgFp32U1jOgvhuuMHBSsTE-bxRpacAskUQWCRjPzD5tg5cjyh85q-fTGdMXtRKairtga9SJI4fWgA_k6QFfCSiHXWvFbklZl0AKL2gmiFdyvr3UVuxSlxD7GdjwDqp0l_vCs_pIkHuD6VaMiRIvlTwAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL3d3dy5uLXN5c2Rlcy5jby5qcC9ibG9nLzQ3NjEyLxIEGgIIABqiBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-BQgIEAAYACAAKiwKCnNhbGVzZm9yY2UVSpOXQBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFTinyz8aCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVkWapPxoHZGF0YTM2MCoSCgPml6cVzdeuPhoG5Y-k44GEKh8KBGRhdGEVOKfLPxoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFdquPEAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFXJ7bEAqCgoD44GrFQAAAAAqDQoG5b-F6KaBFUxz2D4qDQoG5bCO5YWlFeNyFT8qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyJmh0dHBzOi8vd3d3Lm4tc3lzZGVzLmNvLmpwL2Jsb2cvNDc2MTIvOlk8Yj7jg4fjg7zjgr88L2I-5qSc57Si44Gu5Yq5546H5YyW77yBPGI-U2FsZXNmb3JjZTwvYj7jga48Yj5BZ2VudGZvcmNlPC9iPuOCkua0u-eUqOOBmeOCi0LoATxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJLiA8Yj5EYXRhIDM2MDwvYj7jga_jgYLjgonjgobjgos8Yj7jg4fjg7zjgr88L2I-44KS44Oq44Ki44Or44K_44Kk44Og44Gn57Wx5ZCI44GX44CBQUnjgoTmpa3li5njgqLjgq_jgrfjg6fjg7Pjgavnm7TntZDjgZXjgZvjgovjg5fjg6njg4Pjg4jjg5Xjgqnjg7zjg6DjgafjgZnjgILkvIHmpa3lhoXjga7mp5jjgIXjgaombmJzcDsuLi5KA-OBrkoD44GvSgPjgasiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL3d3dy5uLXN5c2Rlcy5jby5qcC9ibG9nLzQ3NjEyLxIEGgIIABqiBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-BQgIEAAYACAAKiwKCnNhbGVzZm9yY2UVSpOXQBoZ44K744O844Or44K5IOODleOCqeODvOOCuSofCgRkYXRhFTinyz8aCeODh-ODvOOCvxoHZGF0YTM2MCoTCgMzNjAVkWapPxoHZGF0YTM2MCoSCgPml6cVzdeuPhoG5Y-k44GEKh8KBGRhdGEVOKfLPxoJ44OH44O844K_GgdkYXRhMzYwKhoKBWNsb3VkFdquPEAaDOOCr-ODqeOCpuODiSoKCgPjga8VAAAAACoRCgphZ2VudGZvcmNlFXJ7bEAqCgoD44GrFQAAAAAqDQoG5b-F6KaBFUxz2D4qDQoG5bCO5YWlFeNyFT8qLAoG44GZ44G5FQAAAAAaCuOBmSDjgbnjgY0aCeOBmeOBueOBphoG5YWo44GmKhkKBuOBjeOBixUAAAAAGgrjgZkg44G544GNKgoKA-OBrhUAAAAAKg0KBuWIpOaWrRUAAAAAKhUKBuWfuua6lhUAAAAAGgbnm67lrokyJmh0dHBzOi8vd3d3Lm4tc3lzZGVzLmNvLmpwL2Jsb2cvNDc2MTIvOlk8Yj7jg4fjg7zjgr88L2I-5qSc57Si44Gu5Yq5546H5YyW77yBPGI-U2FsZXNmb3JjZTwvYj7jga48Yj5BZ2VudGZvcmNlPC9iPuOCkua0u-eUqOOBmeOCi0LoATxiPkRhdGEgMzYwPC9iPu-8iDxiPuaXp0RhdGEgQ2xvdWQ8L2I-77yJLiA8Yj5EYXRhIDM2MDwvYj7jga_jgYLjgonjgobjgos8Yj7jg4fjg7zjgr88L2I-44KS44Oq44Ki44Or44K_44Kk44Og44Gn57Wx5ZCI44GX44CBQUnjgoTmpa3li5njgqLjgq_jgrfjg6fjg7Pjgavnm7TntZDjgZXjgZvjgovjg5fjg6njg4Pjg4jjg5Xjgqnjg7zjg6DjgafjgZnjgILkvIHmpa3lhoXjga7mp5jjgIXjgaombmJzcDsuLi5KA-OBrkoD44GvSgPjgasiAhABSABYAGgA",
+      "source": "株式会社日本システムデザイン"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Salesforce Data Cloud 料金",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Salesforce+Data+Cloud+%E6%96%99%E9%87%91&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Salesforce+Data+Cloud+%E6%96%99%E9%87%91"
+    },
+    {
+      "block_position": 1,
+      "query": "Data360 資格",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Data360+%E8%B3%87%E6%A0%BC&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Data360+%E8%B3%87%E6%A0%BC"
+    },
+    {
+      "block_position": 1,
+      "query": "データ クラウド Salesforce 資格",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=%E3%83%87%E3%83%BC%E3%82%BF+%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89+Salesforce+%E8%B3%87%E6%A0%BC&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E3%83%87%E3%83%BC%E3%82%BF+%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89+Salesforce+%E8%B3%87%E6%A0%BC"
+    },
+    {
+      "block_position": 1,
+      "query": "DataCloud 資格",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=DataCloud+%E8%B3%87%E6%A0%BC&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=DataCloud+%E8%B3%87%E6%A0%BC"
+    },
+    {
+      "block_position": 1,
+      "query": "Data cloud 不動産",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Data+cloud+%E4%B8%8D%E5%8B%95%E7%94%A3&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Data+cloud+%E4%B8%8D%E5%8B%95%E7%94%A3"
+    },
+    {
+      "block_position": 1,
+      "query": "Data Cloudコンサルタント 過去 問",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Data+Cloud%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+%E9%81%8E%E5%8E%BB+%E5%95%8F&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Data+Cloud%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+%E9%81%8E%E5%8E%BB+%E5%95%8F"
+    },
+    {
+      "block_position": 1,
+      "query": "Data cloud 計算 済み イン サイト",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Data+cloud+%E8%A8%88%E7%AE%97+%E6%B8%88%E3%81%BF+%E3%82%A4%E3%83%B3+%E3%82%B5%E3%82%A4%E3%83%88&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Data+cloud+%E8%A8%88%E7%AE%97+%E6%B8%88%E3%81%BF+%E3%82%A4%E3%83%B3+%E3%82%B5%E3%82%A4%E3%83%88"
+    },
+    {
+      "block_position": 1,
+      "query": "Data cloud 使い方",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&q=Data+cloud+%E4%BD%BF%E3%81%84%E6%96%B9&sa=X&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Data+cloud+%E4%BD%BF%E3%81%84%E6%96%B9"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDiVZ3e9PAnj7oXhFh4oDZiiNC_byg:1798184468475&ei=FB4ua8PQHJLLkPIPsN310QI&start=10&sa=N&sstk=AYl2yk_6GHhyuJTR_eS0Qj1qsScaL11NZ_ulc8ur4Dpqgg5Ddp0rX5XRLgpGHhXpjHO6AseD-0QAg02Sklwn7gLyXyjz373tWeyK6Q&ved=2ahUKEwjDqu-Th-6YAxWSJUQIHbBuPSoQ8NMDegQILxAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&start=10"
+  }
+}

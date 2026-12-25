@@ -1,0 +1,286 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f22346aa6d2d20cb231",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/QhAoei_sYYUGQ1kF4tx9NYywMtN63sWpgSs2SgmhLEM/6b2e1f22346aa6d2d20cb231.json",
+    "markdown_endpoint": "https://serpapi.com/searches/QhAoei_sYYUGQ1kF4tx9NYywMtN63sWpgSs2SgmhLEM/6b2e1f22346aa6d2d20cb231.md",
+    "created_at": "2026-12-25 07:45:38 UTC",
+    "processed_at": "2026-12-25 07:45:38 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E3%82%B5%E3%83%96%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E5%8D%98%E4%BD%8D%E3%81%A7%E5%88%86%E3%81%91%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%EF%BC%9F%E6%8C%87%E7%A4%BA%E6%96%87%E3%81%AE%E6%9B%B8%E3%81%8D%E5%88%86%E3%81%91%E6%96%B9%E3%82%82&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/QhAoei_sYYUGQ1kF4tx9NYywMtN63sWpgSs2SgmhLEM/6b2e1f22346aa6d2d20cb231.html",
+    "prettify_html_file": "https://serpapi.com/searches/QhAoei_sYYUGQ1kF4tx9NYywMtN63sWpgSs2SgmhLEM/6b2e1f22346aa6d2d20cb231.prettify",
+    "total_time_taken": 4.73
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceのサブエージェントはどういう単位で分ければいい？指示文の書き分け方も",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceのサブエージェントは、 [ハイライトの開始] 「業務ドメイン・責任範囲」「権限／ガードレールの違い」「アクションのまとまり」の3軸で分けるのが基本 [ハイライトの終了] です。細かくしすぎるとルーティングの迷いやレイテンシ増につながるため、「1つのサブエージェント＝1つの完結した役割」を目安に設計します。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「業務ドメイン・責任範囲」「権限／ガードレールの違い」「アクションのまとまり」の3軸で分けるのが基本 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. サブエージェント分割の単位"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "単位",
+          "分けるべきケース",
+          "分けない方がいいケース"
+        ],
+        [
+          "業務ドメイン・責務",
+          "予約管理、請求・返金、技術サポートなど、目的と用語が明確に分かれる場合",
+          "同じ業務内の「検索だけ」「詳細表示だけ」など、文脈を共有するステップ"
+        ],
+        [
+          "権限・ガードレール",
+          "個人情報や決済・削除系アクションを扱い、確認手順や禁止事項が厳しい場合",
+          "同じ閲覧権限で、出力フォーマットだけ少し違う場合"
+        ],
+        [
+          "アクション群・再利用性",
+          "複数エージェントから呼び出したい専門処理（例：CRM照会、在庫確認）",
+          "1回きりの分岐や、単一トピックで完結する処理"
+        ],
+        [
+          "ナレッジ・コンテキスト",
+          "参照するFAQ・ポリシーが衝突し、プロンプトが肥大化する場合",
+          "同一の社内規定内で完結する質問応答"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "単位"
+          },
+          {
+            "snippet": "分けるべきケース"
+          },
+          {
+            "snippet": "分けない方がいいケース"
+          }
+        ],
+        [
+          {
+            "snippet": "業務ドメイン・責務"
+          },
+          {
+            "snippet": "予約管理、請求・返金、技術サポートなど、目的と用語が明確に分かれる場合"
+          },
+          {
+            "snippet": "同じ業務内の「検索だけ」「詳細表示だけ」など、文脈を共有するステップ"
+          }
+        ],
+        [
+          {
+            "snippet": "権限・ガードレール"
+          },
+          {
+            "snippet": "個人情報や決済・削除系アクションを扱い、確認手順や禁止事項が厳しい場合"
+          },
+          {
+            "snippet": "同じ閲覧権限で、出力フォーマットだけ少し違う場合"
+          }
+        ],
+        [
+          {
+            "snippet": "アクション群・再利用性"
+          },
+          {
+            "snippet": "複数エージェントから呼び出したい専門処理（例：CRM照会、在庫確認）"
+          },
+          {
+            "snippet": "1回きりの分岐や、単一トピックで完結する処理"
+          }
+        ],
+        [
+          {
+            "snippet": "ナレッジ・コンテキスト"
+          },
+          {
+            "snippet": "参照するFAQ・ポリシーが衝突し、プロンプトが肥大化する場合"
+          },
+          {
+            "snippet": "同一の社内規定内で完結する質問応答"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "単位": "業務ドメイン・責務",
+          "分けるべきケース": "予約管理、請求・返金、技術サポートなど、目的と用語が明確に分かれる場合",
+          "分けない方がいいケース": "同じ業務内の「検索だけ」「詳細表示だけ」など、文脈を共有するステップ"
+        },
+        {
+          "単位": "権限・ガードレール",
+          "分けるべきケース": "個人情報や決済・削除系アクションを扱い、確認手順や禁止事項が厳しい場合",
+          "分けない方がいいケース": "同じ閲覧権限で、出力フォーマットだけ少し違う場合"
+        },
+        {
+          "単位": "アクション群・再利用性",
+          "分けるべきケース": "複数エージェントから呼び出したい専門処理（例：CRM照会、在庫確認）",
+          "分けない方がいいケース": "1回きりの分岐や、単一トピックで完結する処理"
+        },
+        {
+          "単位": "ナレッジ・コンテキスト",
+          "分けるべきケース": "参照するFAQ・ポリシーが衝突し、プロンプトが肥大化する場合",
+          "分けない方がいいケース": "同一の社内規定内で完結する質問応答"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 指示文（Instructions）の書き分け方"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "マルチエージェント構成では、「誰に任せるか」と「任された後にどう動くか」を混ぜないことが重要です。",
+      "reference_indexes": [
+        2,
+        3
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "親エージェント（オーケストレーター／ルーター）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "書くこと：各サブエージェントの担当範囲・境界線、振り分け条件、ユーザーへの引き継ぎトーン。"
+        },
+        {
+          "snippet": "書かないこと：サブエージェント内部のAPI/Flow呼び出し順や細かい例外処理。"
+        },
+        {
+          "snippet": "コツ：サブエージェントの説明文（Description）に「対象外（〜は担当しない）」を明記すると誤ルーティングが減ります。",
+          "reference_indexes": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "サブエージェント（専門ワーカー）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "書くこと：役割の限定、必須の事前確認、使うアクションの明示（@ 参照など）、出力ルール・禁止事項。"
+        },
+        {
+          "snippet": "書かないこと：他サブエージェントの業務知識や、全体の雑談方針。"
+        },
+        {
+          "snippet": "コツ：Salesforceの権限上アクセスできるデータと「使ってよいアクション出力」を分け、参照範囲を明示します。",
+          "reference_indexes": [
+            3
+          ],
+          "code_block": {
+            "language": "text",
+            "code": "【親エージェント指示の例】\n- 予約の確認・変更・キャンセルは「予約サブエージェント」に委任する。\n- 請求書や返金に関する質問は「請求サブエージェント」に委任する。\n- 両方にまたがる場合は、先に確認事項を整理してから順に呼び出す。\n\n【サブエージェント指示の例】\n- あなたの役割は予約の照会とキャンセルのみ。\n- 顧客が未特定ならメールと会員番号を聞き、@Get_Customer_Details を先に実行する。\n- アクション出力にないIDや内部項目は表示しない。\n"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 設計・運用のチェックポイント"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "単体テストを先に行う：各サブエージェントを独立した単位として検証してから、親側のルーティング精度を詰めます。"
+        },
+        {
+          "snippet": "分割しすぎを疑うサイン：親が毎回2〜3個のサブエージェントを数珠つなぎで呼ぶ、またはユーザー発話ごとにルーティングが揺れる場合は統合を検討します。"
+        },
+        {
+          "snippet": "公式ガイドラインの確認：ビルダーの世代や機能によって指示項目の扱いが異なるため、Salesforce Help（Best Practices for Subagent Instructions） と Salesforce Agentforce Multi-Agent Orchestration をあわせて参照してください。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な設計に落とし込むため、以下を教えていただければ 分割案と指示文のたたき台 を作成できます。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "想定チャネル（顧客向けチャット、社内ヘルプデスク、営業支援など）"
+        },
+        {
+          "snippet": "主なユースケースとアクション数（例：3〜5業務、Flow/Apex連携の有無）"
+        },
+        {
+          "snippet": "特に厳しい制約（本人確認、承認フロー、表示禁止項目など）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Best Practices for Subagent Instructions in the Legacy Builder",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.copilot_topics_instructions.htm&language=en_US&type=5",
+      "snippet": "Best Practices for Subagent Instructions in the Legacy Builder. Subagent instructions set guidelines for agent behavior and give an agent the context it needs to d...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Multi-Agent Orchestration - Salesforce",
+      "link": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+      "snippet": "Task Orchestration. Agentforce's Atlas Reasoning Engine powers task orchestration. It reviews each agent's description, instructions, and available actions to dete...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5J1LaE4Kmcva1Lvg4tpjwdCWEuVazlAV4QvEd-zDCVNRHppQw_iy5cUWNx11TzAOqGJcbhcbloDX0WinX7uxwsp16plSmEgNJ9SCi"
+    },
+    {
+      "index": 2,
+      "title": "Agentforce Multi-Agent Orchestration: A Practical Guide",
+      "link": "https://dev.to/dipojjal/agentforce-multi-agent-orchestration-a-practical-guide-2bfk",
+      "snippet": "Agentforce Multi-Agent Orchestration: A Practical Guide. Wireframe visualization of an AI brain with interconnected network nodes. You've probably heard someone on...",
+      "source": "DEV Community",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://dev.to&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdXYfcap5g03LhulHZzCIM66nE1XjKXkW-ypVTPRtH8T9uD4cVSiVaGfNQsd_LtNAnwx-y8N_1WUDKASe6-K3WsoU"
+    },
+    {
+      "index": 3,
+      "title": "How to Write Agentforce Subagent Instructions That Work",
+      "link": "https://nickfrates.com/agentforce-instructions-best-practices/",
+      "snippet": "# What words should I use? How do I make sure it uses the right action? Reference it with @. The patterns guide says @ mentions of subagents, actions, and variable...",
+      "source": "Nick Frates",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://nickfrates.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceのサブエージェントは、 \\[ハイライトの開始\\] 「業務ドメイン・責任範囲」「権限／ガードレールの違い」「アクションのまとまり」の3軸で分けるのが基本 \\[ハイライトの終了\\] です。細かくしすぎるとルーティングの迷いやレイテンシ増につながるため、「1つのサブエージェント＝1つの完結した役割」を目安に設計します。 [0] [1] [2] [3]\n\n### 1. サブエージェント分割の単位\n\n| 単位 | 分けるべきケース | 分けない方がいいケース |\n| --- | --- | --- |\n| 業務ドメイン・責務 | 予約管理、請求・返金、技術サポートなど、目的と用語が明確に分かれる場合 | 同じ業務内の「検索だけ」「詳細表示だけ」など、文脈を共有するステップ |\n| 権限・ガードレール | 個人情報や決済・削除系アクションを扱い、確認手順や禁止事項が厳しい場合 | 同じ閲覧権限で、出力フォーマットだけ少し違う場合 |\n| アクション群・再利用性 | 複数エージェントから呼び出したい専門処理（例：CRM照会、在庫確認） | 1回きりの分岐や、単一トピックで完結する処理 |\n| ナレッジ・コンテキスト | 参照するFAQ・ポリシーが衝突し、プロンプトが肥大化する場合 | 同一の社内規定内で完結する質問応答 |\n\n### 2. 指示文（Instructions）の書き分け方\n\nマルチエージェント構成では、「誰に任せるか」と「任された後にどう動くか」を混ぜないことが重要です。 [2] [3]\n\n### 親エージェント（オーケストレーター／ルーター）\n\n- 書くこと：各サブエージェントの担当範囲・境界線、振り分け条件、ユーザーへの引き継ぎトーン。\n- 書かないこと：サブエージェント内部のAPI/Flow呼び出し順や細かい例外処理。\n- コツ：サブエージェントの説明文（Description）に「対象外（〜は担当しない）」を明記すると誤ルーティングが減ります。 [1] [2]\n\n### サブエージェント（専門ワーカー）\n\n- 書くこと：役割の限定、必須の事前確認、使うアクションの明示（@ 参照など）、出力ルール・禁止事項。\n- 書かないこと：他サブエージェントの業務知識や、全体の雑談方針。\n- コツ：Salesforceの権限上アクセスできるデータと「使ってよいアクション出力」を分け、参照範囲を明示します。 [3]\n\n```text\n【親エージェント指示の例】\n- 予約の確認・変更・キャンセルは「予約サブエージェント」に委任する。\n- 請求書や返金に関する質問は「請求サブエージェント」に委任する。\n- 両方にまたがる場合は、先に確認事項を整理してから順に呼び出す。\n\n【サブエージェント指示の例】\n- あなたの役割は予約の照会とキャンセルのみ。\n- 顧客が未特定ならメールと会員番号を聞き、@Get_Customer_Details を先に実行する。\n- アクション出力にないIDや内部項目は表示しない。\n\n```\n\n\n### 3. 設計・運用のチェックポイント\n\n- 単体テストを先に行う：各サブエージェントを独立した単位として検証してから、親側のルーティング精度を詰めます。\n- 分割しすぎを疑うサイン：親が毎回2〜3個のサブエージェントを数珠つなぎで呼ぶ、またはユーザー発話ごとにルーティングが揺れる場合は統合を検討します。\n- 公式ガイドラインの確認：ビルダーの世代や機能によって指示項目の扱いが異なるため、Salesforce Help（Best Practices for Subagent Instructions） と Salesforce Agentforce Multi\\-Agent Orchestration をあわせて参照してください。 [0] [1] [2]\n\n具体的な設計に落とし込むため、以下を教えていただければ 分割案と指示文のたたき台 を作成できます。\n\n- 想定チャネル（顧客向けチャット、社内ヘルプデスク、営業支援など）\n- 主なユースケースとアクション数（例：3〜5業務、Flow/Apex連携の有無）\n- 特に厳しい制約（本人確認、承認フロー、表示禁止項目など）\n\n\n### References\n\n[0] [Best Practices for Subagent Instructions in the Legacy Builder](https://help.salesforce.com/s/articleView?id=ai.copilot_topics_instructions.htm&language=en_US&type=5) — Best Practices for Subagent Instructions in the Legacy Builder. Subagent instructions set guidelines for agent behavior and give an agent the context it needs to d...\n\n[1] [Agentforce Multi\\-Agent Orchestration \\- Salesforce](https://www.salesforce.com/agentforce/multi-agent-orchestration/) — Task Orchestration. Agentforce's Atlas Reasoning Engine powers task orchestration. It reviews each agent's description, instructions, and available actions to dete...\n\n[2] [Agentforce Multi\\-Agent Orchestration: A Practical Guide](https://dev.to/dipojjal/agentforce-multi-agent-orchestration-a-practical-guide-2bfk) — Agentforce Multi\\-Agent Orchestration: A Practical Guide. Wireframe visualization of an AI brain with interconnected network nodes. You've probably heard someone on...\n\n[3] [How to Write Agentforce Subagent Instructions That Work](https://nickfrates.com/agentforce-instructions-best-practices/) — \\# What words should I use? How do I make sure it uses the right action? Reference it with @. The patterns guide says @ mentions of subagents, actions, and variable...\n"
+}

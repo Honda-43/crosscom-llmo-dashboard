@@ -1,0 +1,280 @@
+{
+  "search_metadata": {
+    "id": "6b2e1cae88f29188a6852eff",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/wHO_WrXrtPWQC1s2xIsLogi9DiFOF_cC7Yu84sjiz8M/6b2e1cae88f29188a6852eff.json",
+    "markdown_endpoint": "https://serpapi.com/searches/wHO_WrXrtPWQC1s2xIsLogi9DiFOF_cC7Yu84sjiz8M/6b2e1cae88f29188a6852eff.md",
+    "created_at": "2026-12-25 07:35:10 UTC",
+    "processed_at": "2026-12-25 07:35:10 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&source=chrome.ob&gl=jp&sourceid=chrome&yv=3&cs=0&ei=rRwua4vIGfyfw8cPhZHVkQE&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%83%86%E3%82%B9%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&mlro=0a7fb5SctbQJbMZLEcQQDhm5a6UPoNMbEiKFW9TaEjkbTHEBt1CFkDHyroHrmD4VtrdpzIxN2doWXqvk0RPXxpb4AxVOeOg3CXaMuFVfdDtcqQiB18PiJuQt6lUyh3e9hyNjVyP13jdVmK0lGU6B2Vh8L9r5SwnZD8gTpyxXvkZRHDI&mlros=-iK8a0sxrNc&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjL0tTohe6YAxX8z_ACHYVINRIQ54gQ&vet=10ahUKEwjL0tTohe6YAxX8z_ACHYVINRIQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/wHO_WrXrtPWQC1s2xIsLogi9DiFOF_cC7Yu84sjiz8M/6b2e1cae88f29188a6852eff.html",
+    "total_time_taken": 17.53
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "mY0Ac3icjZLfjppAGMUv-hq9latdBUF3MJk0g0Dxz7riKut6Y4bhr4Cjwyiyl32Upld9mD5An6ZowKZ3TYbMye87OeeD8O1HGu-T359QxPkhH3Q6RVG0Q0rD1G8TmnVwXu5JJ6Bpzkj0JUrhDgs5PTHiQxIxmvlt6gphhQ81jr16IJRnKAskh6Lgx5AtihNWzqOvQRkUgMyjjeUktiHc8uE2yPggw176sI29gdYd89J72FaADnxPOEIU-nse0Cq-ZcgtUJ3-TXRbmtoQ0BCtJprcELMhw5uQWgg0ohqZV66aaFTb6-HdXgU02ejp3-x7bZVktIxeS71pA1wNCLUM5Vqu6ldSxf7tNxuh1uL6QjcPasz3ZFWt24F2X1bIUkahiJ8Ct_dKuGuP3efN1CC2rUdZD_dXczp7do14Yr6pS2zsEndpGRqXhmaiWyWjFst0xeHMO3yMLrOuR9_Wx3MiLubry8FV0MV58V9CebjGzyfTCTydk6MdaxKYx-OTzfvpqoxkX43K2c4p55K885xsIqZfV32t60RgqrLea7Hf6CBcHsrL-pxsFpY-ui2dw8d4ArCYX9iMCBkjcIiQEqKZjd4Qwkgr0DjU0ARpi2N1T5GGXKoh23pHth5WD0U2EnKCt35-hkqgdAFWPAU8AQkQWchCXh6gKgr5nkFJIJj7IWUlzH1c_cCPkigJZ9-rvly0mhjFbiryJY38_ju6rMHHFg2td2c0W4zsnhLalZND6b-s7Xb8kzC_avO2mP9K2p-__wF93wF1"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceテストセンターは、Salesforceの自律型AIエージェント「Agentforce」の応答や振る舞いを期待値と突き合わせて検証する専用ツールです。AIエージェントの品質保証では、 [ハイライトの開始] 「何をもって合格とするか」をルーティング・アクション・応答内容の層で定義し、自動テストと人手レビュー・E2E検証を組み合わせる設計が基本 [ハイライトの終了] になります。",
+        "snippet_links": [
+          {
+            "text": "Agentforceテストセンター",
+            "link": "https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=ja&type=5"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「何をもって合格とするか」をルーティング・アクション・応答内容の層で定義し、自動テストと人手レビュー・E2E検証を組み合わせる設計が基本 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agentforceテストセンターの概要と特徴"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "テストケースの自動生成・取り込み：トピック／アクションやナレッジ（データライブラリ等）をもとにAIがテストケースを自動生成できるほか、CSVアップロードで独自シナリオ（会話履歴やコンテキスト変数を含む検証）も扱えます。",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "snippet": "大規模・並列実行：10時間あたり最大10件のテストジョブを同時並行で実行でき、各ジョブ最大1,000件のテストケースを検証可能です。",
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "運用上の注意点：",
+            "list": [
+              {
+                "snippet": "Sandbox限定で実行：実際にエージェントが動作してCRMデータを変更するリスクがあるため、本番環境での実行は避けます。"
+              },
+              {
+                "snippet": "コスト消費：実行時にリクエストとクレジットが消費されます。"
+              },
+              {
+                "snippet": "前提条件：Lightning Experience対応エディション（Enterprise / Performance / Unlimited / Developer Edition等）や「AIエージェントの管理」権限などが必要です。",
+                "reference_indexes": [
+                  1,
+                  4
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "手順や具体例は INFONICのAgentforceテストセンター解説記事 も参考になります。",
+        "snippet_links": [
+          {
+            "text": "INFONICのAgentforceテストセンター解説記事",
+            "link": "https://infonic.co.jp/info/case-study/agentforce-test-center"
+          }
+        ],
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "AIエージェントの品質保証（QA）設計"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 合格基準の多層化（テスト評価シート）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "単なる「文章が自然か」ではなく、発話（Utterance）に対して以下を明文化します。",
+        "reference_indexes": [
+          2,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "サブエージェント／トピック選択：意図に合った担当領域へルーティングされるか"
+          },
+          {
+            "snippet": "アクション選択：想定されるアクション（フロー／Apex／API等）が呼ばれるか"
+          },
+          {
+            "snippet": "応答内容・業務適合性：正確性、安全性、コンプライアンス、業務として妥当な表現か",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. テストケースの網羅性設計"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "カバー率：全サブエージェントと主要ユースケースを網羅する。"
+          },
+          {
+            "snippet": "表現の多様性：同じ意図でも言い回し・敬語・省略形などのバリエーションを入れる。"
+          },
+          {
+            "snippet": "マルチターン：複数往復の会話履歴やコンテキストを引き継いだ文脈維持を検証する。",
+            "reference_indexes": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 評価指標（KPI）の定義"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "品質：回答の正確性、タスク完了率、ハルシネーション／安全性の有無"
+          },
+          {
+            "snippet": "パフォーマンス：応答表示までの時間、解決までの平均ターン数"
+          },
+          {
+            "snippet": "コスト：トークン／クレジット消費量とテスト実行コスト",
+            "reference_indexes": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. テストセンター外の補完と改善ループ"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "E2E・障害系検証：テストセンターはSalesforce内のマッチング検証が中心になりやすいため、外部APIや基幹システム連携、障害時のフォールバック応答は別枠のE2Eテストで補完します。"
+          },
+          {
+            "snippet": "業務部門との共創＆継続サイクル：自動生成したケースを業務部門と確認・加筆し、「テスト → 切り分け → 修正 → 再テスト」をリリース後も回し続けます。外部ツール連携の論点は ProvarのAgentforce品質課題解説、改善サイクルの考え方は Salesforce公式の精度改善ガイド で確認できます。",
+            "snippet_links": [
+              {
+                "text": "ProvarのAgentforce品質課題解説",
+                "link": "https://provar-adoc.com/blog/agentforce-ai/3169/"
+              },
+              {
+                "text": "Salesforce公式の精度改善ガイド",
+                "link": "https://successjp.salesforce.com/article/NAI-001229"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              2,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的な設計に落とし込むために、以下の情報を教えていただければ テスト評価シートの雛形 や 検証優先度 を作成できます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象業務とチャネル（カスタマーサポート、社内問い合わせ、チャット／メールなど）"
+          },
+          {
+            "snippet": "外部連携の有無（CRM完結か、ERPや外部API連携を含むか）"
+          },
+          {
+            "snippet": "想定リリース時期と体制（初回ローンチ前か運用改善フェーズか、業務部門レビューの可否）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Salesforce公式が示す「AIエージェント（Agentforce）の ...",
+        "link": "https://provar-adoc.com/blog/agentforce-ai/3169/",
+        "snippet": "## 公式ガイドを実践する上で直面する課題とは * 課題3：Salesforceの外側との連携を含むE2E検証 Agentforceテストセンターは主にAgentforce環境内でのトピック・アクションのマッチングを検証する仕組みです。しかし実際のエージェントは、フローやApex、外部API経由でERPや基幹システムと連携す...",
+        "source": "provar-adoc.com",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://provar-adoc.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_7RcmfvjiZ4_j3T4IlreRHLIIz1ghnXJa6QungtWxleSuzNcKWnS9PlgJWS1hrRCxF3eXNQvGUt9AwVGbYxVZ-wGFhmEc9ihaUD9uIRU"
+      },
+      {
+        "index": 1,
+        "title": "失敗しないAgentforce導入を実現！「テストセンター」で品質 ...",
+        "link": "https://infonic.co.jp/info/case-study/agentforce-test-center",
+        "snippet": "# 失敗しないAgentforce導入を実現！「テストセンター」で品質 ...",
+        "source": "インフォニック株式会社",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://infonic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYWM5dhntOUBXajW1_PW4ezn1nF-Ije52R0KG4upXpyQTiwBO2AQALCJGpU40bawmFxhuW9jdIUZbsZFZOKIcWL-LI3tD1TF12hqIi-YY"
+      },
+      {
+        "index": 2,
+        "title": "AIエージェントのテスト観点と評価基準を整理しよう",
+        "link": "https://successjp.salesforce.com/article/NAI-001228",
+        "snippet": "### テスト評価シートを作成する 8 つの観点をもとに、テスト評価シートを作成します。 テスト評価シートとは「どんな発言に対して、どんな動作・回答が返ってくれば合格か」を一覧にしたものです。 以下 4 つの要素を含めると良いでしょう。 発話（ Utterance ）：ユーザーの入力（質問・依頼） 期待するサブエージェント：",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjlaiLJjnAHYhaZbhu7SSeH1MtK1FH5NjPwpVywI1lJTHIEPvdF3N_o42UNZLmZgECmvDloB5cmxhY_CIjidi80PTURJxc8YT9zuyXlFc"
+      },
+      {
+        "index": 3,
+        "title": "Agentforceテストセンターとは？AIエージェントの品質保証を ...",
+        "link": "https://cross-com.jp/agentforce-testing-center/",
+        "snippet": "Agentforceテストセンターは、AIエージェントの応答を期待値と突き合わせて評価する仕組みです。何をもって合格とするかを、サブエージェント選択・アクション選択・応答内容の三層で設計する考え方と、工程とコストの注意点を整理します。",
+        "source": "cross-com.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce テストセンター活用ガイド｜本番公開前にAI ...",
+        "link": "https://zenn.dev/pacific_creator/articles/75774e1447437c",
+        "snippet": "# Agentforce テストセンター活用ガイド｜本番公開前にAIエージェントの品質を確認する方法 * 準備：権限とエディション テストセンターを使う前に確認しておくことが2点あります。 必要な権限 「AIエージェントの管理」権限（Manage AI Agents） テスト対象のエージェント種別に応じた権限 システム管理者...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyVz6twgHjJuP8M8SZHPVvBYUAGIhbYQ8MhxGrQUheAGkYp9RlWSyYtsOoU5xZt0vwHVe83vF_fZKbsWqgYwcGjVZ2p40WTTmyRTeOBnk"
+      },
+      {
+        "index": 5,
+        "title": "テスト結果をもとにAIエージェントの対応精度を改善しよう",
+        "link": "https://successjp.salesforce.com/article/NAI-001229",
+        "snippet": "「テスト → 問題の切り分け → 修正 → 再テスト」のサイクルを継続することが、AIエージェントの品質を維持・向上させる基本です。テストセンターの ...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ]
+  }
+}

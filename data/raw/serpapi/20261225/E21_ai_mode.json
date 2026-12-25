@@ -1,0 +1,263 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d712bcc24d5da7266bc",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-mEsbN3dGsIhV6e1CiP6XNPWOE5GnZ7KTno_s2-kbL4/6b2e1d712bcc24d5da7266bc.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-mEsbN3dGsIhV6e1CiP6XNPWOE5GnZ7KTno_s2-kbL4/6b2e1d712bcc24d5da7266bc.md",
+    "created_at": "2026-12-25 07:38:25 UTC",
+    "processed_at": "2026-12-25 07:38:25 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agent+Script%E3%81%A8%E3%81%AF%EF%BC%9FAgentforce%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%82%92%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%82%B3%E3%83%BC%E3%83%89%E3%81%A7%E7%AE%A1%E7%90%86%E3%81%99%E3%81%B9%E3%81%8D%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/-mEsbN3dGsIhV6e1CiP6XNPWOE5GnZ7KTno_s2-kbL4/6b2e1d712bcc24d5da7266bc.html",
+    "prettify_html_file": "https://serpapi.com/searches/-mEsbN3dGsIhV6e1CiP6XNPWOE5GnZ7KTno_s2-kbL4/6b2e1d712bcc24d5da7266bc.prettify",
+    "total_time_taken": 2.83
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agent Scriptとは？Agentforceの設定を画面ではなくコードで管理すべきケースは？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agent Scriptとは、SalesforceのAgentforceにおいて、エージェントの振る舞いや遷移・状態管理などを1つのファイルにコードで記述するための言語（次世代オーサリング基盤の仕組み）です。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "自然言語の指示や画面操作（Agentforce Builder）だけに頼らず、LLMの推論をコードで制御・補強できるようにするのが狙いです。",
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agent Scriptでできる主なこと"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "変数による状態保持：会話の文脈や状態をLLMの記憶だけに頼らず変数で扱える。"
+        },
+        {
+          "snippet": "遷移の明示的な制御：条件や分岐、サブエージェント（旧トピック）間の遷移をルールとして定義できる。"
+        },
+        {
+          "snippet": "推論前後のフック処理：LLMの判断の前後で処理を挟み、業務ルールに沿った挙動を作りやすい。",
+          "reference_indexes": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "画面（Builder）ではなくコードで管理すべきケース"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "画面での設定は素早い試作や業務管理者による調整に向いていますが、次のようなケースではコード管理（Agent ScriptやCLI/Git連携）のメリットが大きくなります。",
+      "reference_indexes": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "ケース",
+          "画面設定で起きやすい課題",
+          "コード管理を選ぶ理由"
+        ],
+        [
+          "厳密な業務フロー・分岐が多い",
+          "プロンプトの言い回し次第で手順がぶれやすい",
+          "条件・繰り返し・状態変数を明示し、決められた手順どおりに動かしやすい"
+        ],
+        [
+          "複数人での開発・レビューが必要",
+          "誰がどこをいつ変えたか追いづらい",
+          "Gitの差分（PR）で指示文や遷移ロジックをレビューでき、属人化を防げる"
+        ],
+        [
+          "CI/CD・複数環境デプロイが前提",
+          "手作業の画面反映で設定漏れや不整合が起きやすい",
+          "Salesforce CLIやVS Code等と組み合わせて、テスト〜本番反映を再現性高く回せる"
+        ],
+        [
+          "大規模・再利用性の高い設計",
+          "サブエージェントやアクションが増えると全体像を把握しにくい",
+          "定義をファイル単位で構造化でき、テンプレート化や一括修正がしやすい"
+        ],
+        [
+          "監査・コンプライアンス要件が厳しい",
+          "ガードレールや分岐の変更履歴を証跡化しにくい",
+          "コミット履歴や承認フローをそのまま変更管理の証跡にできる"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "ケース"
+          },
+          {
+            "snippet": "画面設定で起きやすい課題"
+          },
+          {
+            "snippet": "コード管理を選ぶ理由"
+          }
+        ],
+        [
+          {
+            "snippet": "厳密な業務フロー・分岐が多い"
+          },
+          {
+            "snippet": "プロンプトの言い回し次第で手順がぶれやすい"
+          },
+          {
+            "snippet": "条件・繰り返し・状態変数を明示し、決められた手順どおりに動かしやすい"
+          }
+        ],
+        [
+          {
+            "snippet": "複数人での開発・レビューが必要"
+          },
+          {
+            "snippet": "誰がどこをいつ変えたか追いづらい"
+          },
+          {
+            "snippet": "Gitの差分（PR）で指示文や遷移ロジックをレビューでき、属人化を防げる"
+          }
+        ],
+        [
+          {
+            "snippet": "CI/CD・複数環境デプロイが前提"
+          },
+          {
+            "snippet": "手作業の画面反映で設定漏れや不整合が起きやすい"
+          },
+          {
+            "snippet": "Salesforce CLIやVS Code等と組み合わせて、テスト〜本番反映を再現性高く回せる"
+          }
+        ],
+        [
+          {
+            "snippet": "大規模・再利用性の高い設計"
+          },
+          {
+            "snippet": "サブエージェントやアクションが増えると全体像を把握しにくい"
+          },
+          {
+            "snippet": "定義をファイル単位で構造化でき、テンプレート化や一括修正がしやすい"
+          }
+        ],
+        [
+          {
+            "snippet": "監査・コンプライアンス要件が厳しい"
+          },
+          {
+            "snippet": "ガードレールや分岐の変更履歴を証跡化しにくい"
+          },
+          {
+            "snippet": "コミット履歴や承認フローをそのまま変更管理の証跡にできる"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "ケース": "厳密な業務フロー・分岐が多い",
+          "画面設定で起きやすい課題": "プロンプトの言い回し次第で手順がぶれやすい",
+          "コード管理を選ぶ理由": "条件・繰り返し・状態変数を明示し、決められた手順どおりに動かしやすい"
+        },
+        {
+          "ケース": "複数人での開発・レビューが必要",
+          "画面設定で起きやすい課題": "誰がどこをいつ変えたか追いづらい",
+          "コード管理を選ぶ理由": "Gitの差分（PR）で指示文や遷移ロジックをレビューでき、属人化を防げる"
+        },
+        {
+          "ケース": "CI/CD・複数環境デプロイが前提",
+          "画面設定で起きやすい課題": "手作業の画面反映で設定漏れや不整合が起きやすい",
+          "コード管理を選ぶ理由": "Salesforce CLIやVS Code等と組み合わせて、テスト〜本番反映を再現性高く回せる"
+        },
+        {
+          "ケース": "大規模・再利用性の高い設計",
+          "画面設定で起きやすい課題": "サブエージェントやアクションが増えると全体像を把握しにくい",
+          "コード管理を選ぶ理由": "定義をファイル単位で構造化でき、テンプレート化や一括修正がしやすい"
+        },
+        {
+          "ケース": "監査・コンプライアンス要件が厳しい",
+          "画面設定で起きやすい課題": "ガードレールや分岐の変更履歴を証跡化しにくい",
+          "コード管理を選ぶ理由": "コミット履歴や承認フローをそのまま変更管理の証跡にできる"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "現実的な住み分け"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "最初からすべてをコード化する必要はなく、「自然言語で柔軟に解釈させたい部分・試作段階」は画面（Builder）、「壊してはいけない遷移・状態・リリース管理」はコードというハイブリッド運用が現実的です。",
+      "reference_indexes": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "現在の運用に合わせてさらに具体化するため、次の点を教えていただけますか？"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象エージェントの種別（顧客対応 / 社内向け）"
+        },
+        {
+          "snippet": "チーム体制とリリース頻度（管理者中心 / 開発者あり・CI/CD利用）"
+        },
+        {
+          "snippet": "特に困っている課題（誤作動・レビュー負荷・環境移行など）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agent Script 対応の新しい Agentforce Builder の概要とベスト ...",
+      "link": "https://help.salesforce.com/s/articleView?id=005232662&language=ja&type=1",
+      "snippet": "Agentforce Builder with Agent Script は、ローコードとプロコードの両方の開発者が、制御しやすく信頼性の高いエージェントを作成できる Salesforce の次世代エージェント",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "【Salesforce】Agent Script入門｜Agentforceの従業員 ... - Zenn",
+      "link": "https://zenn.dev/actbe_tech/articles/57561ffebaf9ed",
+      "snippet": "Agent Scriptとは. エージェントの定義を、1つのファイルにコードで書く言語です。Dreamforce",
+      "source": "Zenn",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7E1Gozq0lB2QY7YsfnqV0J3FMkrMVwlGb7oM7t-rJ3N2T9lXr5AmYxT0XVULxplnvACRXEyzQARjGyTa2FTn8MzU"
+    },
+    {
+      "index": 2,
+      "title": "Agentforce開発とは？業務に組み込む作り方と費用を解説",
+      "link": "https://lassic.co.jp/media/column/agentforce-development/",
+      "snippet": "Agentforceで作るAIエージェントは、あらかじめ決めた会話の筋書き …",
+      "source": "株式会社LASSIC",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://lassic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbTOpmHHhD6TknUesZjdqs2v8s2kXEnOGcV_IMTIxaQaQotPVEHLJg3zeU-yyVhtBGQuqrXcDzY5FGc0ya5qd-kCLHkgxMbiZgG2Zz"
+    }
+  ],
+  "reconstructed_markdown": "Agent Scriptとは、SalesforceのAgentforceにおいて、エージェントの振る舞いや遷移・状態管理などを1つのファイルにコードで記述するための言語（次世代オーサリング基盤の仕組み）です。 [0] [1]\n\n自然言語の指示や画面操作（Agentforce Builder）だけに頼らず、LLMの推論をコードで制御・補強できるようにするのが狙いです。 [0] [1] [2]\n\n### Agent Scriptでできる主なこと\n\n- 変数による状態保持：会話の文脈や状態をLLMの記憶だけに頼らず変数で扱える。\n- 遷移の明示的な制御：条件や分岐、サブエージェント（旧トピック）間の遷移をルールとして定義できる。\n- 推論前後のフック処理：LLMの判断の前後で処理を挟み、業務ルールに沿った挙動を作りやすい。 [1] [2]\n\n### 画面（Builder）ではなくコードで管理すべきケース\n\n画面での設定は素早い試作や業務管理者による調整に向いていますが、次のようなケースではコード管理（Agent ScriptやCLI/Git連携）のメリットが大きくなります。 [1] [2]\n\n| ケース | 画面設定で起きやすい課題 | コード管理を選ぶ理由 |\n| --- | --- | --- |\n| 厳密な業務フロー・分岐が多い | プロンプトの言い回し次第で手順がぶれやすい | 条件・繰り返し・状態変数を明示し、決められた手順どおりに動かしやすい |\n| 複数人での開発・レビューが必要 | 誰がどこをいつ変えたか追いづらい | Gitの差分（PR）で指示文や遷移ロジックをレビューでき、属人化を防げる |\n| CI/CD・複数環境デプロイが前提 | 手作業の画面反映で設定漏れや不整合が起きやすい | Salesforce CLIやVS Code等と組み合わせて、テスト〜本番反映を再現性高く回せる |\n| 大規模・再利用性の高い設計 | サブエージェントやアクションが増えると全体像を把握しにくい | 定義をファイル単位で構造化でき、テンプレート化や一括修正がしやすい |\n| 監査・コンプライアンス要件が厳しい | ガードレールや分岐の変更履歴を証跡化しにくい | コミット履歴や承認フローをそのまま変更管理の証跡にできる |\n\n### 現実的な住み分け\n\n最初からすべてをコード化する必要はなく、「自然言語で柔軟に解釈させたい部分・試作段階」は画面（Builder）、「壊してはいけない遷移・状態・リリース管理」はコードというハイブリッド運用が現実的です。 [0] [2]\n\n現在の運用に合わせてさらに具体化するため、次の点を教えていただけますか？\n\n- 対象エージェントの種別（顧客対応 / 社内向け）\n- チーム体制とリリース頻度（管理者中心 / 開発者あり・CI/CD利用）\n- 特に困っている課題（誤作動・レビュー負荷・環境移行など）\n\n\n### References\n\n[0] [Agent Script 対応の新しい Agentforce Builder の概要とベスト ...](https://help.salesforce.com/s/articleView?id=005232662&language=ja&type=1) — Agentforce Builder with Agent Script は、ローコードとプロコードの両方の開発者が、制御しやすく信頼性の高いエージェントを作成できる Salesforce の次世代エージェント\n\n[1] [【Salesforce】Agent Script入門｜Agentforceの従業員 ... \\- Zenn](https://zenn.dev/actbe_tech/articles/57561ffebaf9ed) — Agent Scriptとは. エージェントの定義を、1つのファイルにコードで書く言語です。Dreamforce\n\n[2] [Agentforce開発とは？業務に組み込む作り方と費用を解説](https://lassic.co.jp/media/column/agentforce-development/) — Agentforceで作るAIエージェントは、あらかじめ決めた会話の筋書き …\n"
+}

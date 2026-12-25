@@ -1,0 +1,181 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f1d93a73f11103d89c7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/h95rmXpDRQlYPnRWOvGN9BZkFUQMPdDauoviTyrgnCI/6b2e1f1d93a73f11103d89c7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/h95rmXpDRQlYPnRWOvGN9BZkFUQMPdDauoviTyrgnCI/6b2e1f1d93a73f11103d89c7.md",
+    "created_at": "2026-12-25 07:45:33 UTC",
+    "processed_at": "2026-12-25 07:45:33 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&gl=jp&sourceid=chrome&yv=3&cs=0&ei=Gx8ua-XuOP2u5NoP0sW32QQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+Voice%E3%81%A7%E9%9B%BB%E8%A9%B1%E6%A5%AD%E5%8B%99%E3%81%AE%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E5%AF%BE%E5%BF%9C%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB%E3%81%A8%E8%B2%BB%E7%94%A8%E3%82%82%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&mlro=0a5IrJkJb5dkteILDArDmcnULGfgO9UAkaFdjC7VoPLbwT-eyOIUiFqtlbKJ4yGyAtaVUeEpOKI_HhYg5CXOOzTmrvQkn7I7PAz7vkukUAFynhkoUg9v3WwSJwv8_vALK1tJ8Sc3yuAypNKZauPbVS7DeTkmGrtvhgCImoHh8Rg6EA&mlros=4o36DwYUEIU&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwil6L-RiO6YAxV9F1kFHdLiLUsQ54gQ&vet=10ahUKEwil6L-RiO6YAxV9F1kFHdLiLUsQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/h95rmXpDRQlYPnRWOvGN9BZkFUQMPdDauoviTyrgnCI/6b2e1f1d93a73f11103d89c7.html",
+    "total_time_taken": 4.85
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "dqG1xXicjVJLkpswFFzkGFlkJW0y_vAz4Coq9WSDf9TYzAyecTYuDLJgAMsDGIZZ5ixZ5TA5QE4T_KEqyywkdXV3dT-p9ONnEh3iP5_WYVEc82GvV1VVl3HOEtr1edrz8vrg9_Y8yTM__JbzU-ZTww8zntIu3-EwMV49zJr9iK9iFNxkXJeGhP3c6GMaGZN37eR1Xk7LlXhS7vmqnz9LouPgS76x3afFMPWC5G4bBUMizos6uNs2BB_SAL8ZwOih2PMm_uuaRz5FpoQ0AYGKTB3pBBGCTA2BjoiAzAECBcEYmQrSCNL11my2oGV06QaI-U9gA0Ski8iUz7Hn5KuZ3CRNb8GoBY1kITJCunUuBesSqCBiIf3quSRcAUgtM26ZtgK08y2IeClVkS5fmGuFeGGs89VuDLSDWTegyThNMm70PWWWzeP5Tgnigs7sMWTj1D-49mTPlroLsWcFryN1zVf2rnrq0Ho5cyPrrUh2i7lcT2oovLVLzeNyMdtOww1TRi_L5cdTmpVOfFBn6go-1DI-xS5Y9SGMucv0UnquHudVqW1LsBdCMdcefak-QX28X3z3Tqvd-lEd06c4nWRFGbLRLOXTUHtgAxMuM-eGzKXBuNq45szFaeYbIwCZwb0DzwAekArmjMACyMNbc9pAYMcJONMNOGPWLA4O4Nz3tjQvDXkvi5onB7KmaoLmSzhlRX009D7OD5khYN8rKONZbeTUa351R-gLuKRB83ChuzCrKBnYnYdoOdjA-1q3hNiaBnZku7mjyMxpnIUh_Je1241--Rlt2oKtV_yOu18-_wWRqgUM"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce Voiceは、定型的な一次対応やCRM連携を伴う手続きの自動完結まで任せられ、高度な判断が必要なケースだけ会話履歴を添えて有人オペレーターへ引き継げます。 [ハイライトの開始] 対応チャネルはPSTN電話やクラウドCTI連携に加え、Webサイトやモバイルアプリなどのデジタルチャネルへも展開でき、費用は通話量に応じたクレジット課金と電話基盤・ライセンス側の固定/契約コストに分かれます [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 対応チャネルはPSTN電話やクラウドCTI連携に加え、Webサイトやモバイルアプリなどのデジタルチャネルへも展開でき、費用は通話量に応じたクレジット課金と電話基盤・ライセンス側の固定/契約コストに分かれます [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "電話業務で任せられる範囲"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "自動完結しやすい領域：予約・予約変更、注文処理、よくある問い合わせへの案内、会話内容に応じたCRMデータの更新"
+          },
+          {
+            "snippet": "有人エスカレーション領域：クレームや例外対応、複雑な判断が必要な相談は、文脈や会話履歴を保持したままエージェントコンソール（Softphone）へ転送"
+          },
+          {
+            "snippet": "設計・運用の現実ライン：すべてを丸投げするのではなく、聞き取りの言い回し調整やログ確認を週次で回す前提（専任でなくても、情シス・サポート側の担当を置く形）で精度が安定しやすいです。",
+            "reference_indexes": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "対応チャネル・連携基盤"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "電話・CTI：調達したPSTN電話番号を使った着信チャネル構成のほか、Amazon ConnectやGenesys、国内のCT-e1/SaaSなどのクラウドテレフォニー／CTIと連携して受電・ルーティングを制御できます。"
+          },
+          {
+            "snippet": "デジタルチャネル：Summer '26リリース以降は、電話だけでなくWebサイトやモバイルアプリにも同じ音声エージェントを組み込めます。",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "費用の考え方（3つの確認項目）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "総額は「変動費（クレジット）」と「固定／契約費（基盤・ライセンス）」を分けて見積もるのが基本です。",
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "通話量で変わる部分（Flex Credits）：Voiceアクション実行ごとにクレジットが消費される設計で、公開されている試算例では1回30クレジット（10万クレジット60,000円換算で1クレジット0.6円・1回18円水準）や、1通話120クレジット×月300通話で月180ドルといった目安が示されています。"
+          },
+          {
+            "snippet": "電話基盤（CTI・回線）側の費用：既存CTIの流用可否や通話料・回線契約によって変動します。"
+          },
+          {
+            "snippet": "既存Salesforceライセンスで賄える範囲：オムニチャネルやコンソール等の契約状況によって追加コストが変わるため、事前に切り分けが必要です。",
+            "reference_indexes": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "設計や見積もりの全体像を詰めるなら、Agentforce Voiceとは？電話業務のどこまでを任せるかの設計で前提整理を、Salesforce、「Agentforce」の音声対話機能で国内CTI連携やデジタル展開の最新動向を確認できます。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Voiceとは？電話業務のどこまでを任せるかの設計",
+            "link": "https://cross-com.jp/agentforce-voice/"
+          },
+          {
+            "text": "Salesforce、「Agentforce」の音声対話機能",
+            "link": "https://prtimes.com/main/html/rd/p/000000385.000041550.html"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "概算の費用感や導入ステップを具体化するために、以下の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "月間の想定通話数と平均対応時間"
+          },
+          {
+            "snippet": "現在使っている CTI・PBXの有無（例：Amazon Connect、Genesys、オンプレ等）"
+          },
+          {
+            "snippet": "自動化したい 主な業務内容（予約、督促、一次切り分けなど）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce Voiceとは？電話業務のどこまでを任せるかの設計",
+        "link": "https://cross-com.jp/agentforce-voice/",
+        "snippet": "### 前提③設定と改善を担う担当者 情報システム部3名のうち、この保守企業では1名が週に3時間ほどを確保する形で担当を決めました。 専任である必要はありませんが、誰の担当かが曖昧なままでは調整が進みません。 カスタマーサポート側からも1名が参加し、聞き取りの言い回しについて現場の視点で意見を出す体制にしています。 担当を決...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQEx6FibUZYG84_gJUsS3jDGuPb5ihCaBg7MY3oeFXv-bdcLtpKv6oI1tsxBzLBspSz_Ay8gayysfpcDLC_aMTAWx-C-tPS_bBRmfm2gw"
+      },
+      {
+        "index": 1,
+        "title": "Salesforce、「Agentforce」の音声対話機能 ...",
+        "link": "https://prtimes.com/main/html/rd/p/000000385.000041550.html",
+        "snippet": "## 自然でなめらかな日本語音声対話で、より信頼性の高い顧客体験を実現 * “Kotobaは、SalesforceとともにAgentforce Voiceの日本語対応を通じて、日本企業がより自然で信頼性の高い顧客体験を提供できるよう支援してまいります * Kotoba Technologies, Inc. CEO兼共同創設者...",
+        "source": "PR TIMES",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://prtimes.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7SZufyDXTkt936_iT-0C6MP4smPz82VTzGMlebIa0_MOnmFwb0LQQ3qBpfz0q6sTRxJ8MZic0z6etR0l8KIAcRLxW-pyIkp4Nft8mIVI"
+      },
+      {
+        "index": 2,
+        "title": "PSTN を使用した Agentforce Voice のチャネルの作成",
+        "link": "https://help.salesforce.com/s/articleView?id=ai.agent_voice_channel.htm&language=ja&type=5",
+        "snippet": "Agentforce エージェントに転送する必要がある着信通話のメッセージングチャネルを作成します。チャネルで、調達した PSTN 電話番号を着信オムニチャネルフローに対応 ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOwkPVTEnnvcn6hobqP8TDz_RRu98ePHkX7lOzs2rJYUiFMejZju4F9RGVZNMJlIcPSKK5lGq8c97I4G2iVvfhvbwW058c1BJbmeGnP_Q"
+      },
+      {
+        "index": 3,
+        "title": "Agentforce Voiceの仕組みを解剖！Agentforce Builderで対話 ...",
+        "link": "https://base.terrasky.co.jp/articles/6GWsi",
+        "snippet": "## はじめに * Agentforce Voiceでは、電話がかかってきてからAIまたは人間が対応するまで、以下のようなステップでシステム間で連携しています。 1. 顧客が電話をかける顧客がコンタクトセンターの電話番号へ電話を発信します。 2. Amazon Connect（CTI基盤）による受電基盤となるCTI（Amaz...",
+        "source": "TerraSkyBase",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://base.terrasky.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRU03OS0pnywnzZ5_TCMlP2tHPM7bM_Tb7fqOhkfctD9U2wpc6mTGnClpCU4BZ-et5GMeG0J7Urd0G0NssXg3psH12OSzYxEsJsh43MvA"
+      }
+    ]
+  }
+}

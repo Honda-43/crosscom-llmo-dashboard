@@ -1,0 +1,288 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c57a6ff7d5074dc2dbe",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CaY4wKlJr3AXfcvtazmaVJRIHcgo1waDo9mkwtz_Ums/6b2e1c57a6ff7d5074dc2dbe.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CaY4wKlJr3AXfcvtazmaVJRIHcgo1waDo9mkwtz_Ums/6b2e1c57a6ff7d5074dc2dbe.md",
+    "created_at": "2026-12-25 07:33:43 UTC",
+    "processed_at": "2026-12-25 07:33:43 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&hl=ja&gl=jp&yv=3&cs=0&ei=Vhwua7fGC9rikPIPnIqfoQw&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+Service+Agent%E3%81%A8%E5%BE%93%E6%9D%A5%E3%81%AE%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E9%81%95%E3%81%84%E3%81%AF%EF%BC%9F%E5%B0%8E%E5%85%A5%E8%A8%AD%E8%A8%88%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88&mlro=0a4ngnfFwttiHC3ImrQbn3zF200cVCNcqEbjm9FIkkU823AfqnVl39dN064sxqVBhuQg5z7jTU5AIZninREZBqiC-c5r3MSozX1RK8NXIjKBZ07oZ8fLfxMdTA-fXAOmzy7Jnl6mImf-u373OIzvA4sv9qQzEFwFf5CpCaYmPrrvMEE&mlros=pDwjdks4Xis&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwi3yYi_he6YAxVaMUQIHRzFJ8QQ54gQ&vet=10ahUKEwi3yYi_he6YAxVaMUQIHRzFJ8QQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/CaY4wKlJr3AXfcvtazmaVJRIHcgo1waDo9mkwtz_Ums/6b2e1c57a6ff7d5074dc2dbe.html",
+    "total_time_taken": 10.1
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "3HZrqHicjZLfjppAFMYv-hq9ZZKmq4KADiaTZkDooqu7uKtVbwwOfxUYGRAWLvssverD9AH6NGVR2_SiSS9mzu985-Q7J5P5-i0Kk-PPdx-CPD9lo16vLMuuT6kfuV1C456dVQnpeTTKGAk-ZfTMiBs6iASMxi645NesS_cgiNDBBn5zn0BVIBGQDPHADdEqKM_20PusKSw8PplPiZl61CpB6492XpyPYtuJ7nahM1L7k7xy7naNQEeuA1KEfTfJPdrM-vjssiJsYitxushBgcOQ02VO1TlF5PQBp4w5LN9KegstXwCLN-U3wCso2j9KFx_lDZSbM5RuJYPTDU7VOMVo1-A5qL8BlNs14Nt6eHyFvwwvQ8ct9DksXRX1z3QQR4wi3pYSP_GMMs_De000Y2btE7E2-jxPVtqcpPr-ECuGeTwuYV_EXpqsIlFx5vxAyl7TlRqcLV-uh4eXpYzNbRImC32rpqHWITITZ8-0XguLKZyvzcNU3fJDuoXeg_c6c15wx1vjx7iuhpMkGsRm7HXO4lB8NOsCS1mhpFatG6XhydpJszfxE2PFTNfbpTN0GpcH55hJ6zADMSNIw1jy8dzCXzC2sVriia_iKVYXaRMfsIr3VMXW_QZbY785FFsYZMTeuVmBJE_qQ1tyJDiEAiQiiP28OiGFB1nCkACInbs-ZRXKXLv5qB2BF0DhOs3LBcupXoZitQl3gTvY4NeVPVta5v2iNibQsmTJt5rOHAn_1drtht8Jc5tpzs7Ofxy77ye_AANC_Ug"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce Service Agentは、あらかじめ用意したシナリオやキーワードで応答する従来のチャットボットとは異なり、 [ハイライトの開始] LLMによる文脈理解・推論とCRM・業務データ連携を組み合わせて自律的に問い合わせ解決や手続きを進めるカスタマーサービス向けAIエージェント [ハイライトの終了] です。",
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "従来のチャットボットとの主な違い"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "比較項目",
+            "従来のチャットボット",
+            "Agentforce Service Agent"
+          ],
+          [
+            "応答の仕組み",
+            "ルールベース・デシジョンツリー・定型スクリプト",
+            "LLMによる推論・自然言語理解・文脈把握"
+          ],
+          [
+            "対応範囲",
+            "定型FAQや単純・反復的な案内が中心",
+            "曖昧な質問、複数ステップの問い合わせ、個別状況に応じた対応"
+          ],
+          [
+            "業務・データ連携",
+            "最小限、または固定のAPI呼び出しにとどまりやすい",
+            "CRMや業務データ・アクションと連携し、参照や手続きを支援"
+          ],
+          [
+            "保守・拡張性",
+            "シナリオ分岐が増えるほど設計・改修コストが膨らみやすい",
+            "指示（インストラクション）やナレッジ、アクションの整備で拡張しやすい"
+          ],
+          [
+            "向いている領域",
+            "厳密な選択肢誘導やコスト最小化を優先する窓口",
+            "自己解決率向上、有人エスカレーション削減、CX重視のサポート"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "比較項目"
+            },
+            {
+              "snippet": "従来のチャットボット"
+            },
+            {
+              "snippet": "Agentforce Service Agent"
+            }
+          ],
+          [
+            {
+              "snippet": "応答の仕組み"
+            },
+            {
+              "snippet": "ルールベース・デシジョンツリー・定型スクリプト"
+            },
+            {
+              "snippet": "LLMによる推論・自然言語理解・文脈把握"
+            }
+          ],
+          [
+            {
+              "snippet": "対応範囲"
+            },
+            {
+              "snippet": "定型FAQや単純・反復的な案内が中心"
+            },
+            {
+              "snippet": "曖昧な質問、複数ステップの問い合わせ、個別状況に応じた対応"
+            }
+          ],
+          [
+            {
+              "snippet": "業務・データ連携"
+            },
+            {
+              "snippet": "最小限、または固定のAPI呼び出しにとどまりやすい"
+            },
+            {
+              "snippet": "CRMや業務データ・アクションと連携し、参照や手続きを支援"
+            }
+          ],
+          [
+            {
+              "snippet": "保守・拡張性"
+            },
+            {
+              "snippet": "シナリオ分岐が増えるほど設計・改修コストが膨らみやすい"
+            },
+            {
+              "snippet": "指示（インストラクション）やナレッジ、アクションの整備で拡張しやすい"
+            }
+          ],
+          [
+            {
+              "snippet": "向いている領域"
+            },
+            {
+              "snippet": "厳密な選択肢誘導やコスト最小化を優先する窓口"
+            },
+            {
+              "snippet": "自己解決率向上、有人エスカレーション削減、CX重視のサポート"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "比較項目": "応答の仕組み",
+            "従来のチャットボット": "ルールベース・デシジョンツリー・定型スクリプト",
+            "agentforce_service_agent": "LLMによる推論・自然言語理解・文脈把握"
+          },
+          {
+            "比較項目": "対応範囲",
+            "従来のチャットボット": "定型FAQや単純・反復的な案内が中心",
+            "agentforce_service_agent": "曖昧な質問、複数ステップの問い合わせ、個別状況に応じた対応"
+          },
+          {
+            "比較項目": "業務・データ連携",
+            "従来のチャットボット": "最小限、または固定のAPI呼び出しにとどまりやすい",
+            "agentforce_service_agent": "CRMや業務データ・アクションと連携し、参照や手続きを支援"
+          },
+          {
+            "比較項目": "保守・拡張性",
+            "従来のチャットボット": "シナリオ分岐が増えるほど設計・改修コストが膨らみやすい",
+            "agentforce_service_agent": "指示（インストラクション）やナレッジ、アクションの整備で拡張しやすい"
+          },
+          {
+            "比較項目": "向いている領域",
+            "従来のチャットボット": "厳密な選択肢誘導やコスト最小化を優先する窓口",
+            "agentforce_service_agent": "自己解決率向上、有人エスカレーション削減、CX重視のサポート"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入設計のポイント"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象業務の切り分けとハイブリッド設計",
+            "list": [
+              {
+                "snippet": "最初から全窓口を任せず、FAQやステータス確認、一次切り分けなど「失敗しても影響が限定的で効果が出やすい領域」から始めます。"
+              },
+              {
+                "snippet": "厳密な規約案内や定型フローは従来のルール制御・チャットボットと併用するハイブリッド構成も現実的です。",
+                "reference_indexes": [
+                  0,
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              2
+            ]
+          },
+          {
+            "snippet": "ナレッジとデータの鮮度・権限設計",
+            "list": [
+              {
+                "snippet": "回答品質は参照するFAQ・マニュアル・顧客データの正確さに直結します。古い手順書や重複記事を整理し、参照権限（PIIや契約情報の扱い）を明確にします。"
+              }
+            ]
+          },
+          {
+            "snippet": "アクション（実行範囲）とガードレールの定義",
+            "list": [
+              {
+                "snippet": "「どこまで自動実行するか（照会のみ／キャンセルや変更も可）」を業務ごとに線引きし、返金・解約・クレームなど高リスク領域は有人引き継ぎ（エスカレーション）へ確実に渡す設計にします。"
+              }
+            ]
+          },
+          {
+            "snippet": "エスカレーション時の文脈引き継ぎ",
+            "list": [
+              {
+                "snippet": "オペレーターへ切り替わる際、会話履歴・推定意図・参照したレコードを要約して渡せるようにし、顧客の再説明を防ぎます。"
+              }
+            ]
+          },
+          {
+            "snippet": "自動テストと段階的リリース",
+            "list": [
+              {
+                "snippet": "自由入力が増えるほど想定外の発話が出るため、多様な入力パターンでの事前検証（テストセンター等の活用）を回し、KPI（自己解決率、誤回答率、有人転送率、CSAT）を見ながら段階的に範囲を広げます。",
+                "reference_indexes": [
+                  0,
+                  3
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい比較や導入時の考え方は セールスフォース・ジャパンのAIエージェントとチャットボットの違い や INFONICのチャットボットとAIエージェントの違い解説 も参考になります。",
+        "snippet_links": [
+          {
+            "text": "セールスフォース・ジャパンのAIエージェントとチャットボットの違い",
+            "link": "https://www.salesforce.com/jp/agentforce/ai-agent-vs-chatbot/"
+          },
+          {
+            "text": "INFONICのチャットボットとAIエージェントの違い解説",
+            "link": "https://infonic.co.jp/info/case-study/chatbot-vs-ai-agent"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "チャットボットとAIエージェントの違いとは！？",
+        "link": "https://infonic.co.jp/info/case-study/chatbot-vs-ai-agent",
+        "snippet": "# チャットボットとAIエージェントの違いとは！？ チャットボットとAIエージェントの違いとは！？ # チャットボットとAIエージェントの違いとは！？ INFONIC営業 2026/11/20 15:22:54 Agentforceブログ Agentforce 業務効率化や顧客対応力の強化を目指す企業にとって、対話型システム...",
+        "source": "インフォニック株式会社",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://infonic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvJtcxS5_n5X_F15Ct5vt9t8qySZrQsBcvvd_zucrh6Cev-eVDHzHL-c_QXR4798fQdKfHu7OklYpo39Qhs7MrPVZZg"
+      },
+      {
+        "index": 1,
+        "title": "SalesforceのAgentforceとは何か？営業の未来を拓くAI ...",
+        "link": "https://service.digital.panasonic.co.jp/column/salesforce-agentforce-1",
+        "snippet": "・Agentforce Service Agent：カスタマーサービスに特化したAIエージェントであり、従来のチャットボットを自律型AIに置き換え、幅広い顧客からの ...",
+        "source": "Panasonic Holdings Corporation",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://service.digital.panasonic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV_-bGnI6wa7bagXax3fk45eODNDjQQdDHm3Cozq2xPos02opXXw0r3TYQcNrjg8T451DJ_94yKqTin_TCuW_pkdspUBunwz-931cP89s"
+      },
+      {
+        "index": 2,
+        "title": "AIエージェントとチャットボットの違い | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/agentforce/ai-agent-vs-chatbot/",
+        "snippet": "チャットボット: ルールやデシジョンツリー、スクリプト化された応答を使用; 単純で反復的なタスクやよくある質問に最適; 文脈理解や対話からの学習は限定的; 厳密な会話制御やブランドガイドライン準拠に適する。 AIエージェント: 大規模言語モデル（LLM）や独自のビジネスデータに基づき推論・生成・学習が可能; 複雑なタスクや従...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPIPLpOsjSdIQ3tqAw54ZvXdoIcCCxGbzpE6dPFltOw8q8V_-KAcpS9OCIdbSGCJJEqCaMQ5olV5Rz2r0yt1qc-UcbBcfXq1TuMFRY6ak"
+      },
+      {
+        "index": 3,
+        "title": "複雑なタスクもお任せ！AIエージェントで顧客サポート",
+        "link": "https://www.youtube.com/watch?t=115&v=z5vW6A5ZOic",
+        "snippet": "複雑なタスクもお任せ！AIエージェントで顧客サポート｜『Agentforceサービスエージェント』を解説 ますここにAIエージェントが実行できるタスクがアクションとして定義されています。 。 既存のフローやApexAPIなどをアクションとして追加でき。 ます。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBX8j0qnnC77N39Svs9yBWXFM32EH5ouCSJdRe9WryihbBeNWKcxdYehKDRBdb-EIp2swODvtvQuB-NBH74CTr0e1Qr6RISnd7XIfY9nA"
+      }
+    ]
+  }
+}

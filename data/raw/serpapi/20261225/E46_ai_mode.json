@@ -1,0 +1,284 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ffdb7c28c902242f275",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/TZMO7VwFMNAH7t8kax2UWLNxjbhHS3XQ3oTa7dxYAWk/6b2e1ffdb7c28c902242f275.json",
+    "markdown_endpoint": "https://serpapi.com/searches/TZMO7VwFMNAH7t8kax2UWLNxjbhHS3XQ3oTa7dxYAWk/6b2e1ffdb7c28c902242f275.md",
+    "created_at": "2026-12-25 07:49:17 UTC",
+    "processed_at": "2026-12-25 07:49:17 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E6%A8%A9%E9%99%90%E3%82%BB%E3%83%83%E3%83%88%E3%81%AF%E4%BD%95%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B%EF%BC%9FAI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%92%E6%B8%A1%E3%81%97%E3%81%A6%E3%81%84%E3%81%84%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/TZMO7VwFMNAH7t8kax2UWLNxjbhHS3XQ3oTa7dxYAWk/6b2e1ffdb7c28c902242f275.html",
+    "prettify_html_file": "https://serpapi.com/searches/TZMO7VwFMNAH7t8kax2UWLNxjbhHS3XQ3oTa7dxYAWk/6b2e1ffdb7c28c902242f275.prettify",
+    "total_time_taken": 5.12
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceの権限セットは何を設定する？AIエージェントにどこまでデータアクセスを渡していい？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceの権限セットでは「エージェントが使う機能・アクションの実行権限」と「エージェントユーザー（または実行ユーザー）が触れるオブジェクト・項目の権限」を設定し、データアクセスは [ハイライトの開始] 最小権限の原則で「そのタスクを完了するのに本当に必要な範囲だけ」に絞るのが基本 [ハイライトの終了] です。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 最小権限の原則で「そのタスクを完了するのに本当に必要な範囲だけ」に絞るのが基本 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "権限セットで主に設定するもの"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceまわりでは、大きく分けて「作る人・管理する人向けの権限」と「エージェント自身（エージェントユーザー等）の権限」を扱います。",
+      "reference_indexes": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "対象",
+          "主に設定する内容",
+          "例・ポイント"
+        ],
+        [
+          "構築・運用者向け",
+          "Agentforceの管理・ビルダー操作、プロンプトやデータ基盤の管理権限",
+          "管理者・設定・テンプレート管理系などの権限セット（環境・エディションにより名称や構成が異なる）"
+        ],
+        [
+          "エージェント実行側",
+          "エージェント専用ユーザー（例: EinsteinServiceAgent ユーザー等）や [Agent_Name]_Permissions 系の権限、アクションが呼ぶFlow/Apex/APIの実行権限",
+          "「何を実行できるか」の土台。不足するとアクションが失敗する"
+        ],
+        [
+          "データアクセス側",
+          "オブジェクト権限（参照・作成・更新・削除）、項目レベルセキュリティ（FLS）",
+          "読み取り専用で済むなら更新・削除を外す。機密項目は非表示／マスク前提にする"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "対象"
+          },
+          {
+            "snippet": "主に設定する内容"
+          },
+          {
+            "snippet": "例・ポイント"
+          }
+        ],
+        [
+          {
+            "snippet": "構築・運用者向け"
+          },
+          {
+            "snippet": "Agentforceの管理・ビルダー操作、プロンプトやデータ基盤の管理権限"
+          },
+          {
+            "snippet": "管理者・設定・テンプレート管理系などの権限セット（環境・エディションにより名称や構成が異なる）"
+          }
+        ],
+        [
+          {
+            "snippet": "エージェント実行側"
+          },
+          {
+            "snippet": "エージェント専用ユーザー（例: EinsteinServiceAgent ユーザー等）や [Agent_Name]_Permissions 系の権限、アクションが呼ぶFlow/Apex/APIの実行権限"
+          },
+          {
+            "snippet": "「何を実行できるか」の土台。不足するとアクションが失敗する"
+          }
+        ],
+        [
+          {
+            "snippet": "データアクセス側"
+          },
+          {
+            "snippet": "オブジェクト権限（参照・作成・更新・削除）、項目レベルセキュリティ（FLS）"
+          },
+          {
+            "snippet": "読み取り専用で済むなら更新・削除を外す。機密項目は非表示／マスク前提にする"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "対象": "構築・運用者向け",
+          "主に設定する内容": "Agentforceの管理・ビルダー操作、プロンプトやデータ基盤の管理権限",
+          "例_ポイント": "管理者・設定・テンプレート管理系などの権限セット（環境・エディションにより名称や構成が異なる）"
+        },
+        {
+          "対象": "エージェント実行側",
+          "主に設定する内容": "エージェント専用ユーザー（例: EinsteinServiceAgent ユーザー等）や [Agent_Name]_Permissions 系の権限、アクションが呼ぶFlow/Apex/APIの実行権限",
+          "例_ポイント": "「何を実行できるか」の土台。不足するとアクションが失敗する"
+        },
+        {
+          "対象": "データアクセス側",
+          "主に設定する内容": "オブジェクト権限（参照・作成・更新・削除）、項目レベルセキュリティ（FLS）",
+          "例_ポイント": "読み取り専用で済むなら更新・削除を外す。機密項目は非表示／マスク前提にする"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "※レコード単位の絞り込みは権限セット単体ではなく、共有モデル（OWD・ロール階層・共有ルール）や、認証済みユーザーコンテキスト・検索条件（VerifiedCustomerId 等）と組み合わせて制御します。",
+      "snippet_inline_code": [
+        "VerifiedCustomerId"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "AIエージェントにどこまでデータアクセスを渡していい？"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "結論から言うと、「人間の担当者と同じ広さ」ではなく「そのエージェントのユースケースに必要な最小限」にとどめるのが安全です。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "渡してよい範囲（基本ライン）",
+          "list": [
+            {
+              "snippet": "回答生成や案内、起票に必要な対象オブジェクトの参照権限（＋業務で必須の更新・作成のみ）"
+            },
+            {
+              "snippet": "データライブラリ／ナレッジのうち、公開・共有してよい文書やレコード"
+            },
+            {
+              "snippet": "外部・匿名チャネル向けなら、ログイン済みユーザー単位のアクセス制御や条件付き絞り込みを通したデータだけ",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "snippet": "原則渡さない・厳しく制限する範囲",
+          "list": [
+            {
+              "snippet": "システム管理者相当の権限や「すべて表示」「すべて変更」（検証時も含めてNG）"
+            },
+            {
+              "snippet": "個人情報・認証情報・決済/契約の機密項目・人事評価など、回答に不要な項目（FLSで外す＋Trust Layer等のマスキングも併用）"
+            },
+            {
+              "snippet": "外部公開エージェントに対する社内横断の顧客データ・未公開ナレッジ"
+            },
+            {
+              "snippet": "一括削除や外部送信・権限変更につながるアクション（入れるなら確認ステップや承認フローを挟む）",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "事故を防ぐための実務チェック"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "検証を管理者権限でやらない：エージェントユーザー／一般ユーザー相当の権限でテストし、「足りないから足す」を無計画に繰り返さない。"
+        },
+        {
+          "snippet": "権限の違う2名（または2コンテキスト）で同じ質問を投げる：越権参照が起きないか確認する。"
+        },
+        {
+          "snippet": "棚卸しと理由の記録：追加理由を残し、担当変更や四半期ごとの見直しで不要権限を外す。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳しい画面仕様やエージェントユーザー側の挙動は サービスエージェントアクセスの設定 | Salesforce ヘルプ もあわせて確認してみてください。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な設計に落とし込むため、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "エージェント種別（サービスエージェント／社内従業員向けエージェントなど）"
+        },
+        {
+          "snippet": "利用チャネル（認証済み顧客／未認証・公開サイト／社内Salesforce画面）"
+        },
+        {
+          "snippet": "主なアクション（参照のみ／ケース作成・更新／外部連携など）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforceの権限セットとは？AIエージェントに渡す範囲の ...",
+      "link": "https://cross-com.jp/agentforce-permission-set/",
+      "snippet": "AIエージェントへ権限を渡す前に整える4つの設定. 設定1対象のデータの共有ルールを確認する; AIエージェントの権限を運用する4つの手順. 手順1権限を渡す申請の 手順2追加した権限の理由",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_uPrTzSrljuBAFPGzQnyS_VIQi55ydBSY6tvLFrM4RfG4E5qvP84z1f7NNIGx7UwlTirmMCrJfbbSTjCpVHTYiQLFjmUbjnK45F_x"
+    },
+    {
+      "index": 1,
+      "title": "サービスエージェントアクセスの設定 | Salesforce ヘルプ",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agent_user.htm&language=ja&type=5",
+      "snippet": "Agentforce サービスエージェント: 最小権限の原則でエージェントユーザー(EinsteinServiceAgent ユーザー)を設定し、データアクセスを制御。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 2,
+      "title": "【Salesforce Agentforce入門】AIエージェントの仕組みと作成 ...",
+      "link": "https://note.com/samuraijuku_biz/n/n08b3a08e8d5d",
+      "snippet": "必要な権限について Agentforceを使用するには、Sales CloudやService Cloudライセンスの他にAgentforceアドオンが必要です。料金形態については公式サイトをご確認ください。 ユーザーで実装しています。",
+      "source": "note",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSMuG42c02W7L4ooLDLW1HqxTBw5JAjSBazbOUmPkKBfPrDiDkco9nnTIcXa_VKpvwjARDouLr0uzW-zJFFgS3g8hTHuoGr1xRpUSy"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceの権限セットでは「エージェントが使う機能・アクションの実行権限」と「エージェントユーザー（または実行ユーザー）が触れるオブジェクト・項目の権限」を設定し、データアクセスは \\[ハイライトの開始\\] 最小権限の原則で「そのタスクを完了するのに本当に必要な範囲だけ」に絞るのが基本 \\[ハイライトの終了\\] です。 [0] [1]\n\n### 権限セットで主に設定するもの\n\nAgentforceまわりでは、大きく分けて「作る人・管理する人向けの権限」と「エージェント自身（エージェントユーザー等）の権限」を扱います。 [1] [2]\n\n| 対象 | 主に設定する内容 | 例・ポイント |\n| --- | --- | --- |\n| 構築・運用者向け | Agentforceの管理・ビルダー操作、プロンプトやデータ基盤の管理権限 | 管理者・設定・テンプレート管理系などの権限セット（環境・エディションにより名称や構成が異なる） |\n| エージェント実行側 | エージェント専用ユーザー（例: EinsteinServiceAgent ユーザー等）や \\[Agent\\_Name\\]\\_Permissions 系の権限、アクションが呼ぶFlow/Apex/APIの実行権限 | 「何を実行できるか」の土台。不足するとアクションが失敗する |\n| データアクセス側 | オブジェクト権限（参照・作成・更新・削除）、項目レベルセキュリティ（FLS） | 読み取り専用で済むなら更新・削除を外す。機密項目は非表示／マスク前提にする |\n\n※レコード単位の絞り込みは権限セット単体ではなく、共有モデル（OWD・ロール階層・共有ルール）や、認証済みユーザーコンテキスト・検索条件（`VerifiedCustomerId` 等）と組み合わせて制御します。 [0] [1]\n\n### AIエージェントにどこまでデータアクセスを渡していい？\n\n結論から言うと、「人間の担当者と同じ広さ」ではなく「そのエージェントのユースケースに必要な最小限」にとどめるのが安全です。 [0] [1]\n\n- 渡してよい範囲（基本ライン） [0] [1]\n  - 回答生成や案内、起票に必要な対象オブジェクトの参照権限（＋業務で必須の更新・作成のみ）\n  - データライブラリ／ナレッジのうち、公開・共有してよい文書やレコード\n  - 外部・匿名チャネル向けなら、ログイン済みユーザー単位のアクセス制御や条件付き絞り込みを通したデータだけ [0] [1]\n- 原則渡さない・厳しく制限する範囲 [0] [2]\n  - システム管理者相当の権限や「すべて表示」「すべて変更」（検証時も含めてNG）\n  - 個人情報・認証情報・決済/契約の機密項目・人事評価など、回答に不要な項目（FLSで外す＋Trust Layer等のマスキングも併用）\n  - 外部公開エージェントに対する社内横断の顧客データ・未公開ナレッジ\n  - 一括削除や外部送信・権限変更につながるアクション（入れるなら確認ステップや承認フローを挟む） [0] [2]\n\n### 事故を防ぐための実務チェック\n\n- 検証を管理者権限でやらない：エージェントユーザー／一般ユーザー相当の権限でテストし、「足りないから足す」を無計画に繰り返さない。\n- 権限の違う2名（または2コンテキスト）で同じ質問を投げる：越権参照が起きないか確認する。\n- 棚卸しと理由の記録：追加理由を残し、担当変更や四半期ごとの見直しで不要権限を外す。 [0]\n\n詳しい画面仕様やエージェントユーザー側の挙動は サービスエージェントアクセスの設定 \\| Salesforce ヘルプ もあわせて確認してみてください。 [1]\n\n具体的な設計に落とし込むため、次の点を教えてください。\n\n- エージェント種別（サービスエージェント／社内従業員向けエージェントなど）\n- 利用チャネル（認証済み顧客／未認証・公開サイト／社内Salesforce画面）\n- 主なアクション（参照のみ／ケース作成・更新／外部連携など）\n\n\n### References\n\n[0] [Agentforceの権限セットとは？AIエージェントに渡す範囲の ...](https://cross-com.jp/agentforce-permission-set/) — AIエージェントへ権限を渡す前に整える4つの設定. 設定1対象のデータの共有ルールを確認する; AIエージェントの権限を運用する4つの手順. 手順1権限を渡す申請の 手順2追加した権限の理由\n\n[1] [サービスエージェントアクセスの設定 \\| Salesforce ヘルプ](https://help.salesforce.com/s/articleView?id=ai.agent_user.htm&language=ja&type=5) — Agentforce サービスエージェント: 最小権限の原則でエージェントユーザー\\(EinsteinServiceAgent ユーザー\\)を設定し、データアクセスを制御。\n\n[2] [【Salesforce Agentforce入門】AIエージェントの仕組みと作成 ...](https://note.com/samuraijuku_biz/n/n08b3a08e8d5d) — 必要な権限について Agentforceを使用するには、Sales CloudやService Cloudライセンスの他にAgentforceアドオンが必要です。料金形態については公式サイトをご確認ください。 ユーザーで実装しています。\n"
+}

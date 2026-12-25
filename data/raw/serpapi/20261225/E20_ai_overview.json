@@ -1,0 +1,304 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d68f5b698152a20df89",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/TaKF4JYEYqhJXJLQiNPSHZKgyS6OVWxSaYS9wKfPmhQ/6b2e1d68f5b698152a20df89.json",
+    "markdown_endpoint": "https://serpapi.com/searches/TaKF4JYEYqhJXJLQiNPSHZKgyS6OVWxSaYS9wKfPmhQ/6b2e1d68f5b698152a20df89.md",
+    "created_at": "2026-12-25 07:38:16 UTC",
+    "processed_at": "2026-12-25 07:38:16 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&sourceid=chrome&hl=ja&yv=3&cs=0&ei=Zx0ua5PMIZDe5NoPyp_QqAo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%A7%E6%88%90%E6%9E%9C%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%96%B6%E6%A5%AD%E7%B5%84%E7%B9%94%E3%81%AE%E6%B4%BB%E7%94%A8%E4%BA%8B%E4%BE%8B%E3%82%92%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&mlro=0a7s68guROFGUVwF9fvQB4me0UZQ-TWULW6ADP8nSbncjdtXfzOrJBQV3JGu37bTsz7V0VZytdIBfh8d3Xse71Hxm4jHk7RDZRPWWN8nuVYQUtSWCLSXIcu8nEPoTrgXRB2lQF37RO1XibwVvG-1iSGp3cgzdH7FbE7Hh3sOaVWljraC&mlros=Vs4SXPPFuuE&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjTm7XBhu6YAxUQL1kFHcoPFKUQ54gQ&vet=10ahUKEwjTm7XBhu6YAxUQL1kFHcoPFKUQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/TaKF4JYEYqhJXJLQiNPSHZKgyS6OVWxSaYS9wKfPmhQ/6b2e1d68f5b698152a20df89.html",
+    "total_time_taken": 8.17
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "nx4iRHicjVLNjtowGDz01nfo0T7tQkIMcZCsyoYElqVLwk9gUSUUnJAASczGCWz22GfpqQ_TB-jTNKHsnnuwPJpvvpmR5R8_4316_PPpc5TnJ9ltNi-XSyMUIoyDBhdJ05Nlyps7EcuMR1-lKDIeEB5lIgkaYgvDmBxO8B-9928DGFWsB8sz0SCXRIHBnqxflcJr298e1v2g_STs8rRxXqiAV3-y2SV5N_H8-G6z97usNcpL_25TEaIb-PCF0DBI852oQoCpAawCqgOzAzAGhlIDwwRG7zpqAaMFzDbAOmD0Jjb0963ODWB0E2NWi40OYJ3ah7YB7QOz2m1fNRUwgIHe181awxBgrB5VPMXARHVQ7VMB8wo-alQaq_a8ZX30sT5qwCTOBFE8XXZwWEwn1mDhXixjd3YYSgJlsXbu58vFeNmhfRuns23KD36-2r1NshFzXG00KDR9O5dvuqu46zL3H9guwr62koGuDl8TdBge9Wl_PbWXyyecFu6zs8hny954tnrgBU5NW8yzcDVlrdixNH06UVf77cU9D-7V_Wxw0nj45g91a2vqw0iTE89dxofM611bS-JKNFvZtlUUJkwyTnqUopA-OXRJqUfZhY5CRh8pm75U95gyuhWMOsNn6vTD6gjqUCi5twnkmaAdamEP-QjrWMVcg0mYlyeCEJRpRlTIvTwIRVYSGXjVT7xXFRWeA796umjxaF4O80RfsajoPNPXhTNWj9aQC9t6XDhtFDqVMifqf0kbjf0vngVVmr_x8t_HxpfvfwGgAfNh"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceを活用して成果を出している営業組織では、リード対応の自動化、商談準備の短縮、営業スキルの標準化の3領域で顕著な数字を上げています。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/how-it-works/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "代表的な活用事例と成果を業務プロセス別にまとめました。"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. リード開拓・初回アプローチの自動化（インサイドセールス）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "手が回っていなかった休眠リードや大量の問い合わせに対し、24時間体制でパーソナライズされたアプローチを実行している事例です。",
+        "reference_indexes": [
+          0,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "SaaStr（B2Bコミュニティ・イベント運営）: 未対応のリードに対してAgentforceが個別にパーソナライズしたメールを送信し、開封率72%・270万ドル（約4億円）の成約を達成しました。わずか3名のチームで20以上のAIエージェントを運用しています。",
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "Salesforce自社導入: 社内SDR（インサイドセールス）エージェントの導入により、3週間で80万件のリード創出を実現しました。",
+            "reference_indexes": [
+              3
+            ]
+          },
+          {
+            "snippet": "台湾製造業の事例: 3万件にのぼる大量のリード処理を2つのAIエージェントに任せることで、人間の営業担当者が商談化確度の高い顧客に集中できる体制を構築しました。",
+            "reference_indexes": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 商談スコア化・営業育成（フィールドセールス・マネジメント）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "単なる事務作業の代行にとどまらず、AIを「優秀なマネージャー」として組み込み、組織全体の成約率を引き上げている事例です。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "国内企業の活用事例（Salesforce公式事例）: 日報の自動生成に加え、AIが商談のスコア化や受注・失注理由の分析・レビューを実施。属人化していたノウハウを全社員に共有することで、受注率15ポイント向上、商談化率24ポイント向上、日報作成時間45分短縮を達成しました。",
+            "snippet_links": [
+              {
+                "text": "Salesforce公式事例",
+                "link": "https://www.salesforce.com/jp/news/stories/video/jaroc-customer-briefing/"
+              }
+            ]
+          },
+          {
+            "snippet": "ソフトウェア企業の事例: 顧客のWeb閲覧履歴や資料ダウンロード行動をAIが分析してリードを自動ランク付けし、最適なタイミングで営業へ通知することで、無駄なコールドアプローチを削減しています。",
+            "reference_indexes": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 商談前の情報収集・提案準備の効率化"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "商談前のリサーチや仮説構築をAIに任せ、人間は「顧客固有の深い事情のヒアリング」に時間を使う役割分担で成果を出しています。",
+        "reference_indexes": [
+          2
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "B2B営業組織の事例（Cross-com）: 引合いが入った段階で、Agentforceが「相手企業の要約」「課題の仮説」「過去の類似案件」「初回ヒアリングの質問案」を自動生成。価格決定や最終提案の判断は人が持ち続けることで、準備工数を減らしつつ提案の質を高めています。",
+            "snippet_links": [
+              {
+                "text": "Cross-com",
+                "link": "https://cross-com.jp/sales-ai-case-study/"
+              }
+            ]
+          },
+          {
+            "snippet": "Agentforce Coworkerの活用: 従来1〜3時間かかっていた商談前の企業調査やアカウントブリーフィングを、5〜10分程度に短縮しています。",
+            "reference_indexes": [
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "成果を出している組織の共通点"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "成功のポイント",
+            "具体的な取り組み"
+          ],
+          [
+            "業務の切り分け",
+            "「情報収集・下書き・一次対応」はAIに任せ、「値引き判断・契約合意・最終文面確認」は人が担う線引きを明確にしている。"
+          ],
+          [
+            "スモールスタート",
+            "いきなり複雑な交渉を任せず、効果測定がしやすい「リード育成」や「商談準備」から導入している。"
+          ],
+          [
+            "データ基盤の整備",
+            "AIが正確な回答を出せるよう、過去の商談メモや提案書をCRM内の1か所に集約している。"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "成功のポイント"
+            },
+            {
+              "snippet": "具体的な取り組み"
+            }
+          ],
+          [
+            {
+              "snippet": "業務の切り分け"
+            },
+            {
+              "snippet": "「情報収集・下書き・一次対応」はAIに任せ、「値引き判断・契約合意・最終文面確認」は人が担う線引きを明確にしている。"
+            }
+          ],
+          [
+            {
+              "snippet": "スモールスタート"
+            },
+            {
+              "snippet": "いきなり複雑な交渉を任せず、効果測定がしやすい「リード育成」や「商談準備」から導入している。"
+            }
+          ],
+          [
+            {
+              "snippet": "データ基盤の整備"
+            },
+            {
+              "snippet": "AIが正確な回答を出せるよう、過去の商談メモや提案書をCRM内の1か所に集約している。"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "成功のポイント": "業務の切り分け",
+            "具体的な取り組み": "「情報収集・下書き・一次対応」はAIに任せ、「値引き判断・契約合意・最終文面確認」は人が担う線引きを明確にしている。"
+          },
+          {
+            "成功のポイント": "スモールスタート",
+            "具体的な取り組み": "いきなり複雑な交渉を任せず、効果測定がしやすい「リード育成」や「商談準備」から導入している。"
+          },
+          {
+            "成功のポイント": "データ基盤の整備",
+            "具体的な取り組み": "AIが正確な回答を出せるよう、過去の商談メモや提案書をCRM内の1か所に集約している。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "貴社の状況に合わせてより具体的な事例や導入ステップをお伝えできます。よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "営業スタイル（インサイドセールス中心、フィールドセールス中心、代理店営業など）"
+          },
+          {
+            "snippet": "現在最も課題に感じている業務（リード対応の遅れ、商談準備の負担、属人化など）"
+          },
+          {
+            "snippet": "既存のSalesforce活用状況（すでに導入済み、これから検討など）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce Customer Stories",
+        "link": "https://www.salesforce.com/agentforce/customer-stories/",
+        "snippet": "# These companies are unleashing digital labor with Agentforce * Customer Story Agentic outreach turns SaaStr's warm leads into $2.7 million in sales See how SaaSt...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1br_xOKLJ5ti39P4PxGrzLpaYXi7SiMUVaOt43j-Wvptmfqhr2FzzcPWa1wUG8_GD_-_IwSAXXhfoNqd_aHopA850WELpoqqAGvdcnS0"
+      },
+      {
+        "index": 1,
+        "title": "【Agentforce事例】AIが社員を育てる！？受注率15ptアップの裏側",
+        "link": "https://www.salesforce.com/jp/news/stories/video/jaroc-customer-briefing/",
+        "snippet": "# 【Agentforce事例】AIが社員を育てる！？受注率15ptアップの裏側 | Salesforce 日報作成の自動化にとどまらず、商談のスコア化やAIによる叱咤激励、ナレッジ共有まで──AIを単なるツールではなく「優秀な社員・マネージャー」として組織に組み込む、中小企業必見の新しいAI共生アプローチをご紹介します。 ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTub0GreZU2uL5lD07_StqTaHt4iTsV5JJ2kAGAw3Tlo40NGCdpopPq_slADCd3EN7GjT90mF3oU7JAi7Wz5RCaG275naKsXfOgfJRQNdg"
+      },
+      {
+        "index": 2,
+        "title": "営業のAI活用事例｜自社の営業でAgentforceを使ってわかった ...",
+        "link": "https://cross-com.jp/sales-ai-case-study/",
+        "snippet": "# 営業のAI活用事例｜自社の営業でAgentforceを使ってわかったこと * 営業のAI活用事例｜自社のAgentforceでわかった3点 点①商談前の準備がいちばん変わった 点②材料集めを任せると顧客固有の事情を聞く時間が残る 点③任せる前にデータの置き場所と人の判断を決める * 営業のAI活用事例を読む前の3つの前提...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6fO0p_gKVa3NARclJ5AqM1V1EoK4tSgPY4aXtBDHr3ugfaMc8Fmkap0KSd_0uFrGbpqoNOvg6vKxIzHuddW8sX0Vlo_O_bFgV8xetkOM"
+      },
+      {
+        "index": 3,
+        "title": "Salesforce Agentforce Use Cases for Sales Explained",
+        "link": "https://www.saleswingsapp.com/agentforce/salesforce-agentforce-use-cases-for-sales/",
+        "snippet": "# SECTION 1: Foundation (Understanding Agentforce for Sales) * FAQ 8: Which Agentforce use case should a sales team launch first? Start with the use case that has ...",
+        "source": "SalesWings",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.saleswingsapp.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6oGjXz1gv0kE9i-4-uNBPyJwk4t13cWm78X6yExcFOnSVxCxjusvlrRUGIhxFbGNBvsRRhwyljoKUN5zcKI0V7NnPbA4YBxLAiyt_TIE"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce事例 - YouTube",
+        "link": "https://www.youtube.com/playlist?list=PL8PorHNw8244gD5mDyFzlIr6HPq3ycr3v",
+        "snippet": "【Agentforce事例】3万件のリードをAIが処理！2つのAIエージェントが変えた台湾製造業の営業現場 | Salesforce. セールスフォース・ジャパン. 429 views • 3 weeks ago.",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkR9mmYNc5drzzo4ZJLfkGUaU4TPzb10We6KUoNxKc5BeqPVYMzcWom3dYddfnxixdJWW4kFMJdiyfsCAvK8yYX65bTt84HT5ZaWOhXs0"
+      },
+      {
+        "index": 5,
+        "title": "Salesforce Agentforce Success Stories | valantic blog",
+        "link": "https://www.valantic.com/en/blog/agentforce-success-stories-industries/",
+        "snippet": "Companies across various industries are benefiting from intelligent AI agents that automate processes, relieve teams, and significantly improve the customer experi...",
+        "source": "valantic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.valantic.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYF3CQcQn9kghCPVKpbF9TJRLvp3Zlc91ja4xy1do8Lu23km6tGLEalLmd1v2i4cm30DnBqejyiS_ECYeVCCnkTLXvUw"
+      },
+      {
+        "index": 6,
+        "title": "A Curated Guide to Sales Use Cases for Agentforce Coworker!",
+        "link": "https://www.youtube.com/watch?v=AdTHCmRgGWo",
+        "snippet": "Agentforce Coworkerの営業活用ユースケース集を解説。事前準備の調査が1時間から3時間から5分から10分に短縮可能。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/searches/6b2e1d68f5b698152a20df89/images/TdgBmDqirKYHSoWSMBKBI8o-OSEbFAfa6iQB5lVns2WVr7MD9FPyUYGc9mbbKZkq.jpg",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO_ZCBDCdnzCQuouVAc8HSoiUd9STJFGdhPBJhGrZJkV7mF0Imrbiblh9_4DmcwnEHTywBYS27i-0cpAPvsnzbO6bnvknN6BnC6bqGu74"
+      },
+      {
+        "index": 7,
+        "title": "Agentforceの具体的な活用事例と未来の営業像【Salesforce】",
+        "link": "https://service.digital.panasonic.co.jp/column/salesforce-agentforce-3",
+        "snippet": "Agentforce（エージェントフォース）の機能や活用法が実際のビジネスシーンでどのように役立つのかを、具体的な事例を通してご紹介します。",
+        "source": "Panasonic Holdings Corporation",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://service.digital.panasonic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnsBEE1HjZY6AaFBehG_RPqBFupMsFu9UgMAKmB8DWEMRwFfgVvI2AH0VDdP_FB4Vrtt39lguu07463rM"
+      }
+    ]
+  }
+}

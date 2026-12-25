@@ -1,0 +1,325 @@
+{
+  "search_metadata": {
+    "id": "6b2e1db145a66acaa783b89b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/V2sShSPD5mhmR_0NamfDv0iAdy1Wxycu5f4QxzK7W7M/6b2e1db145a66acaa783b89b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/V2sShSPD5mhmR_0NamfDv0iAdy1Wxycu5f4QxzK7W7M/6b2e1db145a66acaa783b89b.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/V2sShSPD5mhmR_0NamfDv0iAdy1Wxycu5f4QxzK7W7M/6b2e1db145a66acaa783b89b.json_with_pixel_position",
+    "created_at": "2026-12-25 07:39:29 UTC",
+    "processed_at": "2026-12-25 07:39:29 UTC",
+    "google_url": "https://www.google.com/search?q=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&oq=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/V2sShSPD5mhmR_0NamfDv0iAdy1Wxycu5f4QxzK7W7M/6b2e1db145a66acaa783b89b.html",
+    "total_time_taken": 11.33
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "バイヤーイネーブルメントとは？BtoBの購買体験をAIでどう変える？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "バイヤーイネーブルメントとは？BtoBの購買体験をAIでどう変える？",
+    "total_results": 1740,
+    "time_taken_displayed": 0.15,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "バイヤーイネーブルメントとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "FuzuxnicXZPPbqs4FIc38yrpqnOLMbShUjWCxBAScArENvEmAhxKgwn5Wwi7eZd5qnma8e20V5pZfP59sn10LFnnz7_k-77--7dZdbkczs8PD13X_Xhr2ze5_VG0zUN2vu2Lh7KV7-UfW3kqXibHaBp6CHIplsyTZUItnqD5lNYxK1Le5cTyMlRdxeBgijggkD5i6dbxjsA8jW4krUxOiyEhloYR3ocMAQ7wdUmsc44qyIHf473YCXrwsxU-Jl5PV2kLMylCrFdaofVxXku8JqBkTF5DJBhxD3UyuIiv6G3LZCsoXhaSzldQcipRR7QxwLV7TnU3C6Hf0SYys7o_ZwgTwQpzrYGzmMUkag5MeHWfS6wTSjvRUB_XZpAMosN6fcODmwYp0QNmBQU4LHK01rZNqCeIOhHlq5yBCjPtQj2qJ557yzXrGOumX7B1T1x8woMgHMV1vrf7tX5YJlD2BNCPKBXXeDaHsYcpJnLCIb5mgA7qXT7zxIk0YL8l3RCQ-TWZRTrWY4NDp8lZvCyYkHk6n2eIdIWnQZLyKYHxx2pwOlZbHR2cW-xWh2jnHJPZoVzp4y6Hji9W7pHuxWUNwr4ArRmiS5lR8R6l4UC0Q0uAe8K7-DXZoRvzDnGwqtYF62XBapPXtSnSyoh3HIWelUYQTyIaL_iUS6J3MNY7c133h6XLJxGYe6gSuuoP1gkIYo1Xa2b2YoajotZg3lhO1rcBl-4kq-cn9ZePsYvuji8jBEdjOLK0T9FHtvG180ucyf-PxtP_Hqnyx-8q51vA9x34XTX-FDCyf4k7QsbImY4s83vn6Uss60vGzgi6d83PmbB9w-zmkc1sO7OdzvZtx-Zvjr1QuVAZqAxax37zUWcj56bQ3hA0jGVkGIta5U_GX47_9SVTnBSVYlD4huG1ig8z0KnKvYIrgldL9ViqHluVpcpSZXT3Obsvm7K5PDeZkPcbtbbPW3G_eRfPnyO9-XC0a_b7wnOzbH-8nF9P4dO-tesNuN_051P5bM9en67lo3njSf96cd_FsWyeYMaPF9uRfZgAewRt8GSNwdiAY83UrH8AysxVaQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=FuzuxnicXZPPbqs4FIc38yrpqnOLMbShUjWCxBAScArENvEmAhxKgwn5Wwi7eZd5qnma8e20V5pZfP59sn10LFnnz7_k-77--7dZdbkczs8PD13X_Xhr2ze5_VG0zUN2vu2Lh7KV7-UfW3kqXibHaBp6CHIplsyTZUItnqD5lNYxK1Le5cTyMlRdxeBgijggkD5i6dbxjsA8jW4krUxOiyEhloYR3ocMAQ7wdUmsc44qyIHf473YCXrwsxU-Jl5PV2kLMylCrFdaofVxXku8JqBkTF5DJBhxD3UyuIiv6G3LZCsoXhaSzldQcipRR7QxwLV7TnU3C6Hf0SYys7o_ZwgTwQpzrYGzmMUkag5MeHWfS6wTSjvRUB_XZpAMosN6fcODmwYp0QNmBQU4LHK01rZNqCeIOhHlq5yBCjPtQj2qJ557yzXrGOumX7B1T1x8woMgHMV1vrf7tX5YJlD2BNCPKBXXeDaHsYcpJnLCIb5mgA7qXT7zxIk0YL8l3RCQ-TWZRTrWY4NDp8lZvCyYkHk6n2eIdIWnQZLyKYHxx2pwOlZbHR2cW-xWh2jnHJPZoVzp4y6Hji9W7pHuxWUNwr4ArRmiS5lR8R6l4UC0Q0uAe8K7-DXZoRvzDnGwqtYF62XBapPXtSnSyoh3HIWelUYQTyIaL_iUS6J3MNY7c133h6XLJxGYe6gSuuoP1gkIYo1Xa2b2YoajotZg3lhO1rcBl-4kq-cn9ZePsYvuji8jBEdjOLK0T9FHtvG180ucyf-PxtP_Hqnyx-8q51vA9x34XTX-FDCyf4k7QsbImY4s83vn6Uss60vGzgi6d83PmbB9w-zmkc1sO7OdzvZtx-Zvjr1QuVAZqAxax37zUWcj56bQ3hA0jGVkGIta5U_GX47_9SVTnBSVYlD4huG1ig8z0KnKvYIrgldL9ViqHluVpcpSZXT3Obsvm7K5PDeZkPcbtbbPW3G_eRfPnyO9-XC0a_b7wnOzbH-8nF9P4dO-tesNuN_051P5bM9en67lo3njSf96cd_FsWyeYMaPF9uRfZgAewRt8GSNwdiAY83UrH8AysxVaQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmQxSkRNRXd0YUhrd2VYWmxZM2N6WTBSYU1rOHdWRVZwVDBORkxXTTBRalUwTWtoTGRtVXlMVmhQUm5ObFZ6bEdkMHBJU25CMlRHMDFXVmhrV1V4Tk1GOWtSbTR3UlU5Sk9UZDZSRkZyT0VSTVJsQkZkMDVuVFRNMFVSSVhka0l3ZFdFdFMwZEdZV0Z1Y1hSelVISk5OMjV2UVdzYUlrRklUakJGTjBVMWMwSjRiV1pJVEU1Wk5USlNiSGRTVERCRllsRllPSFpUUVhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTktmTnc4NFhIVGtzZk5RTFJIQWN6cUJiSWVOMDk3M0x4YTRYSHp3c2ZObXg4M2R5ZzhibHdCeE9zVmtrcnlrNENNZFFvdk51OTVzV203d3BPOWsxLXVtQXpVT0VraE1STW9zUnlJVno1dWJGTjR1cVR6Y1dQSDQ2WnVBWTVhYXhkRmV3QSIsInF1ZXN0aW9uIjoi44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OI44Go44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiYzVOU2U5dzg0WEhUa3NmTlFMUkhBY3pxQmJJZU4wOTczTHhhNFhIendzZk5teDgzZHdBQSIsImJzIjoiYy1OSzVqSl8zRHpoY2RPU3g4MUF0QWZNNkFVeG1xYzlibDc5dUhuaDQtYk5qNXM3SGpldWVOeTRfc25lcVk4Ymx6OXVuUG00c2R2ZVNFTktEVm1yQXBwZUJiaG1BVVlBIiwiaWQiOiJmY192QjB1YS1LR0ZhYW5xdHNQck03bm9Ba18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmQxSkRNRXd0YUhrd2VYWmxZM2N6WTBSYU1rOHdWRVZwVDBORkxXTTBRalUwTWtoTGRtVXlMVmhQUm5ObFZ6bEdkMHBJU25CMlRHMDFXVmhrV1V4Tk1GOWtSbTR3UlU5Sk9UZDZSRkZyT0VSTVJsQkZkMDVuVFRNMFVSSVhka0l3ZFdFdFMwZEdZV0Z1Y1hSelVISk5OMjV2UVdzYUlrRklUakJGTjBVMWMwSjRiV1pJVEU1Wk5USlNiSGRTVERCRllsRllPSFpUUVhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTktmTnc4NFhIVGtzZk5RTFJIQWN6cUJiSWVOMDk3M0x4YTRYSHp3c2ZObXg4M2R5ZzhibHdCeE9zVmtrcnlrNENNZFFvdk51OTVzV203d3BPOWsxLXVtQXpVT0VraE1STW9zUnlJVno1dWJGTjR1cVR6Y1dQSDQ2WnVBWTVhYXhkRmV3QSIsInF1ZXN0aW9uIjoi44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OI44Go44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiYzVOU2U5dzg0WEhUa3NmTlFMUkhBY3pxQmJJZU4wOTczTHhhNFhIendzZk5teDgzZHdBQSIsImJzIjoiYy1OSzVqSl8zRHpoY2RPU3g4MUF0QWZNNkFVeG1xYzlibDc5dUhuaDQtYk5qNXM3SGpldWVOeTRfc25lcVk4Ymx6OXVuUG00c2R2ZVNFTktEVm1yQXBwZUJiaG1BVVlBIiwiaWQiOiJmY192QjB1YS1LR0ZhYW5xdHNQck03bm9Ba18xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "5OiIWXicjVLLsppAFFzkO7KE1VV5KYNVU6kZBV9XI1xvjG4oHJCH4AiDIC7zLVlllx_JB-RrgpZYlayymJo-fU736Zqab9_j8Hj4_UEK8vzE-p1OWZZtn1I_9tqEJh2HVUfS2dOYZST45McwOvGMnjPihS4kQUYT71E_qjbd8UE95vBVAWWeMCjwXggLLJyd1mxkOM4xzdkym6tHig783R_a-yTvJ44bv9ih28fSNK_cF7smaN9z-RRyuswBmdOEO5A4pDyYJ8CDf1tg-HerlvcaFW6A2MzIjQrcgcihJzA43biZaAbOKW5YndPBTXZzr4HEYZXTFQ4POa320m56TX5k0iQ0aXRqA7QHAHWq7i02eDLgoQP4uZpP4oxCwVF2eJAHpu2vvWmColVUxgoLr4Vmj-zhWxYUW5fIXSAb82XvaLjjwpJWVqqi7VQ3Cr0XTKPsggxmieHi4i_G_oqC9_xVfC8mLWtlenhCllV-ZSSNKqzTFXBN4HfXe0WWllsWryzVO42sda6HG7c1OJBETs_C18yblJEbGGbri4re4vlQ3ab-haB7aAZ3eLYYzzYHZNdMRuAAIcVHCxOtEXIQLtHUx2iGsJXW9yvCaEcxMscbZA79-lBkIp4Rx_ZYAZW9IgFHcRWgAhEQmU_8vDpBTeDZMYMiT5zc82lWQeY59Y9tiYLIF55bv1zwPtPLKBQ_X0_BubdBl3VykKgxfrseR1vT7Cq-WU_mUPyv0XY7_EEyr97m2k7-69D--PMP2HX9GA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=5OiIWXicjVLLsppAFFzkO7KE1VV5KYNVU6kZBV9XI1xvjG4oHJCH4AiDIC7zLVlllx_JB-RrgpZYlayymJo-fU736Zqab9_j8Hj4_UEK8vzE-p1OWZZtn1I_9tqEJh2HVUfS2dOYZST45McwOvGMnjPihS4kQUYT71E_qjbd8UE95vBVAWWeMCjwXggLLJyd1mxkOM4xzdkym6tHig783R_a-yTvJ44bv9ih28fSNK_cF7smaN9z-RRyuswBmdOEO5A4pDyYJ8CDf1tg-HerlvcaFW6A2MzIjQrcgcihJzA43biZaAbOKW5YndPBTXZzr4HEYZXTFQ4POa320m56TX5k0iQ0aXRqA7QHAHWq7i02eDLgoQP4uZpP4oxCwVF2eJAHpu2vvWmColVUxgoLr4Vmj-zhWxYUW5fIXSAb82XvaLjjwpJWVqqi7VQ3Cr0XTKPsggxmieHi4i_G_oqC9_xVfC8mLWtlenhCllV-ZSSNKqzTFXBN4HfXe0WWllsWryzVO42sda6HG7c1OJBETs_C18yblJEbGGbri4re4vlQ3ab-haB7aAZ3eLYYzzYHZNdMRuAAIcVHCxOtEXIQLtHUx2iGsJXW9yvCaEcxMscbZA79-lBkIp4Rx_ZYAZW9IgFHcRWgAhEQmU_8vDpBTeDZMYMiT5zc82lWQeY59Y9tiYLIF55bv1zwPtPLKBQ_X0_BubdBl3VykKgxfrseR1vT7Cq-WU_mUPyv0XY7_EEyr97m2k7-69D--PMP2HX9GA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "バイヤーイネーブルメントとは？AIで購買体験を変える設計と ...",
+      "link": "https://cross-com.jp/buyer-enablement/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/buyer-enablement/&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECCYQAQ&usg=AOvVaw0Z0N4EwulKp7rwESj2NKtA",
+      "displayed_link": "https://cross-com.jp › buyer-enablement",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/08/16",
+      "snippet": "バイヤーイネーブルメントとは、売り手が売りやすくするのではなく、買い手が社内で意思決定を進めやすくするための設計です。",
+      "snippet_highlighted_words": [
+        "バイヤーイネーブルメント"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "バイヤーイネーブルメントとは、売り手が売りやすくするのではなく、買い手が社内で意思決定を進めやすくするための設計です。",
+          "source_info_link": "https://cross-com.jp/buyer-enablement/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL2Nyb3NzLWNvbS5qcC9idXllci1lbmFibGVtZW50LxIEGgIIABrKBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCmBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBURTMZAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVsz_GQBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVsz_GQBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFUJVAEAqCgoD44GuFQAAAAAqFQoG6LO86LK3FZqHu0AaBuizvOWFpSoNCgbkvZPpqJMVKNalQCoKCgPjgpIVAAAAACoWCgJhaRV8mp5AGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVGMiEPRoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixWEW4BAGgnjgYvjgYjjgosaBuWkieabtDImaHR0cHM6Ly9jcm9zcy1jb20uanAvYnV5ZXItZW5hYmxlbWVudC86czxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_vvJ88Yj5BSTwvYj7jgac8Yj7os7zosrfkvZPpqJM8L2I-44KSPGI-5aSJ44GI44KLPC9iPuioreioiOOBqCAuLi5CuAE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-44Go44Gv44CB5aOy44KK5omL44GM5aOy44KK44KE44GZ44GP44GZ44KL44Gu44Gn44Gv44Gq44GP44CB6LK344GE5omL44GM56S-5YaF44Gn5oSP5oCd5rG65a6a44KS6YCy44KB44KE44GZ44GP44GZ44KL44Gf44KB44Gu6Kit6KiI44Gn44GZ44CCSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL2Nyb3NzLWNvbS5qcC9idXllci1lbmFibGVtZW50LxIEGgIIABrKBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCmBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBURTMZAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVsz_GQBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVsz_GQBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFUJVAEAqCgoD44GuFQAAAAAqFQoG6LO86LK3FZqHu0AaBuizvOWFpSoNCgbkvZPpqJMVKNalQCoKCgPjgpIVAAAAACoWCgJhaRV8mp5AGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVGMiEPRoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixWEW4BAGgnjgYvjgYjjgosaBuWkieabtDImaHR0cHM6Ly9jcm9zcy1jb20uanAvYnV5ZXItZW5hYmxlbWVudC86czxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_vvJ88Yj5BSTwvYj7jgac8Yj7os7zosrfkvZPpqJM8L2I-44KSPGI-5aSJ44GI44KLPC9iPuioreioiOOBqCAuLi5CuAE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-44Go44Gv44CB5aOy44KK5omL44GM5aOy44KK44KE44GZ44GP44GZ44KL44Gu44Gn44Gv44Gq44GP44CB6LK344GE5omL44GM56S-5YaF44Gn5oSP5oCd5rG65a6a44KS6YCy44KB44KE44GZ44GP44GZ44KL44Gf44KB44Gu6Kit6KiI44Gn44GZ44CCSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 2,
+      "title": "バイヤーイネーブルメントとは？買い手が「買える状態」を ...",
+      "link": "https://uruteq.logly.co.jp/blog/buyer-enablement/buyer-enablement-guide/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://uruteq.logly.co.jp/blog/buyer-enablement/buyer-enablement-guide/&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECB8QAQ&usg=AOvVaw3fCkn4C4sq-7aEJyiBEzc2",
+      "displayed_link": "https://uruteq.logly.co.jp › ブログ › Buyer Enablement",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEX___-53f8bpv8pqf9Ytv9cuP8OpP_o9P-Myf-2us1OW49VYZNaZpbq6_DO0d1NWo8AInQAJnUAEm-Fja5EUooAHXIQLHgAH3MAJ3axtco8TIdCUYrW2eOLkrL4-PoABG0ULnmXnbmZWo0lAAAAoklEQVR4AdXQRQLDIBAF0F-P4xCX-x-ywlD3Zd5qBB3cWCxX3nKB19bnBet3C1bBrBdstktvu8FruyjY4R9xknpZjoKx5IixAjc4F55U0IZCw3DDBk6BCQrF_BZwUXpvv1nV-qTR10HpAv9oFel65CrI0XeKtLDGeUOHRFIoU3QDhWZ88wvlbDCPBdwSo6DPCzSUsYRj4hSNLeIQ8hjtGMLpAI7dKTtBYs-BAAAAAElFTkSuQmCC.png",
+      "date": "2026/03/11",
+      "snippet": "Gartnerが2026年3月に発表した調査では、BtoBバイヤーの67%が「営業担当者なしの購買体験」を好むと回答しています。さらに、45%が直近の購買でAIを活用し ...",
+      "snippet_highlighted_words": [
+        "BtoBバイヤー",
+        "購買体験",
+        "購買",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Gartnerが2026年3月に発表した調査では、BtoBバイヤーの67%が「営業担当者なしの購買体験」を好むと回答しています。さらに、45%が直近の\n購買でAIを活用し ...",
+          "source_info_link": "https://uruteq.logly.co.jp/blog/buyer-enablement/buyer-enablement-guide/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEX___-53f8bpv8pqf9Ytv9cuP8OpP_o9P-Myf-2us1OW49VYZNaZpbq6_DO0d1NWo8AInQAJnUAEm-Fja5EUooAHXIQLHgAH3MAJ3axtco8TIdCUYrW2eOLkrL4-PoABG0ULnmXnbmZWo0lAAAAoklEQVR4AdXQRQLDIBAF0F-P4xCX-x-ywlD3Zd5qBB3cWCxX3nKB19bnBet3C1bBrBdstktvu8FruyjY4R9xknpZjoKx5IixAjc4F55U0IZCw3DDBk6BCQrF_BZwUXpvv1nV-qTR10HpAv9oFel65CrI0XeKtLDGeUOHRFIoU3QDhWZ88wvlbDCPBdwSo6DPCzSUsYRj4hSNLeIQ8hjtGMLpAI7dKTtBYs-BAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3VydXRlcS5sb2dseS5jby5qcC9ibG9nL2J1eWVyLWVuYWJsZW1lbnQvYnV5ZXItZW5hYmxlbWVudC1ndWlkZS8SBBoCCAAajgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6gUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVqM2JQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFYqjh0AaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFYqjh0AaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhXKzo1AKgoKA-OBrhUAAAAAKhUKBuizvOiytxXXUeE_Ggbos7zlhaUqDQoG5L2T6aiTFa4nrz8qCgoD44KSFQAAAAAqFgoCYWkVpe8bQBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFehUWz4aA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVAAAAABoJ44GL44GI44KLGgblpInmm7QySGh0dHBzOi8vdXJ1dGVxLmxvZ2x5LmNvLmpwL2Jsb2cvYnV5ZXItZW5hYmxlbWVudC9idXllci1lbmFibGVtZW50LWd1aWRlLzpcPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr--8n-iyt-OBhOaJi-OBjOOAjOiyt-OBiOOCi-eKtuaFi-OAjeOCkiAuLi5C8QFHYXJ0bmVy44GMMjAyNuW5tDPmnIjjgavnmbrooajjgZfjgZ_oqr_mn7vjgafjga_jgIE8Yj5CdG9C44OQ44Kk44Ok44O8PC9iPuOBrjY3JeOBjOOAjOWWtualreaLheW9k-iAheOBquOBl-OBrjxiPuizvOiyt-S9k-mokzwvYj7jgI3jgpLlpb3jgoDjgajlm57nrZTjgZfjgabjgYTjgb7jgZnjgILjgZXjgonjgavjgIE0NSXjgYznm7Tov5Hjga48Yj7os7zosrc8L2I-44GnPGI-QUk8L2I-44KS5rS755So44GXJm5ic3A7Li4uSgPjga9KA-OBqEoD44GuSgPjgadKA-OCkiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3VydXRlcS5sb2dseS5jby5qcC9ibG9nL2J1eWVyLWVuYWJsZW1lbnQvYnV5ZXItZW5hYmxlbWVudC1ndWlkZS8SBBoCCAAajgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6gUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVqM2JQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFYqjh0AaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFYqjh0AaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhXKzo1AKgoKA-OBrhUAAAAAKhUKBuizvOiytxXXUeE_Ggbos7zlhaUqDQoG5L2T6aiTFa4nrz8qCgoD44KSFQAAAAAqFgoCYWkVpe8bQBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFehUWz4aA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVAAAAABoJ44GL44GI44KLGgblpInmm7QySGh0dHBzOi8vdXJ1dGVxLmxvZ2x5LmNvLmpwL2Jsb2cvYnV5ZXItZW5hYmxlbWVudC9idXllci1lbmFibGVtZW50LWd1aWRlLzpcPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr--8n-iyt-OBhOaJi-OBjOOAjOiyt-OBiOOCi-eKtuaFi-OAjeOCkiAuLi5C8QFHYXJ0bmVy44GMMjAyNuW5tDPmnIjjgavnmbrooajjgZfjgZ_oqr_mn7vjgafjga_jgIE8Yj5CdG9C44OQ44Kk44Ok44O8PC9iPuOBrjY3JeOBjOOAjOWWtualreaLheW9k-iAheOBquOBl-OBrjxiPuizvOiyt-S9k-mokzwvYj7jgI3jgpLlpb3jgoDjgajlm57nrZTjgZfjgabjgYTjgb7jgZnjgILjgZXjgonjgavjgIE0NSXjgYznm7Tov5Hjga48Yj7os7zosrc8L2I-44GnPGI-QUk8L2I-44KS5rS755So44GXJm5ic3A7Li4uSgPjga9KA-OBqEoD44GuSgPjgadKA-OCkiICEAFIAFgAaAA",
+      "source": "URUTEQ"
+    },
+    {
+      "position": 3,
+      "title": "2026年の営業トレンド｜AI×営業の最新動向",
+      "link": "https://www.coleta.jp/digitalsalesnavi/sales-trend-2026",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.coleta.jp/digitalsalesnavi/sales-trend-2026&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECCMQAQ&usg=AOvVaw2NTWGCh1UT0idnwSZGbuno",
+      "displayed_link": "https://www.coleta.jp › digitalsalesnavi › sales-trend-2026",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAs0lEQVR4AWJwL_ABtFvGRgCCMBRdw1FYwMJFGMM7tsgqDsEaTECP0bPI_YbohaMwxWvk9D8EEqbiAq9fcAEXcIGw7huTmSYoTBoiAOEHBCOVWcwEIJwg7GDS87zKMXOBa1YQHjp_J1kLkObjcilMBWDT6dfYUKDi-v5OoMwUwB0eOqflxlogCoGsOKrFvhBBEYKxAMUoWglgSFOQR_YCnClCI5sRdkQSxK8Fyi8kLuACLnACBYFdobVl6PwAAAAASUVORK5CYII.png",
+      "snippet": "バイヤーイネーブルメントとは、購買者が社内稟議を通し、意思決定を完了するまでのプロセスを支援する考え方である。 BtoB購買者の73%は、自社に関連性の低いアウト ...",
+      "snippet_highlighted_words": [
+        "バイヤーイネーブルメント",
+        "購買",
+        "BtoB購買"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "バイヤーイネーブルメントとは、購買者が社内稟議を通し、意思決定を完了するまでのプロセスを支援する考え方である。 BtoB購買\n者の73%は、自社に関連性の低いアウト ...",
+          "source_info_link": "https://www.coleta.jp/digitalsalesnavi/sales-trend-2026",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAs0lEQVR4AWJwL_ABtFvGRgCCMBRdw1FYwMJFGMM7tsgqDsEaTECP0bPI_YbohaMwxWvk9D8EEqbiAq9fcAEXcIGw7huTmSYoTBoiAOEHBCOVWcwEIJwg7GDS87zKMXOBa1YQHjp_J1kLkObjcilMBWDT6dfYUKDi-v5OoMwUwB0eOqflxlogCoGsOKrFvhBBEYKxAMUoWglgSFOQR_YCnClCI5sRdkQSxK8Fyi8kLuACLnACBYFdobVl6PwAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3d3dy5jb2xldGEuanAvZGlnaXRhbHNhbGVzbmF2aS9zYWxlcy10cmVuZC0yMDI2EgQaAggAGoYGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOIFCAgQABgAIAAqGgoM44OQ44Kk44Ok44O8FZubYT8aBWJ1eWVyKiIKD-OCpOODjeODvOODluODqxUvzIY_GgplbmFibGVtZW50KhwKCeODoeODs-ODiBUvzIY_GgplbmFibGVtZW50KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKgsKBGJ0b2IVt6DYPyoKCgPjga4VAAAAACoVCgbos7zosrcVhNJdQBoG6LO85YWlKg0KBuS9k-mokxXn-YM_KgoKA-OCkhUAAAAAKhYKAmFpFUvdgUAaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKiEKBuOBqeOBhhUNhTM_GgPli5UaA-WQjBoD5aCCGgPpgZMqIwoJ5aSJ44GI44KLFV2ojz4aCeOBi-OBiOOCixoG5aSJ5pu0MjdodHRwczovL3d3dy5jb2xldGEuanAvZGlnaXRhbHNhbGVzbmF2aS9zYWxlcy10cmVuZC0yMDI2OlUyMDI25bm044Gu5Za25qWt44OI44Os44Oz44OJ772cPGI-QUk8L2I-w5fllrbmpa3jga7mnIDmlrDli5XlkJEgLSDjgrPjg6zjgr8gZm9yIFNhbGVzQoECPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr-OAgTxiPuizvOiytzwvYj7ogIXjgYznpL7lhoXnqJ_orbDjgpLpgJrjgZfjgIHmhI_mgJ3msbrlrprjgpLlrozkuobjgZnjgovjgb7jgafjga7jg5fjg63jgrvjgrnjgpLmlK_mj7TjgZnjgovogIPjgYjmlrnjgafjgYLjgovjgIIgPGI-QnRvQuizvOiytzwvYj7ogIXjga43MyXjga_jgIHoh6rnpL7jgavplqLpgKPmgKfjga7kvY7jgYTjgqLjgqbjg4gmbmJzcDsuLi5KA-OCkkoD44GuSgPjgahKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3d3dy5jb2xldGEuanAvZGlnaXRhbHNhbGVzbmF2aS9zYWxlcy10cmVuZC0yMDI2EgQaAggAGoYGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOIFCAgQABgAIAAqGgoM44OQ44Kk44Ok44O8FZubYT8aBWJ1eWVyKiIKD-OCpOODjeODvOODluODqxUvzIY_GgplbmFibGVtZW50KhwKCeODoeODs-ODiBUvzIY_GgplbmFibGVtZW50KgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKgsKBGJ0b2IVt6DYPyoKCgPjga4VAAAAACoVCgbos7zosrcVhNJdQBoG6LO85YWlKg0KBuS9k-mokxXn-YM_KgoKA-OCkhUAAAAAKhYKAmFpFUvdgUAaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKiEKBuOBqeOBhhUNhTM_GgPli5UaA-WQjBoD5aCCGgPpgZMqIwoJ5aSJ44GI44KLFV2ojz4aCeOBi-OBiOOCixoG5aSJ5pu0MjdodHRwczovL3d3dy5jb2xldGEuanAvZGlnaXRhbHNhbGVzbmF2aS9zYWxlcy10cmVuZC0yMDI2OlUyMDI25bm044Gu5Za25qWt44OI44Os44Oz44OJ772cPGI-QUk8L2I-w5fllrbmpa3jga7mnIDmlrDli5XlkJEgLSDjgrPjg6zjgr8gZm9yIFNhbGVzQoECPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr-OAgTxiPuizvOiytzwvYj7ogIXjgYznpL7lhoXnqJ_orbDjgpLpgJrjgZfjgIHmhI_mgJ3msbrlrprjgpLlrozkuobjgZnjgovjgb7jgafjga7jg5fjg63jgrvjgrnjgpLmlK_mj7TjgZnjgovogIPjgYjmlrnjgafjgYLjgovjgIIgPGI-QnRvQuizvOiytzwvYj7ogIXjga43MyXjga_jgIHoh6rnpL7jgavplqLpgKPmgKfjga7kvY7jgYTjgqLjgqbjg4gmbmJzcDsuLi5KA-OCkkoD44GuSgPjgahKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "source": "コレタ for Sales"
+    },
+    {
+      "position": 4,
+      "title": "バイヤーイネーブルメントとは？BtoB営業で注目される理由",
+      "link": "https://mazrica.com/product/businesslab/trend/what-is-buyerenablement/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://mazrica.com/product/businesslab/trend/what-is-buyerenablement/&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECCAQAQ&usg=AOvVaw0ckcH-LMizunYSJJolaWmG",
+      "displayed_link": "https://mazrica.com › ... › 業界トレンド・経営",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEX_____-Pb_7-z_opf_XEL_JQD_GAD_vq7_WzX_Xz3_UCz_MAD_NgD_MgD_KAD_AAD_0sz_mX7_nYH_oIX_f2L_RBz_6ub_qJ3_39j_k3X_lnj_bUz_ycL_zsL_5N7_ybz_9PH_rZ3_i3v_jXD_hGz_p5D_ZEv_d1n_r6X_2M__vLT_cV3_PxL_dVH_nI__im7_UDL_eWgvCZO_AAABE0lEQVR4AbWQVWLDMAxAba8OVIo7haEQThnuf7ihQ4O_7f0InlHsj-D8FyGeFtIw5OJJfHemZS8BEB21ev5-Irme5wdvWgoWTk1oRCxOKE0pk8aabeztRKJjxGxnbvM8LEoWJhWMrlToAB9KIleWTJMbiFCzgYY8NHJdRMoJKj5KnnioIl20EJA5-xYBtDpXkKbxVG59QKXzVeclYipz20FD54ZH1UwKAwZpp818Yny_MKTOD5x9Q4TDyuNplU9EUhzG6ixB0Vh6RHQZTrtKdDJP6H2e65F1ZQNLQHTfD-O7orp1lgymH0OAzKOKi5VSAApzNrV3qWov4cJARHnXbiCShp--SZAyYt85PjrO2seR_TevBI0R7lxECEkAAAAASUVORK5CYII.png",
+      "date": "2019/05/13",
+      "snippet": "顧客は資料に設置されたAIチャットを活用して、資料を読み込まずともAIとの対話で情報をすぐに取得可能です。営業は顧客のコンテンツ閲覧状況、AIとの対話 ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "AI",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "顧客は資料に設置されたAIチャットを活用して、資料を読み込まずともAIとの対話で情報をすぐに取得可能です。営業は顧客のコンテンツ閲覧状況、AI\nとの対話 ...",
+          "source_info_link": "https://mazrica.com/product/businesslab/trend/what-is-buyerenablement/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEX_____-Pb_7-z_opf_XEL_JQD_GAD_vq7_WzX_Xz3_UCz_MAD_NgD_MgD_KAD_AAD_0sz_mX7_nYH_oIX_f2L_RBz_6ub_qJ3_39j_k3X_lnj_bUz_ycL_zsL_5N7_ybz_9PH_rZ3_i3v_jXD_hGz_p5D_ZEv_d1n_r6X_2M__vLT_cV3_PxL_dVH_nI__im7_UDL_eWgvCZO_AAABE0lEQVR4AbWQVWLDMAxAba8OVIo7haEQThnuf7ihQ4O_7f0InlHsj-D8FyGeFtIw5OJJfHemZS8BEB21ev5-Irme5wdvWgoWTk1oRCxOKE0pk8aabeztRKJjxGxnbvM8LEoWJhWMrlToAB9KIleWTJMbiFCzgYY8NHJdRMoJKj5KnnioIl20EJA5-xYBtDpXkKbxVG59QKXzVeclYipz20FD54ZH1UwKAwZpp818Yny_MKTOD5x9Q4TDyuNplU9EUhzG6ixB0Vh6RHQZTrtKdDJP6H2e65F1ZQNLQHTfD-O7orp1lgymH0OAzKOKi5VSAApzNrV3qWov4cJARHnXbiCShp--SZAyYt85PjrO2seR_TevBI0R7lxECEkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL21henJpY2EuY29tL3Byb2R1Y3QvYnVzaW5lc3NsYWIvdHJlbmQvd2hhdC1pcy1idXllcmVuYWJsZW1lbnQvEgQaAggAGooGEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5AUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVulpdQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFQt4YEAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFQt4YEAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhW5hzpAKgoKA-OBrhUAAAAAKhUKBuizvOiytxWFewRAGgbos7zlhaUqDQoG5L2T6aiTFXtLxD4qCgoD44KSFQAAAAAqFgoCYWkV5P3EPxoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFQAAAAAaA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosV5PWlPBoJ44GL44GI44KLGgblpInmm7QyRmh0dHBzOi8vbWF6cmljYS5jb20vcHJvZHVjdC9idXNpbmVzc2xhYi90cmVuZC93aGF0LWlzLWJ1eWVyZW5hYmxlbWVudC86VjxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiOOBqOOBr--8n0J0b0I8L2I-5Za25qWt44Gn5rOo55uu44GV44KM44KL55CG55SxQvMB6aGn5a6i44Gv6LOH5paZ44Gr6Kit572u44GV44KM44GfPGI-QUk8L2I-44OB44Oj44OD44OI44KS5rS755So44GX44Gm44CB6LOH5paZ44KS6Kqt44G_6L6844G-44Ga44Go44KCPGI-QUk8L2I-44Go44Gu5a--6Kmx44Gn5oOF5aCx44KS44GZ44GQ44Gr5Y-W5b6X5Y-v6IO944Gn44GZ44CC5Za25qWt44Gv6aGn5a6i44Gu44Kz44Oz44OG44Oz44OE6Zay6Kan54q25rOB44CBPGI-QUk8L2I-44Go44Gu5a--6KmxJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkZodHRwczovL21henJpY2EuY29tL3Byb2R1Y3QvYnVzaW5lc3NsYWIvdHJlbmQvd2hhdC1pcy1idXllcmVuYWJsZW1lbnQvEgQaAggAGooGEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5AUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVulpdQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFQt4YEAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFQt4YEAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhW5hzpAKgoKA-OBrhUAAAAAKhUKBuizvOiytxWFewRAGgbos7zlhaUqDQoG5L2T6aiTFXtLxD4qCgoD44KSFQAAAAAqFgoCYWkV5P3EPxoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFQAAAAAaA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosV5PWlPBoJ44GL44GI44KLGgblpInmm7QyRmh0dHBzOi8vbWF6cmljYS5jb20vcHJvZHVjdC9idXNpbmVzc2xhYi90cmVuZC93aGF0LWlzLWJ1eWVyZW5hYmxlbWVudC86VjxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiOOBqOOBr--8n0J0b0I8L2I-5Za25qWt44Gn5rOo55uu44GV44KM44KL55CG55SxQvMB6aGn5a6i44Gv6LOH5paZ44Gr6Kit572u44GV44KM44GfPGI-QUk8L2I-44OB44Oj44OD44OI44KS5rS755So44GX44Gm44CB6LOH5paZ44KS6Kqt44G_6L6844G-44Ga44Go44KCPGI-QUk8L2I-44Go44Gu5a--6Kmx44Gn5oOF5aCx44KS44GZ44GQ44Gr5Y-W5b6X5Y-v6IO944Gn44GZ44CC5Za25qWt44Gv6aGn5a6i44Gu44Kz44Oz44OG44Oz44OE6Zay6Kan54q25rOB44CBPGI-QUk8L2I-44Go44Gu5a--6KmxJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "株式会社マツリカ | Mazrica Inc."
+    },
+    {
+      "position": 5,
+      "title": "バイヤーイネーブルメントとは？企業と顧客それぞれにメリットを ...",
+      "link": "https://usonar.co.jp/blog/6199.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://usonar.co.jp/blog/6199.html&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECCcQAQ&usg=AOvVaw0K8HijBvAxPOCpgCvD7XIy",
+      "displayed_link": "https://usonar.co.jp › blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEX___9ge6FAYI-Por2_ytkAK2kgRnyfr8cwU4UQOHLP1-Pv8vZ_lbRwiKuvvNBQbpjf5OyfUaN6AAAA4klEQVR4AYXSV4LDIAwE0EHW0MG-_2mXsi2OIe_HZUQH_xk5sKMkrcOGZ-MVay6wkYillAMZMjZSyWm-aDZiiWexeE544iyHRYHOOEiuiq6e2WnCjzLS8m8lgYOcuQIwPXbv2zM4wJE8021hemTpVba9B9KsVqZ1dOCxc5IOO0KmTwX4VHBhJbXIPM9BazYSaMYqbMKN4bfQIkv6e8VPbiUCtb9UvMgiJWsLBzdqj_VUf07bG6e7ezkFETyqJqxvlGKIroh9KFBP6xJ-XHo7cmETKhbKiHPCQmRTEpaSp7lw8wUmuAf_8ST3bwAAAABJRU5ErkJggg.png",
+      "date": "2024/05/15",
+      "snippet": "近年、インターネットの普及・発展に伴い、BtoBの購買プロセスにおいても商品・サービスの購入にあたって、顧客が自主的に情報収集を行った上で選定を行う ...",
+      "snippet_highlighted_words": [
+        "BtoBの購買"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "近年、インターネットの普及・発展に伴い、BtoBの購買\nプロセスにおいても商品・サービスの購入にあたって、顧客が自主的に情報収集を行った上で選定を行う ...",
+          "source_info_link": "https://usonar.co.jp/blog/6199.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEX___9ge6FAYI-Por2_ytkAK2kgRnyfr8cwU4UQOHLP1-Pv8vZ_lbRwiKuvvNBQbpjf5OyfUaN6AAAA4klEQVR4AYXSV4LDIAwE0EHW0MG-_2mXsi2OIe_HZUQH_xk5sKMkrcOGZ-MVay6wkYillAMZMjZSyWm-aDZiiWexeE544iyHRYHOOEiuiq6e2WnCjzLS8m8lgYOcuQIwPXbv2zM4wJE8021hemTpVba9B9KsVqZ1dOCxc5IOO0KmTwX4VHBhJbXIPM9BazYSaMYqbMKN4bfQIkv6e8VPbiUCtb9UvMgiJWsLBzdqj_VUf07bG6e7ezkFETyqJqxvlGKIroh9KFBP6xJ-XHo7cmETKhbKiHPCQmRTEpaSp7lw8wUmuAf_8ST3bwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL3Vzb25hci5jby5qcC9ibG9nLzYxOTkuaHRtbBIEGgIIABrYBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC0BQgIEAAYACAAKhoKDOODkOOCpOODpOODvBWmqYpAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVq--GQBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVq--GQBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFQkE9D8qCgoD44GuFQAAAAAqFQoG6LO86LK3FfSH1T8aBuizvOWFpSoNCgbkvZPpqJMV64tiPSoKCgPjgpIVAAAAACoWCgJhaRUd2Og9GgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVAAAAABoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixUAAAAAGgnjgYvjgYjjgosaBuWkieabtDIjaHR0cHM6Ly91c29uYXIuY28uanAvYmxvZy82MTk5Lmh0bWw6VjxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_vvJ_kvIHmpa3jgajpoaflrqLjgZ3jgozjgZ7jgozjgasgLi4uQuYB6L-R5bm044CB44Kk44Oz44K_44O844ON44OD44OI44Gu5pmu5Y-K44O755m65bGV44Gr5Ly044GE44CBPGI-QnRvQuOBruizvOiytzwvYj7jg5fjg63jgrvjgrnjgavjgYrjgYTjgabjgoLllYblk4Hjg7vjgrXjg7zjg5Pjgrnjga7os7zlhaXjgavjgYLjgZ_jgaPjgabjgIHpoaflrqLjgYzoh6rkuLvnmoTjgavmg4XloLHlj47pm4bjgpLooYzjgaPjgZ_kuIrjgafpgbjlrprjgpLooYzjgYYmbmJzcDsuLi5KA-OBp0oD44GvSgPjgahKA-OBrkoD44KSIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiNodHRwczovL3Vzb25hci5jby5qcC9ibG9nLzYxOTkuaHRtbBIEGgIIABrYBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC0BQgIEAAYACAAKhoKDOODkOOCpOODpOODvBWmqYpAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVq--GQBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVq--GQBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFQkE9D8qCgoD44GuFQAAAAAqFQoG6LO86LK3FfSH1T8aBuizvOWFpSoNCgbkvZPpqJMV64tiPSoKCgPjgpIVAAAAACoWCgJhaRUd2Og9GgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVAAAAABoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixUAAAAAGgnjgYvjgYjjgosaBuWkieabtDIjaHR0cHM6Ly91c29uYXIuY28uanAvYmxvZy82MTk5Lmh0bWw6VjxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_vvJ_kvIHmpa3jgajpoaflrqLjgZ3jgozjgZ7jgozjgasgLi4uQuYB6L-R5bm044CB44Kk44Oz44K_44O844ON44OD44OI44Gu5pmu5Y-K44O755m65bGV44Gr5Ly044GE44CBPGI-QnRvQuOBruizvOiytzwvYj7jg5fjg63jgrvjgrnjgavjgYrjgYTjgabjgoLllYblk4Hjg7vjgrXjg7zjg5Pjgrnjga7os7zlhaXjgavjgYLjgZ_jgaPjgabjgIHpoaflrqLjgYzoh6rkuLvnmoTjgavmg4XloLHlj47pm4bjgpLooYzjgaPjgZ_kuIrjgafpgbjlrprjgpLooYzjgYYmbmJzcDsuLi5KA-OBp0oD44GvSgPjgahKA-OBrkoD44KSIgIQAUgAWABoAA",
+      "source": "uSonar"
+    },
+    {
+      "position": 6,
+      "title": "AIはBtoBの購買行動をどう変えるのか｜顧客が企業に求める ...",
+      "link": "https://www.connexy.ai/articles/ai-b2b-buying-behavior-bm01b",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.connexy.ai/articles/ai-b2b-buying-behavior-bm01b&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECDwQAQ&usg=AOvVaw27MVUgs2mCvQpuXCDP3S2M",
+      "displayed_link": "https://www.connexy.ai › 記事 › マーケティング",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEz________-_v7____________Z2dmZmZnm5uZVVVWLi4ukpKTLy8vy8vK9vb2zs7NycnI8PDxVbj_8AAAAB3RSTlMASsf8_5rMy8aGYAAAAIpJREFUeAHVk0UCAjEQBCNNfGz__1fcITlDHcfVOedDxAcxeHdkhwm7ox-meJcwJTjMiSslflKZS50qc8sdgyINzkJQ4Vylcj4rCwEmJpuWRtsoRtbYSr561m7ZtHNv2Eov1Rqs3XL2iiKRmBSKoZVylfJSbcQTsUUAfzbbuDqTgClheZrro169wwEjsw6NSeYPCAAAAABJRU5ErkJggg.png",
+      "date": "3 日前",
+      "snippet": "AIはBtoBの購買行動をどう変えるのか。国内外の調査・研究を基に、顧客の情報収集や製品比較、導入・投資判断、契約後の問題解決の変化を分析。",
+      "snippet_highlighted_words": [
+        "AI",
+        "BtoBの購買",
+        "どう変える"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIはBtoBの購買行動をどう変えるのか。国内外の調査・研究を基に、顧客の情報収集や製品比較、導入・投資判断、契約後の問題解決の変化を分析。",
+          "source_info_link": "https://www.connexy.ai/articles/ai-b2b-buying-behavior-bm01b",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEz________-_v7____________Z2dmZmZnm5uZVVVWLi4ukpKTLy8vy8vK9vb2zs7NycnI8PDxVbj_8AAAAB3RSTlMASsf8_5rMy8aGYAAAAIpJREFUeAHVk0UCAjEQBCNNfGz__1fcITlDHcfVOedDxAcxeHdkhwm7ox-meJcwJTjMiSslflKZS50qc8sdgyINzkJQ4Vylcj4rCwEmJpuWRtsoRtbYSr561m7ZtHNv2Eov1Rqs3XL2iiKRmBSKoZVylfJSbcQTsUUAfzbbuDqTgClheZrro169wwEjsw6NSeYPCAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3d3dy5jb25uZXh5LmFpL2FydGljbGVzL2FpLWIyYi1idXlpbmctYmVoYXZpb3ItYm0wMWISBBoCCAAa-QUSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDTBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBUAAAAAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVAAAAABoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVAAAAABoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFd7WjkAqCgoD44GuFQAAAAAqFQoG6LO86LK3FbUAv0AaBuizvOWFpSoNCgbkvZPpqJMVetGbPCoKCgPjgpIVAAAAACoWCgJhaRUxXa9AGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYV9vV8QBoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixUIg3lAGgnjgYvjgYjjgosaBuWkieabtDI8aHR0cHM6Ly93d3cuY29ubmV4eS5haS9hcnRpY2xlcy9haS1iMmItYnV5aW5nLWJlaGF2aW9yLWJtMDFiOmc8Yj5BSTwvYj7jga88Yj5CdG9C44Gu6LO86LK3PC9iPuihjOWLleOCkjxiPuOBqeOBhuWkieOBiOOCizwvYj7jga7jgYvvvZzpoaflrqLjgYzkvIHmpa3jgavmsYLjgoHjgosgLi4uQtsBPGI-QUk8L2I-44GvPGI-QnRvQuOBruizvOiytzwvYj7ooYzli5XjgpI8Yj7jganjgYblpInjgYjjgos8L2I-44Gu44GL44CC5Zu95YaF5aSW44Gu6Kq_5p-744O756CU56m244KS5Z-644Gr44CB6aGn5a6i44Gu5oOF5aCx5Y-O6ZuG44KE6KO95ZOB5q-U6LyD44CB5bCO5YWl44O75oqV6LOH5Yik5pat44CB5aWR57SE5b6M44Gu5ZWP6aGM6Kej5rG644Gu5aSJ5YyW44KS5YiG5p6Q44CCSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjxodHRwczovL3d3dy5jb25uZXh5LmFpL2FydGljbGVzL2FpLWIyYi1idXlpbmctYmVoYXZpb3ItYm0wMWISBBoCCAAa-QUSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDTBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBUAAAAAGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVAAAAABoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVAAAAABoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFd7WjkAqCgoD44GuFQAAAAAqFQoG6LO86LK3FbUAv0AaBuizvOWFpSoNCgbkvZPpqJMVetGbPCoKCgPjgpIVAAAAACoWCgJhaRUxXa9AGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYV9vV8QBoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixUIg3lAGgnjgYvjgYjjgosaBuWkieabtDI8aHR0cHM6Ly93d3cuY29ubmV4eS5haS9hcnRpY2xlcy9haS1iMmItYnV5aW5nLWJlaGF2aW9yLWJtMDFiOmc8Yj5BSTwvYj7jga88Yj5CdG9C44Gu6LO86LK3PC9iPuihjOWLleOCkjxiPuOBqeOBhuWkieOBiOOCizwvYj7jga7jgYvvvZzpoaflrqLjgYzkvIHmpa3jgavmsYLjgoHjgosgLi4uQtsBPGI-QUk8L2I-44GvPGI-QnRvQuOBruizvOiytzwvYj7ooYzli5XjgpI8Yj7jganjgYblpInjgYjjgos8L2I-44Gu44GL44CC5Zu95YaF5aSW44Gu6Kq_5p-744O756CU56m244KS5Z-644Gr44CB6aGn5a6i44Gu5oOF5aCx5Y-O6ZuG44KE6KO95ZOB5q-U6LyD44CB5bCO5YWl44O75oqV6LOH5Yik5pat44CB5aWR57SE5b6M44Gu5ZWP6aGM6Kej5rG644Gu5aSJ5YyW44KS5YiG5p6Q44CCSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "connexy.ai"
+    },
+    {
+      "position": 7,
+      "title": "BtoB営業に求められる発想の転換、バイヤーイネーブルメントと ...",
+      "link": "https://innova-jp.com/media/btob-buyerenablement",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://innova-jp.com/media/btob-buyerenablement&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECDsQAQ&usg=AOvVaw03_Vd6IAjBjNadDfACJ1Dl",
+      "displayed_link": "https://innova-jp.com › media › btob-buyerenablement",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAABGlBMVEVHcEzMSDp0c3HPVkVkncd9okI1md_HRjV6b2MumOBMqb0xlts0ltuko0U1muODpkt0c3J1dHNMZ12iAEkyltoyi7EmXSuDsEV8oj8gWSxYgzs1aTiMOzN-pESqOjl_pEPssDrchDT94jfMSDV0c3JzcXFzcnHOUUF0c3LMSTfMRjSFOzTVajeEZjk0meKUPTSIMzU1iLCGLjEzltoqXSR8oz__6jb94TWGOjTdhzl_OTP94TV8oj98oT_ZeDZ9okDMRjToqDj94Tn94zlxcG_MRTJ7oT0xltx8pT18oj3-4zOFNzAnXSTLQjJzmjyFLS_aezOCZTUyaDwwjsUvh7POUDJ_fjjUZjMve49LeTi4QTFmjzvmojPopjNX2sZtAAAARHRSTlMAXoseCY6cxHq8ENFpM1QecVI1DIM29mr4p_XSu1dFRUX-caye2-AkbX_uhpjR8NlaoOn1d92NzY2UrNHr28y2zl5UTrpbqDkAAAEkSURBVCiRbdDndoJAEAXgEQIkKmo09hJN7733tsNSFNT08v6vkWEhAufk_vzOHYZZgCCPD6ClIJEFy7oHpkH7NrJLy_qBDruDPF7_2allfd-ARs081mAqnD0597opJhBBFdgF2euRsRbM4wCMoKr3vJc-Y58XoJiEOd-23nxizD6DK_MLjCzZal8Q27X3dDQbaYEgaEO27dIx8mbOKPu4SLYOm_ZBFc1BXT0Ue2Rxn-1uc-QfR8GeIC13yKno7Gci67ivHJGPKjvpiZWGSGY2nHc1Kta4iYhKZRSeI6IQYbXujGNfhDbN6kXn2YhN00MoAGTGXAz9lc2xkURKOTNDycZpVpKm_SR6T2HW4lgIbCXRlMJmcs-ysGISl_4p-j9QmNz9C-mTOgPD1ChWAAAAAElFTkSuQmCC.png",
+      "date": "2024/03/08",
+      "snippet": "バイヤーイネーブルメントとはどんな概念か？ · BtoB購買担当者の68％は、オンラインで情報収集したい · バイヤーイネーブルメントが注目集める背景には、 ...",
+      "snippet_highlighted_words": [
+        "バイヤーイネーブルメント",
+        "BtoB購買",
+        "バイヤーイネーブルメント"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "バイヤーイネーブルメントとはどんな概念か？ · BtoB購買担当者の68％は、オンラインで情報収集したい · バイヤーイネーブルメント\nが注目集める背景には、 ...",
+          "source_info_link": "https://innova-jp.com/media/btob-buyerenablement",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAABGlBMVEVHcEzMSDp0c3HPVkVkncd9okI1md_HRjV6b2MumOBMqb0xlts0ltuko0U1muODpkt0c3J1dHNMZ12iAEkyltoyi7EmXSuDsEV8oj8gWSxYgzs1aTiMOzN-pESqOjl_pEPssDrchDT94jfMSDV0c3JzcXFzcnHOUUF0c3LMSTfMRjSFOzTVajeEZjk0meKUPTSIMzU1iLCGLjEzltoqXSR8oz__6jb94TWGOjTdhzl_OTP94TV8oj98oT_ZeDZ9okDMRjToqDj94Tn94zlxcG_MRTJ7oT0xltx8pT18oj3-4zOFNzAnXSTLQjJzmjyFLS_aezOCZTUyaDwwjsUvh7POUDJ_fjjUZjMve49LeTi4QTFmjzvmojPopjNX2sZtAAAARHRSTlMAXoseCY6cxHq8ENFpM1QecVI1DIM29mr4p_XSu1dFRUX-caye2-AkbX_uhpjR8NlaoOn1d92NzY2UrNHr28y2zl5UTrpbqDkAAAEkSURBVCiRbdDndoJAEAXgEQIkKmo09hJN7733tsNSFNT08v6vkWEhAufk_vzOHYZZgCCPD6ClIJEFy7oHpkH7NrJLy_qBDruDPF7_2allfd-ARs081mAqnD0597opJhBBFdgF2euRsRbM4wCMoKr3vJc-Y58XoJiEOd-23nxizD6DK_MLjCzZal8Q27X3dDQbaYEgaEO27dIx8mbOKPu4SLYOm_ZBFc1BXT0Ue2Rxn-1uc-QfR8GeIC13yKno7Gci67ivHJGPKjvpiZWGSGY2nHc1Kta4iYhKZRSeI6IQYbXujGNfhDbN6kXn2YhN00MoAGTGXAz9lc2xkURKOTNDycZpVpKm_SR6T2HW4lgIbCXRlMJmcs-ysGISl_4p-j9QmNz9C-mTOgPD1ChWAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL2lubm92YS1qcC5jb20vbWVkaWEvYnRvYi1idXllcmVuYWJsZW1lbnQSBBoCCAAaiwYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5wUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVqmR0QBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFfAxfEAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFfAxfEAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhVSU4lAKgoKA-OBrhUAAAAAKhUKBuizvOiytxVvYAdAGgbos7zlhaUqDQoG5L2T6aiTFQAAAAAqCgoD44KSFQAAAAAqFgoCYWkVs4SBPhoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFRkRxz4aA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVOrmsPRoJ44GL44GI44KLGgblpInmm7QyMGh0dHBzOi8vaW5ub3ZhLWpwLmNvbS9tZWRpYS9idG9iLWJ1eWVyZW5hYmxlbWVudDpkPGI-QnRvQjwvYj7llrbmpa3jgavmsYLjgoHjgonjgozjgovnmbrmg7Pjga7ou6Lmj5vjgIE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-IC4uLkL-ATxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_jganjgpPjgarmpoLlv7XjgYvvvJ8gJm1pZGRvdDsgPGI-QnRvQuizvOiytzwvYj7mi4XlvZPogIXjga42OO-8heOBr-OAgeOCquODs-ODqeOCpOODs-OBp-aDheWgseWPjumbhuOBl-OBn-OBhCAmbWlkZG90OyA8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-44GM5rOo55uu6ZuG44KB44KL6IOM5pmv44Gr44Gv44CBJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL2lubm92YS1qcC5jb20vbWVkaWEvYnRvYi1idXllcmVuYWJsZW1lbnQSBBoCCAAaiwYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5wUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVqmR0QBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFfAxfEAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFfAxfEAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhVSU4lAKgoKA-OBrhUAAAAAKhUKBuizvOiytxVvYAdAGgbos7zlhaUqDQoG5L2T6aiTFQAAAAAqCgoD44KSFQAAAAAqFgoCYWkVs4SBPhoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFRkRxz4aA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVOrmsPRoJ44GL44GI44KLGgblpInmm7QyMGh0dHBzOi8vaW5ub3ZhLWpwLmNvbS9tZWRpYS9idG9iLWJ1eWVyZW5hYmxlbWVudDpkPGI-QnRvQjwvYj7llrbmpa3jgavmsYLjgoHjgonjgozjgovnmbrmg7Pjga7ou6Lmj5vjgIE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-IC4uLkL-ATxiPuODkOOCpOODpOODvOOCpOODjeODvOODluODq-ODoeODs-ODiDwvYj7jgajjga_jganjgpPjgarmpoLlv7XjgYvvvJ8gJm1pZGRvdDsgPGI-QnRvQuizvOiytzwvYj7mi4XlvZPogIXjga42OO-8heOBr-OAgeOCquODs-ODqeOCpOODs-OBp-aDheWgseWPjumbhuOBl-OBn-OBhCAmbWlkZG90OyA8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-44GM5rOo55uu6ZuG44KB44KL6IOM5pmv44Gr44Gv44CBJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GoSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "株式会社イノーバ"
+    },
+    {
+      "position": 8,
+      "title": "いるのはお客様たち！BtoB購買プロセス調査にみる、AI時代 ...",
+      "link": "https://note.com/rapid_dove7173/n/nb47386eb845c",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/rapid_dove7173/n/nb47386eb845c&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECD8QAQ&usg=AOvVaw3QwtzMuAOUU46rKw2TYVkG",
+      "displayed_link": "6 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "ここまで述べてきた課題を解決するアプローチが「バイヤー・イネーブルメント（購買支援）」です。これは、自社製品を売り込むのではなく、顧客が社内で ...",
+      "snippet_highlighted_words": [
+        "バイヤー",
+        "イネーブルメント",
+        "購買"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "ここまで述べてきた課題を解決するアプローチが「バイヤー・イネーブルメント（購買支援）」です。これは、自社製品を売り込むのではなく、顧客が社内で ...",
+          "source_info_link": "https://note.com/rapid_dove7173/n/nb47386eb845c",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25vdGUuY29tL3JhcGlkX2RvdmU3MTczL24vbmI0NzM4NmViODQ1YxIEGgIIABr-BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBXKKT1AGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVyik9QBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVyik9QBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFU-asUAqCgoD44GuFQAAAAAqFQoG6LO86LK3Fcxdt0AaBuizvOWFpSoNCgbkvZPpqJMVAAAAACoKCgPjgpIVAAAAACoWCgJhaRXW-1RAGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVnoVwPRoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixWehfA8GgnjgYvjgYjjgosaBuWkieabtDIvaHR0cHM6Ly9ub3RlLmNvbS9yYXBpZF9kb3ZlNzE3My9uL25iNDczODZlYjg0NWM6Y-OBhOOCi-OBruOBr-OBiuWuouanmOOBn-OBoe-8gTxiPkJ0b0Los7zosrc8L2I-44OX44Ot44K744K56Kq_5p-744Gr44G_44KL44CBPGI-QUk8L2I-5pmC5Luj44GuIC4uLkLzAeOBk-OBk-OBvuOBp-i_sOOBueOBpuOBjeOBn-iqsumhjOOCkuino-axuuOBmeOCi-OCouODl-ODreODvOODgeOBjOOAjDxiPuODkOOCpOODpOODvDwvYj7jg7s8Yj7jgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-77yIPGI-6LO86LK3PC9iPuaUr-aPtO-8ieOAjeOBp-OBmeOAguOBk-OCjOOBr-OAgeiHquekvuijveWTgeOCkuWjsuOCiui-vOOCgOOBruOBp-OBr-OBquOBj-OAgemhp-WuouOBjOekvuWGheOBpyZuYnNwOy4uLkoD44GnSgPjga9KA-OBqEoD44GuSgPjgpIiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL25vdGUuY29tL3JhcGlkX2RvdmU3MTczL24vbmI0NzM4NmViODQ1YxIEGgIIABr-BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaBQgIEAAYACAAKhoKDOODkOOCpOODpOODvBXKKT1AGgVidXllcioiCg_jgqTjg43jg7zjg5bjg6sVyik9QBoKZW5hYmxlbWVudCocCgnjg6Hjg7Pjg4gVyik9QBoKZW5hYmxlbWVudCoKCgPjgagVAAAAACoKCgPjga8VAAAAACoLCgRidG9iFU-asUAqCgoD44GuFQAAAAAqFQoG6LO86LK3Fcxdt0AaBuizvOWFpSoNCgbkvZPpqJMVAAAAACoKCgPjgpIVAAAAACoWCgJhaRXW-1RAGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACohCgbjganjgYYVnoVwPRoD5YuVGgPlkIwaA-WgghoD6YGTKiMKCeWkieOBiOOCixWehfA8GgnjgYvjgYjjgosaBuWkieabtDIvaHR0cHM6Ly9ub3RlLmNvbS9yYXBpZF9kb3ZlNzE3My9uL25iNDczODZlYjg0NWM6Y-OBhOOCi-OBruOBr-OBiuWuouanmOOBn-OBoe-8gTxiPkJ0b0Los7zosrc8L2I-44OX44Ot44K744K56Kq_5p-744Gr44G_44KL44CBPGI-QUk8L2I-5pmC5Luj44GuIC4uLkLzAeOBk-OBk-OBvuOBp-i_sOOBueOBpuOBjeOBn-iqsumhjOOCkuino-axuuOBmeOCi-OCouODl-ODreODvOODgeOBjOOAjDxiPuODkOOCpOODpOODvDwvYj7jg7s8Yj7jgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4g8L2I-77yIPGI-6LO86LK3PC9iPuaUr-aPtO-8ieOAjeOBp-OBmeOAguOBk-OCjOOBr-OAgeiHquekvuijveWTgeOCkuWjsuOCiui-vOOCgOOBruOBp-OBr-OBquOBj-OAgemhp-WuouOBjOekvuWGheOBpyZuYnNwOy4uLkoD44GnSgPjga9KA-OBqEoD44GuSgPjgpIiAhABSABYAGgA",
+      "source": "note · 北川 裕康"
+    },
+    {
+      "position": 9,
+      "title": "バイヤーイネーブルメントとは｜BtoB営業を変える“買いやす ...",
+      "link": "https://sales.en-sx.com/column/no24_buyerenablement",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://sales.en-sx.com/column/no24_buyerenablement&sa=U&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQFnoECDgQAQ&usg=AOvVaw2wem9tWNJF5NarUp4VmuP_",
+      "displayed_link": "https://sales.en-sx.com › TOP › 全ての記事",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX_______77_v2ptc5pf65IZKBuhLOxvNPM6_eC0u9Xwullx-2b2fLs-PzO1uMYQo0AOosnTZTe4-0Zs-YmtuYwuOcYtOWq3fMAMIgdRY8AOoo2Vpjo7PJddKkohL2N1fF0zO685fMANYnAydrh9PuTo8SGl72csM2eqsltjbkAIIEsmc7X8_tQa6QNSpXI0eDdzHVCAAAA50lEQVR4AdxQhQHDMAxzmeuskT1m5v-vG6f9YQpHEKB_g-dGrx29jvWDMIqTtyrN8qKs3rRDzYaZTa-h3AIC7XfOZjDk0YfP8YKF2D45jIcmnNBkOpoJ5ov5cg7RyoWueErraUM9iG4o3VAGddbAmIS2u4D2ELuprFAfWHTkmoIgOBzlTeqLVBQ_cr0abSk8TesIjgRK90gz5DX5L9FZ7DJVqUrohVzuYGii-GqGN4iqiEIX1GI34DcGh4sC8mLz9ode4_3Khqc1UZWJQvrem-zgT_znoAxeXjwxBIoSRjQxIEKwBykAAFchEeBhIrUMAAAAAElFTkSuQmCC.png",
+      "date": "2025/10/30",
+      "snippet": "バイヤーイネーブルメントとは、BtoB購買をスムーズに進めるための支援活動。営業ではなく「買いやすさ」を設計する新戦略を解説します。",
+      "snippet_highlighted_words": [
+        "バイヤーイネーブルメントとは、BtoB購買"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "バイヤーイネーブルメントとは、BtoB購買をスムーズに進めるための支援活動。営業ではなく「買いやすさ」を設計する新戦略を解説します。",
+          "source_info_link": "https://sales.en-sx.com/column/no24_buyerenablement",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX_______77_v2ptc5pf65IZKBuhLOxvNPM6_eC0u9Xwullx-2b2fLs-PzO1uMYQo0AOosnTZTe4-0Zs-YmtuYwuOcYtOWq3fMAMIgdRY8AOoo2Vpjo7PJddKkohL2N1fF0zO685fMANYnAydrh9PuTo8SGl72csM2eqsltjbkAIIEsmc7X8_tQa6QNSpXI0eDdzHVCAAAA50lEQVR4AdxQhQHDMAxzmeuskT1m5v-vG6f9YQpHEKB_g-dGrx29jvWDMIqTtyrN8qKs3rRDzYaZTa-h3AIC7XfOZjDk0YfP8YKF2D45jIcmnNBkOpoJ5ov5cg7RyoWueErraUM9iG4o3VAGddbAmIS2u4D2ELuprFAfWHTkmoIgOBzlTeqLVBQ_cr0abSk8TesIjgRK90gz5DX5L9FZ7DJVqUrohVzuYGii-GqGN4iqiEIX1GI34DcGh4sC8mLz9ode4_3Khqc1UZWJQvrem-zgT_znoAxeXjwxBIoSRjQxIEKwBykAAFchEeBhIrUMAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3NhbGVzLmVuLXN4LmNvbS9jb2x1bW4vbm8yNF9idXllcmVuYWJsZW1lbnQSBBoCCAAa3AUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAuAUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVlBTTQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFX6A0EAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFX6A0EAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhWGXrBAKgoKA-OBrhUAAAAAKhUKBuizvOiytxW6g2xAGgbos7zlhaUqDQoG5L2T6aiTFSsJID0qCgoD44KSFQAAAAAqFgoCYWkVllbIPRoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFQAAAAAaA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVsQVwQBoJ44GL44GI44KLGgblpInmm7QyM2h0dHBzOi8vc2FsZXMuZW4tc3guY29tL2NvbHVtbi9ubzI0X2J1eWVyZW5hYmxlbWVudDprPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr--9nDxiPkJ0b0I8L2I-5Za25qWt44KSPGI-5aSJ44GI44KLPC9iPuKAnOiyt-OBhOOChOOBmSAuLi5CxQE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4jjgajjga_jgIFCdG9C6LO86LK3PC9iPuOCkuOCueODoOODvOOCuuOBq-mAsuOCgeOCi-OBn-OCgeOBruaUr-aPtOa0u-WLleOAguWWtualreOBp-OBr-OBquOBj-OAjOiyt-OBhOOChOOBmeOBleOAjeOCkuioreioiOOBmeOCi-aWsOaIpueVpeOCkuino-iqrOOBl-OBvuOBmeOAgkoD44GvSgPjgahKA-OBrkoD44GnSgPjgpIiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3NhbGVzLmVuLXN4LmNvbS9jb2x1bW4vbm8yNF9idXllcmVuYWJsZW1lbnQSBBoCCAAa3AUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAuAUICBAAGAAgACoaCgzjg5DjgqTjg6Tjg7wVlBTTQBoFYnV5ZXIqIgoP44Kk44ON44O844OW44OrFX6A0EAaCmVuYWJsZW1lbnQqHAoJ44Oh44Oz44OIFX6A0EAaCmVuYWJsZW1lbnQqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqCwoEYnRvYhWGXrBAKgoKA-OBrhUAAAAAKhUKBuizvOiytxW6g2xAGgbos7zlhaUqDQoG5L2T6aiTFSsJID0qCgoD44KSFQAAAAAqFgoCYWkVllbIPRoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqIQoG44Gp44GGFQAAAAAaA-WLlRoD5ZCMGgPloIIaA-mBkyojCgnlpInjgYjjgosVsQVwQBoJ44GL44GI44KLGgblpInmm7QyM2h0dHBzOi8vc2FsZXMuZW4tc3guY29tL2NvbHVtbi9ubzI0X2J1eWVyZW5hYmxlbWVudDprPGI-44OQ44Kk44Ok44O844Kk44ON44O844OW44Or44Oh44Oz44OIPC9iPuOBqOOBr--9nDxiPkJ0b0I8L2I-5Za25qWt44KSPGI-5aSJ44GI44KLPC9iPuKAnOiyt-OBhOOChOOBmSAuLi5CxQE8Yj7jg5DjgqTjg6Tjg7zjgqTjg43jg7zjg5bjg6vjg6Hjg7Pjg4jjgajjga_jgIFCdG9C6LO86LK3PC9iPuOCkuOCueODoOODvOOCuuOBq-mAsuOCgeOCi-OBn-OCgeOBruaUr-aPtOa0u-WLleOAguWWtualreOBp-OBr-OBquOBj-OAjOiyt-OBhOOChOOBmeOBleOAjeOCkuioreioiOOBmeOCi-aWsOaIpueVpeOCkuino-iqrOOBl-OBvuOBmeOAgkoD44GvSgPjgahKA-OBrkoD44GnSgPjgpIiAhABSABYAGgA",
+      "source": "en-sx.com"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDhXuYTFGWMDNxIxE9nhWdCiKOlMpQ:1798184380351&ei=vB0ua-KGFaanqtsPrM7noAk&start=10&sa=N&sstk=AYl2yk-I6jfoeCUz2fP946h1UaoxuWiMpke4uW4IlQPlliMbRUca0WOMTfMDw16FjBk9kLNsLqTS-i4o8CQHM8r8PT0_8-a3NfsWsQ&ved=2ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQ8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&start=10"
+  }
+}

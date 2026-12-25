@@ -1,0 +1,225 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d34c06680b50673f4da",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/uxf5tMaAEVJjcbWOZpFFL1KMnF_DDyAnhiXC6mGprMU/6b2e1d34c06680b50673f4da.json",
+    "markdown_endpoint": "https://serpapi.com/searches/uxf5tMaAEVJjcbWOZpFFL1KMnF_DDyAnhiXC6mGprMU/6b2e1d34c06680b50673f4da.md",
+    "created_at": "2026-12-25 07:37:24 UTC",
+    "processed_at": "2026-12-25 07:37:24 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&gl=jp&hl=ja&yv=3&cs=0&ei=Mh0ua9T9HNyrw8cP4Nmp8QQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%82%92%E3%81%A9%E3%81%AE%E6%A5%AD%E5%8B%99%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%EF%BC%9F%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%AE%E5%88%A4%E6%96%AD%E8%BB%B8&mlro=0a5XC1yrOTOEXKMVNOwfvlYErcE-329nNCghfm7VOFeFBHnId1PeKglbjV0qVfesyhrrt27dbsHrlIYAuSr4Hj_cK4JYO-EGIIW2NpFM4plFrA7mne9KqJQze9K47BU-0VqWd-iw8S5HsRaugYpFw8YDGzYD6iUGRFmj2SVR9QJpwA&mlros=yKcsjld5kEg&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjU3o2ohu6YAxXc1fACHeBsKk4Q54gQ&vet=10ahUKEwjU3o2ohu6YAxXc1fACHeBsKk4Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/uxf5tMaAEVJjcbWOZpFFL1KMnF_DDyAnhiXC6mGprMU/6b2e1d34c06680b50673f4da.html",
+    "total_time_taken": 9.87
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "paQeBXicjVJLktowFFzkHFlKq-HjD2BTpUpJYA_gDIyZwIyzoYws24CNjGRwPMucJascJgfIaaLhk0oWqcpCUle_7vdaKn39lm32u5_v7tKyLGS_1aqqqplwnmSsSXneCmW9p62YZ1LQ9IPkR0EZoqngOWvyNbwQm-hKwSRD2wKmag9hfUIGpBK1Idugh7R9DO1P9mhai8qij-Y0Lyzfh-f-aBXnZT8Po-xutYn6RJ-UdXS3UgTvswgeEE7Yvoy5GgUcA1g6sPUz0AC2b8ABThfgDsBD4HSARYB9Kyl8cVn2Wwn3_mC0GyBXMfntUn1cQAbAds-MAXD3ChR5cV3FCmj_KF2C2efO1m2E8RbV7v6tUZktgM1r6e0WFiBEuWCeCY7aYedloNVi9mnmvHgPy-msik9Z4AjqNAzd3k8HSRrnveXMZS4Z7ceR9si8JFtvl-3DMmayToUo9V60liORjQN8fBLmaLuinjkJZg3nfjx-1qeF-2AWmStwL98z2ztM_Fd1mD2yaLSXh-eosamsp85IzsNjEhRuZQXD-9dg2N0s7uduvtWflnPbnxQVPmeWqPao3GZRZ-ckMBcUDTA2Ezz18TMmISYV_pwQ7GEyP6jzIyZ4zQn2RwH2h4laHPsYShqumDwhMzZ1KzQj0-pZmkUNmCdlXSDThHIvkAZpWLKEixpJFqq_2tDaGjyxSD1cuvCcarswuM7TYzfAX16oFuPBiBHp7Uy_Yya-UpZI-y9ps7n5TgVT06JVWP7YNd_DX2Rk-kI"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "私なら、まずは「顧客や社内からの定型的な問い合わせ対応（FAQ・一次切り分け）」から導入します。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "最初から複雑な判断や基幹システムへの書き込みを伴う業務に適用すると、データ整備や例外処理の設計に時間がかかり、成果が出る前に頓挫しやすいためです。まずは「検索・要約・案内」といった読み取り中心の業務で小さく成功体験を作り、その後にアクション（レコード更新や予約変更など）を伴う業務へ広げるのが最も確実です。"
+      },
+      {
+        "type": "heading",
+        "snippet": "最初の業務を選ぶための4つの判断軸"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社にとって最適なスタート地点を見極めるには、以下の4つの軸で候補業務を評価します。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "判断軸",
+            "優先すべき条件（スモールスタート向き）",
+            "後回しにすべき条件（難易度高）"
+          ],
+          [
+            "1. データの整備状況",
+            "最新のナレッジ記事、マニュアル、過去の対応履歴がSalesforce上（Data Cloud等）に揃っている。",
+            "情報が担当者の頭の中や、整理されていない別システム・PDFに散在している。"
+          ],
+          [
+            "2. 業務の定型度・頻度",
+            "「件数が多く、パターンが決まっている」業務（例：配送状況の確認、パスワードリセット案内）。",
+            "毎回個別の状況に応じた高度な人間的判断や交渉が必要な業務。"
+          ],
+          [
+            "3. ミスした際のリスク",
+            "万が一誤回答しても、後から人間がフォローできる（影響が軽微）。",
+            "金銭的損失、法規制違反、顧客の離反に直結する（例：高額な返金処理、契約の解除）。"
+          ],
+          [
+            "4. アクションの複雑さ",
+            "情報の検索・要約・回答の提示（読み取り）だけで完結する。",
+            "複数の外部システムと連携してデータを書き換える（書き込み）必要がある。"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "判断軸"
+            },
+            {
+              "snippet": "優先すべき条件（スモールスタート向き）"
+            },
+            {
+              "snippet": "後回しにすべき条件（難易度高）"
+            }
+          ],
+          [
+            {
+              "snippet": "1. データの整備状況"
+            },
+            {
+              "snippet": "最新のナレッジ記事、マニュアル、過去の対応履歴がSalesforce上（Data Cloud等）に揃っている。"
+            },
+            {
+              "snippet": "情報が担当者の頭の中や、整理されていない別システム・PDFに散在している。"
+            }
+          ],
+          [
+            {
+              "snippet": "2. 業務の定型度・頻度"
+            },
+            {
+              "snippet": "「件数が多く、パターンが決まっている」業務（例：配送状況の確認、パスワードリセット案内）。"
+            },
+            {
+              "snippet": "毎回個別の状況に応じた高度な人間的判断や交渉が必要な業務。"
+            }
+          ],
+          [
+            {
+              "snippet": "3. ミスした際のリスク"
+            },
+            {
+              "snippet": "万が一誤回答しても、後から人間がフォローできる（影響が軽微）。"
+            },
+            {
+              "snippet": "金銭的損失、法規制違反、顧客の離反に直結する（例：高額な返金処理、契約の解除）。"
+            }
+          ],
+          [
+            {
+              "snippet": "4. アクションの複雑さ"
+            },
+            {
+              "snippet": "情報の検索・要約・回答の提示（読み取り）だけで完結する。"
+            },
+            {
+              "snippet": "複数の外部システムと連携してデータを書き換える（書き込み）必要がある。"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "判断軸": "1. データの整備状況",
+            "優先すべき条件_スモールスタート向き": "最新のナレッジ記事、マニュアル、過去の対応履歴がSalesforce上（Data Cloud等）に揃っている。",
+            "後回しにすべき条件_難易度高": "情報が担当者の頭の中や、整理されていない別システム・PDFに散在している。"
+          },
+          {
+            "判断軸": "2. 業務の定型度・頻度",
+            "優先すべき条件_スモールスタート向き": "「件数が多く、パターンが決まっている」業務（例：配送状況の確認、パスワードリセット案内）。",
+            "後回しにすべき条件_難易度高": "毎回個別の状況に応じた高度な人間的判断や交渉が必要な業務。"
+          },
+          {
+            "判断軸": "3. ミスした際のリスク",
+            "優先すべき条件_スモールスタート向き": "万が一誤回答しても、後から人間がフォローできる（影響が軽微）。",
+            "後回しにすべき条件_難易度高": "金銭的損失、法規制違反、顧客の離反に直結する（例：高額な返金処理、契約の解除）。"
+          },
+          {
+            "判断軸": "4. アクションの複雑さ",
+            "優先すべき条件_スモールスタート向き": "情報の検索・要約・回答の提示（読み取り）だけで完結する。",
+            "後回しにすべき条件_難易度高": "複数の外部システムと連携してデータを書き換える（書き込み）必要がある。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "領域別の具体的なおすすめスタート地点"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "上記の判断軸に当てはめると、以下の3つの領域が最初のユースケースとして有力です。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "カスタマーサポート（Service Agent）",
+            "list": [
+              {
+                "snippet": "具体例: よくある質問への自動回答、注文状況の照会、返品手続きの案内。"
+              },
+              {
+                "snippet": "理由: 過去のケース履歴やFAQデータが蓄積されていることが多く、応答時間の短縮や入電数の削減など、ROI（投資対効果）を数値で測定しやすいためです。"
+              }
+            ]
+          },
+          {
+            "snippet": "インサイドセールス・マーケティング（SDR Agent）",
+            "list": [
+              {
+                "snippet": "具体例: Webサイト訪問者への初期対応、資料請求後のフォローアップメール作成、商談日程の調整。"
+              },
+              {
+                "snippet": "理由: リードへのアプローチ速度（スピード・トゥ・リード）が商談化率に直結するため、24時間365日稼働するエージェントの恩恵をすぐに受けられます。"
+              }
+            ]
+          },
+          {
+            "snippet": "社内ヘルプデスク（Employee Agent）",
+            "list": [
+              {
+                "snippet": "具体例: 社内規定・ITツールの使い方に関する質問対応、経費精算ルールの案内。"
+              },
+              {
+                "snippet": "理由: 相手が自社社員であるため、対外的なブランド毀損のリスクがなく、フィードバックを集めながら安全にプロンプトやナレッジを改善できるためです。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入を失敗させないための進め方"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「完全自動化」を目指さない: 最初は「8割の定型業務をエージェントに任せ、残りの2割（複雑な案件）をスムーズに人間のオペレーターへ引き継ぐ（エスカレーションする）」設計にします。"
+          },
+          {
+            "snippet": "既存のフロー（Flow）やApexを活用する: すでにSalesforce上で自動化されている処理があれば、それをAgentforceの「アクション」としてそのまま呼び出すことで、開発コストを大幅に抑えられます。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "貴社の状況に合わせてより具体的なユースケースを絞り込むために、以下を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現在利用中のSalesforce製品（Sales Cloud、Service Cloud、Data Cloudなど）"
+          },
+          {
+            "snippet": "最も課題を感じている部門（カスタマーサポート、営業、社内問い合わせなど）"
+          },
+          {
+            "snippet": "ナレッジやマニュアルの整備状況"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e0585f8c619fca38882",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/wVr4vYP-GNmU92FErS0L4I6XAsrlQ0jKTxi54It_Be8/6b2e1e0585f8c619fca38882.json",
+    "markdown_endpoint": "https://serpapi.com/searches/wVr4vYP-GNmU92FErS0L4I6XAsrlQ0jKTxi54It_Be8/6b2e1e0585f8c619fca38882.md",
+    "created_at": "2026-12-25 07:40:53 UTC",
+    "processed_at": "2026-12-25 07:40:53 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Salesforce+Data+360%EF%BC%88%E6%97%A7Data+Cloud%EF%BC%89%E3%81%AFAgentforce%E3%81%AB%E5%BF%85%E8%A6%81%EF%BC%9F%E5%B0%8E%E5%85%A5%E3%81%99%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/wVr4vYP-GNmU92FErS0L4I6XAsrlQ0jKTxi54It_Be8/6b2e1e0585f8c619fca38882.html",
+    "prettify_html_file": "https://serpapi.com/searches/wVr4vYP-GNmU92FErS0L4I6XAsrlQ0jKTxi54It_Be8/6b2e1e0585f8c619fca38882.prettify",
+    "total_time_taken": 3.57
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Salesforce Data 360（旧Data Cloud）はAgentforceに必要？導入すべきかの判断基準",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "結論から言うと、「基盤としての有効化・前提」と「本格的なデータ統合基盤としての導入」は分けて考える必要があり、シンプルなAgentforceのユースケースであればData 360の本格導入なしでも始められるケースがあります。一方で、 [ハイライトの開始] Agentforceの運用・分析や高度なRAG/データ連携まで踏み込むならData 360が中核になります [ハイライトの終了] 。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Agentforceの運用・分析や高度なRAG/データ連携まで踏み込むならData 360が中核になります [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "なお、ライセンス形態や要件は契約・エディションによって変わるため、最終的な要否はSalesforce公式ドキュメントや担当営業・実装ガイドで確認してください。"
+    },
+    {
+      "type": "heading",
+      "snippet": "まず押さえる「必須」と「任意」の線引き"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "有効化・前提の扱い: 解説記事（GPTfy や DCSのnote解説）では、Agentforce利用にあたってData 360のプロビジョニング／有効化が前提になる・推奨される旨が語られる一方、標準・カスタムオブジェクトやFlow/Apex、プロンプトテンプレート等を中心に据える段階では、全社的なData Cloudプロジェクトの完了までは必須とされないと整理されています。"
+        },
+        {
+          "snippet": "Data 360が効いてくる領域: 統合データに基づく信頼性の高いエージェント構築（Salesforce Trailhead）のほか、RAG・Data Library・分析やクレジット管理などの文脈で重要視されます。",
+          "reference_indexes": [
+            0,
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "導入すべきかの判断基準"
+    },
+    {
+      "type": "heading",
+      "snippet": "1. まずはData 360の本格導入を見送ってよいケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "単一オブジェクト中心の業務: ケース説明と少数のナレッジ記事の突合、フォーム回答ベースの簡易リード振り分けなど、Salesforce内の限定された構造化データだけで完結する。"
+        },
+        {
+          "snippet": "外部横断の推論が不要: CRM外の履歴や複数システムのレコードを突き合わせる必要がない。"
+        },
+        {
+          "snippet": "スモールスタート優先: まずは既存Flowやプロンプト設計で業務フローへの定着・効果検証を先に行いたい。",
+          "reference_indexes": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. Data 360を導入・拡張すべきケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "複数ソース・外部データの統合が必要: CRM外の購買履歴・行動ログ・別DBなどを統合した文脈でエージェントに判断させたい。"
+        },
+        {
+          "snippet": "非構造データ・検索拡張（RAG）を本格活用したい: ドキュメントやナレッジ基盤を横断して根拠提示の精度を高めたい。"
+        },
+        {
+          "snippet": "全社横断のガバナンス・計測を重視: 部門ごとの場当たり的なAIではなく、データ基盤とセットで運用・改善サイクルを回したい。",
+          "reference_indexes": [
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "導入判断のおすすめステップ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象業務の棚卸し: 最初に自動化するエージェントが「どのオブジェクト／どの外部データ」を読む必要があるかを切る。"
+        },
+        {
+          "snippet": "PoCの切り分け: まずはCRM内の既存資産で動くか試し、データ分断がボトルネックになるならData 360のスコープを定義する。"
+        },
+        {
+          "snippet": "TCO・運用体制の確認: データ取り込み・モデリングの保守コストと、削減できる工数・CV/CS改善のバランスを比較する。",
+          "reference_indexes": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "導入判断をより具体化するために、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "想定しているAgentforceの用途（問い合わせ一次対応、商談/リード支援、社内業務など）"
+        },
+        {
+          "snippet": "参照したいデータソース（Salesforce標準・カスタムのみか、外部DBやファイル・Webも含むか）"
+        },
+        {
+          "snippet": "現在のフェーズ（構想・見積もり段階か、PoC・本番移行中か）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Data 360 を活用した Agentforce - Trailhead - Salesforce",
+      "link": "https://trailhead.salesforce.com/ja/content/learn/modules/data-cloud-powered-agentforce",
+      "snippet": "Learn how to configure Data Cloud for Agentforce to create trusted agents using unified data. Elevate your AI capabilities and enhance customer interactions.",
+      "source": "Trailhead",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-Eguk68Ev9aitHiind-vfNQoS0mgvtiSBEJjzQhjzf5rfxsbE9fJSink36Ibqr2ACOS5VDxtDxGy_CN2cccEQ_Y0uq-W1i88yqbTP"
+    },
+    {
+      "index": 1,
+      "title": "【第1回】Agentforceの特徴と活用例を解説／使い始めるための事前 ...",
+      "link": "https://note.dcs.co.jp/n/n523920ec361a",
+      "snippet": "Agentforceが効果的に機能するためには、まずSalesforce上の顧客データを統合・管理する基盤である「Data 360」を有効化する必要があります。 ここでは、Agentforce利用に向けた最初のステップとして、Data 360の有効化手順をご紹介します。",
+      "source": "三菱総研ＤＣＳ",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://note.dcs.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHaB8QZbYqcRB2lhGVq5aQi1GELNJ-2BP1GZHzCLEGi0hHLf6RzCakyNXQJhLNUY7dAUak_wX-gt7z8nJc1uZ8kthzn5LcB3f_2n2t"
+    },
+    {
+      "index": 2,
+      "title": "Is Data Cloud Required for Agentforce? The Honest Answer (2026)",
+      "link": "https://cloudnexus.ai/is-data-cloud-required-for-agentforce/",
+      "snippet": "A narrow slice of Agentforce use cases does not need Data Cloud. Notably, these share three properties: they operate on a single Salesforce object, they answer que...",
+      "source": "cloudnexus.ai",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://cloudnexus.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvvsW0QAZPBSzqRB6ROELjmOyXGeDJ4dBGpUON1K-bEPY2QE25Fub3JSe89rZgXrsCV86OjZrpt40xnKBsiHdTQoDgfkkVo-pIwihg"
+    },
+    {
+      "index": 3,
+      "title": "Does Agentforce Require Data Cloud? - GPTfy",
+      "link": "https://gptfy.ai/does-agentforce-require-data-cloud",
+      "snippet": "Data 360 must be provisioned and enabled for all Agentforce use, but an implemented Data Cloud programme is not required to ground on standard, custom, or external...",
+      "source": "GPTfy",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://gptfy.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaWr8l899rTbqv_RQD6nwb5R3djpj1L6vE-GjkE1mg9TNXdQULN2ip9DvBexLQ1aad0e29T21f9tGG2qJlqaOsOqKG"
+    },
+    {
+      "index": 4,
+      "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断までを ...",
+      "link": "https://cross-com.jp/agentforce-guide/",
+      "snippet": "Agentforceとは、CRMに蓄積したデータを根拠にAIエージェントが自ら手順を決めて業務を実行する基盤です。",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz3uGb8ReEoVGoIhLHUx6xAE0gBwCPJ-PmnCu94pbx_sBQDP4b79L6go_LhyEFpQ6g5zmUuwHAJ-whWaLEtPQNW_9c"
+    }
+  ],
+  "reconstructed_markdown": "結論から言うと、「基盤としての有効化・前提」と「本格的なデータ統合基盤としての導入」は分けて考える必要があり、シンプルなAgentforceのユースケースであればData 360の本格導入なしでも始められるケースがあります。一方で、 \\[ハイライトの開始\\] Agentforceの運用・分析や高度なRAG/データ連携まで踏み込むならData 360が中核になります \\[ハイライトの終了\\] 。 [0] [1] [2] [3]\n\nなお、ライセンス形態や要件は契約・エディションによって変わるため、最終的な要否はSalesforce公式ドキュメントや担当営業・実装ガイドで確認してください。\n\n### まず押さえる「必須」と「任意」の線引き\n\n- 有効化・前提の扱い: 解説記事（GPTfy や DCSのnote解説）では、Agentforce利用にあたってData 360のプロビジョニング／有効化が前提になる・推奨される旨が語られる一方、標準・カスタムオブジェクトやFlow/Apex、プロンプトテンプレート等を中心に据える段階では、全社的なData Cloudプロジェクトの完了までは必須とされないと整理されています。\n- Data 360が効いてくる領域: 統合データに基づく信頼性の高いエージェント構築（Salesforce Trailhead）のほか、RAG・Data Library・分析やクレジット管理などの文脈で重要視されます。 [0] [1] [3]\n\n### 導入すべきかの判断基準\n\n### 1. まずはData 360の本格導入を見送ってよいケース\n\n- 単一オブジェクト中心の業務: ケース説明と少数のナレッジ記事の突合、フォーム回答ベースの簡易リード振り分けなど、Salesforce内の限定された構造化データだけで完結する。\n- 外部横断の推論が不要: CRM外の履歴や複数システムのレコードを突き合わせる必要がない。\n- スモールスタート優先: まずは既存Flowやプロンプト設計で業務フローへの定着・効果検証を先に行いたい。 [2] [3] [4]\n\n### 2. Data 360を導入・拡張すべきケース\n\n- 複数ソース・外部データの統合が必要: CRM外の購買履歴・行動ログ・別DBなどを統合した文脈でエージェントに判断させたい。\n- 非構造データ・検索拡張（RAG）を本格活用したい: ドキュメントやナレッジ基盤を横断して根拠提示の精度を高めたい。\n- 全社横断のガバナンス・計測を重視: 部門ごとの場当たり的なAIではなく、データ基盤とセットで運用・改善サイクルを回したい。 [0] [2] [3]\n\n### 導入判断のおすすめステップ\n\n- 対象業務の棚卸し: 最初に自動化するエージェントが「どのオブジェクト／どの外部データ」を読む必要があるかを切る。\n- PoCの切り分け: まずはCRM内の既存資産で動くか試し、データ分断がボトルネックになるならData 360のスコープを定義する。\n- TCO・運用体制の確認: データ取り込み・モデリングの保守コストと、削減できる工数・CV/CS改善のバランスを比較する。 [2] [3] [4]\n\n導入判断をより具体化するために、次の点を教えてください。\n\n- 想定しているAgentforceの用途（問い合わせ一次対応、商談/リード支援、社内業務など）\n- 参照したいデータソース（Salesforce標準・カスタムのみか、外部DBやファイル・Webも含むか）\n- 現在のフェーズ（構想・見積もり段階か、PoC・本番移行中か）\n\n\n### References\n\n[0] [Data 360 を活用した Agentforce \\- Trailhead \\- Salesforce](https://trailhead.salesforce.com/ja/content/learn/modules/data-cloud-powered-agentforce) — Learn how to configure Data Cloud for Agentforce to create trusted agents using unified data. Elevate your AI capabilities and enhance customer interactions.\n\n[1] [【第1回】Agentforceの特徴と活用例を解説／使い始めるための事前 ...](https://note.dcs.co.jp/n/n523920ec361a) — Agentforceが効果的に機能するためには、まずSalesforce上の顧客データを統合・管理する基盤である「Data 360」を有効化する必要があります。 ここでは、Agentforce利用に向けた最初のステップとして、Data 360の有効化手順をご紹介します。\n\n[2] [Is Data Cloud Required for Agentforce? The Honest Answer \\(2026\\)](https://cloudnexus.ai/is-data-cloud-required-for-agentforce/) — A narrow slice of Agentforce use cases does not need Data Cloud. Notably, these share three properties: they operate on a single Salesforce object, they answer que...\n\n[3] [Does Agentforce Require Data Cloud? \\- GPTfy](https://gptfy.ai/does-agentforce-require-data-cloud) — Data 360 must be provisioned and enabled for all Agentforce use, but an implemented Data Cloud programme is not required to ground on standard, custom, or external...\n\n[4] [【2026年8月時点】Agentforceとは？仕組み・料金・導入判断までを ...](https://cross-com.jp/agentforce-guide/) — Agentforceとは、CRMに蓄積したデータを根拠にAIエージェントが自ら手順を決めて業務を実行する基盤です。\n"
+}

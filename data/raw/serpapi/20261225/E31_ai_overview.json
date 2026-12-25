@@ -1,0 +1,307 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e8e1f56faa01e89b909",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/E8gLUYrhDSgGLCrJBxPi8e8fm9raKg1ki8J_y3gEJyE/6b2e1e8e1f56faa01e89b909.json",
+    "markdown_endpoint": "https://serpapi.com/searches/E8gLUYrhDSgGLCrJBxPi8e8fm9raKg1ki8J_y3gEJyE/6b2e1e8e1f56faa01e89b909.md",
+    "created_at": "2026-12-25 07:43:10 UTC",
+    "processed_at": "2026-12-25 07:43:10 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&gl=jp&sourceid=chrome&yv=3&cs=0&ei=jR4ua7y2HrSqwbkPg9OPGQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+Employee+Agent%E3%81%A8%E3%81%AF%EF%BC%9F%E7%A4%BE%E5%86%85%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F&mlro=0a568apscSu8UtSPewS7_vVcDLTlG1jZZj3rK9agzOLaAmLSAXXous7MdQX9reXTijzJILuew0h6cgfHBYBalquQo8DCQPN8CtMYps_076oIGMEiaA7Y1azFUAc3sa9vJkjqAQH6dvO4Os4u4EJr4Y-887lRzjCpo296iyL81VScNw&mlros=VTaD5ML28pc&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwj8sMrNh-6YAxU0VTABHYPpIwMQ54gQ&vet=10ahUKEwj8sMrNh-6YAxU0VTABHYPpIwMQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/E8gLUYrhDSgGLCrJBxPi8e8fm9raKg1ki8J_y3gEJyE/6b2e1e8e1f56faa01e89b909.html",
+    "total_time_taken": 13.64
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "tNKXBHicjZLLctowFIYXXfcVurM2ScAGgWVmNB0JTAjh5nApZMMosjA2NjKWjWuWeZau-jB9gD5NHQLpdNcZXb45_zn_OaPR64_Q3-9-f_q8TdNYtarVPM8rnpReKCpcRlWmij2vbmSoEr79qmSWcIH5NpGRqMgXsA1xwIBXnjF4F333IoPiiOuAK6wD4ePgCWbMLGq9ZHrIX3YTzxpP7h1wtsfrTZS2IuaGt2vfbdFaPy3c23UZkC3hggMmntinG1m639hRHMpCiJtzTLPrGjI0gq7Q1eyuRtuaVYKpEahRW7MbGmpqqPEGVsndSzKC54iuoffy2l_JoldD-wrWVapfgH5I5qXcqml22ZG-rX98SmfrCu0r0I9RQRQmEuus0UQsVnyaoXk6nYh8aq6PC94ZzMJ7I3h-DurJo8W803jASDSYkuVSZsocus7SSsRy5gen_sMgE7m-bXJv06MrysJD5kjUaTuTEWqnw1Ws1rrZlA_3Q9tnxFwZ7NSdE15XzDr2d8GBOL2mexzDsYIZtPsJXN0hZIZPp6Ady5rV9IsBMhZTPsrPMyu8mLFOYziooZiDKOG4TQj0yMgh3whhhOak71HySOjTobwHhJIXScsmK-J0vHJL4hCgOFsLdcRwA2uIQRciExmI10HkpUWMIQRqn2ADcJYKTyYFVoKVn_HO0A1wFG75cNv5o50HSA2T0fauuSLf5_piRmhvNYkf8qHTgJ5TZqbY-K_USsX_yRNRdnPXLP21q3x5_QP82fYf"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce Employee Agentとは、Salesforce上で構築・運用できる「社内従業員向けの特化型AIエージェント」です。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Employee Agent",
+            "link": "https://help.salesforce.com/s/articleView?id=ai.agent_employee_agent_setup.htm&language=ja&type=5"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "従来のチャットボットのように「決まった質問に答えるだけ」ではなく、社内規定の検索からシステム上の手続き実行、担当者への引き継ぎまでを一貫して自律的に行えます。なお、汎用的な相談窓口となる「Agentforce Coworker」とは異なり、人事・総務・情報システム・営業サポートなど特定の部署や業務領域に特化したスペシャリストとして作成・管理する点が特徴です。",
+        "reference_indexes": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "社内問い合わせ対応においては、「一次回答」から「定型手続きの実行」「有人エスカレーションの整理」までを任せることができます。",
+        "reference_indexes": [
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 任せられる業務の範囲"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Salesforceの公式ガイドや活用事例に基づき、具体的には以下の4つの領域を自動化できます。",
+        "snippet_links": [
+          {
+            "text": "Salesforceの公式ガイド",
+            "link": "https://help.salesforce.com/s/articleView?id=ai.agent_employee_agent_setup.htm&language=ja&type=5"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "社内規定・マニュアルに基づく質問への回答\nSalesforceナレッジやPDF資料、Google ドライブなどに散在する社内規定・FAQを参照し、従業員の自然な言葉の質問に対して根拠付きで即答します。",
+            "reference_indexes": [
+              1,
+              3
+            ]
+          },
+          {
+            "snippet": "定型手続きの実行・ワークフロー起動\n回答するだけでなく、Salesforceのフローや外部システムと連携し、休暇申請・出張申請・アカウント発行依頼などの手続きをチャット画面（SalesforceやSlackなど）からそのまま完了させられます。",
+            "reference_indexes": [
+              1,
+              3
+            ]
+          },
+          {
+            "snippet": "個人の状況や権限に応じたパーソナライズ対応\nログインユーザーのコンテキスト（部署・役職・権限セットなど）を認識して動作するため、閲覧権限を制御したうえで「その人に当てはまるルールやデータ」を案内できます。",
+            "reference_indexes": [
+              0,
+              4
+            ]
+          },
+          {
+            "snippet": "担当部門への自動エスカレーションと要約引き継ぎ\nAIで解決できない例外的な相談や個別判断が必要な案件は、これまでのチャット履歴や要点を自動でまとめ、適切な担当部門（人事・情シスなど）へチケット起票・引き継ぎを行います。",
+            "reference_indexes": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 人間（担当者）に任せるべき領域"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "一方で、以下のような業務はAIに任せきりにせず、人間が対応する設計にするのが一般的です。",
+        "reference_indexes": [
+          3
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "領域",
+            "AI（Employee Agent）の役割",
+            "人間（担当者）の役割"
+          ],
+          [
+            "ルール・規定の確認",
+            "既存ドキュメントからの検索・案内",
+            "規定に明記されていない例外ケースの判断"
+          ],
+          [
+            "申請・システム操作",
+            "定型ワークフローの実行・入力補助",
+            "承認判断、イレギュラーな権限変更や個別対応"
+          ],
+          [
+            "デリケートな相談",
+            "窓口の振り分け・初期ヒアリング",
+            "ハラスメント、労務トラブル、キャリア面談などの対人対応"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "領域"
+            },
+            {
+              "snippet": "AI（Employee Agent）の役割"
+            },
+            {
+              "snippet": "人間（担当者）の役割"
+            }
+          ],
+          [
+            {
+              "snippet": "ルール・規定の確認"
+            },
+            {
+              "snippet": "既存ドキュメントからの検索・案内"
+            },
+            {
+              "snippet": "規定に明記されていない例外ケースの判断"
+            }
+          ],
+          [
+            {
+              "snippet": "申請・システム操作"
+            },
+            {
+              "snippet": "定型ワークフローの実行・入力補助"
+            },
+            {
+              "snippet": "承認判断、イレギュラーな権限変更や個別対応"
+            }
+          ],
+          [
+            {
+              "snippet": "デリケートな相談"
+            },
+            {
+              "snippet": "窓口の振り分け・初期ヒアリング"
+            },
+            {
+              "snippet": "ハラスメント、労務トラブル、キャリア面談などの対人対応"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "領域": "ルール・規定の確認",
+            "ai_employee_agent_の役割": "既存ドキュメントからの検索・案内",
+            "人間_担当者_の役割": "規定に明記されていない例外ケースの判断"
+          },
+          {
+            "領域": "申請・システム操作",
+            "ai_employee_agent_の役割": "定型ワークフローの実行・入力補助",
+            "人間_担当者_の役割": "承認判断、イレギュラーな権限変更や個別対応"
+          },
+          {
+            "領域": "デリケートな相談",
+            "ai_employee_agent_の役割": "窓口の振り分け・初期ヒアリング",
+            "人間_担当者_の役割": "ハラスメント、労務トラブル、キャリア面談などの対人対応"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 導入・運用にあたっての注意点"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「総合窓口（Coworker）」との使い分け\n幅広い情報を横断して探したい場合はAgentforce Coworkerを使い、特定の業務フロー実行や権限管理を厳密に行いたい場合はEmployee Agentを使う（あるいはCoworkerからEmployee Agentを呼び出す）構成が推奨されています。",
+            "snippet_links": [
+              {
+                "text": "Agentforce Coworker",
+                "link": "https://successjp.salesforce.com/article/NAI-001340"
+              }
+            ]
+          },
+          {
+            "snippet": "ナレッジの整備が精度を左右する\n社内規定が古かったり、矛盾する資料が複数あったりすると誤回答の原因になります。導入前に参照させるドキュメントを整理しておくことが重要です。"
+          },
+          {
+            "snippet": "ライセンス・従量課金の確認\n利用にはEmployee Agent用のアドオンライセンスやクレジット消費（Flex Creditsなど）が関わるため、対象部門や想定利用量に応じたコスト試算が必要です。",
+            "reference_indexes": [
+              1,
+              2,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "導入や活用イメージをさらに具体化するために、以下の点について教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象となる部門（人事・総務、情報システム、営業事務など）"
+          },
+          {
+            "snippet": "現在お使いのツール（Slack、Microsoft Teams、Google ドライブなどの連携有無）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "これらに合わせて、具体的な構築ステップや連携パターンをご案内できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce 従業員エージェントテンプレートからエージェントを作成",
+        "link": "https://help.salesforce.com/s/articleView?id=ai.agent_employee_agent_setup.htm&language=ja&type=5",
+        "snippet": "Agentforce 従業員エージェントは、従業員が情報を見つけたり、タスクを完了したり、チャネル間でパーソナル化されたサポートにアクセスしたりできるようにします。Agentforce 従業員エージェントテンプレートを使用して、特定の部門のニーズに対応し、役割ベースのアクセスをサポートし、組織全体で安全にスケールできるエージ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce Employee Agentとは？社内のよくある問い合わせを ...",
+        "link": "https://www.strh.co.jp/knowledge/agentforce-employee-agent",
+        "snippet": "Agentforce Employee AgentはSalesforce上で社内問い合わせ対応や業務申請フローを自動化できる、従業員向けのAIエージェントです。定型的な質問への即時回答や適切な部門への自動エスカレーション機能により、対応部門と利用者双方の負担を大幅に軽減します。 加えてSlackやモバイルからのアクセス性やナ...",
+        "source": "Strh株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.strh.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI-NmKbpjt3Qnl9ICCqiElAP2p_mW_FofI_e81S4b9IfrVt0PBxnjA2Orre2LZ37jfari74TKbf9pjHFbHvk2ohjk68Q1yMhENf1gDKjE"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce Coworker と Employee Agent の違い",
+        "link": "https://successjp.salesforce.com/article/NAI-001340",
+        "snippet": "# Agentforce Coworker と Employee Agent の違い Agentforce Coworker と Employee Agent の違い｜Agentforce｜Salesforce サクセスナビ * はじめてガイドセミナー ＆自走のヒント動画集 * Agentforce * Sales Clou...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU6EU83VATV1axgMD_73tFqGHnUx0pQNg6HuNcJSWquVMSqGPBg3QzfE4RxqwYoAhN9ELnbG-tgRt9B47XeyymKYez5s1KE3S1ZXFQ23s"
+      },
+      {
+        "index": 3,
+        "title": "【AIエージェント活用 社内業務編】 社内問い合わせ対応をAI ...",
+        "link": "https://www.systemforest.com/tips/dx-tips-agentforce_003-internal-inquiry-automation/",
+        "snippet": "#### 目次 * 導入前の課題例 ： 多くの企業に共通する4つのつまずき * 効果創出を支えるAgentforceの特徴 * 実際の活用例 ： 回答から手続き、引き継ぎまでを一つの流れにする3つのステップ * さらに、他のツールやデータとつながることで * 導入後の効果例 ： 担当者にも社員にも生まれる3つの変化 * 公表...",
+        "source": "株式会社システムフォレスト",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.systemforest.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN3fnnzgahX9tpEzXVjoIqTm-5ixgA77tiA56Pzef37diqCSu4TM4mTqPKxGL4AC37-XlaoZTYhuq9T6SftfBxXcxuFUaN4v2tmJJyyv4"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce Employee Agentで社内ヘルプデスクを立ち上げる ...",
+        "link": "https://zenn.dev/pacific_creator/articles/bd665f463b4ccc",
+        "snippet": "Agentforce Employee Agentは、簡単に言うと社内向けの問い合わせ窓口をAIが代行してくれる仕組みです。要するに、総務・人事版のチャットボットを、Salesforceの標準機能だけで作れると考えてください。 Employee Agentは部署ごと・用途ごとに複数作成でき、アクセス権も権限セットやプロファイ...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV0VxaiAR8w6RbEDv8sV1VW-xECoIWQYpdAq7ogruUTAQfP2MbHN_LdvEgUy9-pe_5aqRgL6t6awthT-IIjdSmVRXEdQ"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce Employee Agent を触ってみよう - サクセスナビ",
+        "link": "https://successjp.salesforce.com/article/NAI-001202",
+        "snippet": "この記事で学べること. 本記事は、Agentforce Employee Agent に関心がある管理者・推進者の方を対象に、設定から動作確認までの基本的な流れを体感いただくためのガイドです。 この記事では、Salesforce の標準サブエージェント（General CRM）を活用し、CRM データ（顧客情報や商談情報）を...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTItiEvElF5T8vTe4OT-wE6sNDyPsRDdwfU1BHDQWRrhymKoS5eJuMcqnax7SFw5IyLzZCyEqugt8NgWpSyD2stnRvCDP_D1xFMM43F4RM"
+      }
+    ]
+  }
+}

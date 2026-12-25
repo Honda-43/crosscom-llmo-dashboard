@@ -1,0 +1,332 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bc738aa7a0c714a151b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/0mkUOTDCI8mtMRe5_1x3dbCbHUvfu6wEp0XNcP7wqhs/6b2e1bc738aa7a0c714a151b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/0mkUOTDCI8mtMRe5_1x3dbCbHUvfu6wEp0XNcP7wqhs/6b2e1bc738aa7a0c714a151b.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/0mkUOTDCI8mtMRe5_1x3dbCbHUvfu6wEp0XNcP7wqhs/6b2e1bc738aa7a0c714a151b.json_with_pixel_position",
+    "created_at": "2026-12-25 07:31:19 UTC",
+    "processed_at": "2026-12-25 07:31:19 UTC",
+    "google_url": "https://www.google.com/search?q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&oq=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/0mkUOTDCI8mtMRe5_1x3dbCbHUvfu6wEp0XNcP7wqhs/6b2e1bc738aa7a0c714a151b.html",
+    "total_time_taken": 11.98
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Agentforce導入のROIを稟議で示すには？総コストの内訳と効果の測り方",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Agentforce導入のROIを稟議で示すには？総コストの内訳と効果の測り方",
+    "total_results": 380,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "EP2cF3icjVLLctowFF30M7qWuknANn7IzGg6V8Qpj4TEBBJgw_ghyw42AtvguMt-S1f9ke76Af2aGgKdLjujOzpz7jn3ntHo2_c02ax_f_gUl-W26LbbVVW1hJQi5a1AZm2vqDdBO5JpkQfx50Lu84AnIQ3iXGYci5S-bvE7e-Za0sdxQ3u4PtAODgqqYJ5QJS72Hsn3g_vEr_z149fH_dp0B_g0n66irOxmXpherZKwy7RhWYdXq4aQXR7iHQXBN2Ukmy3IMRBTEHGOgBgIDOR0EFEROJOHwQlryNaQYyEgyL5FDkFwc7ScZdappSMGZ8a2Ly12AY3rFrHeyW4hZiFye57MOhfw7moO-RvgFMk8pjouJRexesTHFpxcJrIdZPf-cZmINfreeXIjO2oa0sZZmkuqeJbWu13CYDmIq6IM7hdz7XoQTR_Fy3PV6Y-3_DlL15NXc7YgUyFqfxhOksmXnO8gtKPI2U4MY5x_idUw1QzjWi8LES800x_O34yHXVKRaUeQuSgWxvbmKVZsEd77275uu_xpFTuyeiglI366nM6GUTDejOppHMphPQYwJo6SjfY7cRg_W4aX9Zd3q9kpdEE1LbHuorhfLwBneUB7ALqAsQsvAB6wCoaCwQjYZNfcd8DAlwzc_gLcG9GUBBdwEXgrXhyoHuka8fRQJxZRSdDBmSjrLbUVXGxyquLAK7mQeU0L7jXf9FpVVHzgYfNy8WzkVK-jjfkCMTcX8DYfTKfA-kFlj54U19CF2yhLqv6XtNVKfgQ5b7aFK6_8tW59_PkHuxf7BQ",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=EP2cF3icjVLLctowFF30M7qWuknANn7IzGg6V8Qpj4TEBBJgw_ghyw42AtvguMt-S1f9ke76Af2aGgKdLjujOzpz7jn3ntHo2_c02ax_f_gUl-W26LbbVVW1hJQi5a1AZm2vqDdBO5JpkQfx50Lu84AnIQ3iXGYci5S-bvE7e-Za0sdxQ3u4PtAODgqqYJ5QJS72Hsn3g_vEr_z149fH_dp0B_g0n66irOxmXpherZKwy7RhWYdXq4aQXR7iHQXBN2Ukmy3IMRBTEHGOgBgIDOR0EFEROJOHwQlryNaQYyEgyL5FDkFwc7ScZdappSMGZ8a2Ly12AY3rFrHeyW4hZiFye57MOhfw7moO-RvgFMk8pjouJRexesTHFpxcJrIdZPf-cZmINfreeXIjO2oa0sZZmkuqeJbWu13CYDmIq6IM7hdz7XoQTR_Fy3PV6Y-3_DlL15NXc7YgUyFqfxhOksmXnO8gtKPI2U4MY5x_idUw1QzjWi8LES800x_O34yHXVKRaUeQuSgWxvbmKVZsEd77275uu_xpFTuyeiglI366nM6GUTDejOppHMphPQYwJo6SjfY7cRg_W4aX9Zd3q9kpdEE1LbHuorhfLwBneUB7ALqAsQsvAB6wCoaCwQjYZNfcd8DAlwzc_gLcG9GUBBdwEXgrXhyoHuka8fRQJxZRSdDBmSjrLbUVXGxyquLAK7mQeU0L7jXf9FpVVHzgYfNy8WzkVK-jjfkCMTcX8DYfTKfA-kFlj54U19CF2yhLqv6XtNVKfgQ5b7aFK6_8tW59_PkHuxf7BQ"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果 ...",
+      "link": "https://cross-com.jp/agentforce-roi/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/agentforce-roi/&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECB8QAQ&usg=AOvVaw3yj06e2ZygfcxMuC1M-tqz",
+      "displayed_link": "https://cross-com.jp › agentforce-roi",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/07/26",
+      "snippet": "Agentforceの稟議は、総コストを費目に分け、効果として数える対象を決め、フェーズで区切って示すと通ります。 費用対効果が読めない原因は、費用を ...",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "稟議",
+        "総コスト",
+        "効果",
+        "示す",
+        "効果"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforceの稟議は、総コストを費目に分け、効果として数える対象を決め、フェーズで区切って示すと通ります。 費用対効果\nが読めない原因は、費用を ...",
+          "source_info_link": "https://cross-com.jp/agentforce-roi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLXJvaS8SBBoCCAAa0QcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArQcICBAAGAAgACopCgphZ2VudGZvcmNlFTyK5EAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFdAH-T8qCgoD44GuFQAAAAAqEgoDcm9pFXyajkAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAV1qGxQCoKCgPjgacVAAAAACodCgbnpLrjgZkVU9PwPxoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQputkAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBXStrdAGgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQbPkkAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFcEDr0AaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooV7jZAQBoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVmny8QBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMiRodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLXJvaS86bTxiPkFnZW50Zm9yY2UgUk9JPC9iPuOBruekuuOBl-aWue-9nDxiPue3j-OCs-OCueODiOOBruWGheioszwvYj7jgag8Yj7nqJ_orbA8L2I-44Gn6YCa44GZPGI-5Yq55p6c44GuPC9iPiAuLi5C_gE8Yj5BZ2VudGZvcmNlPC9iPuOBrjxiPueon-itsDwvYj7jga_jgIE8Yj7nt4_jgrPjgrnjg4g8L2I-44KS6LK755uu44Gr5YiG44GR44CBPGI-5Yq55p6cPC9iPuOBqOOBl-OBpuaVsOOBiOOCi-WvvuixoeOCkuaxuuOCgeOAgeODleOCp-ODvOOCuuOBp-WMuuWIh-OBo-OBpjxiPuekuuOBmTwvYj7jgajpgJrjgorjgb7jgZnjgIIg6LK755So5a--PGI-5Yq55p6cPC9iPuOBjOiqreOCgeOBquOBhOWOn-WboOOBr-OAgeiyu-eUqOOCkiZuYnNwOy4uLkoD44GoSgPjgadKA-OBrkoD44KSSgPjga9KA-OBq1IH44GoIOOBr1IH44GLIOOBnyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLXJvaS8SBBoCCAAa0QcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArQcICBAAGAAgACopCgphZ2VudGZvcmNlFTyK5EAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFdAH-T8qCgoD44GuFQAAAAAqEgoDcm9pFXyajkAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAV1qGxQCoKCgPjgacVAAAAACodCgbnpLrjgZkVU9PwPxoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQputkAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBXStrdAGgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQbPkkAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFcEDr0AaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooV7jZAQBoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVmny8QBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMiRodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLXJvaS86bTxiPkFnZW50Zm9yY2UgUk9JPC9iPuOBruekuuOBl-aWue-9nDxiPue3j-OCs-OCueODiOOBruWGheioszwvYj7jgag8Yj7nqJ_orbA8L2I-44Gn6YCa44GZPGI-5Yq55p6c44GuPC9iPiAuLi5C_gE8Yj5BZ2VudGZvcmNlPC9iPuOBrjxiPueon-itsDwvYj7jga_jgIE8Yj7nt4_jgrPjgrnjg4g8L2I-44KS6LK755uu44Gr5YiG44GR44CBPGI-5Yq55p6cPC9iPuOBqOOBl-OBpuaVsOOBiOOCi-WvvuixoeOCkuaxuuOCgeOAgeODleOCp-ODvOOCuuOBp-WMuuWIh-OBo-OBpjxiPuekuuOBmTwvYj7jgajpgJrjgorjgb7jgZnjgIIg6LK755So5a--PGI-5Yq55p6cPC9iPuOBjOiqreOCgeOBquOBhOWOn-WboOOBr-OAgeiyu-eUqOOCkiZuYnNwOy4uLkoD44GoSgPjgadKA-OBrkoD44KSSgPjga9KA-OBq1IH44GoIOOBr1IH44GLIOOBnyICEAFIAFgAaAA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 2,
+      "title": "AI投資、導入のROI・費用対効果 | 測定方法から稟議の通し方 ...",
+      "link": "https://www.unionai.co.jp/blog/ai-investment-roi",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.unionai.co.jp/blog/ai-investment-roi&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECCUQAQ&usg=AOvVaw236FHnWQ99BiOZ6UP5dLgQ",
+      "displayed_link": "https://www.unionai.co.jp › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAzFBMVEX____s7O2WmJxPUlsZHzAPFyqJi5AAAAAAABsBDyVWWWEAAA8AABkAABhpi6ep1_-q0f11iKqNgq7iyf_ixP_sx_-Zf7BohKGnzfexyvmNe6jZu_zsvP8ABBi2yfp6gKXiuf6XdKS7yPvnuP_otPrAx_zpsPXFxv2AfqbqrPGZb5_KxP7xq_GZbJzPw__Uwv_tn-ObZZP3oOWjir6ueq7vl9kAEyVgWnznnN37lNduRmm1jcYAAAjOk9C2a53uiMgkJDnYo-R0Vn3Fdq2xdEZTAAABNklEQVR4AXzLxQHAMAwDQAVMpST7D1tmuo9RmDgfIt3E4B1WLGr0YCqMWVXTh7qa8zV9qhlwQj_EwSv9UI9g9MMCIi0aEWlp1h4tRWz3LuVc5vVQOD0kSBAAARBcY2y0bdv8_5vGbp0zToXhbL5Yrq7iBtab7fYCABCEVvALGB4Agl4BBuEVMN0ixBVAJFUDEIK-gBVEMVWAEjTLnQC8ohheqAKaFS8AZ3hJrgJWVGYXwEs1gBMVFTgDQdI0vQoU9QEYFTDgVBU0-ydgaZpdAY6rghh2Wv2vp9l-4NzBRSwwDAr7UdS3DNv2r_0O-iZEUgwfx9qxJ3AFfDvHLkmafeip810DspyXNE079uwBfN3FbxF7hmGXQf_ev55OzulHv1Efdh5PrvNoO8--63E6X6_7eTvffw9m1jGDD6dUWgAAAABJRU5ErkJggg.png",
+      "date": "2026/07/26",
+      "snippet": "AI投資のROIは「削減時間 × 時給」をベースにした計算式で数値化できます。稟議通過には、費用対効果の整理と反論への事前対応が欠かせません。 本記事 ...",
+      "snippet_highlighted_words": [
+        "ROI",
+        "稟議",
+        "効果"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI投資のROIは「削減時間 × 時給」をベースにした計算式で数値化できます。稟議通過には、費用対効果の整理と反論への事前対応が欠かせません。 本記事 ...",
+          "source_info_link": "https://www.unionai.co.jp/blog/ai-investment-roi",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAzFBMVEX____s7O2WmJxPUlsZHzAPFyqJi5AAAAAAABsBDyVWWWEAAA8AABkAABhpi6ep1_-q0f11iKqNgq7iyf_ixP_sx_-Zf7BohKGnzfexyvmNe6jZu_zsvP8ABBi2yfp6gKXiuf6XdKS7yPvnuP_otPrAx_zpsPXFxv2AfqbqrPGZb5_KxP7xq_GZbJzPw__Uwv_tn-ObZZP3oOWjir6ueq7vl9kAEyVgWnznnN37lNduRmm1jcYAAAjOk9C2a53uiMgkJDnYo-R0Vn3Fdq2xdEZTAAABNklEQVR4AXzLxQHAMAwDQAVMpST7D1tmuo9RmDgfIt3E4B1WLGr0YCqMWVXTh7qa8zV9qhlwQj_EwSv9UI9g9MMCIi0aEWlp1h4tRWz3LuVc5vVQOD0kSBAAARBcY2y0bdv8_5vGbp0zToXhbL5Yrq7iBtab7fYCABCEVvALGB4Agl4BBuEVMN0ixBVAJFUDEIK-gBVEMVWAEjTLnQC8ohheqAKaFS8AZ3hJrgJWVGYXwEs1gBMVFTgDQdI0vQoU9QEYFTDgVBU0-ydgaZpdAY6rghh2Wv2vp9l-4NzBRSwwDAr7UdS3DNv2r_0O-iZEUgwfx9qxJ3AFfDvHLkmafeip810DspyXNE079uwBfN3FbxF7hmGXQf_ev55OzulHv1Efdh5PrvNoO8--63E6X6_7eTvffw9m1jGDD6dUWgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3d3dy51bmlvbmFpLmNvLmpwL2Jsb2cvYWktaW52ZXN0bWVudC1yb2kSBBoCCAAa0AcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFQ4RyEAqCgoD44GuFQAAAAAqEgoDcm9pFUqc4EAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVJIjIQCoKCgPjgacVAAAAACodCgbnpLrjgZkVkgKaPxoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFSic2TwaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBUP5Js_GgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQAAAAAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFQR7uUAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVAAAAABoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkV8_ALQBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMjBodHRwczovL3d3dy51bmlvbmFpLmNvLmpwL2Jsb2cvYWktaW52ZXN0bWVudC1yb2k6cEFJ5oqV6LOH44CBPGI-5bCO5YWl44GuUk9JPC9iPuODu-iyu-eUqOWvvjxiPuWKueaenDwvYj4gfCDmuKzlrpo8Yj7mlrnms5U8L2I-44GL44KJPGI-56if6K2wPC9iPuOBrumAmuOBl-aWuSAuLi5C7gFBSeaKleizh-OBrjxiPlJPSTwvYj7jga_jgIzliYrmuJvmmYLplpMgw5cg5pmC57Wm44CN44KS44OZ44O844K544Gr44GX44Gf6KiI566X5byP44Gn5pWw5YCk5YyW44Gn44GN44G-44GZ44CCPGI-56if6K2wPC9iPumAmumBjuOBq-OBr-OAgeiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7mlbTnkIbjgajlj43oq5bjgbjjga7kuovliY3lr77lv5zjgYzmrKDjgYvjgZvjgb7jgZvjgpPjgIIg5pys6KiY5LqLJm5ic3A7Li4uSgPjgatKA-OCkkoD44GuSgPjgadKA-OBr0oD44GoUgfjgagg44GvUgfjgYsg44GfIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3d3dy51bmlvbmFpLmNvLmpwL2Jsb2cvYWktaW52ZXN0bWVudC1yb2kSBBoCCAAa0AcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFQ4RyEAqCgoD44GuFQAAAAAqEgoDcm9pFUqc4EAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVJIjIQCoKCgPjgacVAAAAACodCgbnpLrjgZkVkgKaPxoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFSic2TwaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBUP5Js_GgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQAAAAAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFQR7uUAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVAAAAABoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkV8_ALQBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMjBodHRwczovL3d3dy51bmlvbmFpLmNvLmpwL2Jsb2cvYWktaW52ZXN0bWVudC1yb2k6cEFJ5oqV6LOH44CBPGI-5bCO5YWl44GuUk9JPC9iPuODu-iyu-eUqOWvvjxiPuWKueaenDwvYj4gfCDmuKzlrpo8Yj7mlrnms5U8L2I-44GL44KJPGI-56if6K2wPC9iPuOBrumAmuOBl-aWuSAuLi5C7gFBSeaKleizh-OBrjxiPlJPSTwvYj7jga_jgIzliYrmuJvmmYLplpMgw5cg5pmC57Wm44CN44KS44OZ44O844K544Gr44GX44Gf6KiI566X5byP44Gn5pWw5YCk5YyW44Gn44GN44G-44GZ44CCPGI-56if6K2wPC9iPumAmumBjuOBq-OBr-OAgeiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7mlbTnkIbjgajlj43oq5bjgbjjga7kuovliY3lr77lv5zjgYzmrKDjgYvjgZvjgb7jgZvjgpPjgIIg5pys6KiY5LqLJm5ic3A7Li4uSgPjgatKA-OCkkoD44GuSgPjgadKA-OBr0oD44GoUgfjgagg44GvUgfjgYsg44GfIgIQAUgAWABoAA",
+      "source": "株式会社UnionAI"
+    },
+    {
+      "position": 3,
+      "title": "AI導入の費用対効果の出し方｜ROI計算の5手順と稟議のコツ",
+      "link": "https://shiiiro.co.jp/blog/ai-roi-calculation",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://shiiiro.co.jp/blog/ai-roi-calculation&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECCMQAQ&usg=AOvVaw0yj7gchFXMjCAO04GJKouJ",
+      "displayed_link": "https://shiiiro.co.jp › blog › ai-roi-calculation",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA-UlEQVR4AZXSIWyDUBRG4eN95dTsDD6pwtWLmvpgMHPYinpB8EFMo_BBoFBokloSDAb5L-xd6M3SNdlRN3zv5SIeetEzXOa_sC9iGJ7iwE-3XzjXWSuVASOHS3v7ANhvMm1YnbA6KQpTbTiyl0htmD4NxaNRSsO04Zm9k6Sw5G5Y8qiQrf0yHHBVCj9xMRS-TioANkzx2enesMJXShmQG0743qUGiA31hm8MpxfDe5vAtYugrqENSxtDaQGpJpVS6oDXHUtolHCYpsN6Jew2zHANmlnbMMcl6UicTxv2WGGXtPhnwl4avnu8sHYuB1keO4559_pR_wu_AY9fyys9L-5RAAAAAElFTkSuQmCC.png",
+      "date": "2026/12/16",
+      "snippet": "AI導入の費用対効果の出し方を、対象業務の時間計測、削減効果の金額換算、費用の洗い出し、ROIと投資回収期間の計算、稟議へのまとめ方の5手順で解説 ...",
+      "snippet_highlighted_words": [
+        "導入",
+        "効果",
+        "効果",
+        "ROI",
+        "稟議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI導入の費用対効果の出し方を、対象業務の時間計測、削減効果の金額換算、費用の洗い出し、ROIと投資回収期間の計算、稟議\nへのまとめ方の5手順で解説 ...",
+          "source_info_link": "https://shiiiro.co.jp/blog/ai-roi-calculation",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA-UlEQVR4AZXSIWyDUBRG4eN95dTsDD6pwtWLmvpgMHPYinpB8EFMo_BBoFBokloSDAb5L-xd6M3SNdlRN3zv5SIeetEzXOa_sC9iGJ7iwE-3XzjXWSuVASOHS3v7ANhvMm1YnbA6KQpTbTiyl0htmD4NxaNRSsO04Zm9k6Sw5G5Y8qiQrf0yHHBVCj9xMRS-TioANkzx2enesMJXShmQG0743qUGiA31hm8MpxfDe5vAtYugrqENSxtDaQGpJpVS6oDXHUtolHCYpsN6Jew2zHANmlnbMMcl6UicTxv2WGGXtPhnwl4avnu8sHYuB1keO4559_pR_wu_AY9fyys9L-5RAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL3NoaWlpcm8uY28uanAvYmxvZy9haS1yb2ktY2FsY3VsYXRpb24SBBoCCAAa1AcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAsAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFSvtkEAqCgoD44GuFQAAAAAqEgoDcm9pFeONj0AaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVNJM1QCoKCgPjgacVAAAAACodCgbnpLrjgZkV10WcPRoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQAAAAAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBUAAAAAGgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFWr0iD0aB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFUZCoUAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVm4LEPxoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVbn6JQBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMi1odHRwczovL3NoaWlpcm8uY28uanAvYmxvZy9haS1yb2ktY2FsY3VsYXRpb246akFJPGI-5bCO5YWlPC9iPuOBruiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7lh7rjgZfmlrnvvZw8Yj5ST0k8L2I-6KiI566X44GuNeaJi-mghuOBqDxiPueon-itsDwvYj7jga7jgrPjg4RC-wFBSTxiPuWwjuWFpTwvYj7jga7osrvnlKjlr748Yj7lirnmnpw8L2I-44Gu5Ye644GX5pa544KS44CB5a--6LGh5qWt5YuZ44Gu5pmC6ZaT6KiI5ris44CB5YmK5ribPGI-5Yq55p6cPC9iPuOBrumHkemhjeaPm-eul-OAgeiyu-eUqOOBrua0l-OBhOWHuuOBl-OAgTxiPlJPSTwvYj7jgajmipXos4flm57lj47mnJ_plpPjga7oqIjnrpfjgIE8Yj7nqJ_orbA8L2I-44G444Gu44G-44Go44KB5pa544GuNeaJi-mghuOBp-ino-iqrCZuYnNwOy4uLkoD44GoSgPjgadKA-OBrkoD44KSSgPjga9KA-OBq1IH44GoIOOBr1IH44GLIOOBnyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci1odHRwczovL3NoaWlpcm8uY28uanAvYmxvZy9haS1yb2ktY2FsY3VsYXRpb24SBBoCCAAa1AcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAsAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFSvtkEAqCgoD44GuFQAAAAAqEgoDcm9pFeONj0AaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVNJM1QCoKCgPjgacVAAAAACodCgbnpLrjgZkV10WcPRoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQAAAAAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBUAAAAAGgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFWr0iD0aB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFUZCoUAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVm4LEPxoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVbn6JQBoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMi1odHRwczovL3NoaWlpcm8uY28uanAvYmxvZy9haS1yb2ktY2FsY3VsYXRpb246akFJPGI-5bCO5YWlPC9iPuOBruiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7lh7rjgZfmlrnvvZw8Yj5ST0k8L2I-6KiI566X44GuNeaJi-mghuOBqDxiPueon-itsDwvYj7jga7jgrPjg4RC-wFBSTxiPuWwjuWFpTwvYj7jga7osrvnlKjlr748Yj7lirnmnpw8L2I-44Gu5Ye644GX5pa544KS44CB5a--6LGh5qWt5YuZ44Gu5pmC6ZaT6KiI5ris44CB5YmK5ribPGI-5Yq55p6cPC9iPuOBrumHkemhjeaPm-eul-OAgeiyu-eUqOOBrua0l-OBhOWHuuOBl-OAgTxiPlJPSTwvYj7jgajmipXos4flm57lj47mnJ_plpPjga7oqIjnrpfjgIE8Yj7nqJ_orbA8L2I-44G444Gu44G-44Go44KB5pa544GuNeaJi-mghuOBp-ino-iqrCZuYnNwOy4uLkoD44GoSgPjgadKA-OBrkoD44KSSgPjga9KA-OBq1IH44GoIOOBr1IH44GLIOOBnyICEAFIAFgAaAA",
+      "source": "株式会社Shiiiro"
+    },
+    {
+      "position": 4,
+      "title": "カスタマーサポート向けAIボット 導入稟議を通すROI算出・投資 ...",
+      "link": "https://www.tcdigital.jp/solutions/articles/customer-support-ai-roi/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.tcdigital.jp/solutions/articles/customer-support-ai-roi/&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECCIQAQ&usg=AOvVaw2QmI831dgsHNoQq2DzMzNh",
+      "displayed_link": "https://www.tcdigital.jp › ... › カスタマーサポートAIボット",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____n8vrI4vPy-Pzv9vv7_f6_2_Bbrd7f7vi42vCQxujN5POkzOmAu-Nord1xs9-ezer3-v3S5vR3uOIAgswAfcowm9YajtFLm9YAhc2r0uw_ldMAfsoAeciKwuYJis8Aeskik9NVpdoAgMvg8fmdyeq11u_p6uz4-PizxtOXm5-HjpSnqa16goi9v8LG093Jy8zr6sb8AAABFElEQVR4AcVSRYLDIBQNGjcoIe5W7_1PN2Q8su-PwjNMe2sBiDBQX0IOQKobpqXZjuv5QbiGCAoBQQjbBuMnwddYJOmvfywS-z-IZZL-_LNMJHAlNVPDAF8mViIysA4Nrdhjyw_N8qJcQZiyqi5KNQs7FnWzFlrQkMUCmpFsGrrCjAgRJ_IxcWWJDd1cC4WpHEEgVRpr667_D_K60v22EiIxaSa6Ilgp83opcWr9SnQb0PCSrksab2BuLfK66tdbYjrOaANF82WSpSvs304hZhv_-xHACCMtJCHQplmVev1uKrPcwUlL3y2t8-V6vdwut_tj_j0DzjjS1FGM5-12uzxe6j39xoUhRkR98GK7OKuv9p76AJMyFmYsR2uqAAAAAElFTkSuQmCC.png",
+      "date": "2026/05/09",
+      "snippet": "カスタマーサポート部門のAIチャットボット導入において、経営層を納得させるROI（投資対効果）の算出方法を解説します。人件費削減だけではない4象限 ...",
+      "snippet_highlighted_words": [
+        "導入",
+        "ROI",
+        "効果",
+        "方法"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "カスタマーサポート部門のAIチャットボット導入において、経営層を納得させるROI（投資対効果）の算出方法\nを解説します。人件費削減だけではない4象限 ...",
+          "source_info_link": "https://www.tcdigital.jp/solutions/articles/customer-support-ai-roi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____n8vrI4vPy-Pzv9vv7_f6_2_Bbrd7f7vi42vCQxujN5POkzOmAu-Nord1xs9-ezer3-v3S5vR3uOIAgswAfcowm9YajtFLm9YAhc2r0uw_ldMAfsoAeciKwuYJis8Aeskik9NVpdoAgMvg8fmdyeq11u_p6uz4-PizxtOXm5-HjpSnqa16goi9v8LG093Jy8zr6sb8AAABFElEQVR4AcVSRYLDIBQNGjcoIe5W7_1PN2Q8su-PwjNMe2sBiDBQX0IOQKobpqXZjuv5QbiGCAoBQQjbBuMnwddYJOmvfywS-z-IZZL-_LNMJHAlNVPDAF8mViIysA4Nrdhjyw_N8qJcQZiyqi5KNQs7FnWzFlrQkMUCmpFsGrrCjAgRJ_IxcWWJDd1cC4WpHEEgVRpr667_D_K60v22EiIxaSa6Ilgp83opcWr9SnQb0PCSrksab2BuLfK66tdbYjrOaANF82WSpSvs304hZhv_-xHACCMtJCHQplmVev1uKrPcwUlL3y2t8-V6vdwut_tj_j0DzjjS1FGM5-12uzxe6j39xoUhRkR98GK7OKuv9p76AJMyFmYsR2uqAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkRodHRwczovL3d3dy50Y2RpZ2l0YWwuanAvc29sdXRpb25zL2FydGljbGVzL2N1c3RvbWVyLXN1cHBvcnQtYWktcm9pLxIEGgIIABrXBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCzBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVAAAAABoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVQU-MQCoKCgPjga4VAAAAACoSCgNyb2kVZtBrQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBXaRRhAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRUAAAAAGgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VVWZ_PhoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFertD0AaBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVEmjmPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUSzWY-GgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyRGh0dHBzOi8vd3d3LnRjZGlnaXRhbC5qcC9zb2x1dGlvbnMvYXJ0aWNsZXMvY3VzdG9tZXItc3VwcG9ydC1haS1yb2kvOl3jgqvjgrnjgr_jg57jg7zjgrXjg53jg7zjg4jlkJHjgZFBSeODnOODg-ODiCA8Yj7lsI7lhaXnqJ_orbA8L2I-44KS6YCa44GZPGI-Uk9JPC9iPueul-WHuiAuLi5C9AHjgqvjgrnjgr_jg57jg7zjgrXjg53jg7zjg4jpg6jploDjga5BSeODgeODo-ODg-ODiOODnOODg-ODiDxiPuWwjuWFpTwvYj7jgavjgYrjgYTjgabjgIHntYzllrblsaTjgpLntI3lvpfjgZXjgZvjgos8Yj5ST0k8L2I-77yI5oqV6LOH5a--PGI-5Yq55p6cPC9iPu-8ieOBrueul-WHujxiPuaWueazlTwvYj7jgpLop6PoqqzjgZfjgb7jgZnjgILkurrku7bosrvliYrmuJvjgaDjgZHjgafjga_jgarjgYQ06LGh6ZmQJm5ic3A7Li4uSgPjgahKA-OBp0oD44GuSgPjgpJKA-OBr0oD44GrUgfjgYsg44GfUgfjgagg44GvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkRodHRwczovL3d3dy50Y2RpZ2l0YWwuanAvc29sdXRpb25zL2FydGljbGVzL2N1c3RvbWVyLXN1cHBvcnQtYWktcm9pLxIEGgIIABrXBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCzBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVAAAAABoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVQU-MQCoKCgPjga4VAAAAACoSCgNyb2kVZtBrQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBXaRRhAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRUAAAAAGgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VVWZ_PhoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFertD0AaBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVEmjmPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUSzWY-GgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyRGh0dHBzOi8vd3d3LnRjZGlnaXRhbC5qcC9zb2x1dGlvbnMvYXJ0aWNsZXMvY3VzdG9tZXItc3VwcG9ydC1haS1yb2kvOl3jgqvjgrnjgr_jg57jg7zjgrXjg53jg7zjg4jlkJHjgZFBSeODnOODg-ODiCA8Yj7lsI7lhaXnqJ_orbA8L2I-44KS6YCa44GZPGI-Uk9JPC9iPueul-WHuiAuLi5C9AHjgqvjgrnjgr_jg57jg7zjgrXjg53jg7zjg4jpg6jploDjga5BSeODgeODo-ODg-ODiOODnOODg-ODiDxiPuWwjuWFpTwvYj7jgavjgYrjgYTjgabjgIHntYzllrblsaTjgpLntI3lvpfjgZXjgZvjgos8Yj5ST0k8L2I-77yI5oqV6LOH5a--PGI-5Yq55p6cPC9iPu-8ieOBrueul-WHujxiPuaWueazlTwvYj7jgpLop6PoqqzjgZfjgb7jgZnjgILkurrku7bosrvliYrmuJvjgaDjgZHjgafjga_jgarjgYQ06LGh6ZmQJm5ic3A7Li4uSgPjgahKA-OBp0oD44GuSgPjgpJKA-OBr0oD44GrUgfjgYsg44GfUgfjgagg44GvIgIQAUgAWABoAA",
+      "source": "株式会社テクノデジタル"
+    },
+    {
+      "position": 5,
+      "title": "生成AIのROIはどう測るか｜計算式と、効果が出る業務の選び方",
+      "link": "https://ex.ipros.jp/article/solution/generative-ai-roi/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://ex.ipros.jp/article/solution/generative-ai-roi/&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECCAQAQ&usg=AOvVaw1_C1Y9hFBIeyFwLeXy2EQl",
+      "displayed_link": "https://ex.ipros.jp › 課題から探す",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABBElEQVR4AWL4z8DwmYrYyr3AhwGG4xjkGUG0lEhylrRIKqD9MsBgGAiiKAK9QIGeIgV6nCIlV8khCnqQIPQsAVhYIJ2hX8ens5GuDbV4EGb_M5lM7CIEYobAkoG4QoAJVaAKeAIPoRN6YhBiCYFOixl53pYS6O1BOExDiguAXQUSHYi_CMTVM0ACDASIpMAoPIWJujEIrXAhOhKY3vWj0H5Cr2dwOt7unsDBMNq2OixAw0x9g7ab0KB4Ag2AgIUDGQ3UWoSzQIKA9-oJuNhhU4oLoH6zgBbkEEBwWiDzEGog6r_MAAZw38-wwCKiTQhyreK__xlVgSpQBaoA46_i7dfzmXkBSR8hgs_5-WkAAAAASUVORK5CYII.png",
+      "date": "2026/10/28",
+      "snippet": "本記事では、ROIの計算式、効果とコストの数え方、効果が出やすい業務の選び方と導入の順番を、稟議で説明できる形で整理します。総務省の令和8年版情報 ...",
+      "snippet_highlighted_words": [
+        "ROI",
+        "効果",
+        "コスト",
+        "効果",
+        "導入",
+        "稟議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "本記事では、ROIの計算式、効果とコストの数え方、効果が出やすい業務の選び方と導入の順番を、稟議\nで説明できる形で整理します。総務省の令和8年版情報 ...",
+          "source_info_link": "https://ex.ipros.jp/article/solution/generative-ai-roi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABBElEQVR4AWL4z8DwmYrYyr3AhwGG4xjkGUG0lEhylrRIKqD9MsBgGAiiKAK9QIGeIgV6nCIlV8khCnqQIPQsAVhYIJ2hX8ens5GuDbV4EGb_M5lM7CIEYobAkoG4QoAJVaAKeAIPoRN6YhBiCYFOixl53pYS6O1BOExDiguAXQUSHYi_CMTVM0ACDASIpMAoPIWJujEIrXAhOhKY3vWj0H5Cr2dwOt7unsDBMNq2OixAw0x9g7ab0KB4Ag2AgIUDGQ3UWoSzQIKA9-oJuNhhU4oLoH6zgBbkEEBwWiDzEGog6r_MAAZw38-wwCKiTQhyreK__xlVgSpQBaoA46_i7dfzmXkBSR8hgs_5-WkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvc29sdXRpb24vZ2VuZXJhdGl2ZS1haS1yb2kvEgQaAggAGuIHEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFSqTzD8qCgoD44GuFQAAAAAqEgoDcm9pFRpvjUAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVI2cFPyoKCgPjgacVAAAAACodCgbnpLrjgZkVbSvkPRoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQAAAAAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBVva6c_GgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQAAAAAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFdkhkEAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVjImYPhoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVLzulPxoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMjdodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvc29sdXRpb24vZ2VuZXJhdGl2ZS1haS1yb2kvOmHnlJ_miJBBSeOBrjxiPlJPSTwvYj7jga_jganjgYbmuKzjgovjgYvvvZzoqIjnrpflvI_jgajjgIE8Yj7lirnmnpw8L2I-44GM5Ye644KL5qWt5YuZ44Gu6YG444Gz5pa5QoYC5pys6KiY5LqL44Gn44Gv44CBPGI-Uk9JPC9iPuOBruioiOeul-W8j-OAgTxiPuWKueaenDwvYj7jgag8Yj7jgrPjgrnjg4g8L2I-44Gu5pWw44GI5pa544CBPGI-5Yq55p6cPC9iPuOBjOWHuuOChOOBmeOBhOalreWLmeOBrumBuOOBs-aWueOBqDxiPuWwjuWFpTwvYj7jga7poIbnlarjgpLjgIE8Yj7nqJ_orbA8L2I-44Gn6Kqs5piO44Gn44GN44KL5b2i44Gn5pW055CG44GX44G-44GZ44CC57eP5YuZ55yB44Gu5Luk5ZKMOOW5tOeJiOaDheWgsSZuYnNwOy4uLkoD44GrSgPjgpJKA-OBrkoD44GnSgPjga9KA-OBqFIH44GLIOOBn1IH44GoIOOBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvc29sdXRpb24vZ2VuZXJhdGl2ZS1haS1yb2kvEgQaAggAGuIHEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvAcICBAAGAAgACopCgphZ2VudGZvcmNlFQAAAAAaCnNhbGVzZm9yY2UaCmFnZW50aWMgYWkqDQoG5bCO5YWlFSqTzD8qCgoD44GuFQAAAAAqEgoDcm9pFRpvjUAaBuODreOCpCoKCgPjgpIVAAAAACoNCgbnqJ_orbAVI2cFPyoKCgPjgacVAAAAACodCgbnpLrjgZkVbSvkPRoJ44GX44KB44GZGgPnpLoqCgoD44GrFQAAAAAqCgoD44GvFQAAAAAqIAoD57ePFQAAAAAaBuOBneOBhhoM44OI44O844K_44OrKhsKCeOCs-OCueODiBVva6c_GgRjb3N0GgPosrsqCgoD44GuFQAAAAAqFgoG5YaF6KizFQAAAAAaB-OBqCDjga8qCgoD44GoFQAAAAAqFQoG5Yq55p6cFdkhkEAaBuipleS-oSoKCgPjga4VAAAAACpDCgbmuKzjgooVjImYPhoJ44Gv44GL44KKGhHjga_jgYvjgoog44GLIOOBnxoG5o6h5a-4GgbmuKzlrpoaBuipleS-oSpOCgPmlrkVLzulPxoH44GLIOOBnxoR44Gv44GL44KKIOOBiyDjgZ8aBuOBu-OBhhoG5o6h5a-4Ggbmlrnms5UaBua4rOWumhoG6KmV5L6hMjdodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvc29sdXRpb24vZ2VuZXJhdGl2ZS1haS1yb2kvOmHnlJ_miJBBSeOBrjxiPlJPSTwvYj7jga_jganjgYbmuKzjgovjgYvvvZzoqIjnrpflvI_jgajjgIE8Yj7lirnmnpw8L2I-44GM5Ye644KL5qWt5YuZ44Gu6YG444Gz5pa5QoYC5pys6KiY5LqL44Gn44Gv44CBPGI-Uk9JPC9iPuOBruioiOeul-W8j-OAgTxiPuWKueaenDwvYj7jgag8Yj7jgrPjgrnjg4g8L2I-44Gu5pWw44GI5pa544CBPGI-5Yq55p6cPC9iPuOBjOWHuuOChOOBmeOBhOalreWLmeOBrumBuOOBs-aWueOBqDxiPuWwjuWFpTwvYj7jga7poIbnlarjgpLjgIE8Yj7nqJ_orbA8L2I-44Gn6Kqs5piO44Gn44GN44KL5b2i44Gn5pW055CG44GX44G-44GZ44CC57eP5YuZ55yB44Gu5Luk5ZKMOOW5tOeJiOaDheWgsSZuYnNwOy4uLkoD44GrSgPjgpJKA-OBrkoD44GnSgPjga9KA-OBqFIH44GLIOOBn1IH44GoIOOBryICEAFIAFgAaAA",
+      "source": "イプロスAI"
+    },
+    {
+      "position": 6,
+      "title": "【Salesforce】Agent ScriptでpromptResponseをそのまま出力 ...",
+      "link": "https://note.com/e_matsui/n/n4c0507997045",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/e_matsui/n/n4c0507997045&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECDcQAQ&usg=AOvVaw08brWP3oyxcBgV579M609L",
+      "displayed_link": "https://note.com › ビジネス › マーケティング",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "date": "2026/06/20",
+      "snippet": "- 稟議承認に向けた資料強化 - 導入効果の定量資料：費用対効果（ROI）、業務効率化による時間削減の定量、想定される不具合低減や保守費削減額を含める。",
+      "snippet_highlighted_words": [
+        "稟議",
+        "導入効果",
+        "効果",
+        "ROI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "- 稟議承認に向けた資料強化 - 導入効果の定量資料：費用対効果（ROI）、業務効率化による時間削減の定量、想定される不具合低減や保守費削減額を含める。",
+          "source_info_link": "https://note.com/e_matsui/n/n4c0507997045",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CilodHRwczovL25vdGUuY29tL2VfbWF0c3VpL24vbjRjMDUwNzk5NzA0NRIEGgIIABqoBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCEBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVgz4aPxoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVbO_lPyoKCgPjga4VAAAAACoSCgNyb2kV_BRKPxoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUMjsI_KgoKA-OBpxUAAAAAKh0KBuekuuOBmRUBWEs-GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VaEWIPhoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFZa-zz8aBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVX6iMPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUAAAAAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyKWh0dHBzOi8vbm90ZS5jb20vZV9tYXRzdWkvbi9uNGMwNTA3OTk3MDQ1Ok3jgJA8Yj5TYWxlc2ZvcmNlPC9iPuOAkUFnZW50IFNjcmlwdOOBp3Byb21wdFJlc3BvbnNl44KS44Gd44Gu44G-44G-5Ye65YqbIC4uLkLwAS0gPGI-56if6K2wPC9iPuaJv-iqjeOBq-WQkeOBkeOBn-izh-aWmeW8t-WMliAtIDxiPuWwjuWFpeWKueaenDwvYj7jga7lrprph4_os4fmlpnvvJrosrvnlKjlr748Yj7lirnmnpw8L2I-77yIPGI-Uk9JPC9iPu-8ieOAgealreWLmeWKueeOh-WMluOBq-OCiOOCi-aZgumWk-WJiua4m-OBruWumumHj-OAgeaDs-WumuOBleOCjOOCi-S4jeWFt-WQiOS9jua4m-OChOS_neWuiOiyu-WJiua4m-mhjeOCkuWQq-OCgeOCi-OAgkoD44GrSgPjgpJKA-OBrkoD44GnSgPjga9KA-OBqFIH44GLIOOBn1IH44GoIOOBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CilodHRwczovL25vdGUuY29tL2VfbWF0c3VpL24vbjRjMDUwNzk5NzA0NRIEGgIIABqoBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCEBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVgz4aPxoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVbO_lPyoKCgPjga4VAAAAACoSCgNyb2kV_BRKPxoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUMjsI_KgoKA-OBpxUAAAAAKh0KBuekuuOBmRUBWEs-GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VaEWIPhoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFZa-zz8aBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVX6iMPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUAAAAAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyKWh0dHBzOi8vbm90ZS5jb20vZV9tYXRzdWkvbi9uNGMwNTA3OTk3MDQ1Ok3jgJA8Yj5TYWxlc2ZvcmNlPC9iPuOAkUFnZW50IFNjcmlwdOOBp3Byb21wdFJlc3BvbnNl44KS44Gd44Gu44G-44G-5Ye65YqbIC4uLkLwAS0gPGI-56if6K2wPC9iPuaJv-iqjeOBq-WQkeOBkeOBn-izh-aWmeW8t-WMliAtIDxiPuWwjuWFpeWKueaenDwvYj7jga7lrprph4_os4fmlpnvvJrosrvnlKjlr748Yj7lirnmnpw8L2I-77yIPGI-Uk9JPC9iPu-8ieOAgealreWLmeWKueeOh-WMluOBq-OCiOOCi-aZgumWk-WJiua4m-OBruWumumHj-OAgeaDs-WumuOBleOCjOOCi-S4jeWFt-WQiOS9jua4m-OChOS_neWuiOiyu-WJiua4m-mhjeOCkuWQq-OCgeOCi-OAgkoD44GrSgPjgpJKA-OBrkoD44GnSgPjga9KA-OBqFIH44GLIOOBn1IH44GoIOOBryICEAFIAFgAaAA",
+      "source": "note"
+    },
+    {
+      "position": 7,
+      "title": "AI導入のROI（費用対効果）の測り方｜投資回収の考え方を解説",
+      "link": "https://www.classless.jp/blog/ai-roi",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.classless.jp/blog/ai-roi&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECDUQAQ&usg=AOvVaw2kOaQslQxlguqsosx2vjrd",
+      "displayed_link": "https://www.classless.jp › 業務改善ナレッジ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAn1BMVEVHcEz2jC_3jS73jS74ji_4WCv7jCv4jS3FIyjFIijFISj5jS3GJCnFICf5ji79lC7GIyn4jjDNDhDFIyk0rNwwrt0nrcvHFhvGICcsr943q9k3q9nFIyk4rNlRv8C_Fyc2q9o2q9k3q9n3jS8ApSwUqYkUqYkUqYkXqIoQqYkAqosUqYkSqYUNqowTqYcSqYkVqooUqYkVqIp8sv8UqYntWmYrAAAANXRSTlMAMur_0APAg53_1KZYdnZUtGVli4jNPqXpXf_623EBJpir7ZgO4P_PC53281uBrJJvw04B-r3Z32gAAAFDSURBVHgBndHVYoQwFEXR08GhjBtuLe7w_9_WZCxQb9fzjl78w9OC43gBXxM5QsI7snKjgqeBhrln5UH_KZCXNBC_CbBaLiVOW0pLMDoL1qA2HMHjYrvbycpO3xK6ru-UtSzrWHEUu_8a2B8Oh-N9s9MkOF8PNkzCul_H_hg4JgUIl-A8CVSF2N2C-w7qNXBBeOr5fAL2JnEAIZ_PtrdhOxDGfu-be8cxcOUCsyAwiQAzsyCkgY8ZiX3Ux2ApSREXLZcrzIKX1zhOUgDabZpZHhclC_ZZTFQAFjSIUMbUJKhjomFB-2Ug0mD5MbhsWQMQNFGUgComuukr-qqq4rppmopomjhr2xIXe_ZRdN-bGnBxNRwdwzGD_X4_lCzIwAxw3euwPgSMQwPryILqY0CgGcexoGrMDUeTCPG1wQ_D8Ii_ewPZBC8YnUmrGQAAAABJRU5ErkJggg.png",
+      "date": "2026/04/23",
+      "snippet": "「何の業務を」「どのAIで」「どのくらいのコストで」「何を指標に測るか」を事前に決めることで、はじめてROIの検証が可能になります。まずは一番時間が ...",
+      "snippet_highlighted_words": [
+        "コスト",
+        "ROI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "「何の業務を」「どのAIで」「どのくらいのコストで」「何を指標に測るか」を事前に決めることで、はじめてROI\nの検証が可能になります。まずは一番時間が ...",
+          "source_info_link": "https://www.classless.jp/blog/ai-roi",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAn1BMVEVHcEz2jC_3jS73jS74ji_4WCv7jCv4jS3FIyjFIijFISj5jS3GJCnFICf5ji79lC7GIyn4jjDNDhDFIyk0rNwwrt0nrcvHFhvGICcsr943q9k3q9nFIyk4rNlRv8C_Fyc2q9o2q9k3q9n3jS8ApSwUqYkUqYkUqYkXqIoQqYkAqosUqYkSqYUNqowTqYcSqYkVqooUqYkVqIp8sv8UqYntWmYrAAAANXRSTlMAMur_0APAg53_1KZYdnZUtGVli4jNPqXpXf_623EBJpir7ZgO4P_PC53281uBrJJvw04B-r3Z32gAAAFDSURBVHgBndHVYoQwFEXR08GhjBtuLe7w_9_WZCxQb9fzjl78w9OC43gBXxM5QsI7snKjgqeBhrln5UH_KZCXNBC_CbBaLiVOW0pLMDoL1qA2HMHjYrvbycpO3xK6ru-UtSzrWHEUu_8a2B8Oh-N9s9MkOF8PNkzCul_H_hg4JgUIl-A8CVSF2N2C-w7qNXBBeOr5fAL2JnEAIZ_PtrdhOxDGfu-be8cxcOUCsyAwiQAzsyCkgY8ZiX3Ux2ApSREXLZcrzIKX1zhOUgDabZpZHhclC_ZZTFQAFjSIUMbUJKhjomFB-2Ug0mD5MbhsWQMQNFGUgComuukr-qqq4rppmopomjhr2xIXe_ZRdN-bGnBxNRwdwzGD_X4_lCzIwAxw3euwPgSMQwPryILqY0CgGcexoGrMDUeTCPG1wQ_D8Ii_ewPZBC8YnUmrGQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL3d3dy5jbGFzc2xlc3MuanAvYmxvZy9haS1yb2kSBBoCCAAatAcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCOBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVAAAAABoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVOsb7QCoKCgPjga4VAAAAACoSCgNyb2kVanjyQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUAAAAAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRU0nGU-GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VAAAAABoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFXqbfUAaBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVhinYQBoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihWMR5tAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRWMR5tAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyJGh0dHBzOi8vd3d3LmNsYXNzbGVzcy5qcC9ibG9nL2FpLXJvaTphQUk8Yj7lsI7lhaXjga5ST0k8L2I-77yI6LK755So5a--PGI-5Yq55p6c77yJ44Gu5ris44KK5pa5PC9iPu-9nOaKleizh-WbnuWPjuOBruiAg-OBiOaWueOCkuino-iqrELrAeOAjOS9leOBrualreWLmeOCkuOAjeOAjOOBqeOBrkFJ44Gn44CN44CM44Gp44Gu44GP44KJ44GE44GuPGI-44Kz44K544OIPC9iPuOBp-OAjeOAjOS9leOCkuaMh-aomeOBq-a4rOOCi-OBi-OAjeOCkuS6i-WJjeOBq-axuuOCgeOCi-OBk-OBqOOBp-OAgeOBr-OBmOOCgeOBpjxiPlJPSTwvYj7jga7mpJzoqLzjgYzlj6_og73jgavjgarjgorjgb7jgZnjgILjgb7jgZrjga_kuIDnlarmmYLplpPjgYwmbmJzcDsuLi5KA-OBq0oD44KSSgPjga5KA-OBp0oD44GvSgPjgahSB-OBqCDjga9SB-OBiyDjgZ8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL3d3dy5jbGFzc2xlc3MuanAvYmxvZy9haS1yb2kSBBoCCAAatAcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCOBwgIEAAYACAAKikKCmFnZW50Zm9yY2UVAAAAABoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVOsb7QCoKCgPjga4VAAAAACoSCgNyb2kVanjyQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUAAAAAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRU0nGU-GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VAAAAABoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFXqbfUAaBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVhinYQBoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihWMR5tAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRWMR5tAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEyJGh0dHBzOi8vd3d3LmNsYXNzbGVzcy5qcC9ibG9nL2FpLXJvaTphQUk8Yj7lsI7lhaXjga5ST0k8L2I-77yI6LK755So5a--PGI-5Yq55p6c77yJ44Gu5ris44KK5pa5PC9iPu-9nOaKleizh-WbnuWPjuOBruiAg-OBiOaWueOCkuino-iqrELrAeOAjOS9leOBrualreWLmeOCkuOAjeOAjOOBqeOBrkFJ44Gn44CN44CM44Gp44Gu44GP44KJ44GE44GuPGI-44Kz44K544OIPC9iPuOBp-OAjeOAjOS9leOCkuaMh-aomeOBq-a4rOOCi-OBi-OAjeOCkuS6i-WJjeOBq-axuuOCgeOCi-OBk-OBqOOBp-OAgeOBr-OBmOOCgeOBpjxiPlJPSTwvYj7jga7mpJzoqLzjgYzlj6_og73jgavjgarjgorjgb7jgZnjgILjgb7jgZrjga_kuIDnlarmmYLplpPjgYwmbmJzcDsuLi5KA-OBq0oD44KSSgPjga5KA-OBp0oD44GvSgPjgahSB-OBqCDjga9SB-OBiyDjgZ8iAhABSABYAGgA",
+      "source": "合同会社Classless"
+    },
+    {
+      "position": 8,
+      "title": "AI導入のROI・効果測定｜費用対効果の計算・KPI設計と稟議 ...",
+      "link": "https://digi-mado.jp/articles/ebf1e7be-d630-478a-ad35-6be534339080/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://digi-mado.jp/articles/ebf1e7be-d630-478a-ad35-6be534339080/&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECDQQAQ&usg=AOvVaw0rs8rqh8sQbYuqOdwflVjL",
+      "displayed_link": "https://digi-mado.jp › 経営企画 › AIツール",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____j6_fc5vXt8_rP3PGvxOiKqt9ejtUcbcsAWMUAUcNolde2yur4-_0AW8YAX8cAYsgAZMh2ntoASsHy9_xxmtmlveVDftDf9_8tdM3x_P8AzP8AU8PC0u2Vs-LV9f_EXYAHAAAAYUlEQVR4AeXJwRJAIBQF0CvglXpBAPz_X5phF6wZZ3vweoHAhTCKkzQjqSBy7Z2SZJhtwaXgqvbScbFjB8jfpnnIpr1N3QG9PbLOvRzGEcpORIZcmGan1ADE3LgFJ3rFB2x7RAy-uFkG4AAAAABJRU5ErkJggg.png",
+      "date": "2026/07/06",
+      "snippet": "基本となるのは、ROI（%）＝（年間の効果額 − 年間の運用コスト）÷ 総投資額 × 100 という式です。あわせて、投じた額を何ヶ月で取り戻せるかを見る回収 ...",
+      "snippet_highlighted_words": [
+        "ROI",
+        "効果",
+        "コスト"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "基本となるのは、ROI（%）＝（年間の効果額 − 年間の運用コスト）÷ 総投資額 × 100 という式です。あわせて、投じた額を何ヶ月で取り戻せるかを見る回収 ...",
+          "source_info_link": "https://digi-mado.jp/articles/ebf1e7be-d630-478a-ad35-6be534339080/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____j6_fc5vXt8_rP3PGvxOiKqt9ejtUcbcsAWMUAUcNolde2yur4-_0AW8YAX8cAYsgAZMh2ntoASsHy9_xxmtmlveVDftDf9_8tdM3x_P8AzP8AU8PC0u2Vs-LV9f_EXYAHAAAAYUlEQVR4AeXJwRJAIBQF0CvglXpBAPz_X5phF6wZZ3vweoHAhTCKkzQjqSBy7Z2SZJhtwaXgqvbScbFjB8jfpnnIpr1N3QG9PbLOvRzGEcpORIZcmGan1ADE3LgFJ3rFB2x7RAy-uFkG4AAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL2RpZ2ktbWFkby5qcC9hcnRpY2xlcy9lYmYxZTdiZS1kNjMwLTQ3OGEtYWQzNS02YmU1MzQzMzkwODAvEgQaAggAGuEHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQL0HCAgQABgAIAAqKQoKYWdlbnRmb3JjZRUAAAAAGgpzYWxlc2ZvcmNlGgphZ2VudGljIGFpKg0KBuWwjuWFpRXZCbVAKgoKA-OBrhUAAAAAKhIKA3JvaRX6g5lAGgbjg63jgqQqCgoD44KSFQAAAAAqDQoG56if6K2wFRvLLUAqCgoD44GnFQAAAAAqHQoG56S644GZFW3IBj4aCeOBl-OCgeOBmRoD56S6KgoKA-OBqxUAAAAAKgoKA-OBrxUAAAAAKiAKA-e3jxUAaQU_GgbjgZ3jgYYaDOODiOODvOOCv-ODqyobCgnjgrPjgrnjg4gVf95_PxoEY29zdBoD6LK7KgoKA-OBrhUAAAAAKhYKBuWGheiosxUAAAAAGgfjgagg44GvKgoKA-OBqBUAAAAAKhUKBuWKueaenBXzkc9AGgboqZXkvqEqCgoD44GuFQAAAAAqQwoG5ris44KKFW0VgD8aCeOBr-OBi-OCihoR44Gv44GL44KKIOOBiyDjgZ8aBuaOoeWvuBoG5ris5a6aGgboqZXkvqEqTgoD5pa5FctsYEAaB-OBiyDjgZ8aEeOBr-OBi-OCiiDjgYsg44GfGgbjgbvjgYYaBuaOoeWvuBoG5pa55rOVGgbmuKzlrpoaBuipleS-oTJDaHR0cHM6Ly9kaWdpLW1hZG8uanAvYXJ0aWNsZXMvZWJmMWU3YmUtZDYzMC00NzhhLWFkMzUtNmJlNTM0MzM5MDgwLzptQUk8Yj7lsI7lhaXjga5ST0k8L2I-44O7PGI-5Yq55p6cPC9iPua4rOWumu-9nOiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7oqIjnrpfjg7tLUEnoqK3oqIjjgag8Yj7nqJ_orbA8L2I-IC4uLkLvAeWfuuacrOOBqOOBquOCi-OBruOBr-OAgTxiPlJPSTwvYj7vvIgl77yJ77yd77yI5bm06ZaT44GuPGI-5Yq55p6cPC9iPumhjSDiiJIg5bm06ZaT44Gu6YGL55SoPGI-44Kz44K544OIPC9iPu-8icO3IOe3j-aKleizh-mhjSDDlyAxMDAg44Go44GE44GG5byP44Gn44GZ44CC44GC44KP44Gb44Gm44CB5oqV44GY44Gf6aGN44KS5L2V44O25pyI44Gn5Y-W44KK5oi744Gb44KL44GL44KS6KaL44KL5Zue5Y-OJm5ic3A7Li4uSgPjga9KA-OBp0oD44GuSgPjgpJKA-OBqEoD44GrUgfjgYsg44GfUgfjgagg44GvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkNodHRwczovL2RpZ2ktbWFkby5qcC9hcnRpY2xlcy9lYmYxZTdiZS1kNjMwLTQ3OGEtYWQzNS02YmU1MzQzMzkwODAvEgQaAggAGuEHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQL0HCAgQABgAIAAqKQoKYWdlbnRmb3JjZRUAAAAAGgpzYWxlc2ZvcmNlGgphZ2VudGljIGFpKg0KBuWwjuWFpRXZCbVAKgoKA-OBrhUAAAAAKhIKA3JvaRX6g5lAGgbjg63jgqQqCgoD44KSFQAAAAAqDQoG56if6K2wFRvLLUAqCgoD44GnFQAAAAAqHQoG56S644GZFW3IBj4aCeOBl-OCgeOBmRoD56S6KgoKA-OBqxUAAAAAKgoKA-OBrxUAAAAAKiAKA-e3jxUAaQU_GgbjgZ3jgYYaDOODiOODvOOCv-ODqyobCgnjgrPjgrnjg4gVf95_PxoEY29zdBoD6LK7KgoKA-OBrhUAAAAAKhYKBuWGheiosxUAAAAAGgfjgagg44GvKgoKA-OBqBUAAAAAKhUKBuWKueaenBXzkc9AGgboqZXkvqEqCgoD44GuFQAAAAAqQwoG5ris44KKFW0VgD8aCeOBr-OBi-OCihoR44Gv44GL44KKIOOBiyDjgZ8aBuaOoeWvuBoG5ris5a6aGgboqZXkvqEqTgoD5pa5FctsYEAaB-OBiyDjgZ8aEeOBr-OBi-OCiiDjgYsg44GfGgbjgbvjgYYaBuaOoeWvuBoG5pa55rOVGgbmuKzlrpoaBuipleS-oTJDaHR0cHM6Ly9kaWdpLW1hZG8uanAvYXJ0aWNsZXMvZWJmMWU3YmUtZDYzMC00NzhhLWFkMzUtNmJlNTM0MzM5MDgwLzptQUk8Yj7lsI7lhaXjga5ST0k8L2I-44O7PGI-5Yq55p6cPC9iPua4rOWumu-9nOiyu-eUqOWvvjxiPuWKueaenDwvYj7jga7oqIjnrpfjg7tLUEnoqK3oqIjjgag8Yj7nqJ_orbA8L2I-IC4uLkLvAeWfuuacrOOBqOOBquOCi-OBruOBr-OAgTxiPlJPSTwvYj7vvIgl77yJ77yd77yI5bm06ZaT44GuPGI-5Yq55p6cPC9iPumhjSDiiJIg5bm06ZaT44Gu6YGL55SoPGI-44Kz44K544OIPC9iPu-8icO3IOe3j-aKleizh-mhjSDDlyAxMDAg44Go44GE44GG5byP44Gn44GZ44CC44GC44KP44Gb44Gm44CB5oqV44GY44Gf6aGN44KS5L2V44O25pyI44Gn5Y-W44KK5oi744Gb44KL44GL44KS6KaL44KL5Zue5Y-OJm5ic3A7Li4uSgPjga9KA-OBp0oD44GuSgPjgpJKA-OBqEoD44GrUgfjgYsg44GfUgfjgagg44GvIgIQAUgAWABoAA",
+      "source": "デジタル化の窓口"
+    },
+    {
+      "position": 9,
+      "title": "SalesforceのROIを測定する:ビジネスの主要指標",
+      "link": "https://jp.linkedin.com/pulse/how-measure-salesforce-roi-proven-metrics-business-leaders-synebo-eantf?tl=ja",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://jp.linkedin.com/pulse/how-measure-salesforce-roi-proven-metrics-business-leaders-synebo-eantf%3Ftl%3Dja&sa=U&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0QFnoECDYQAQ&usg=AOvVaw0omRAiAKXmmVrKJQWVT6Ke",
+      "displayed_link": "https://jp.linkedin.com › pulse › how-measure-salesforce...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABDUlEQVR4AWP4____gOLB44D6nTcsGIo33QHi_zTGd0B2YTiAPpYjHIHNAf_piQk6wGPW8f_rLz8HYRCbXg5AWI4GQGJ0cwDY12gAJDbcHUA4CkZAIqQUK7Ts_m_SfxBMs5RupswBaACr-P47b_5zlG_5DyzZ_r_-8hNF7vuvP__nn3r0X6JhJ-0ccPrR-_-H7735jw9cf_n5v0D1Nuo5gBxQve06zR0AjoL7b7_-__zjN4bc-ScfaOeA33___k9Yfg4mDw7u_Xdeo6uhnQP6D93FMNxlxjF0ZbRzgMXEQ9iyI90cALIMJoccDXRzAK6CZog6YNQBow6gIx54Bwx4x2RAu2bAysoEZu9o7xgAQrvkxt3WZi0AAAAASUVORK5CYII.png",
+      "date": "2026/04/20",
+      "snippet": "適切な指標でSalesforceのROIを測定し、CRMの影響を追跡し、Salesforce投資の価値を最大化する方法を発見しましょう。",
+      "snippet_highlighted_words": [
+        "Salesforce",
+        "ROI",
+        "Salesforce",
+        "方法"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "適切な指標でSalesforceのROIを測定し、CRMの影響を追跡し、Salesforce投資の価値を最大化する方法を発見しましょう。",
+          "source_info_link": "https://jp.linkedin.com/pulse/how-measure-salesforce-roi-proven-metrics-business-leaders-synebo-eantf?tl=ja",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABDUlEQVR4AWP4____gOLB44D6nTcsGIo33QHi_zTGd0B2YTiAPpYjHIHNAf_piQk6wGPW8f_rLz8HYRCbXg5AWI4GQGJ0cwDY12gAJDbcHUA4CkZAIqQUK7Ts_m_SfxBMs5RupswBaACr-P47b_5zlG_5DyzZ_r_-8hNF7vuvP__nn3r0X6JhJ-0ccPrR-_-H7735jw9cf_n5v0D1Nuo5gBxQve06zR0AjoL7b7_-__zjN4bc-ScfaOeA33___k9Yfg4mDw7u_Xdeo6uhnQP6D93FMNxlxjF0ZbRzgMXEQ9iyI90cALIMJoccDXRzAK6CZog6YNQBow6gIx54Bwx4x2RAu2bAysoEZu9o7xgAQrvkxt3WZi0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmtodHRwczovL2pwLmxpbmtlZGluLmNvbS9wdWxzZS9ob3ctbWVhc3VyZS1zYWxlc2ZvcmNlLXJvaS1wcm92ZW4tbWV0cmljcy1idXNpbmVzcy1sZWFkZXJzLXN5bmViby1lYW50Zj90bD1qYRIEGgIIABq1BxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCRBwgIEAAYACAAKikKCmFnZW50Zm9yY2UV3WhJPRoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVYnULPyoKCgPjga4VAAAAACoSCgNyb2kViuCcQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUAAAAAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRVS4Ak_GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VSulwPxoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFX5E5z8aBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVIR8TPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUAAAAAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEya2h0dHBzOi8vanAubGlua2VkaW4uY29tL3B1bHNlL2hvdy1tZWFzdXJlLXNhbGVzZm9yY2Utcm9pLXByb3Zlbi1tZXRyaWNzLWJ1c2luZXNzLWxlYWRlcnMtc3luZWJvLWVhbnRmP3RsPWphOlQ8Yj5TYWxlc2ZvcmNlPC9iPuOBrjxiPlJPSTwvYj7jgpLmuKzlrprjgZnjgos644OT44K444ON44K544Gu5Li76KaB5oyH5qiZIC0gTGlua2VkSW5CtAHpganliIfjgarmjIfmqJnjgac8Yj5TYWxlc2ZvcmNlPC9iPuOBrjxiPlJPSTwvYj7jgpLmuKzlrprjgZfjgIFDUk3jga7lvbHpn7_jgpLov73ot6HjgZfjgIE8Yj5TYWxlc2ZvcmNlPC9iPuaKleizh-OBruS-oeWApOOCkuacgOWkp-WMluOBmeOCizxiPuaWueazlTwvYj7jgpLnmbropovjgZfjgb7jgZfjgofjgYbjgIJKA-OBq0oD44KSSgPjga5KA-OBp0oD44GvSgPjgahSB-OBqCDjga9SB-OBiyDjgZ8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmtodHRwczovL2pwLmxpbmtlZGluLmNvbS9wdWxzZS9ob3ctbWVhc3VyZS1zYWxlc2ZvcmNlLXJvaS1wcm92ZW4tbWV0cmljcy1idXNpbmVzcy1sZWFkZXJzLXN5bmViby1lYW50Zj90bD1qYRIEGgIIABq1BxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCRBwgIEAAYACAAKikKCmFnZW50Zm9yY2UV3WhJPRoKc2FsZXNmb3JjZRoKYWdlbnRpYyBhaSoNCgblsI7lhaUVYnULPyoKCgPjga4VAAAAACoSCgNyb2kViuCcQBoG44Ot44KkKgoKA-OCkhUAAAAAKg0KBueon-itsBUAAAAAKgoKA-OBpxUAAAAAKh0KBuekuuOBmRVS4Ak_GgnjgZfjgoHjgZkaA-ekuioKCgPjgasVAAAAACoKCgPjga8VAAAAACogCgPnt48VSulwPxoG44Gd44GGGgzjg4jjg7zjgr_jg6sqGwoJ44Kz44K544OIFX5E5z8aBGNvc3QaA-iyuyoKCgPjga4VAAAAACoWCgblhoXoqLMVAAAAABoH44GoIOOBryoKCgPjgagVAAAAACoVCgblirnmnpwVIR8TPxoG6KmV5L6hKgoKA-OBrhUAAAAAKkMKBua4rOOCihUAAAAAGgnjga_jgYvjgooaEeOBr-OBi-OCiiDjgYsg44GfGgbmjqHlr7gaBua4rOWumhoG6KmV5L6hKk4KA-aWuRUAAAAAGgfjgYsg44GfGhHjga_jgYvjgoog44GLIOOBnxoG44G744GGGgbmjqHlr7gaBuaWueazlRoG5ris5a6aGgboqZXkvqEya2h0dHBzOi8vanAubGlua2VkaW4uY29tL3B1bHNlL2hvdy1tZWFzdXJlLXNhbGVzZm9yY2Utcm9pLXByb3Zlbi1tZXRyaWNzLWJ1c2luZXNzLWxlYWRlcnMtc3luZWJvLWVhbnRmP3RsPWphOlQ8Yj5TYWxlc2ZvcmNlPC9iPuOBrjxiPlJPSTwvYj7jgpLmuKzlrprjgZnjgos644OT44K444ON44K544Gu5Li76KaB5oyH5qiZIC0gTGlua2VkSW5CtAHpganliIfjgarmjIfmqJnjgac8Yj5TYWxlc2ZvcmNlPC9iPuOBrjxiPlJPSTwvYj7jgpLmuKzlrprjgZfjgIFDUk3jga7lvbHpn7_jgpLov73ot6HjgZfjgIE8Yj5TYWxlc2ZvcmNlPC9iPuaKleizh-OBruS-oeWApOOCkuacgOWkp-WMluOBmeOCizxiPuaWueazlTwvYj7jgpLnmbropovjgZfjgb7jgZfjgofjgYbjgIJKA-OBq0oD44KSSgPjga5KA-OBp0oD44GvSgPjgahSB-OBqCDjga9SB-OBiyDjgZ8iAhABSABYAGgA",
+      "source": "LinkedIn"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDi6NeZbg3MPucs7SLxGqkYnZxePkw:1798183890547&ei=0hsua8ruIMibwbkPzPuk6QI&start=10&sa=N&sstk=AYl2yk_ifDEuuUeVU5AcN4LmoS4P3JPsPwb6wYWFBNZ-Gl4hWIuivb9Ss6FcQ03veTb9bhGfpFE_lbYMcrJezu_L0rINIDEaVfwDtw&ved=2ahUKEwjKn6WAhe6YAxXITTABHcw9KS0Q8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&start=10"
+  }
+}

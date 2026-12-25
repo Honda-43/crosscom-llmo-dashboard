@@ -1,0 +1,163 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f9f7f8321102b8c37d6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xkiHnzS06Z_PUKM9zzpa0sgRI-Q-w-nhCUc-StB6aD0/6b2e1f9f7f8321102b8c37d6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/xkiHnzS06Z_PUKM9zzpa0sgRI-Q-w-nhCUc-StB6aD0/6b2e1f9f7f8321102b8c37d6.md",
+    "created_at": "2026-12-25 07:47:43 UTC",
+    "processed_at": "2026-12-25 07:47:43 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AF%E9%96%8B%E7%99%BA%E8%80%85%E3%81%AA%E3%81%97%E3%81%A7%E5%96%B6%E6%A5%AD%E9%83%A8%E9%96%80%E3%81%A0%E3%81%91%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%9F%E9%96%8B%E7%99%BA%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AB%E3%81%AA%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8B%E3%82%89%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/xkiHnzS06Z_PUKM9zzpa0sgRI-Q-w-nhCUc-StB6aD0/6b2e1f9f7f8321102b8c37d6.html",
+    "prettify_html_file": "https://serpapi.com/searches/xkiHnzS06Z_PUKM9zzpa0sgRI-Q-w-nhCUc-StB6aD0/6b2e1f9f7f8321102b8c37d6.prettify",
+    "total_time_taken": 7.79
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceの設定は開発者なしで営業部門だけでできる？開発が必要になる範囲はどこから？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "[ハイライトの開始] 結論から言うと、基本的な設定や定型業務の自動化は「開発者なし（ローコード／ノーコード）」でも可能ですが、営業部門だけで完結させるのは現実的には難しく、Salesforce管理者（情シス・CRM担当）の関与が前提になります。 [ハイライトの終了]",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 結論から言うと、基本的な設定や定型業務の自動化は「開発者なし（ローコード／ノーコード）」でも可能ですが、営業部門だけで完結させるのは現実的には難しく、Salesforce管理者（情シス・CRM担当）の関与が前提になります。 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "営業部門／管理者だけでできる範囲（ノーコード・ローコード）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "エージェントの基本構築：Agentforce Builderでのエージェント作成、トピック設計、自然言語での指示文（インストラクション）調整、テストコンソールでの検証"
+        },
+        {
+          "snippet": "標準アクションの活用：Salesforce内の商談・取引先・活動履歴の参照や更新、標準フロー（Flow）とつないだ簡易な業務処理"
+        },
+        {
+          "snippet": "プロンプト調整：Prompt Builderを使った要約・メール下書きなどのテンプレート作成"
+        },
+        {
+          "snippet": "社内向けチャネルの有効化：Slackなど、すでに基盤が整っているチャネルへの接続（権限設定や有効化は管理者の作業が必要）",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "開発者（Apex／外部連携エンジニア）が必要になるライン"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "「Salesforceの標準機能とFlowで収まらない処理・データ」が出てきた時点から開発が必要になります。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "複雑な業務ロジック・大量データの加工",
+          "list": [
+            {
+              "snippet": "複数オブジェクトをまたぐ条件分岐、バルク処理、厳密なトランザクション制御が必要なアクションは Apex が必要になるケースが多いです。"
+            }
+          ]
+        },
+        {
+          "snippet": "外部システム連携・独自API呼び出し",
+          "list": [
+            {
+              "snippet": "基幹システム（ERP）、見積・請求システム、独自DBのリアルタイム参照・更新を伴う場合、API設計や MuleSoft 等の連携基盤、Apex REST 実装が必要になります。",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "カスタムUI・独自チャネル埋め込み",
+          "list": [
+            {
+              "snippet": "既存Webサイトや社内ポータルへの特殊なチャットUI組み込み、認証連携（SSO等）の作り込み。"
+            }
+          ]
+        },
+        {
+          "snippet": "データ基盤・ガバナンスの整備",
+          "list": [
+            {
+              "snippet": "Data Cloud側の複雑なデータモデル設計、マスキングやアクセス制御の厳密なテスト・CI/CD運用。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "営業部門だけで進める場合の落とし穴"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "権限・セキュリティ設計：営業担当者の権限で「見せてはいけないデータ」までAIが参照しないか、共有ルールやガードレールの確認は管理者・セキュリティ担当の領域です。"
+        },
+        {
+          "snippet": "初期有効化とチャネル設定：Einstein／Agentforceの有効化や本番公開前のチャネル構成は管理画面（Setup）での作業が中心になります。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "導入の現実ラインを具体化するために、以下を教えてください："
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "最初に任せたい業務（商談要約、FAQ対応、見積作成、CRM入力など）"
+        },
+        {
+          "snippet": "連携したい外部システムの有無"
+        },
+        {
+          "snippet": "社内のSalesforce管理者の有無"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "How to Set Up an Agentforce Agent Without Code in Salesforce ...",
+      "link": "https://crmxai.com/blog/how-to-set-up-agentforce-agent-no-code",
+      "snippet": "Step 1: Navigate to Agentforce Builder. Step 2: Create a New Agent. Step 3: Define Topics. 4: Add Actions. Test the Agent Before Activating",
+      "source": "crmxai.com",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://crmxai.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Prerequisites for Custom Agent Actions Using Apex REST",
+      "link": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-prerequisites.html",
+      "snippet": "An Apex REST class must be annotated with @RestResource. The class must contain at least one method annotated with either @HttpGet , @HttpPost , @HttpPut , @HttpPa...",
+      "source": "Salesforce Developers",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://developer.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "\\[ハイライトの開始\\] 結論から言うと、基本的な設定や定型業務の自動化は「開発者なし（ローコード／ノーコード）」でも可能ですが、営業部門だけで完結させるのは現実的には難しく、Salesforce管理者（情シス・CRM担当）の関与が前提になります。 \\[ハイライトの終了\\] [0]\n\n### 営業部門／管理者だけでできる範囲（ノーコード・ローコード）\n\n- エージェントの基本構築：Agentforce Builderでのエージェント作成、トピック設計、自然言語での指示文（インストラクション）調整、テストコンソールでの検証\n- 標準アクションの活用：Salesforce内の商談・取引先・活動履歴の参照や更新、標準フロー（Flow）とつないだ簡易な業務処理\n- プロンプト調整：Prompt Builderを使った要約・メール下書きなどのテンプレート作成\n- 社内向けチャネルの有効化：Slackなど、すでに基盤が整っているチャネルへの接続（権限設定や有効化は管理者の作業が必要） [0]\n\n### 開発者（Apex／外部連携エンジニア）が必要になるライン\n\n「Salesforceの標準機能とFlowで収まらない処理・データ」が出てきた時点から開発が必要になります。\n\n- 複雑な業務ロジック・大量データの加工\n  - 複数オブジェクトをまたぐ条件分岐、バルク処理、厳密なトランザクション制御が必要なアクションは Apex が必要になるケースが多いです。\n- 外部システム連携・独自API呼び出し [1]\n  - 基幹システム（ERP）、見積・請求システム、独自DBのリアルタイム参照・更新を伴う場合、API設計や MuleSoft 等の連携基盤、Apex REST 実装が必要になります。 [1]\n- カスタムUI・独自チャネル埋め込み\n  - 既存Webサイトや社内ポータルへの特殊なチャットUI組み込み、認証連携（SSO等）の作り込み。\n- データ基盤・ガバナンスの整備\n  - Data Cloud側の複雑なデータモデル設計、マスキングやアクセス制御の厳密なテスト・CI/CD運用。\n\n### 営業部門だけで進める場合の落とし穴\n\n- 権限・セキュリティ設計：営業担当者の権限で「見せてはいけないデータ」までAIが参照しないか、共有ルールやガードレールの確認は管理者・セキュリティ担当の領域です。\n- 初期有効化とチャネル設定：Einstein／Agentforceの有効化や本番公開前のチャネル構成は管理画面（Setup）での作業が中心になります。 [0]\n\n導入の現実ラインを具体化するために、以下を教えてください：\n\n- 最初に任せたい業務（商談要約、FAQ対応、見積作成、CRM入力など）\n- 連携したい外部システムの有無\n- 社内のSalesforce管理者の有無\n\n\n### References\n\n[0] [How to Set Up an Agentforce Agent Without Code in Salesforce ...](https://crmxai.com/blog/how-to-set-up-agentforce-agent-no-code) — Step 1: Navigate to Agentforce Builder. Step 2: Create a New Agent. Step 3: Define Topics. 4: Add Actions. Test the Agent Before Activating\n\n[1] [Prerequisites for Custom Agent Actions Using Apex REST](https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-prerequisites.html) — An Apex REST class must be annotated with @RestResource. The class must contain at least one method annotated with either @HttpGet , @HttpPost , @HttpPut , @HttpPa...\n"
+}

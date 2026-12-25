@@ -1,0 +1,396 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f885e878b41d6cf0ddd",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/2JbtifFxln7R07kw-d_DiB8xy5-xYFODPP1PKFYDpcY/6b2e1f885e878b41d6cf0ddd.json",
+    "markdown_endpoint": "https://serpapi.com/searches/2JbtifFxln7R07kw-d_DiB8xy5-xYFODPP1PKFYDpcY/6b2e1f885e878b41d6cf0ddd.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/2JbtifFxln7R07kw-d_DiB8xy5-xYFODPP1PKFYDpcY/6b2e1f885e878b41d6cf0ddd.json_with_pixel_position",
+    "created_at": "2026-12-25 07:47:20 UTC",
+    "processed_at": "2026-12-25 07:47:20 UTC",
+    "google_url": "https://www.google.com/search?q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&oq=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/2JbtifFxln7R07kw-d_DiB8xy5-xYFODPP1PKFYDpcY/6b2e1f885e878b41d6cf0ddd.html",
+    "total_time_taken": 14.88
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "営業会議が数字の読み上げで長引く。会議の外で数字を確認できるようにする方法は？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "営業会議が数字の読み上げで長引く。会議の外で数字を確認できるようにする方法は？",
+    "total_results": 5200,
+    "time_taken_displayed": 0.19,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "営業で数字に強くなるにはどうしたらいいですか?",
+      "type": "ai_overview",
+      "page_token": "E553VXicXVTdbqs4GLzZV6FX3VNsfhoqVSsc7FASoPyZxDcRP4EkBkJSWpLcnSfZm32qfZp1uqfVai2NZzTf2JZt2T__anYd__u3P7fD0L89PTyM4_ijPhzqZvOjOLQP2dulKx6qQ7Or_tg0p-J5elItd4aVjdVcMu4NNJ2AAtPKjb1-QcOutKmdJnTPQHOhIFxGHRnL63bpTsGcXU2Q2odLyl_OeQR40tZDlpSVn7APNyYuk8-rPJLVEA7HCHgxtdmSkVCJYdNFMuBsWauuReee3fgl4GqZBNfE2i7DVtsFykphWGtzGr6HxOlzuRw2seOEWIOl5dhlog0raOjZ1Tn6U6AWszN098yOZgBlnYNjGpKAGgGjZRdh-VJArc_xULG0PLsxhUV6nq3ASskV1Lotl8MujDzuwWy23fpJOfcJQ6sIJHGH1Q1vSC47LlNQ4Kb0mNsOSTs0lLj0WNPviousra4M5nyru1a58hMidkLbjJMkuzbnHBpJATl0m_CyWRI9bMSZLTnMr4lWEtLFWKtSbOyWwPhYcS91IWgjyFCgUDci5pU19I2RCVjtUZxAh6d8OLtY27qtp7tKeIxndJp2JU32WyXg1HOhdtjs0eBTpy_hOFAuDzlBi0LplxkH09DuuWdzJcWOLvY192LvXdzXSFOCM_mcxdetFcn9MuXJ1aUeytqVVoKS5ZS8LGKmZtQYNjbzo3SQ0zbUE2wsXHFHGWyywqqVQsYRgWfVt-nWsykOO2LRrtxlAI0RNbwCkG5WD3rBt9NN0vtxE2phcHd8lrAmGbqEdAnrkqlJpiVhRZoAyXy8OYYmIfmWEb7x-FVCNwdNJfTlTMhXyfwUUJqg_4T_Fd8Z42uU_kt8z2yQr-HfGfX_wvwOf2eQpJC79va0zBdVG53ATE0zM9FovpjIZDUy54LngheCFwdk1i94NDG6CMg1sTSWQe2YDqo667Q-HbUMLoU-aflFEfwqcFTV-eLmCXwI9AIzgVuuEjVHMP6FToAJLF4NsaYv1twIrgRXgoO7zy_heV21w1Oblc39WvSHp015v96VT58_xbo5T94z9d0ixykdc_7av6zdt6Beg_v1-e1UPZn26-N7pZ-86CSrwKqqvVo3coBrZ_675adhYUqKCR6NCZioE000-A_8xGnm",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=E553VXicXVTdbqs4GLzZV6FX3VNsfhoqVSsc7FASoPyZxDcRP4EkBkJSWpLcnSfZm32qfZp1uqfVai2NZzTf2JZt2T__anYd__u3P7fD0L89PTyM4_ijPhzqZvOjOLQP2dulKx6qQ7Or_tg0p-J5elItd4aVjdVcMu4NNJ2AAtPKjb1-QcOutKmdJnTPQHOhIFxGHRnL63bpTsGcXU2Q2odLyl_OeQR40tZDlpSVn7APNyYuk8-rPJLVEA7HCHgxtdmSkVCJYdNFMuBsWauuReee3fgl4GqZBNfE2i7DVtsFykphWGtzGr6HxOlzuRw2seOEWIOl5dhlog0raOjZ1Tn6U6AWszN098yOZgBlnYNjGpKAGgGjZRdh-VJArc_xULG0PLsxhUV6nq3ASskV1Lotl8MujDzuwWy23fpJOfcJQ6sIJHGH1Q1vSC47LlNQ4Kb0mNsOSTs0lLj0WNPviousra4M5nyru1a58hMidkLbjJMkuzbnHBpJATl0m_CyWRI9bMSZLTnMr4lWEtLFWKtSbOyWwPhYcS91IWgjyFCgUDci5pU19I2RCVjtUZxAh6d8OLtY27qtp7tKeIxndJp2JU32WyXg1HOhdtjs0eBTpy_hOFAuDzlBi0LplxkH09DuuWdzJcWOLvY192LvXdzXSFOCM_mcxdetFcn9MuXJ1aUeytqVVoKS5ZS8LGKmZtQYNjbzo3SQ0zbUE2wsXHFHGWyywqqVQsYRgWfVt-nWsykOO2LRrtxlAI0RNbwCkG5WD3rBt9NN0vtxE2phcHd8lrAmGbqEdAnrkqlJpiVhRZoAyXy8OYYmIfmWEb7x-FVCNwdNJfTlTMhXyfwUUJqg_4T_Fd8Z42uU_kt8z2yQr-HfGfX_wvwOf2eQpJC79va0zBdVG53ATE0zM9FovpjIZDUy54LngheCFwdk1i94NDG6CMg1sTSWQe2YDqo667Q-HbUMLoU-aflFEfwqcFTV-eLmCXwI9AIzgVuuEjVHMP6FToAJLF4NsaYv1twIrgRXgoO7zy_heV21w1Oblc39WvSHp015v96VT58_xbo5T94z9d0ixykdc_7av6zdt6Beg_v1-e1UPZn26-N7pZ-86CSrwKqqvVo3coBrZ_675adhYUqKCR6NCZioE000-A_8xGnm",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgwdFBWWFI1T1hOS0xUVnpPV3N6VWpGQ2QwTnNlVWg0Vms1V1NtY3dRVVpsTjJsV1drRkdXbGRJVnpocVpGUkZOalZHWm5KeWFHWjJRV2RRWTNoclQwc3RabmRtUW5SWVlWbFpYMTl1Um5ONmVtOTVVR0pMYldKNlFSSVhiSGc0ZFdFMGRVUkdjVU5XZDJKclVIQkpYMDF6VVdjYUlrRklUakJGTjBWRVNuaHRWa2xRUTJwWWFFdE1iRmx3TVMxcU1sWkNZa2RCUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTnFabnc2YmR1enBXc1ZudXlaOVdMdEJvWEhqVDBLejZadWVMcDJPcEM1VHVIRnFyV1BHX2NfMmRIMXVIRVNVR0M1d3N1cDI1X3VtZnE0c1ItaFlaM0MweVhUd0pJd2pVMlRGSjR2MnZWaVZTOUk5SEZqNy1PbWJxQmd4LVBHTnFEQWFpQ2VDUko1Tm0zbnM4MVRnYnoxQWh5MVAycjQ3UUUiLCJxdWVzdGlvbiI6IuWWtualreOBp+aVsOWtl+OBq+W8t+OBj+OBquOCi+OBq+OBr+OBqeOBhuOBl+OBn+OCieOBhOOBhOOBp+OBmeOBiz8iLCJsayI6IkdpWGxscmJtcGEwZzVwV3c1YTJYSU9PQnF5RGx2TGZqZ1k4ZzQ0R3E0NEtMNDRHcjQ0R3YiLCJicyI6ImMyWE52UXJDTUJTR1lWd3pPWGN4RHVMdURTaDRMYTdld3hkRTBBN1NvUlYxc0NCYVZGcmo0Z18yYnI0bWVCa0dJeWdJV1E0NTUzbkZVUFJOY3JIYm5NaHNyRTAtSjQ2bXZCSXo0a0FWdXBFNEVYdGlUTGpmTmRXRUdMMWZSaXlJc050cEJ5M1BTSTlJZHlZOUkzOGRNUkE5djFpVnkyZXVpY0trWnhOTnZ3M2wzQTJ4czZzYkVSSDZMOVlNR3AtWVI2UW5YS2lRMVNPMnliMWVld0UiLCJpZCI6ImZjX2x4OHVhNHVERnFDVndia1BwSV9Nc1FnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgwdFBWWFI1T1hOS0xUVnpPV3N6VWpGQ2QwTnNlVWg0Vms1V1NtY3dRVVpsTjJsV1drRkdXbGRJVnpocVpGUkZOalZHWm5KeWFHWjJRV2RRWTNoclQwc3RabmRtUW5SWVlWbFpYMTl1Um5ONmVtOTVVR0pMYldKNlFSSVhiSGc0ZFdFMGRVUkdjVU5XZDJKclVIQkpYMDF6VVdjYUlrRklUakJGTjBWRVNuaHRWa2xRUTJwWWFFdE1iRmx3TVMxcU1sWkNZa2RCUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTnFabnc2YmR1enBXc1ZudXlaOVdMdEJvWEhqVDBLejZadWVMcDJPcEM1VHVIRnFyV1BHX2NfMmRIMXVIRVNVR0M1d3N1cDI1X3VtZnE0c1ItaFlaM0MweVhUd0pJd2pVMlRGSjR2MnZWaVZTOUk5SEZqNy1PbWJxQmd4LVBHTnFEQWFpQ2VDUko1Tm0zbnM4MVRnYnoxQWh5MVAycjQ3UUUiLCJxdWVzdGlvbiI6IuWWtualreOBp%2BaVsOWtl%2BOBq%2BW8t%2BOBj%2BOBquOCi%2BOBq%2BOBr%2BOBqeOBhuOBl%2BOBn%2BOCieOBhOOBhOOBp%2BOBmeOBiz8iLCJsayI6IkdpWGxscmJtcGEwZzVwV3c1YTJYSU9PQnF5RGx2TGZqZ1k4ZzQ0R3E0NEtMNDRHcjQ0R3YiLCJicyI6ImMyWE52UXJDTUJTR1lWd3pPWGN4RHVMdURTaDRMYTdld3hkRTBBN1NvUlYxc0NCYVZGcmo0Z18yYnI0bWVCa0dJeWdJV1E0NTUzbkZVUFJOY3JIYm5NaHNyRTAtSjQ2bXZCSXo0a0FWdXBFNEVYdGlUTGpmTmRXRUdMMWZSaXlJc050cEJ5M1BTSTlJZHlZOUkzOGRNUkE5djFpVnkyZXVpY0trWnhOTnZ3M2wzQTJ4czZzYkVSSDZMOVlNR3AtWVI2UW5YS2lRMVNPMnliMWVld0UiLCJpZCI6ImZjX2x4OHVhNHVERnFDVndia1BwSV9Nc1FnXzEifQ%3D%3D"
+    },
+    {
+      "question": "営業会議の報告はどうやって書けばいいですか?",
+      "type": "ai_overview",
+      "page_token": "n6kUHnicRVTNcrM2FN30Vcgq_YL4i8lMpgNB2MaAjUACa-Mxv44RYBwcsHdd9UX6VH2aKmmSauboHEn36ozuzNWff7PXtv7nt78Ow3B6e3p4GMfxV9V1FSt-ZV3zsH-7ttlD2bHX8o-CnbPnl_PW8uZQRkd23TM2EFaDDFLJi_yTS1CbL8gixuRIAbsSgJKwtcf8dki8F7CiNwPEi-4a18spDUGNm2rY47xcY_ruRbZHxWmbhqKCpKEPgR-RBU2ojeRIYm0ogpomleJZZOUv2DqXAiXHwQ1bhwQ1uRe0WxnVapMSdEG2c0pFtigix0FQlXLLWWRiNXrzSUsTu1_H3lQwLKYY9J4EzOyYw2iOLmuLunSOurTN5RyrFMfs6ouO599QlEW2thVJn9f8vdjuirmukoXT-8lBcQl14rlfFy3ztozXoLH9rJ66KLbXHjz0CcAgtPU-qCeXktM2t80xiOqBX3PzMMIugTccEQlDG6METRljSZawIBGBEsTkim7BFceHA27QxW_RKjwykLGDi2xdw5az9thBoxhPRYM2npxvkAhENyJK1PphxnQtuDG8t7EUiKqCxFMcJniKj34UEnoNIe0z4pxp6yMSgks412mEh9fQRkdcgw2J4IgYecdWBhA4XTPcyWmdn2g87XPJjtAtByHTTymmLakrgGKwKlqz5vU8JrJPsraTfXFYpra-iltP3IrbMZLJktS2CQ_5W2EdwDZCAEE6BYDK22YIMsjKKPERnTrXw4MUx8M8g9VQWNVd_yxAVdA1wdQEqAmGKhiWABXBfBF0Q4Czj6UpClAWZkAw4EewIQom-MwCwsz4PrK_hf4lZtqnkISZ8n0kf4tPL90UzNnXDr_qP_Hj9ZP1f_rjd_CPhSnI9l3z0UbGUlFHJzBiw9gb5mgsDdOglWmsOK84u5zdzjSqJRwNaF45xMo2VLqX1D4eVPe611bSqCjzi7p_mVQ6X3H9znHimCvKCnI-cjTq6aJwRhwf8fALLQflcDc691tzv4JzybnkHNx9tv7zrmyGp2afs_sdn7unIr_fveZPnz_Cjk2zy165WHb_Qsa03pyWO-8tqHbS_W56O5dPxmLzeCm1sx-eRQVYZXlUKiYGsHJWv1vrGGWGIBvgUZ-BmTJT-ZD-BYbAZ-M",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=n6kUHnicRVTNcrM2FN30Vcgq_YL4i8lMpgNB2MaAjUACa-Mxv44RYBwcsHdd9UX6VH2aKmmSauboHEn36ozuzNWff7PXtv7nt78Ow3B6e3p4GMfxV9V1FSt-ZV3zsH-7ttlD2bHX8o-CnbPnl_PW8uZQRkd23TM2EFaDDFLJi_yTS1CbL8gixuRIAbsSgJKwtcf8dki8F7CiNwPEi-4a18spDUGNm2rY47xcY_ruRbZHxWmbhqKCpKEPgR-RBU2ojeRIYm0ogpomleJZZOUv2DqXAiXHwQ1bhwQ1uRe0WxnVapMSdEG2c0pFtigix0FQlXLLWWRiNXrzSUsTu1_H3lQwLKYY9J4EzOyYw2iOLmuLunSOurTN5RyrFMfs6ouO599QlEW2thVJn9f8vdjuirmukoXT-8lBcQl14rlfFy3ztozXoLH9rJ66KLbXHjz0CcAgtPU-qCeXktM2t80xiOqBX3PzMMIugTccEQlDG6METRljSZawIBGBEsTkim7BFceHA27QxW_RKjwykLGDi2xdw5az9thBoxhPRYM2npxvkAhENyJK1PphxnQtuDG8t7EUiKqCxFMcJniKj34UEnoNIe0z4pxp6yMSgks412mEh9fQRkdcgw2J4IgYecdWBhA4XTPcyWmdn2g87XPJjtAtByHTTymmLakrgGKwKlqz5vU8JrJPsraTfXFYpra-iltP3IrbMZLJktS2CQ_5W2EdwDZCAEE6BYDK22YIMsjKKPERnTrXw4MUx8M8g9VQWNVd_yxAVdA1wdQEqAmGKhiWABXBfBF0Q4Czj6UpClAWZkAw4EewIQom-MwCwsz4PrK_hf4lZtqnkISZ8n0kf4tPL90UzNnXDr_qP_Hj9ZP1f_rjd_CPhSnI9l3z0UbGUlFHJzBiw9gb5mgsDdOglWmsOK84u5zdzjSqJRwNaF45xMo2VLqX1D4eVPe611bSqCjzi7p_mVQ6X3H9znHimCvKCnI-cjTq6aJwRhwf8fALLQflcDc691tzv4JzybnkHNx9tv7zrmyGp2afs_sdn7unIr_fveZPnz_Cjk2zy165WHb_Qsa03pyWO-8tqHbS_W56O5dPxmLzeCm1sx-eRQVYZXlUKiYGsHJWv1vrGGWGIBvgUZ-BmTJT-ZD-BYbAZ-M",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgwdFBWWFI1T1hOS0xUVnpPV3N6VWpGQ2QwTnNlVWg0Vms1V1NtY3dRVVpsTjJsV1drRkdXbGRJVnpocVpGUkZOalZHWm5KeWFHWjJRV2RRWTNoclQwc3RabmRtUW5SWVlWbFpYMTl1Um5ONmVtOTVVR0pMYldKNlFSSVhiSGc0ZFdFMGRVUkdjVU5XZDJKclVIQkpYMDF6VVdjYUlrRklUakJGTjBWRVNuaHRWa2xRUTJwWWFFdE1iRmx3TVMxcU1sWkNZa2RCUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTnFabnc2YmR1enBXc1ZudXlaOVdMdEJvWEhqVDBLejZadWVMcDJPcEM1VHVIRnFyV1BHX2NfMmRIMXVIRVNVR0M1d3N1cDI1X3VtZnE0c1ItaFlaM0MweVhUd0pJd2pVMlRGSjR2MnZWaVZTOUk5SEZqNy1PbWJxQmd4LVBHTnFEQWFpQ2VDUko1Tm0zbnM4MVRnYnoxQWh5MVAycjQ3UUUiLCJxdWVzdGlvbiI6IuWWtualreS8muitsOOBruWgseWRiuOBr+OBqeOBhuOChOOBo+OBpuabuOOBkeOBsOOBhOOBhOOBp+OBmeOBiz8iLCJsayI6IkdoX2xscmJtcGEwZzVMeWE2SzJ3SU9XZ3NlV1JpaURqZ2E0ZzVMdVY1cGE1IiwiYnMiOiJjMlhOdlFyQ01CU0dZVnd6T1hjeER1THVEU2g0TGE3ZXd4ZEUwQTdTb1JWMXNDQmFWRnJqNGdfMmJyNG1lQmtHSXlnSVdRNDU1M25GVVBSTmNySGJuTWhzckUwLUo0Nm12Qkl6NGtBVnVwRTRFWHRpVExqZk5kV0VHTDFmUml5SXNOdHBCeTNQU0k5SWR5WTlJMzhkTVJBOXYxaVZ5MmV1aWNLa1p4Tk52dzNsM0EyeHM2c2JFUkg2TDlZTUdwLVlSNlFuWEtpUTFTTzJ5YjFlZXdFIiwiaWQiOiJmY19seDh1YTR1REZxQ1Z3YmtQcElfTXNRZ18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgwdFBWWFI1T1hOS0xUVnpPV3N6VWpGQ2QwTnNlVWg0Vms1V1NtY3dRVVpsTjJsV1drRkdXbGRJVnpocVpGUkZOalZHWm5KeWFHWjJRV2RRWTNoclQwc3RabmRtUW5SWVlWbFpYMTl1Um5ONmVtOTVVR0pMYldKNlFSSVhiSGc0ZFdFMGRVUkdjVU5XZDJKclVIQkpYMDF6VVdjYUlrRklUakJGTjBWRVNuaHRWa2xRUTJwWWFFdE1iRmx3TVMxcU1sWkNZa2RCUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTnFabnc2YmR1enBXc1ZudXlaOVdMdEJvWEhqVDBLejZadWVMcDJPcEM1VHVIRnFyV1BHX2NfMmRIMXVIRVNVR0M1d3N1cDI1X3VtZnE0c1ItaFlaM0MweVhUd0pJd2pVMlRGSjR2MnZWaVZTOUk5SEZqNy1PbWJxQmd4LVBHTnFEQWFpQ2VDUko1Tm0zbnM4MVRnYnoxQWh5MVAycjQ3UUUiLCJxdWVzdGlvbiI6IuWWtualreS8muitsOOBruWgseWRiuOBr%2BOBqeOBhuOChOOBo%2BOBpuabuOOBkeOBsOOBhOOBhOOBp%2BOBmeOBiz8iLCJsayI6IkdoX2xscmJtcGEwZzVMeWE2SzJ3SU9XZ3NlV1JpaURqZ2E0ZzVMdVY1cGE1IiwiYnMiOiJjMlhOdlFyQ01CU0dZVnd6T1hjeER1THVEU2g0TGE3ZXd4ZEUwQTdTb1JWMXNDQmFWRnJqNGdfMmJyNG1lQmtHSXlnSVdRNDU1M25GVVBSTmNySGJuTWhzckUwLUo0Nm12Qkl6NGtBVnVwRTRFWHRpVExqZk5kV0VHTDFmUml5SXNOdHBCeTNQU0k5SWR5WTlJMzhkTVJBOXYxaVZ5MmV1aWNLa1p4Tk52dzNsM0EyeHM2c2JFUkg2TDlZTUdwLVlSNlFuWEtpUTFTTzJ5YjFlZXdFIiwiaWQiOiJmY19seDh1YTR1REZxQ1Z3YmtQcElfTXNRZ18xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "xmcg8HicjVPLkppAFF3kQ7JqVjO-QGys6krdRpwZ35AZHdxQCNigtK2AMrqcVXb5iazyMfmAfE2QaGYWSVUWXVzOPfecc7uqX7_F0Wb988PXMMu2abtazfO8woRgcVDxBK-66XHjVZciThMv_BTGZOVKqdgnXkC8MBE8qIiFxAp4e4Ej_9KQjgciS15KalIQkfgF711l3-nu9Gm-WE-2D84wNZlU6hNnybM2d_34xon8Nm30sqN_4xSAaAe-tCPIaCJNRVRFhoqgiaCDDAVRHWmADHz-pTVkyAjXEdbPHK1ZIiVTa11aYJRkKMdLhHZLHYwwXBCtcSUXU1qp0zrrnL2aV4tuWdQQbvwzxtmrcFfOsd8E_xqsUZq2EDQQhUtC3Hk39du0cyFjei3wtfXHgl630N6R1fLqtHNB5bctoNiiW4bvSjxOBKm5qjHdmFZ3JDZ0fDedBN4s7mtdS58_u9g2Z2qr1hN50HocR4eRzCzmieGJG9aDzJ3Q3Ex6Ds7n43DWT3kfb8O507QWbNljO2N4aw-i-UmdcpqqTId1KA_tOwPzePJi94c9fmxtwv3oyWHWo93DEEaewaezZOmwmh1oln5oLEOeW8588OTpSz5rgihDp8R9fshOcIr0FZZ44hEdQGEwMmEG4ALNocco9IFau-I7AAoLQcG8t8HssOIIMEFKPdcJ0gNRlkoDu4qv4BauY0-WOMuOW6IoUrpJSF3y3CxgIjmSNHCL53Bbr9WlQ-AXNxc-9Y18Ndjt5GE0Vm14mbHPK6D3rnk_VGyzqTCzYGak_l_USiX67iVB4eY7bvZjXfn45RfU1g9J",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=xmcg8HicjVPLkppAFF3kQ7JqVjO-QGys6krdRpwZ35AZHdxQCNigtK2AMrqcVXb5iazyMfmAfE2QaGYWSVUWXVzOPfecc7uqX7_F0Wb988PXMMu2abtazfO8woRgcVDxBK-66XHjVZciThMv_BTGZOVKqdgnXkC8MBE8qIiFxAp4e4Ej_9KQjgciS15KalIQkfgF711l3-nu9Gm-WE-2D84wNZlU6hNnybM2d_34xon8Nm30sqN_4xSAaAe-tCPIaCJNRVRFhoqgiaCDDAVRHWmADHz-pTVkyAjXEdbPHK1ZIiVTa11aYJRkKMdLhHZLHYwwXBCtcSUXU1qp0zrrnL2aV4tuWdQQbvwzxtmrcFfOsd8E_xqsUZq2EDQQhUtC3Hk39du0cyFjei3wtfXHgl630N6R1fLqtHNB5bctoNiiW4bvSjxOBKm5qjHdmFZ3JDZ0fDedBN4s7mtdS58_u9g2Z2qr1hN50HocR4eRzCzmieGJG9aDzJ3Q3Ex6Ds7n43DWT3kfb8O507QWbNljO2N4aw-i-UmdcpqqTId1KA_tOwPzePJi94c9fmxtwv3oyWHWo93DEEaewaezZOmwmh1oln5oLEOeW8588OTpSz5rgihDp8R9fshOcIr0FZZ44hEdQGEwMmEG4ALNocco9IFau-I7AAoLQcG8t8HssOIIMEFKPdcJ0gNRlkoDu4qv4BauY0-WOMuOW6IoUrpJSF3y3CxgIjmSNHCL53Bbr9WlQ-AXNxc-9Y18Ndjt5GE0Vm14mbHPK6D3rnk_VGyzqTCzYGak_l_USiX67iVB4eY7bvZjXfn45RfU1g9J"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "営業会議が数字の確認だけで終わる時は？｜60分の時間配分と ...",
+      "link": "https://fazom.ai/blog/sales-management/sales-enablement-sales-meeting-numbers-only/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://fazom.ai/blog/sales-management/sales-enablement-sales-meeting-numbers-only/&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECCkQAQ&usg=AOvVaw1sv8LAGc5rDhDUPwb2tfTa",
+      "displayed_link": "https://fazom.ai › ... › 営業組織マネジメント",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEUNFyYNFyYNFyYNFyYNDR0NAAANFyYNAxUKVGsAxPACsNkMLkAAyPUFn8QJaIMAzPoKXHUNFyZkV-9ZAAAAEnRSTlMEnPX___-g_____________6LakA-qAAAAn0lEQVR4AXXSBwrEMAxEUUUljmKn3f-yGzKYMmiHZnjwKZaILGrFdJF3FWEii_E8wr_HKsrWttz7pyrG6yPHHuiyxTEy_2A7r8xrc0ZsZI4jDFhE061CRO_GiCWiFSJqGGG7ES3RZ5SRo0CKno2Ro4yIDsMIfUO0xDajBSLanZCiBcY-v79GRAn1y_Y978am8zQj3HiPoFtO3q1aiT4iP6sGDS6e_t2OAAAAAElFTkSuQmCC.png",
+      "date": "1 日前",
+      "snippet": "数字の確認は残し、読み上げだけを会議の外に出す · 会議の外で確かめること：今月の実績、見込みの金額、受注予定日、先週からの増減 · 会議で話すこと： ...",
+      "snippet_highlighted_words": [
+        "数字",
+        "確認",
+        "読み上げ",
+        "会議の外",
+        "会議の外",
+        "会議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "数字の確認は残し、読み上げだけを会議の外に出す · 会議の外で確かめること：今月の実績、見込みの金額、受注予定日、先週からの増減 · 会議\nで話すこと： ...",
+          "source_info_link": "https://fazom.ai/blog/sales-management/sales-enablement-sales-meeting-numbers-only/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEUNFyYNFyYNFyYNFyYNDR0NAAANFyYNAxUKVGsAxPACsNkMLkAAyPUFn8QJaIMAzPoKXHUNFyZkV-9ZAAAAEnRSTlMEnPX___-g_____________6LakA-qAAAAn0lEQVR4AXXSBwrEMAxEUUUljmKn3f-yGzKYMmiHZnjwKZaILGrFdJF3FWEii_E8wr_HKsrWttz7pyrG6yPHHuiyxTEy_2A7r8xrc0ZsZI4jDFhE061CRO_GiCWiFSJqGGG7ES3RZ5SRo0CKno2Ro4yIDsMIfUO0xDajBSLanZCiBcY-v79GRAn1y_Y978am8zQj3HiPoFtO3q1aiT4iP6sGDS6e_t2OAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClNodHRwczovL2Zhem9tLmFpL2Jsb2cvc2FsZXMtbWFuYWdlbWVudC9zYWxlcy1lbmFibGVtZW50LXNhbGVzLW1lZXRpbmctbnVtYmVycy1vbmx5LxIEGgIIABqxCBIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIsICAgQABgAIAAqDQoG5Za25qWtFULPwEAqRwoG5Lya6K2wFTp31EAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxWHa7xAGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFeuGE0AqCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFTp31EAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhWp7IE_GgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFYdrvEAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0VzkSsQBoG6KGo56S6KiMKCeOBp-OBjeOCixWA44A-Ggnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVRl3QPhoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosVrKgeQBoJ44GX44Gf44GEKh0KBuaWueazlRWhhnM_GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VS7C0QBoD5rOVMlNodHRwczovL2Zhem9tLmFpL2Jsb2cvc2FsZXMtbWFuYWdlbWVudC9zYWxlcy1lbmFibGVtZW50LXNhbGVzLW1lZXRpbmctbnVtYmVycy1vbmx5LzplPGI-5Za25qWt5Lya6K2w44GM5pWw5a2XPC9iPuOBrjxiPueiuuiqjTwvYj7jgaDjgZHjgafntYLjgo_jgovmmYLjga_vvJ_vvZw2MOWIhuOBruaZgumWk-mFjeWIhuOBqCAuLi5ClgI8Yj7mlbDlrZc8L2I-44GuPGI-56K66KqNPC9iPuOBr-aui-OBl-OAgTxiPuiqreOBv-S4iuOBkjwvYj7jgaDjgZHjgpI8Yj7kvJrorbDjga7lpJY8L2I-44Gr5Ye644GZICZtaWRkb3Q7IDxiPuS8muitsOOBruWkljwvYj7jgafnorrjgYvjgoHjgovjgZPjgajvvJrku4rmnIjjga7lrp_nuL7jgIHopovovrzjgb_jga7ph5HpoY3jgIHlj5fms6jkuojlrprml6XjgIHlhYjpgLHjgYvjgonjga7lopfmuJsgJm1pZGRvdDsgPGI-5Lya6K2wPC9iPuOBp-ipseOBmeOBk-OBqO-8miZuYnNwOy4uLkoD44GuSgPjgYxKA-OBp0oD44GrSgPjgpJSBuWPr-iDvVIG6KGo56S6IgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClNodHRwczovL2Zhem9tLmFpL2Jsb2cvc2FsZXMtbWFuYWdlbWVudC9zYWxlcy1lbmFibGVtZW50LXNhbGVzLW1lZXRpbmctbnVtYmVycy1vbmx5LxIEGgIIABqxCBIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIsICAgQABgAIAAqDQoG5Za25qWtFULPwEAqRwoG5Lya6K2wFTp31EAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxWHa7xAGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFeuGE0AqCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFTp31EAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhWp7IE_GgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFYdrvEAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0VzkSsQBoG6KGo56S6KiMKCeOBp-OBjeOCixWA44A-Ggnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVRl3QPhoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosVrKgeQBoJ44GX44Gf44GEKh0KBuaWueazlRWhhnM_GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VS7C0QBoD5rOVMlNodHRwczovL2Zhem9tLmFpL2Jsb2cvc2FsZXMtbWFuYWdlbWVudC9zYWxlcy1lbmFibGVtZW50LXNhbGVzLW1lZXRpbmctbnVtYmVycy1vbmx5LzplPGI-5Za25qWt5Lya6K2w44GM5pWw5a2XPC9iPuOBrjxiPueiuuiqjTwvYj7jgaDjgZHjgafntYLjgo_jgovmmYLjga_vvJ_vvZw2MOWIhuOBruaZgumWk-mFjeWIhuOBqCAuLi5ClgI8Yj7mlbDlrZc8L2I-44GuPGI-56K66KqNPC9iPuOBr-aui-OBl-OAgTxiPuiqreOBv-S4iuOBkjwvYj7jgaDjgZHjgpI8Yj7kvJrorbDjga7lpJY8L2I-44Gr5Ye644GZICZtaWRkb3Q7IDxiPuS8muitsOOBruWkljwvYj7jgafnorrjgYvjgoHjgovjgZPjgajvvJrku4rmnIjjga7lrp_nuL7jgIHopovovrzjgb_jga7ph5HpoY3jgIHlj5fms6jkuojlrprml6XjgIHlhYjpgLHjgYvjgonjga7lopfmuJsgJm1pZGRvdDsgPGI-5Lya6K2wPC9iPuOBp-ipseOBmeOBk-OBqO-8miZuYnNwOy4uLkoD44GuSgPjgYxKA-OBp0oD44GrSgPjgpJSBuWPr-iDvVIG6KGo56S6IgIQAUgAWABoAA",
+      "source": "fazom.ai"
+    },
+    {
+      "position": 2,
+      "title": "数字の読み上げで終わる営業会議を、翌日に動く会議へ変える ...",
+      "link": "https://crafia-hd.com/column/sales-meeting-next-action/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://crafia-hd.com/column/sales-meeting-next-action/&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECCQQAQ&usg=AOvVaw115qs6QsxCvf9tJebPSGLv",
+      "displayed_link": "https://crafia-hd.com › コラム › 営業ノウハウ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEUdNVcYMlUAJU0AGEcLK1EtQWAoPV0AGkgAI0wPLVKwtb3x8fH_______35-fe_wsgUL1NGVW7l5uc3SWYAE0QAH0qKkp8AAD5_h5YAIUvT1dhjb4PEx8x2f5CrsLhbaH1QXXVqdIcLZDJ-AAAAlklEQVR4AdXO1QEDMQgA0MYNcu6-_5B1px3g-Ik87LDnYOwfcCGV5sb-MKd9AIwQEk4szRDyohRVDRVBEzDy9HxpQH6bbAF9d23fkqVsgtDK23DSteoRhvT1puj-YDciTDeUZKasAWd7u2VEecRoLr9lvpDZ6YrQS1OVGax0MacShLyP0CtGd2K2yralqCpqN3cplb3ECcvaB0AprICeAAAAAElFTkSuQmCC.png",
+      "date": "2026/10/28",
+      "snippet": "数字の読み上げで終わる営業会議を、翌日に動く会議へ変える進め方 · 会議が報告会になる理由 · 数字は会議の前に、文字で配っておく · 開くのは「止まって ...",
+      "snippet_highlighted_words": [
+        "数字の読み上げ",
+        "営業会議",
+        "会議",
+        "会議",
+        "数字",
+        "会議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "数字の読み上げで終わる営業会議を、翌日に動く会議へ変える進め方 · 会議が報告会になる理由 · 数字は会議の前に、文字で配っておく · 開くのは「止まって ...",
+          "source_info_link": "https://crafia-hd.com/column/sales-meeting-next-action/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEUdNVcYMlUAJU0AGEcLK1EtQWAoPV0AGkgAI0wPLVKwtb3x8fH_______35-fe_wsgUL1NGVW7l5uc3SWYAE0QAH0qKkp8AAD5_h5YAIUvT1dhjb4PEx8x2f5CrsLhbaH1QXXVqdIcLZDJ-AAAAlklEQVR4AdXO1QEDMQgA0MYNcu6-_5B1px3g-Ik87LDnYOwfcCGV5sb-MKd9AIwQEk4szRDyohRVDRVBEzDy9HxpQH6bbAF9d23fkqVsgtDK23DSteoRhvT1puj-YDciTDeUZKasAWd7u2VEecRoLr9lvpDZ6YrQS1OVGax0MacShLyP0CtGd2K2yralqCpqN3cplb3ECcvaB0AprICeAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL2NyYWZpYS1oZC5jb20vY29sdW1uL3NhbGVzLW1lZXRpbmctbmV4dC1hY3Rpb24vEgQaAggAGpIIEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO4HCAgQABgAIAAqDQoG5Za25qWtFWZIuEAqRwoG5Lya6K2wFbjq0UAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxXqJ51AGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFSgJgUAqCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFfY9zEAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhUAAAAAGgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFeonnUAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0VLXKBPxoG6KGo56S6KiMKCeOBp-OBjeOCixWiQyM-Ggnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVLBgWPxoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosVv1PMPxoJ44GX44Gf44GEKh0KBuaWueazlRXI1yo-GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VfEw9QBoD5rOVMjdodHRwczovL2NyYWZpYS1oZC5jb20vY29sdW1uL3NhbGVzLW1lZXRpbmctbmV4dC1hY3Rpb24vOl08Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44Gn57WC44KP44KLPGI-5Za25qWt5Lya6K2wPC9iPuOCkuOAgee_jOaXpeOBq-WLleOBjyAuLi4gLSBDUkFGSUFCnQI8Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44Gn57WC44KP44KLPGI-5Za25qWt5Lya6K2wPC9iPuOCkuOAgee_jOaXpeOBq-WLleOBjzxiPuS8muitsDwvYj7jgbjlpInjgYjjgovpgLLjgoHmlrkgJm1pZGRvdDsgPGI-5Lya6K2wPC9iPuOBjOWgseWRiuS8muOBq-OBquOCi-eQhueUsSAmbWlkZG90OyA8Yj7mlbDlrZc8L2I-44GvPGI-5Lya6K2wPC9iPuOBruWJjeOBq-OAgeaWh-Wtl-OBp-mFjeOBo-OBpuOBiuOBjyAmbWlkZG90OyDplovjgY_jga7jga_jgIzmraLjgb7jgaPjgaYmbmJzcDsuLi5KA-OCkkoD44GnSgPjgYxKA-OBrkoD44GrUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL2NyYWZpYS1oZC5jb20vY29sdW1uL3NhbGVzLW1lZXRpbmctbmV4dC1hY3Rpb24vEgQaAggAGpIIEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO4HCAgQABgAIAAqDQoG5Za25qWtFWZIuEAqRwoG5Lya6K2wFbjq0UAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxXqJ51AGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFSgJgUAqCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFfY9zEAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhUAAAAAGgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFeonnUAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0VLXKBPxoG6KGo56S6KiMKCeOBp-OBjeOCixWiQyM-Ggnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVLBgWPxoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosVv1PMPxoJ44GX44Gf44GEKh0KBuaWueazlRXI1yo-GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VfEw9QBoD5rOVMjdodHRwczovL2NyYWZpYS1oZC5jb20vY29sdW1uL3NhbGVzLW1lZXRpbmctbmV4dC1hY3Rpb24vOl08Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44Gn57WC44KP44KLPGI-5Za25qWt5Lya6K2wPC9iPuOCkuOAgee_jOaXpeOBq-WLleOBjyAuLi4gLSBDUkFGSUFCnQI8Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44Gn57WC44KP44KLPGI-5Za25qWt5Lya6K2wPC9iPuOCkuOAgee_jOaXpeOBq-WLleOBjzxiPuS8muitsDwvYj7jgbjlpInjgYjjgovpgLLjgoHmlrkgJm1pZGRvdDsgPGI-5Lya6K2wPC9iPuOBjOWgseWRiuS8muOBq-OBquOCi-eQhueUsSAmbWlkZG90OyA8Yj7mlbDlrZc8L2I-44GvPGI-5Lya6K2wPC9iPuOBruWJjeOBq-OAgeaWh-Wtl-OBp-mFjeOBo-OBpuOBiuOBjyAmbWlkZG90OyDplovjgY_jga7jga_jgIzmraLjgb7jgaPjgaYmbmJzcDsuLi5KA-OCkkoD44GnSgPjgYxKA-OBrkoD44GrUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "source": "株式会社Crafia"
+    },
+    {
+      "position": 3,
+      "title": "“数字が動く会議”に変える｜戦略会議の発言テンプレと進行設計",
+      "link": "https://www.nipponkaigishitsu.com/news/detail/?id=1789&large_area_id=",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.nipponkaigishitsu.com/news/detail/%3Fid%3D1789%26large_area_id%3D&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECCUQAQ&usg=AOvVaw3Yu6TKsO7DFeHbMkD2KR4c",
+      "displayed_link": "https://www.nipponkaigishitsu.com › news › detail",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABRUlEQVR4AaRTM3RgURT8a1SrZlGuFbdhmz62bdtt1Pexbdu2bTuTM7F5z5mHO_h8QmLNiOI7o_gZQT0K5_HJIgnEZRw99ApXmb1iWrCzs0twfWWIcBnxWjcWW9s7OCqu2btMe2nAC-0YLK5t4ai4Zu_WAYRyeDlG51YJrtm7OuBBuKypEFSAmr5ZNA8vgKjqnWXvdgEy_vlYXt_C-Zpb3iB3fYCYWxYW1zZxVDNLG8frnolldI4tUnN5wH-XzDMGVnHn1Jl9TssEJhfWIeKaeTbgm10amgbnQUFk-RBKO6fBZx-eXQVvPal2FFEVQyhqn0JIeifvhp6DAP6qFPx2ysAjjYPUn47pEHXNhJRnNnjL7Et4ZOOZVjTIf7FMBj2chZS6Ubw1iidxJ9DDEOGSw3Jr0HvJYbo9PhgnTO4NMztjYrzZGQBma3ZpPnulkAAAAABJRU5ErkJggg.png",
+      "date": "2026/07/03",
+      "snippet": "戦略会議で数字が動かない原因や改善方法を、発言テンプレートと進行設計を交えて具体的に解説。営業会議・採用会議・研修にも活用できる実践ノウハウ ...",
+      "snippet_highlighted_words": [
+        "会議",
+        "数字",
+        "方法",
+        "営業会議",
+        "会議",
+        "できる"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "戦略会議で数字が動かない原因や改善方法を、発言テンプレートと進行設計を交えて具体的に解説。営業会議・採用会議・研修にも活用できる実践ノウハウ ...",
+          "source_info_link": "https://www.nipponkaigishitsu.com/news/detail/?id=1789&large_area_id=",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABRUlEQVR4AaRTM3RgURT8a1SrZlGuFbdhmz62bdtt1Pexbdu2bTuTM7F5z5mHO_h8QmLNiOI7o_gZQT0K5_HJIgnEZRw99ApXmb1iWrCzs0twfWWIcBnxWjcWW9s7OCqu2btMe2nAC-0YLK5t4ai4Zu_WAYRyeDlG51YJrtm7OuBBuKypEFSAmr5ZNA8vgKjqnWXvdgEy_vlYXt_C-Zpb3iB3fYCYWxYW1zZxVDNLG8frnolldI4tUnN5wH-XzDMGVnHn1Jl9TssEJhfWIeKaeTbgm10amgbnQUFk-RBKO6fBZx-eXQVvPal2FFEVQyhqn0JIeifvhp6DAP6qFPx2ysAjjYPUn47pEHXNhJRnNnjL7Et4ZOOZVjTIf7FMBj2chZS6Ubw1iidxJ9DDEOGSw3Jr0HvJYbo9PhgnTO4NMztjYrzZGQBma3ZpPnulkAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL3d3dy5uaXBwb25rYWlnaXNoaXRzdS5jb20vbmV3cy9kZXRhaWwvP2lkPTE3ODkmbGFyZ2VfYXJlYV9pZD0SBBoCCAAamggSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9gcICBAAGAAgACoNCgbllrbmpa0VUFuFPypHCgbkvJrorbAVXC66QBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFem3bkAaBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVAAAAACoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VU5ByPCpHCgbkvJrorbAVZmS2QBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFQAAAAAaBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcVnOFhQBoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRUtRTQ_GgbooajnpLoqIwoJ44Gn44GN44KLFfeQAT8aCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhXIV9A-Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixUpXKU_GgnjgZfjgZ_jgYQqHQoG5pa55rOVFRT7Lj8aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxU85bE_GgPms5UyRWh0dHBzOi8vd3d3Lm5pcHBvbmthaWdpc2hpdHN1LmNvbS9uZXdzL2RldGFpbC8_aWQ9MTc4OSZsYXJnZV9hcmVhX2lkPTpv4oCcPGI-5pWw5a2XPC9iPuOBjOWLleOBjzxiPuS8muitsDwvYj7igJ3jgavlpInjgYjjgovvvZzmiKbnlaU8Yj7kvJrorbA8L2I-44Gu55m66KiA44OG44Oz44OX44Os44Go6YCy6KGM6Kit6KiIQoUC5oim55WlPGI-5Lya6K2wPC9iPuOBpzxiPuaVsOWtlzwvYj7jgYzli5XjgYvjgarjgYTljp_lm6DjgoTmlLnlloQ8Yj7mlrnms5U8L2I-44KS44CB55m66KiA44OG44Oz44OX44Os44O844OI44Go6YCy6KGM6Kit6KiI44KS5Lqk44GI44Gm5YW35L2T55qE44Gr6Kej6Kqs44CCPGI-5Za25qWt5Lya6K2wPC9iPuODu-aOoeeUqDxiPuS8muitsDwvYj7jg7vnoJTkv67jgavjgoLmtLvnlKg8Yj7jgafjgY3jgos8L2I-5a6f6Le144OO44Km44OP44KmJm5ic3A7Li4uSgPjga5KA-OBjEoD44GnSgPjgatKA-OCklIG6KGo56S6Ugblj6_og70iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL3d3dy5uaXBwb25rYWlnaXNoaXRzdS5jb20vbmV3cy9kZXRhaWwvP2lkPTE3ODkmbGFyZ2VfYXJlYV9pZD0SBBoCCAAamggSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9gcICBAAGAAgACoNCgbllrbmpa0VUFuFPypHCgbkvJrorbAVXC66QBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFem3bkAaBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVAAAAACoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VU5ByPCpHCgbkvJrorbAVZmS2QBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFQAAAAAaBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcVnOFhQBoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRUtRTQ_GgbooajnpLoqIwoJ44Gn44GN44KLFfeQAT8aCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhXIV9A-Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixUpXKU_GgnjgZfjgZ_jgYQqHQoG5pa55rOVFRT7Lj8aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxU85bE_GgPms5UyRWh0dHBzOi8vd3d3Lm5pcHBvbmthaWdpc2hpdHN1LmNvbS9uZXdzL2RldGFpbC8_aWQ9MTc4OSZsYXJnZV9hcmVhX2lkPTpv4oCcPGI-5pWw5a2XPC9iPuOBjOWLleOBjzxiPuS8muitsDwvYj7igJ3jgavlpInjgYjjgovvvZzmiKbnlaU8Yj7kvJrorbA8L2I-44Gu55m66KiA44OG44Oz44OX44Os44Go6YCy6KGM6Kit6KiIQoUC5oim55WlPGI-5Lya6K2wPC9iPuOBpzxiPuaVsOWtlzwvYj7jgYzli5XjgYvjgarjgYTljp_lm6DjgoTmlLnlloQ8Yj7mlrnms5U8L2I-44KS44CB55m66KiA44OG44Oz44OX44Os44O844OI44Go6YCy6KGM6Kit6KiI44KS5Lqk44GI44Gm5YW35L2T55qE44Gr6Kej6Kqs44CCPGI-5Za25qWt5Lya6K2wPC9iPuODu-aOoeeUqDxiPuS8muitsDwvYj7jg7vnoJTkv67jgavjgoLmtLvnlKg8Yj7jgafjgY3jgos8L2I-5a6f6Le144OO44Km44OP44KmJm5ic3A7Li4uSgPjga5KA-OBjEoD44GnSgPjgatKA-OCklIG6KGo56S6Ugblj6_og70iAhABSABYAGgA",
+      "source": "日本会議室"
+    },
+    {
+      "position": 4,
+      "title": "売上会議を「数字の読み上げ」で終わらせない。全社の判断を ...",
+      "link": "https://accomplir.co.jp/ax-biz-571/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://accomplir.co.jp/ax-biz-571/&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECCgQAQ&usg=AOvVaw2IOVDlHnRu2Yikl-bQuFYM",
+      "displayed_link": "https://accomplir.co.jp › 記事・ノウハウ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX69_X8-ff___3___87MTMjFRpFPD6OiYnl4eBsZWbW0tESAAAcCxEXAAoAAACYkpLc2Ne-urmIgoJYUFK2srF3cXLQzMukn5_u6-nq5uWsp6dkXV4mGR0UAAOemZgWAAZcVVZ-eHkQQB9kAAAA8ElEQVR4Ab2RBaLDMAxDG3kuptpWZrj_IcfYz6hwXsDg3GQAWanr-XBeyPhBEK4iG3MtL-GG3K6TlMo1XoOZQEJVbsyLZ_O8OGxiQxu8vAqcLkhgeYEvhTJi9fiuMeYyvoSmruvTu1UFvIAkN7LJIzLK_WYJI9YlYxsdg5DqMyybxqOyLcuWqt3CIPhUGwogoV1CB3nMEKdZyBcwsu0l3tLaxbMV-wGXc0P_BehgtNP12cmOeA7oHLPAaVYwnrFIGHUsBJBiVPpmmQsq0_U6pbJ8kTE5hm8cbcxSnBeCPyups_9qpg0O24B5jV2S_Q_aA9qJDkNQIzYkAAAAAElFTkSuQmCC.png",
+      "date": "2026/12/03",
+      "snippet": "月次レビューを変えるAX支援では、報告資料の自動生成から始めません。どの数字を見たら、どの部署が何を判断するのかを先に決めます。ブランドが約束した ...",
+      "snippet_highlighted_words": [
+        "数字",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "月次レビューを変えるAX支援では、報告資料の自動生成から始めません。どの数字を見たら、どの部署が何を判断する\nのかを先に決めます。ブランドが約束した ...",
+          "source_info_link": "https://accomplir.co.jp/ax-biz-571/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEX69_X8-ff___3___87MTMjFRpFPD6OiYnl4eBsZWbW0tESAAAcCxEXAAoAAACYkpLc2Ne-urmIgoJYUFK2srF3cXLQzMukn5_u6-nq5uWsp6dkXV4mGR0UAAOemZgWAAZcVVZ-eHkQQB9kAAAA8ElEQVR4Ab2RBaLDMAxDG3kuptpWZrj_IcfYz6hwXsDg3GQAWanr-XBeyPhBEK4iG3MtL-GG3K6TlMo1XoOZQEJVbsyLZ_O8OGxiQxu8vAqcLkhgeYEvhTJi9fiuMeYyvoSmruvTu1UFvIAkN7LJIzLK_WYJI9YlYxsdg5DqMyybxqOyLcuWqt3CIPhUGwogoV1CB3nMEKdZyBcwsu0l3tLaxbMV-wGXc0P_BehgtNP12cmOeA7oHLPAaVYwnrFIGHUsBJBiVPpmmQsq0_U6pbJ8kTE5hm8cbcxSnBeCPyups_9qpg0O24B5jV2S_Q_aA9qJDkNQIzYkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL2FjY29tcGxpci5jby5qcC9heC1iaXotNTcxLxIEGgIIABrYBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC0BwgIEAAYACAAKg0KBuWWtualrRXzrmU_KkcKBuS8muitsBUCUmtAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcVZihlQBoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhU42ztAKgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxUAAAAAKkcKBuS8muitsBX34VtAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYV7EUWPRoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxUI4FRAGgbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFTf-YD8aBuihqOekuiojCgnjgafjgY3jgosVAFZAPxoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFVLxMD8aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFUgPsz8aCeOBl-OBn-OBhCodCgbmlrnms5UVAAAAABoJ44GX44Gf44GEGgPms5UqDwoD44GvFQeTCEAaA-azlTIjaHR0cHM6Ly9hY2NvbXBsaXIuY28uanAvYXgtYml6LTU3MS86ZuWjsuS4ijxiPuS8muitsDwvYj7jgpLjgIw8Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44CN44Gn57WC44KP44KJ44Gb44Gq44GE44CC5YWo56S-44Gu5Yik5pat44KSIC4uLkLuAeaciOasoeODrOODk-ODpeODvOOCkuWkieOBiOOCi0FY5pSv5o-044Gn44Gv44CB5aCx5ZGK6LOH5paZ44Gu6Ieq5YuV55Sf5oiQ44GL44KJ5aeL44KB44G-44Gb44KT44CC44Gp44GuPGI-5pWw5a2XPC9iPuOCkuimi-OBn-OCieOAgeOBqeOBrumDqOe9suOBjOS9leOCkuWIpOaWrTxiPuOBmeOCizwvYj7jga7jgYvjgpLlhYjjgavmsbrjgoHjgb7jgZnjgILjg5bjg6njg7Pjg4njgYzntITmnZ_jgZfjgZ8mbmJzcDsuLi5KA-OCkkoD44GnSgPjgYxKA-OBrkoD44GrUgblj6_og71SBuihqOekuiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiNodHRwczovL2FjY29tcGxpci5jby5qcC9heC1iaXotNTcxLxIEGgIIABrYBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC0BwgIEAAYACAAKg0KBuWWtualrRXzrmU_KkcKBuS8muitsBUCUmtAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcVZihlQBoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhU42ztAKgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxUAAAAAKkcKBuS8muitsBX34VtAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYV7EUWPRoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxUI4FRAGgbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFTf-YD8aBuihqOekuiojCgnjgafjgY3jgosVAFZAPxoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFVLxMD8aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFUgPsz8aCeOBl-OBn-OBhCodCgbmlrnms5UVAAAAABoJ44GX44Gf44GEGgPms5UqDwoD44GvFQeTCEAaA-azlTIjaHR0cHM6Ly9hY2NvbXBsaXIuY28uanAvYXgtYml6LTU3MS86ZuWjsuS4ijxiPuS8muitsDwvYj7jgpLjgIw8Yj7mlbDlrZfjga7oqq3jgb_kuIrjgZI8L2I-44CN44Gn57WC44KP44KJ44Gb44Gq44GE44CC5YWo56S-44Gu5Yik5pat44KSIC4uLkLuAeaciOasoeODrOODk-ODpeODvOOCkuWkieOBiOOCi0FY5pSv5o-044Gn44Gv44CB5aCx5ZGK6LOH5paZ44Gu6Ieq5YuV55Sf5oiQ44GL44KJ5aeL44KB44G-44Gb44KT44CC44Gp44GuPGI-5pWw5a2XPC9iPuOCkuimi-OBn-OCieOAgeOBqeOBrumDqOe9suOBjOS9leOCkuWIpOaWrTxiPuOBmeOCizwvYj7jga7jgYvjgpLlhYjjgavmsbrjgoHjgb7jgZnjgILjg5bjg6njg7Pjg4njgYzntITmnZ_jgZfjgZ8mbmJzcDsuLi5KA-OCkkoD44GnSgPjgYxKA-OBrkoD44GrUgblj6_og71SBuihqOekuiICEAFIAFgAaAA",
+      "source": "Accomplir株式会社"
+    },
+    {
+      "position": 5,
+      "title": "東海総合通信局｜その4 音声読み上げに配慮したテキスト表記",
+      "link": "https://www.soumu.go.jp/soutsu/tokai/siensaku/accessibility/L4_text2.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.soumu.go.jp/soutsu/tokai/siensaku/accessibility/L4_text2.html&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECEMQAQ&usg=AOvVaw3nsh4YgLISle9WbM1pVvbF",
+      "displayed_link": "https://www.soumu.go.jp › tokai › accessibility › L4_text2",
+      "favicon": "https://serpapi.com/searches/6b2e1f885e878b41d6cf0ddd/images/U6iZjsvQxwJ0AewQwSAXYnfakgAR8SunAEP1teiTXQ4.png",
+      "snippet": "今回は音声読み上げソフトを利用しているユーザーに配慮したテキストの表記方法を学びましょう。 （注意：以下に示す例は代表的な音声ブラウザによる読み上げ例。",
+      "snippet_highlighted_words": [
+        "読み上げ",
+        "方法",
+        "読み上げ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "今回は音声読み上げソフトを利用しているユーザーに配慮したテキストの表記方法を学びましょう。 （注意：以下に示す例は代表的な音声ブラウザによる読み上げ例。",
+          "source_info_link": "https://www.soumu.go.jp/soutsu/tokai/siensaku/accessibility/L4_text2.html",
+          "icon": "https://serpapi.com/searches/6b2e1f885e878b41d6cf0ddd/images/U6iZjsvQxwJ0AewQwSAXYg35HJJDayQqYGIdrNfnmx4KyBQe34ZtIsq9R4L0hqVq.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CklodHRwczovL3d3dy5zb3VtdS5nby5qcC9zb3V0c3UvdG9rYWkvc2llbnNha3UvYWNjZXNzaWJpbGl0eS9MNF90ZXh0Mi5odG1sEgQaAggAGvEHEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAywcICBAAGAAgACoNCgbllrbmpa0VAAAAACpHCgbkvJrorbAVK5SnPhoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFZc5cD8aBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVOhJmQCoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VAAAAACpHCgbkvJrorbAVkoW1PhoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFdBmCj4aBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcVS7o8PxoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRVu0G0_GgbooajnpLoqIwoJ44Gn44GN44KLFQAAAAAaCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhVG-ic_Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixWkKMk_GgnjgZfjgZ_jgYQqHQoG5pa55rOVFSUEWT4aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxVGtoc_GgPms5UySWh0dHBzOi8vd3d3LnNvdW11LmdvLmpwL3NvdXRzdS90b2thaS9zaWVuc2FrdS9hY2Nlc3NpYmlsaXR5L0w0X3RleHQyLmh0bWw6TuOBneOBrjQg6Z-z5aOwPGI-6Kqt44G_5LiK44GSPC9iPuOBq-mFjeaFruOBl-OBn-ODhuOCreOCueODiOihqOiomCAtIOe3j-WLmeecgUL3AeS7iuWbnuOBr-mfs-WjsDxiPuiqreOBv-S4iuOBkjwvYj7jgr3jg5Xjg4jjgpLliKnnlKjjgZfjgabjgYTjgovjg6bjg7zjgrbjg7zjgavphY3mha7jgZfjgZ_jg4bjgq3jgrnjg4jjga7ooajoqJg8Yj7mlrnms5U8L2I-44KS5a2m44Gz44G-44GX44KH44GG44CCIO-8iOazqOaEj--8muS7peS4i-OBq-ekuuOBmeS-i-OBr-S7o-ihqOeahOOBqumfs-WjsOODluODqeOCpuOCtuOBq-OCiOOCizxiPuiqreOBv-S4iuOBkjwvYj7kvovjgIJKA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CklodHRwczovL3d3dy5zb3VtdS5nby5qcC9zb3V0c3UvdG9rYWkvc2llbnNha3UvYWNjZXNzaWJpbGl0eS9MNF90ZXh0Mi5odG1sEgQaAggAGvEHEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAywcICBAAGAAgACoNCgbllrbmpa0VAAAAACpHCgbkvJrorbAVK5SnPhoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFZc5cD8aBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVOhJmQCoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VAAAAACpHCgbkvJrorbAVkoW1PhoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFdBmCj4aBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcVS7o8PxoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRVu0G0_GgbooajnpLoqIwoJ44Gn44GN44KLFQAAAAAaCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhVG-ic_Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixWkKMk_GgnjgZfjgZ_jgYQqHQoG5pa55rOVFSUEWT4aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxVGtoc_GgPms5UySWh0dHBzOi8vd3d3LnNvdW11LmdvLmpwL3NvdXRzdS90b2thaS9zaWVuc2FrdS9hY2Nlc3NpYmlsaXR5L0w0X3RleHQyLmh0bWw6TuOBneOBrjQg6Z-z5aOwPGI-6Kqt44G_5LiK44GSPC9iPuOBq-mFjeaFruOBl-OBn-ODhuOCreOCueODiOihqOiomCAtIOe3j-WLmeecgUL3AeS7iuWbnuOBr-mfs-WjsDxiPuiqreOBv-S4iuOBkjwvYj7jgr3jg5Xjg4jjgpLliKnnlKjjgZfjgabjgYTjgovjg6bjg7zjgrbjg7zjgavphY3mha7jgZfjgZ_jg4bjgq3jgrnjg4jjga7ooajoqJg8Yj7mlrnms5U8L2I-44KS5a2m44Gz44G-44GX44KH44GG44CCIO-8iOazqOaEj--8muS7peS4i-OBq-ekuuOBmeS-i-OBr-S7o-ihqOeahOOBqumfs-WjsOODluODqeOCpuOCtuOBq-OCiOOCizxiPuiqreOBv-S4iuOBkjwvYj7kvovjgIJKA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "source": "総務省"
+    },
+    {
+      "position": 6,
+      "title": "会議資料の読み上げは、「数字のごまかし」を招く！",
+      "link": "https://diamond.jp/articles/-/115987",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://diamond.jp/articles/-/115987&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECEYQAQ&usg=AOvVaw2Y5oDTUcgIBbx0kz9yDeQg",
+      "displayed_link": "https://diamond.jp › ... › スピード経理で会社が儲かる",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVpXi1fUhNfUhRhVRpkWCHj4tvg3tfX1czV0snEwLKgmoJeUg____-Rim1iVx55b0nMyb3r6uRbTwjy8e5wZTiHf2CyrZu94fb2AAAAYUlEQVR4Ae3SRQKAIAAAQTvp-v9P7RbJq6vkXElcSreyvHhZXlZLddN2L-7BJYgMCLAJSa5D2CwLZTpM8bJwLRYiBn_EBmTSgF1pwK2yN6BC31ilj6dZ7zUtZMmjTPOqzY04NBHqi6s-swAAAABJRU5ErkJggg.png",
+      "date": "2017/01/31",
+      "snippet": "数字やコメントの読み上げをやめれば、より多くの議論ができますし、逃げ場がなくなれば、部長や支店長も事前に対策案を考えて会議に出るでしょう。 そう ...",
+      "snippet_highlighted_words": [
+        "数字",
+        "読み上げ",
+        "会議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "数字やコメントの読み上げをやめれば、より多くの議論ができますし、逃げ場がなくなれば、部長や支店長も事前に対策案を考えて会議に出るでしょう。 そう ...",
+          "source_info_link": "https://diamond.jp/articles/-/115987",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVpXi1fUhNfUhRhVRpkWCHj4tvg3tfX1czV0snEwLKgmoJeUg____-Rim1iVx55b0nMyb3r6uRbTwjy8e5wZTiHf2CyrZu94fb2AAAAYUlEQVR4Ae3SRQKAIAAAQTvp-v9P7RbJq6vkXElcSreyvHhZXlZLddN2L-7BJYgMCLAJSa5D2CwLZTpM8bJwLRYiBn_EBmTSgF1pwK2yN6BC31ilj6dZ7zUtZMmjTPOqzY04NBHqi6s-swAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL2RpYW1vbmQuanAvYXJ0aWNsZXMvLS8xMTU5ODcSBBoCCAAa2AcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCyBwgIEAAYACAAKg0KBuWWtualrRXyD1Y_KkcKBuS8muitsBVQeJpAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcVK4KJQBoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhV6BYpAKgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxUAAAAAKkcKBuS8muitsBU83JFAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYVAAAAABoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxWlRn1AGgbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFQAAAAAaBuihqOekuiojCgnjgafjgY3jgosVAAAAABoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFXK3oj8aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFZo80z8aCeOBl-OBn-OBhCodCgbmlrnms5UVAAAAABoJ44GX44Gf44GEGgPms5UqDwoD44GvFSTbhEAaA-azlTIkaHR0cHM6Ly9kaWFtb25kLmpwL2FydGljbGVzLy0vMTE1OTg3Ol08Yj7kvJrorbA8L2I-6LOH5paZ44GuPGI-6Kqt44G_5LiK44GSPC9iPuOBr-OAgeOAjDxiPuaVsOWtlzwvYj7jga7jgZTjgb7jgYvjgZfjgI3jgpLmi5vjgY_vvIFC9AE8Yj7mlbDlrZc8L2I-44KE44Kz44Oh44Oz44OI44GuPGI-6Kqt44G_5LiK44GSPC9iPuOCkuOChOOCgeOCjOOBsOOAgeOCiOOCiuWkmuOBj-OBruitsOirluOBjOOBp-OBjeOBvuOBmeOBl-OAgemAg-OBkuWgtOOBjOOBquOBj-OBquOCjOOBsOOAgemDqOmVt-OChOaUr-W6l-mVt-OCguS6i-WJjeOBq-WvvuetluahiOOCkuiAg-OBiOOBpjxiPuS8muitsDwvYj7jgavlh7rjgovjgafjgZfjgofjgYbjgIIg44Gd44GGJm5ic3A7Li4uSgPjgpJKA-OBp0oD44GMSgPjga5KA-OBq1IG5Y-v6IO9UgbooajnpLoiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL2RpYW1vbmQuanAvYXJ0aWNsZXMvLS8xMTU5ODcSBBoCCAAa2AcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCyBwgIEAAYACAAKg0KBuWWtualrRXyD1Y_KkcKBuS8muitsBVQeJpAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcVK4KJQBoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhV6BYpAKgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxUAAAAAKkcKBuS8muitsBU83JFAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYVAAAAABoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxWlRn1AGgbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFQAAAAAaBuihqOekuiojCgnjgafjgY3jgosVAAAAABoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFXK3oj8aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFZo80z8aCeOBl-OBn-OBhCodCgbmlrnms5UVAAAAABoJ44GX44Gf44GEGgPms5UqDwoD44GvFSTbhEAaA-azlTIkaHR0cHM6Ly9kaWFtb25kLmpwL2FydGljbGVzLy0vMTE1OTg3Ol08Yj7kvJrorbA8L2I-6LOH5paZ44GuPGI-6Kqt44G_5LiK44GSPC9iPuOBr-OAgeOAjDxiPuaVsOWtlzwvYj7jga7jgZTjgb7jgYvjgZfjgI3jgpLmi5vjgY_vvIFC9AE8Yj7mlbDlrZc8L2I-44KE44Kz44Oh44Oz44OI44GuPGI-6Kqt44G_5LiK44GSPC9iPuOCkuOChOOCgeOCjOOBsOOAgeOCiOOCiuWkmuOBj-OBruitsOirluOBjOOBp-OBjeOBvuOBmeOBl-OAgemAg-OBkuWgtOOBjOOBquOBj-OBquOCjOOBsOOAgemDqOmVt-OChOaUr-W6l-mVt-OCguS6i-WJjeOBq-WvvuetluahiOOCkuiAg-OBiOOBpjxiPuS8muitsDwvYj7jgavlh7rjgovjgafjgZfjgofjgYbjgIIg44Gd44GGJm5ic3A7Li4uSgPjgpJKA-OBp0oD44GMSgPjga5KA-OBq1IG5Y-v6IO9UgbooajnpLoiAhABSABYAGgA",
+      "source": "ダイヤモンド・オンライン"
+    },
+    {
+      "position": 7,
+      "title": "第17講｜なぜ代理店の定例会議は「ただの数字詰め」か「雑談 ...",
+      "link": "https://note.com/keihin_inc/n/n4a698dd48f9e",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/keihin_inc/n/n4a698dd48f9e&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECEgQAQ&usg=AOvVaw3w0N-H9WAToqQWdAclFBoJ",
+      "displayed_link": "1 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "1. 【客観的論理】会議が「根性論の詰め」か「ぬるい雑談」に二極化する最大のバグ · 2. 京浜保険センターの実践：「数字の確認」に会議の時間を使わない3 ...",
+      "snippet_highlighted_words": [
+        "会議",
+        "する",
+        "数字",
+        "確認",
+        "会議"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "1. 【客観的論理】会議が「根性論の詰め」か「ぬるい雑談」に二極化する最大のバグ · 2. 京浜保険センターの実践：「数字の確認」に会議\nの時間を使わない3 ...",
+          "source_info_link": "https://note.com/keihin_inc/n/n4a698dd48f9e",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL25vdGUuY29tL2tlaWhpbl9pbmMvbi9uNGE2OThkZDQ4ZjllEgQaAggAGvcHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNMHCAgQABgAIAAqDQoG5Za25qWtFS4zHkAqRwoG5Lya6K2wFU5SqEAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxU_hx5AGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFSklCj8qCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFbAaoUAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhUAAAAAGgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFT-HHkAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0V2f6bPxoG6KGo56S6KiMKCeOBp-OBjeOCixUAAAAAGgnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVg1XUPhoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosV3S35PxoJ44GX44Gf44GEKh0KBuaWueazlRWdnnA_GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VUZRpQBoD5rOVMitodHRwczovL25vdGUuY29tL2tlaWhpbl9pbmMvbi9uNGE2OThkZDQ4ZjllOmXnrKwxN-ism--9nOOBquOBnOS7o-eQhuW6l-OBruWumuS-izxiPuS8muitsDwvYj7jga_jgIzjgZ_jgaDjga48Yj7mlbDlrZc8L2I-6Kmw44KB44CN44GL44CM6ZuR6KuHIC4uLkKGAjEuIOOAkOWuouims-eahOirlueQhuOAkTxiPuS8muitsDwvYj7jgYzjgIzmoLnmgKfoq5bjga7oqbDjgoHjgI3jgYvjgIzjgazjgovjgYTpm5Hoq4fjgI3jgavkuozmpbXljJY8Yj7jgZnjgos8L2I-5pyA5aSn44Gu44OQ44KwICZtaWRkb3Q7IDIuIOS6rOa1nOS_nemZuuOCu-ODs-OCv-ODvOOBruWun-i3te-8muOAjDxiPuaVsOWtlzwvYj7jga48Yj7norroqo08L2I-44CN44GrPGI-5Lya6K2wPC9iPuOBruaZgumWk-OCkuS9v-OCj-OBquOBhDMmbmJzcDsuLi5KA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL25vdGUuY29tL2tlaWhpbl9pbmMvbi9uNGE2OThkZDQ4ZjllEgQaAggAGvcHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNMHCAgQABgAIAAqDQoG5Za25qWtFS4zHkAqRwoG5Lya6K2wFU5SqEAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBjBUAAAAAKhUKBuaVsOWtlxU_hx5AGgbnlarlj7cqCgoD44GuFQAAAAAqEwoM6Kqt44G_5LiK44GSFSklCj8qCgoD44GnFQAAAAAqEAoJ6ZW35byV44GPFQAAAAAqRwoG5Lya6K2wFbAaoUAaEuODn-ODvOODhuOCo-ODs-OCsBoP5omT44Gh5ZCI44KP44GbGgdtZWV0aW5nGgpjb25mZXJlbmNlKgoKA-OBrhUAAAAAKhIKA-WklhUAAAAAGgblsYvlpJYqCgoD44GnFQAAAAAqFQoG5pWw5a2XFT-HHkAaBueVquWPtyoKCgPjgpIVAAAAACoVCgbnorroqo0V2f6bPxoG6KGo56S6KiMKCeOBp-OBjeOCixUAAAAAGgnlh7rmnaXjgosaBuWPr-iDvSofCgbjgojjgYYVg1XUPhoG5Y-v6IO9GgPmp5gaA-eUqCoKCgPjgasVAAAAACoYCgbjgZnjgosV3S35PxoJ44GX44Gf44GEKh0KBuaWueazlRWdnnA_GgnjgZfjgZ_jgYQaA-azlSoPCgPjga8VUZRpQBoD5rOVMitodHRwczovL25vdGUuY29tL2tlaWhpbl9pbmMvbi9uNGE2OThkZDQ4ZjllOmXnrKwxN-ism--9nOOBquOBnOS7o-eQhuW6l-OBruWumuS-izxiPuS8muitsDwvYj7jga_jgIzjgZ_jgaDjga48Yj7mlbDlrZc8L2I-6Kmw44KB44CN44GL44CM6ZuR6KuHIC4uLkKGAjEuIOOAkOWuouims-eahOirlueQhuOAkTxiPuS8muitsDwvYj7jgYzjgIzmoLnmgKfoq5bjga7oqbDjgoHjgI3jgYvjgIzjgazjgovjgYTpm5Hoq4fjgI3jgavkuozmpbXljJY8Yj7jgZnjgos8L2I-5pyA5aSn44Gu44OQ44KwICZtaWRkb3Q7IDIuIOS6rOa1nOS_nemZuuOCu-ODs-OCv-ODvOOBruWun-i3te-8muOAjDxiPuaVsOWtlzwvYj7jga48Yj7norroqo08L2I-44CN44GrPGI-5Lya6K2wPC9iPuOBruaZgumWk-OCkuS9v-OCj-OBquOBhDMmbmJzcDsuLi5KA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "source": "note · 京浜保険センター × T.O.T｜次世代の保険代理店プラットフォーム"
+    },
+    {
+      "position": 8,
+      "title": "営業会議を報告会で終わらせない｜売上につながる進め方と ...",
+      "link": "https://kazehiraku.com/method054/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://kazehiraku.com/method054/&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECEAQAQ&usg=AOvVaw1nPxKaGBN8miuguZtooRbQ",
+      "displayed_link": "https://kazehiraku.com › method054",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEUqX3MbWG0MU2kXVmyBm6bH0daesboAUGeoucD____X3-IATWW8yc9mhpTQ2d2xwMdwjpsAQ12Xq7V6laHJ09fx9PWLoq0EUWgzZXhegZAcWG7o7e9IcoPV-E1QAAAAg0lEQVR4AdXQxQHAMAwDQIWaqMy8_5qlZ2CABm3fT_jpElJ8v5IqNG2yV60zJkDlmEugKMlKRLCWKJrHFKJoHdmG9mHXk4NEFEdNaok4TuRskcB8Yr6ksF7JukhhsZFlkUCpBtLZBEL25Lwk8ItoCOLb-6NUb_DlcZwIdFHfr5YFv1w3b6IF1Sl9cZUAAAAASUVORK5CYII.png",
+      "date": "2026/09/19",
+      "snippet": "1．数字を読み上げるだけになっている · 2．全案件を順番に確認している · 3．上司から部下への詰問になっている · 4．課題が個人の努力不足で片づけられる ...",
+      "snippet_highlighted_words": [
+        "数字",
+        "確認"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "1．数字を読み上げるだけになっている · 2．全案件を順番に確認している · 3．上司から部下への詰問になっている · 4．課題が個人の努力不足で片づけられる ...",
+          "source_info_link": "https://kazehiraku.com/method054/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEUqX3MbWG0MU2kXVmyBm6bH0daesboAUGeoucD____X3-IATWW8yc9mhpTQ2d2xwMdwjpsAQ12Xq7V6laHJ09fx9PWLoq0EUWgzZXhegZAcWG7o7e9IcoPV-E1QAAAAg0lEQVR4AdXQxQHAMAwDQIWaqMy8_5qlZ2CABm3fT_jpElJ8v5IqNG2yV60zJkDlmEugKMlKRLCWKJrHFKJoHdmG9mHXk4NEFEdNaok4TuRskcB8Yr6ksF7JukhhsZFlkUCpBtLZBEL25Lwk8ItoCOLb-6NUb_DlcZwIdFHfr5YFv1w3b6IF1Sl9cZUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL2themVoaXJha3UuY29tL21ldGhvZDA1NC8SBBoCCAAa3QcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAuQcICBAAGAAgACoNCgbllrbmpa0VIWKrQCpHCgbkvJrorbAVTSOwQBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFWeQyj8aBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVeEuGPyoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VAAAAACpHCgbkvJrorbAV2GipQBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFQAAAAAaBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcV8MK1PxoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRVNUwVAGgbooajnpLoqIwoJ44Gn44GN44KLFdW9jj8aCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhUN0MA_Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixVTLj1AGgnjgZfjgZ_jgYQqHQoG5pa55rOVFTcUBT8aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxW6gghAGgPms5UyIWh0dHBzOi8va2F6ZWhpcmFrdS5jb20vbWV0aG9kMDU0LzpcPGI-5Za25qWt5Lya6K2wPC9iPuOCkuWgseWRiuS8muOBp-e1guOCj-OCieOBm-OBquOBhO-9nOWjsuS4iuOBq-OBpOOBquOBjOOCi-mAsuOCgeaWueOBqCAuLi5C_wEx77yOPGI-5pWw5a2XPC9iPuOCkuiqreOBv-S4iuOBkuOCi-OBoOOBkeOBq-OBquOBo-OBpuOBhOOCiyAmbWlkZG90OyAy77yO5YWo5qGI5Lu244KS6aCG55Wq44GrPGI-56K66KqNPC9iPuOBl-OBpuOBhOOCiyAmbWlkZG90OyAz77yO5LiK5Y-444GL44KJ6YOo5LiL44G444Gu6Kmw5ZWP44Gr44Gq44Gj44Gm44GE44KLICZtaWRkb3Q7IDTvvI7oqrLpoYzjgYzlgIvkurrjga7liqrlipvkuI3otrPjgafniYfjgaXjgZHjgonjgozjgosmbmJzcDsuLi5KA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiFodHRwczovL2themVoaXJha3UuY29tL21ldGhvZDA1NC8SBBoCCAAa3QcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAuQcICBAAGAAgACoNCgbllrbmpa0VIWKrQCpHCgbkvJrorbAVTSOwQBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GMFQAAAAAqFQoG5pWw5a2XFWeQyj8aBueVquWPtyoKCgPjga4VAAAAACoTCgzoqq3jgb_kuIrjgZIVeEuGPyoKCgPjgacVAAAAACoQCgnplbflvJXjgY8VAAAAACpHCgbkvJrorbAV2GipQBoS44Of44O844OG44Kj44Oz44KwGg_miZPjgaHlkIjjgo_jgZsaB21lZXRpbmcaCmNvbmZlcmVuY2UqCgoD44GuFQAAAAAqEgoD5aSWFQAAAAAaBuWxi-WklioKCgPjgacVAAAAACoVCgbmlbDlrZcV8MK1PxoG55Wq5Y-3KgoKA-OCkhUAAAAAKhUKBueiuuiqjRVNUwVAGgbooajnpLoqIwoJ44Gn44GN44KLFdW9jj8aCeWHuuadpeOCixoG5Y-v6IO9Kh8KBuOCiOOBhhUN0MA_Ggblj6_og70aA-anmBoD55SoKgoKA-OBqxUAAAAAKhgKBuOBmeOCixVTLj1AGgnjgZfjgZ_jgYQqHQoG5pa55rOVFTcUBT8aCeOBl-OBn-OBhBoD5rOVKg8KA-OBrxW6gghAGgPms5UyIWh0dHBzOi8va2F6ZWhpcmFrdS5jb20vbWV0aG9kMDU0LzpcPGI-5Za25qWt5Lya6K2wPC9iPuOCkuWgseWRiuS8muOBp-e1guOCj-OCieOBm-OBquOBhO-9nOWjsuS4iuOBq-OBpOOBquOBjOOCi-mAsuOCgeaWueOBqCAuLi5C_wEx77yOPGI-5pWw5a2XPC9iPuOCkuiqreOBv-S4iuOBkuOCi-OBoOOBkeOBq-OBquOBo-OBpuOBhOOCiyAmbWlkZG90OyAy77yO5YWo5qGI5Lu244KS6aCG55Wq44GrPGI-56K66KqNPC9iPuOBl-OBpuOBhOOCiyAmbWlkZG90OyAz77yO5LiK5Y-444GL44KJ6YOo5LiL44G444Gu6Kmw5ZWP44Gr44Gq44Gj44Gm44GE44KLICZtaWRkb3Q7IDTvvI7oqrLpoYzjgYzlgIvkurrjga7liqrlipvkuI3otrPjgafniYfjgaXjgZHjgonjgozjgosmbmJzcDsuLi5KA-OBq0oD44GuSgPjgYxKA-OBp0oD44KSUgbooajnpLpSBuWPr-iDvSICEAFIAFgAaAA",
+      "source": "風ひらく"
+    },
+    {
+      "position": 9,
+      "title": "定例会議を短くする｜議題・資料・決めたことの残し方",
+      "link": "https://nexly.co.jp/column/short-regular-meetings/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://nexly.co.jp/column/short-regular-meetings/&sa=U&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQFnoECEEQAQ&usg=AOvVaw3LSBabYW_IFxdDO3WSBGZa",
+      "displayed_link": "https://nexly.co.jp › コラム › DX",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcEx2dXWPjo6rqqpTUVGlpKT5-PhIRkfc29pgX19DQkJ7enqKiIhgXl7___-CgID__v6cm5pQTk74-Ph5eHj___-Ih4cA_wEJAwQAAAD___8GAAGTkpLNzc3ExMRnZmZ7enocGhpzcnKGhYWamZkxMDDp6emLiopbWlr19fW5ubne3t4PDAzCwcHY2NiysbFubW2dnJxNS0ulpKQ-PDyXyDOAAAAAF3RSTlMA2NjVzUMF4B-g8HpYt-VuTtXb147amjbghywAAAE0SURBVCiRpVLXjsMwDHNnmt6115swZTe7mc3o-P9vu8Rx4uS5fBBAEBIoSoy9it_FcrX61OV7rv1R6bmBjMKuJPQz1XZ4kHeTgZu0JSV53U3ENUBF6kWR53oyz4CD0TaCI6BH0jTylqTkQlw3o7gH5yiKIJJtZ1x1zBq0t5ZxPKlWluii6EevbRXjyLOwc1P37NKLtmK89VQ3Midoaqs1fMF7GpJMKew1LvydWoNrIHaKGCPWjL2PGsedqCodjbI8TUWBmJyzwYmxLzM2JErMWGtmCHRL6DozxA6aom7XyJxhkD0L4UIekNJds-0kPo4q7kI9xxCT-HTwruqBr2LA3pwM7RpZ2Q94qADNybpjS-1TgHKVjnkTHxQNpht6-tM3YXb3GwOqwp593_a4tEYsjuxV_AOG4TQyePfx0AAAAABJRU5ErkJggg.png",
+      "date": "2026/11/27",
+      "snippet": "定例会議を短くするには、目的で仕分け、報告を文章にして、議題と資料を前日までに出します。当日の進め方、決めたことを3点で残す書き方、参加者と ...",
+      "snippet_highlighted_words": [
+        "会議",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "定例会議を短くするには、目的で仕分け、報告を文章にして、議題と資料を前日までに出します。当日の進め方、決めたことを3点で残す書き方、参加者と ...",
+          "source_info_link": "https://nexly.co.jp/column/short-regular-meetings/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcEx2dXWPjo6rqqpTUVGlpKT5-PhIRkfc29pgX19DQkJ7enqKiIhgXl7___-CgID__v6cm5pQTk74-Ph5eHj___-Ih4cA_wEJAwQAAAD___8GAAGTkpLNzc3ExMRnZmZ7enocGhpzcnKGhYWamZkxMDDp6emLiopbWlr19fW5ubne3t4PDAzCwcHY2NiysbFubW2dnJxNS0ulpKQ-PDyXyDOAAAAAF3RSTlMA2NjVzUMF4B-g8HpYt-VuTtXb147amjbghywAAAE0SURBVCiRpVLXjsMwDHNnmt6115swZTe7mc3o-P9vu8Rx4uS5fBBAEBIoSoy9it_FcrX61OV7rv1R6bmBjMKuJPQz1XZ4kHeTgZu0JSV53U3ENUBF6kWR53oyz4CD0TaCI6BH0jTylqTkQlw3o7gH5yiKIJJtZ1x1zBq0t5ZxPKlWluii6EevbRXjyLOwc1P37NKLtmK89VQ3Midoaqs1fMF7GpJMKew1LvydWoNrIHaKGCPWjL2PGsedqCodjbI8TUWBmJyzwYmxLzM2JErMWGtmCHRL6DozxA6aom7XyJxhkD0L4UIekNJds-0kPo4q7kI9xxCT-HTwruqBr2LA3pwM7RpZ2Q94qADNybpjS-1TgHKVjnkTHxQNpht6-tM3YXb3GwOqwp593_a4tEYsjuxV_AOG4TQyePfx0AAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL25leGx5LmNvLmpwL2NvbHVtbi9zaG9ydC1yZWd1bGFyLW1lZXRpbmdzLxIEGgIIABrTBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCvBwgIEAAYACAAKg0KBuWWtualrRVTgIo-KkcKBuS8muitsBWAyZBAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcV53yDPxoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhWPQbc-KgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxXBdyI-KkcKBuS8muitsBVFZ45AGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYVAAAAABoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxW7nRM_Ggbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFSOLLT8aBuihqOekuiojCgnjgafjgY3jgosV5Dy0PRoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFekAmj4aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFcvUUkAaCeOBl-OBn-OBhCodCgbmlrnms5UVunAoPhoJ44GX44Gf44GEGgPms5UqDwoD44GvFXo29z8aA-azlTIyaHR0cHM6Ly9uZXhseS5jby5qcC9jb2x1bW4vc2hvcnQtcmVndWxhci1tZWV0aW5ncy86WeWumuS-izxiPuS8muitsDwvYj7jgpLnn63jgY88Yj7jgZnjgos8L2I-772c6K2w6aGM44O76LOH5paZ44O75rG644KB44Gf44GT44Go44Gu5q6L44GX5pa5QucB5a6a5L6LPGI-5Lya6K2wPC9iPuOCkuefreOBjzxiPuOBmeOCizwvYj7jgavjga_jgIHnm67nmoTjgafku5XliIbjgZHjgIHloLHlkYrjgpLmlofnq6DjgavjgZfjgabjgIHorbDpoYzjgajos4fmlpnjgpLliY3ml6Xjgb7jgafjgavlh7rjgZfjgb7jgZnjgILlvZPml6Xjga7pgLLjgoHmlrnjgIHmsbrjgoHjgZ_jgZPjgajjgpIz54K544Gn5q6L44GZ5pu444GN5pa544CB5Y-C5Yqg6ICF44GoJm5ic3A7Li4uSgPjga5KA-OBjEoD44GnSgPjgatKA-OCklIG5Y-v6IO9UgbooajnpLoiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL25leGx5LmNvLmpwL2NvbHVtbi9zaG9ydC1yZWd1bGFyLW1lZXRpbmdzLxIEGgIIABrTBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCvBwgIEAAYACAAKg0KBuWWtualrRVTgIo-KkcKBuS8muitsBWAyZBAGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjgYwVAAAAACoVCgbmlbDlrZcV53yDPxoG55Wq5Y-3KgoKA-OBrhUAAAAAKhMKDOiqreOBv-S4iuOBkhWPQbc-KgoKA-OBpxUAAAAAKhAKCemVt-W8leOBjxXBdyI-KkcKBuS8muitsBVFZ45AGhLjg5_jg7zjg4bjgqPjg7PjgrAaD-aJk-OBoeWQiOOCj-OBmxoHbWVldGluZxoKY29uZmVyZW5jZSoKCgPjga4VAAAAACoSCgPlpJYVAAAAABoG5bGL5aSWKgoKA-OBpxUAAAAAKhUKBuaVsOWtlxW7nRM_Ggbnlarlj7cqCgoD44KSFQAAAAAqFQoG56K66KqNFSOLLT8aBuihqOekuiojCgnjgafjgY3jgosV5Dy0PRoJ5Ye65p2l44KLGgblj6_og70qHwoG44KI44GGFekAmj4aBuWPr-iDvRoD5qeYGgPnlKgqCgoD44GrFQAAAAAqGAoG44GZ44KLFcvUUkAaCeOBl-OBn-OBhCodCgbmlrnms5UVunAoPhoJ44GX44Gf44GEGgPms5UqDwoD44GvFXo29z8aA-azlTIyaHR0cHM6Ly9uZXhseS5jby5qcC9jb2x1bW4vc2hvcnQtcmVndWxhci1tZWV0aW5ncy86WeWumuS-izxiPuS8muitsDwvYj7jgpLnn63jgY88Yj7jgZnjgos8L2I-772c6K2w6aGM44O76LOH5paZ44O75rG644KB44Gf44GT44Go44Gu5q6L44GX5pa5QucB5a6a5L6LPGI-5Lya6K2wPC9iPuOCkuefreOBjzxiPuOBmeOCizwvYj7jgavjga_jgIHnm67nmoTjgafku5XliIbjgZHjgIHloLHlkYrjgpLmlofnq6DjgavjgZfjgabjgIHorbDpoYzjgajos4fmlpnjgpLliY3ml6Xjgb7jgafjgavlh7rjgZfjgb7jgZnjgILlvZPml6Xjga7pgLLjgoHmlrnjgIHmsbrjgoHjgZ_jgZPjgajjgpIz54K544Gn5q6L44GZ5pu444GN5pa544CB5Y-C5Yqg6ICF44GoJm5ic3A7Li4uSgPjga5KA-OBjEoD44GnSgPjgatKA-OCklIG5Y-v6IO9UgbooajnpLoiAhABSABYAGgA",
+      "source": "株式会社Nexly"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "読み上げ 英語",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E8%8B%B1%E8%AA%9E&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E8%8B%B1%E8%AA%9E"
+    },
+    {
+      "block_position": 1,
+      "query": "音声読み上げ 無料",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E9%9F%B3%E5%A3%B0%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E7%84%A1%E6%96%99&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E9%9F%B3%E5%A3%B0%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E7%84%A1%E6%96%99"
+    },
+    {
+      "block_position": 1,
+      "query": "読み上げアプリ",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%A2%E3%83%97%E3%83%AA&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%A2%E3%83%97%E3%83%AA"
+    },
+    {
+      "block_position": 1,
+      "query": "アクセシビリティ",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3"
+    },
+    {
+      "block_position": 1,
+      "query": "読み上げ機能",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E6%A9%9F%E8%83%BD&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E6%A9%9F%E8%83%BD"
+    },
+    {
+      "block_position": 1,
+      "query": "読み上げソフト",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%BD%E3%83%95%E3%83%88&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%BD%E3%83%95%E3%83%88"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 音声 読み上げ 解除",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=iPhone+%E9%9F%B3%E5%A3%B0+%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E8%A7%A3%E9%99%A4&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=iPhone+%E9%9F%B3%E5%A3%B0+%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+%E8%A7%A3%E9%99%A4"
+    },
+    {
+      "block_position": 1,
+      "query": "読み上げ AI",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+AI&sa=X&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92+AI"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDgmxdWnaG62YTBLcYvkk7C3MkeZ-Q:1798184855368&ei=lx8ua4uDFqCVwbkPpI_MsQg&start=10&sa=N&sstk=AYl2yk_QJYMJTPszv1hFFsK2cJ2kQEGcxr21eL7EYk2M2gXxdp0HsnGuS0mcppi7pGMxypCinjPV6hn8lHyeFpLHxuy7OkdEnYpZvw&ved=2ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ8NMDegQIMBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&start=10"
+  }
+}

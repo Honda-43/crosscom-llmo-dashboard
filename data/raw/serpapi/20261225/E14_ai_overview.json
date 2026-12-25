@@ -1,0 +1,236 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ccf0bbc3854c3423cda",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/fws04R1NRMiA_ZkVWEC7ApgCp1g4MCudCC65VKCOvr4/6b2e1ccf0bbc3854c3423cda.json",
+    "markdown_endpoint": "https://serpapi.com/searches/fws04R1NRMiA_ZkVWEC7ApgCp1g4MCudCC65VKCOvr4/6b2e1ccf0bbc3854c3423cda.md",
+    "created_at": "2026-12-25 07:35:43 UTC",
+    "processed_at": "2026-12-25 07:35:43 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&source=chrome.ob&hl=ja&sourceid=chrome&yv=3&cs=0&ei=zhwua7-fM7OSwbkP6fmV4As&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+in+Slack%E3%81%A7%E4%BD%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%9F%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86%E3%82%82%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&mlro=0a6C_0mzd3psOUTb4-j7kugZ7A2z3S68P-uR8du66G7PNRe3weVba7qbA1aGNPW_siCMt6TazAGCph0j0rmEXUJAXnDTg0lfsC5hYG11Kc8pfD_0tPX4naonLOOio1yYLy-2o3d5FrRutl9lu28LLa29gEyBq06iYkWVkFW1v_qsfw&mlros=b6Jcq8-eIVY&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwi_vsz4he6YAxUzSTABHel8BbwQ54gQ&vet=10ahUKEwi_vsz4he6YAxUzSTABHel8BbwQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/fws04R1NRMiA_ZkVWEC7ApgCp1g4MCudCC65VKCOvr4/6b2e1ccf0bbc3854c3423cda.html",
+    "total_time_taken": 6.39
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "XlVVr3icjZLNjtowFIWlPke3zmYGSEJIDJJV3UBgCszwD0M3kZM4P0MSQ5yQhmWfpas-R9dddNmnaYZhpC67sHz13XPOvbL87XscpYc_H36HeX4UvVarLMtmwHkQs6bLkxYVVeq2fB6LzA0_BTF5OUqCF5nLiBtmPGFN7khhjekNR96tIVVn0pZcQWSJReQSlgU1Gv6jMVuVzmGu-8lWAyFd84ntJ3kvoV58b0dez1THeeXd2zXgPeZJJwIBS3Of1_F3UXq3iql7QFYbYQWBgSwNmQPU7dwI7v_TeiODa6EibCJriMw-6g6R1UGmjLD1WuAOgtquI9y9aroI6pb-7lKRZbxaoPNO4Jb8mvM2QpOSOONEpnrflpOL1z6K2WbtaI0X41AEXwxQL-2VjueNYom9QtdHxvxpydol2zrUODmg0NHTfGeLqP-Y62t6gVH_GMovcpZYz5sxPKeDdSDHvuh3wv1IUSYuPvoDW87nz1pKeTqdzSKuVPtp1VB52-sMs2WRx924UPF0StVuYFXmSdaj_WG3PQx3ytk-Cb-87iyIo4_dE26wz9u9lGQu6QNoATwtYAdAwSxhHJgwAXN5qu8pmOBwExYPe1gMgvpwWIAkXGozcSaar6mYap6GDaxgty0lQV4dSVeWRJoRRXJpzgKeVUQwWv-ohiIr0pl59cOFm4lVRvZZXLSQ6Xv4urms1mA-sBibTrnoaMGiVuZE-S9psxn9cDNWT_Nsmv86ND_-_AuNDesA"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce in Slackでは、 [ハイライトの開始] SlackのチャンネルやDMからSalesforceの自律型AIエージェントを呼び出し、会話の文脈とCRM・社内データを踏まえた検索、更新、アクション実行を行えます [ハイライトの終了] 。導入にはAgentforceとSlack両方のライセンスが必要で、Salesforce組織とSlackワークスペースの連携・エージェント接続・アクセス権割り当てを行います。詳しい設定画面や要件はSlackヘルプのAgentforce in Slackセットアップガイドで確認できます。",
+        "snippet_links": [
+          {
+            "text": "SlackヘルプのAgentforce in Slackセットアップガイド",
+            "link": "https://slack.com/intl/ja-jp/help/articles/36218109305875-Agentforce-in-Slack-%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%97%E3%81%A6%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] SlackのチャンネルやDMからSalesforceの自律型AIエージェントを呼び出し、会話の文脈とCRM・社内データを踏まえた検索、更新、アクション実行を行えます [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agentforce in Slackでできること"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "CRMデータの参照・更新: 案件状況や顧客履歴をSlack上から質問して確認したり、チャットベースでレコード更新を行ったりできます。",
+            "reference_indexes": [
+              1,
+              7
+            ]
+          },
+          {
+            "snippet": "業務アクションの提案と自律実行: 会話データや企業データをもとに、チャンネル・リスト・Canvasの作成や更新、Flow・Apex・MuleSoft連携などを実行できます。",
+            "reference_indexes": [
+              2,
+              5
+            ]
+          },
+          {
+            "snippet": "部門別エージェントの活用: Sales・Service・MarketingなどのCRMエージェントに加え、IT・人事・総務・エンジニアリング向けのカスタム従業員エージェントを運用できます。",
+            "reference_indexes": [
+              1,
+              5
+            ]
+          },
+          {
+            "snippet": "DM・チャンネルでの協働: サイドバーやホームのAgentforce画面から1対1で相談できるほか、チャンネルにエージェントを追加してメンションで呼び出せます。",
+            "reference_indexes": [
+              4,
+              8
+            ]
+          },
+          {
+            "snippet": "権限継承とセキュリティ: 既存の権限・アクセスルールを引き継ぎ、顧客データをLLMの学習に使わない設計（Einstein Trust Layerやゼロデータ保持など）がとられています。",
+            "reference_indexes": [
+              2,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入手順"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "前提条件の確認: AgentforceとSlackの両方のライセンスを用意し、接続したいSalesforce組織の「私のドメイン」URLを確認します。"
+          },
+          {
+            "snippet": "コネクタ・連携リクエスト（Slack側）: Slackの管理者メニューから「Salesforce 組織を管理する」を開き、ドメインURLを入力して接続をリクエストします（環境によっては slack-platform-connector のインストール手順を伴います）。",
+            "snippet_links": [
+              {
+                "text": "slack-platform-connector",
+                "link": "https://help.salesforce.com/s/articleView?language=ja&id=slack.pardot_slack_add_connector.htm&type=5"
+              }
+            ]
+          },
+          {
+            "snippet": "承認と有効化（Salesforce側・Slack側）: Salesforce側の「Slack 接続を管理」でリクエストを承認し、Slack側で接続を有効化します。"
+          },
+          {
+            "snippet": "ユーザーマッピングと権限割り当て: メンバーの追加やアカウントマッピングを行い、サービスエージェント等では必要なアクセス権を割り当てます。"
+          },
+          {
+            "snippet": "エージェントのSlack接続と公開: SalesforceのAgentforce Studio（またはレガシビルダー）で対象エージェントに「Slack」接続を追加し、バージョンをコミットして有効化します。",
+            "snippet_links": [
+              {
+                "text": "Agentforce Studio",
+                "link": "https://help.salesforce.com/s/articleView?language=en_US&id=ai.agent_builder_studio.htm&type=5"
+              }
+            ]
+          },
+          {
+            "snippet": "チャンネル追加・テスト: Slack上でエージェントが利用可能になったことを確認し、よく使うチャンネルへ追加してメンションやDMで動作を検証します。",
+            "reference_indexes": [
+              0,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "導入を進めるにあたり、以下を教えていただければ 詰まりやすい設定ポイント や おすすめのユースケース に絞って整理できます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象エージェントの種類（従業員エージェントかサービスエージェントか）"
+          },
+          {
+            "snippet": "SalesforceとSlackの既存連携状況（新規連携か既存連携の拡張か）"
+          },
+          {
+            "snippet": "主眼を置く業務（営業、カスタマーサポート、社内問い合わせなど）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce in Slack をセットアップして管理する",
+        "link": "https://slack.com/intl/ja-jp/help/articles/36218109305875-Agentforce-in-Slack-%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%97%E3%81%A6%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B",
+        "snippet": "##### ユーザータブ 「個別に追加する」を選択して、追加するメンバーを検索します。 メンバーを一括で追加するには、「CSV で追加する」をクリックして、表示されるメッセージに従います。 Tip : Slack で Salesforce 管理者のシステムのメンバー種別が割り当てられているメンバーは、Salesforce 組...",
+        "source": "Slack",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTEeyrBfYJKW5bLZkOmsjQnKmXzrCSvouU_UcT3UN6UEpt9L8bIhiSnmGvJXwcmiLtS8pN8TJCjDM88jC85NchMk1TvaAhYxMamQNvd4k"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce in Slackとは？主な機能とAIエージェントが ...",
+        "link": "https://www.ctc-g.co.jp/keys/blog/detail/agentforce-in-slack",
+        "snippet": "# Agentforce in Slackとは？主な機能とAIエージェントがもたらす価値を解説 * Agentforce in Slackとは？Slack上で使えるAIエージェント機能 * 生成AIとAIエージェントの違い * Agentforce in Slackの4つの機能 * 1. 会話の文脈を活用したインテリジェンス...",
+        "source": "CTC - 伊藤忠テクノソリューションズ",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.ctc-g.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAHmsbkcIshodbjG2PtKeb3IxhbQLbmNdjAFrhMe17CbaFyo69aQpVRslkQpcNm2rjq6sIJtMg6SYdncG7s9zO-HNHZspv80Ji8zSXOlc"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce とエージェンティック AI を活用した Slack AI エージェント | Slack",
+        "link": "https://slack.com/intl/ja-jp/ai-agents",
+        "snippet": "Slack AI エージェント: Agentforce（会話データや企業データをもとにアクションを提案・実行、チャンネルやリスト、canvasの作成・更新）、カスタムビルドのAIアシスタント（Slack APIで構築）、サードパーティー製AIアシスタント（Slack Marketplaceで提供）の3種類。 セキュリティとデ...",
+        "source": "Slack",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSndjSi0wBKDyoNZqh2RuCcgpA-gxJzHZQDfcho-MUkgs8BOBJCbtJC84JmYyAgkHRd7kJeOblMmP_bhw3SgEGVJXHgUpLVvmfL_VappYA"
+      },
+      {
+        "index": 3,
+        "title": "【Salesforce】Slack内でAgentforceを利用できる超便利な機能を ...",
+        "link": "https://www.youtube.com/watch?t=235&v=Xh3AJVypglc",
+        "snippet": "【Salesforce】Slack内でAgentforceを利用できる超便利な機能を紹介します おすめですね。 セールスフォースのチャット画面だと今んとこアイコンとか設定できないんですよ。",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0a7hd4f1G3q3N30wQyP_aj5se3aNIzhqxSr0uNI5_d0hLi55bSjWKGXllNbTZV_LIoRJSR066DlAnbhcxPgcCaqLdeAwdeKUejRnzPt4"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce in Slack を使用する",
+        "link": "https://slack.com/intl/ja-jp/help/articles/36218786859667-Agentforce-in-Slack-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+        "snippet": "### ダイレクトメッセージを送信する デスクトップ モバイル デスクトップのサイドバーにある 「ツール」をクリックします。 「ツール」が表示されない場合は、 「その他」をクリックすると見つけられます。 サイドバーの 「エージェント」をクリックします。 「インストール済みエージェント」から、エージェントを検索して選択します。",
+        "source": "Slack",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTEeyrBfYJKW5bLZkOmsjQnKmXzrCSvouU_UcT3UN6UEpt9L8bIhiSnmGvJXwcmiLtS8pN8TJCjDM88jC85NchMk1TvaAhYxMamQNvd4k"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce for Slack：業務の拡大 | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/slack/agentforce-in-slack/",
+        "snippet": "SlackにおけるAgentforce: チャンネルやDMで自律型AIエージェントと協働; 新規Salesforce組織にSlack標準付属（設定不要）; AgentforceとSlack両方のライセンスが必要。 機能: Sales・Service・Marketing等のCRMエージェントやIT・人事・エンジニアリング等のカ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOiW1OcznmE0aBo-8nI0WbfsxLl7lxRcpietGut9Zc8k5zojy4y6qOCSqd_LJuPtHvS3Wj52enDwH_sfQzGseYMWyJkA"
+      },
+      {
+        "index": 6,
+        "title": "【Slack × Agentforce】チャットだけでデータ更新 ...",
+        "link": "https://base.terrasky.co.jp/articles/EsS8n",
+        "snippet": "## 初めに * 【Agentforce】OpenAIのLLMをAPI経由で使ってみよう！ * 1.slack-platform-connectorをこちらのリンクからインストールします。 2.Agentforce 組織管理者のログイン情報でログインします。 3.インストール先を選択します。 4.アプリケーションのインストー...",
+        "source": "TerraSkyBase",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://base.terrasky.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbuN6xQBO1ZM721wmZxQjjidiZqdjVy8JFF4m134M6MfNI32uJisvVCtuSPrGC9sGyLYx-gqHj_gtC_bMtCah1mpdpLd_uYn9kaMyYEdg"
+      },
+      {
+        "index": 7,
+        "title": "SalesforceとSlack連携 どうしても繋ぎたいんじゃ！",
+        "link": "https://www.n-sysdes.co.jp/blog/27140/",
+        "snippet": "## Salesforce（セールスフォース）とSlack（スラック）を連携するとできること SalesforceとSlackの連携を行った時点で、インストールを行うことなく、利用可能なアプリです。 Slackの検索窓から、キーワードでレコードを検索し、手動で更新を行えます。 slack-platform-connector...",
+        "source": "株式会社日本システムデザイン",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.n-sysdes.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuN8oQ1VWIQvNjVxWN5-xGeAvKntIVzq3-q3IgCE-LYHGLq7rjXBh6AAE0p9iei9jijN8XyYezTWInufc_m2Y6LLc7-i_Y3e1VNmoYp74"
+      },
+      {
+        "index": 8,
+        "title": "Agentforce in Slack を試してみました｜mcho",
+        "link": "https://note.com/mcho71/n/nd1db5bc513c9",
+        "snippet": "## 目次 Agentforce in Slack のスゴイところ Slack から Salesforce のエージェントを使う 使い方1. エージェントと1対1でチャットする 使い方2. チャンネルにエージェントを追加してメンションを送る 余談: セットアップでつまずいたことなど おわりに ## Agentforce in...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT-lri4AfLUq-_GPNxmcxw0VNYKcRAk0l7k54h_NGL8XMsfFDsOPXIgsqJIvIQoR1SswZctb_tOO-3TrIsc9JiCDU1_A_2Ut4o-waDbIo"
+      }
+    ]
+  }
+}

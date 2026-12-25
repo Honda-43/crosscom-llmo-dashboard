@@ -1,0 +1,304 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c1f65b949f6af291ba0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9BMPmm00rP7LZVGC2EKZuKZa8UUucfKz_uPp5ymNx-M/6b2e1c1f65b949f6af291ba0.json",
+    "markdown_endpoint": "https://serpapi.com/searches/9BMPmm00rP7LZVGC2EKZuKZa8UUucfKz_uPp5ymNx-M/6b2e1c1f65b949f6af291ba0.md",
+    "created_at": "2026-12-25 07:32:47 UTC",
+    "processed_at": "2026-12-25 07:32:47 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&gl=jp&source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=Hhwua-ycEo2qwbkPyf2y2A8&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&mlro=0a6HrUScFF-w24cIuSSWOvU9DPSdWUJ3TEPBIEQZCXkQlS337XdxZ9Joycd9qpp0kwLhyjtCZlPiDlgwuFvjdwXYY7SPx4l_xoBW0-zpiNDgTdrU8l8WD2yaWjJ1jso0PZ5KVn6O5QUDvd_XBkU6DXgwlZAPEG2kECzS-1_LWnpn0Q&mlros=u1Sy3V5L4xg&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ54gQ&vet=10ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/9BMPmm00rP7LZVGC2EKZuKZa8UUucfKz_uPp5ymNx-M/6b2e1c1f65b949f6af291ba0.html",
+    "total_time_taken": 7.32
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "sh_gjnicjVLLkppAFF3kC7LPFlaj8pTGqq5Ut0ActWYgDIO6oZgGQXk0AorMMt-SVT4mH5CvCTg6lWSVqn6cPveee2539bfv6S5Pfn0w47ouqslo1DTNMKI0SsMhodnIr9qcjLY0rUoSf45TuPfZqFsLtqLHkoSQxCXNwiF9uRK74Eqx7QmKLKkgx4Y7OIuboz9oiU6FQ_OSmO1WaAUE2Et96G2zepL5QXrn7YIJFuZ1G9x5HUEnYcAeIKNLDAYM0hhdZjDHAOPCTBnAM_qYQfIlJPZHpFyA0A0UhXm9pV1Tt9ibTGOwcWWAdAWqeMtBNwbfCnXA6M1Uo7dXOUbl_5Wj8d_Mm0rpk8H4AjrfmwqBvmkA-mgHVJ1Rpzf5tLcACoPRrc57h-ofFu93lnsjVWWztKSQ88ez0rGJYQwaQSL3R9t2H0-Oqpl24Dpz8Uk38b1ubaarxEptUVRWwXmjzmlLAvVQFFzSLON2X083qbnT0qg5Gqd90KzWa8U2z1LqnSl2ucFrsXvQoqegdEAKXE1ofXc_5_cV5cyNvHjOx4-y5WinwFvhxBlrq6hJN8jUvwiJPn21B7y3dPMi56xLzxU88nYrPstL6RyxWUngFCEpQg8WchH2EW7QJsJogfDXQ7cvEUYvFCNrtkaWFnWTIguxFfG9sDpBaSsJwJcCCSiAB0Rks6huCyhJbJWXkGeJX4cRLVtYhX73nwc8x7OnMOgeLnYWetPdQXGTOByv0dl5eH5CeEaygWZWlixFVpdZQ_6_UofD3Q9Shp1b4Pn1z2T46eNvPNUCaQ"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "中小企業でもAgentforceは十分に使いこなすことが可能で、特に人手不足の解消や属人化の防止において大企業以上のメリットを発揮します。",
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在では無料プランから中小企業向けパッケージ（Starter Suite / Pro Suite）まで幅広く組み込まれており、ノーコードの画面操作で設定できるため、専任のIT部門がいなくても小さく始められます。",
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "中小企業にAgentforceが向いている3つの理由"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "人員を増やさず「即戦力」を確保できる. 担当者が張り付いていなくても、CRM内の顧客データを参照してAIが自律的にタスクをこなすため、採用難や残業削減に直結します。"
+          },
+          {
+            "snippet": "属人化を防ぎ、対応品質を均一化できる. ベテラン社員の頭の中にあったノウハウや過去の対応履歴をAIが学習し、新人でも同じレベルの提案や回答を出せるようになります。"
+          },
+          {
+            "snippet": "低コストかつスモールスタートができる. 2026年4月より中小企業向け全プランにAgentforceが統合されており、永年無料の「Free Suite」や月額3,000円/ユーザーの「Starter Suite」などから段階的に導入できます。",
+            "reference_indexes": [
+              0,
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "中小企業で成果が出やすい業務"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは「定型的なやり取り」や「データの検索・転記」が発生する業務から任せると投資回収が早まります。",
+        "reference_indexes": [
+          5,
+          6
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "業務領域",
+            "具体的な活用例",
+            "期待できる成果"
+          ],
+          [
+            "カスタマーサポート",
+            "よくある質問への一次回答、セミナーや予約の日程変更・キャンセル受付",
+            "24時間対応による顧客満足度向上、問い合わせ対応の自動化による現場負担の削減"
+          ],
+          [
+            "インサイドセールス",
+            "見込み客への初回メール作成・送信、ヒアリングを通じた商談化（SDR業務）",
+            "アプローチ数の倍増、機会損失の防止"
+          ],
+          [
+            "フィールドセールス",
+            "商談前の顧客情報・過去履歴の要約、商談後の日報・ネクストアクション自動作成",
+            "事務作業時間の大幅短縮、提案準備の質向上"
+          ],
+          [
+            "社内ヘルプデスク・バックオフィス",
+            "社内規定やマニュアルの検索回答、代理店や取引先からの在庫・納期確認対応",
+            "担当者への電話・チャット問い合わせの削減"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "業務領域"
+            },
+            {
+              "snippet": "具体的な活用例"
+            },
+            {
+              "snippet": "期待できる成果"
+            }
+          ],
+          [
+            {
+              "snippet": "カスタマーサポート"
+            },
+            {
+              "snippet": "よくある質問への一次回答、セミナーや予約の日程変更・キャンセル受付"
+            },
+            {
+              "snippet": "24時間対応による顧客満足度向上、問い合わせ対応の自動化による現場負担の削減"
+            }
+          ],
+          [
+            {
+              "snippet": "インサイドセールス"
+            },
+            {
+              "snippet": "見込み客への初回メール作成・送信、ヒアリングを通じた商談化（SDR業務）"
+            },
+            {
+              "snippet": "アプローチ数の倍増、機会損失の防止"
+            }
+          ],
+          [
+            {
+              "snippet": "フィールドセールス"
+            },
+            {
+              "snippet": "商談前の顧客情報・過去履歴の要約、商談後の日報・ネクストアクション自動作成"
+            },
+            {
+              "snippet": "事務作業時間の大幅短縮、提案準備の質向上"
+            }
+          ],
+          [
+            {
+              "snippet": "社内ヘルプデスク・バックオフィス"
+            },
+            {
+              "snippet": "社内規定やマニュアルの検索回答、代理店や取引先からの在庫・納期確認対応"
+            },
+            {
+              "snippet": "担当者への電話・チャット問い合わせの削減"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "業務領域": "カスタマーサポート",
+            "具体的な活用例": "よくある質問への一次回答、セミナーや予約の日程変更・キャンセル受付",
+            "期待できる成果": "24時間対応による顧客満足度向上、問い合わせ対応の自動化による現場負担の削減"
+          },
+          {
+            "業務領域": "インサイドセールス",
+            "具体的な活用例": "見込み客への初回メール作成・送信、ヒアリングを通じた商談化（SDR業務）",
+            "期待できる成果": "アプローチ数の倍増、機会損失の防止"
+          },
+          {
+            "業務領域": "フィールドセールス",
+            "具体的な活用例": "商談前の顧客情報・過去履歴の要約、商談後の日報・ネクストアクション自動作成",
+            "期待できる成果": "事務作業時間の大幅短縮、提案準備の質向上"
+          },
+          {
+            "業務領域": "社内ヘルプデスク・バックオフィス",
+            "具体的な活用例": "社内規定やマニュアルの検索回答、代理店や取引先からの在庫・納期確認対応",
+            "期待できる成果": "担当者への電話・チャット問い合わせの削減"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入を成功させるための注意点"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceは「CRMに蓄積されたデータ」をもとに判断するため、顧客情報や対応履歴が紙や個人のExcelに散らばったままだと精度が出ません。まずは対象とする1つの業務を決め、その業務に必要なFAQや顧客データだけをSalesforce上に集約してから稼働させるのが失敗しないコツです。",
+        "reference_indexes": [
+          0,
+          1
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "中小企業向けAgentforce活用ガイド｜人手不足・営業課題をAI ...",
+        "link": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/",
+        "snippet": "中小企業がAgentforceを導入するメリットは、人手不足の解消・営業活動の標準化・顧客対応の品質向上の3点に集約されます。担当者が張りついていなくても業務が進むというこの自律性は、人員に余裕のない中小企業ほど効果が大きくなります。AgentforceはCRMに蓄積された顧客データを熟知した状態で最初の1日から動き始める「",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5wBFq2rVQZlx6mbDw5DaY15vJcFdNvbqqa1nY08JRZ8xN1LZ8V9YZ4_1BFE1p-GHcZEA_tL9SImjdQJ1iFR8up58og19PtavwiRghKi7Od0lFfTZXGTMGoD-adgU0D0y_ZZhqYELQi4-hJWuIz1mJmSRMBA"
+      },
+      {
+        "index": 1,
+        "title": "中小企業のAI活用ガイド｜事例・おすすめツール・導入ステップを ...",
+        "link": "https://www.salesforce.com/jp/blog/attract-customers-with-ai/",
+        "snippet": "CRMで顧客情報を一元化することが、すべてのAI活用の土台になります。中小企業の場合、いきなり高機能プランから始めるのではなく、規模と運用熟度に合わせて段階的にステップアップできる仕組みを選ぶのが現実的です。 Salesforceでは、以下のプランを提供しています。 Salesforce Free Suite：永続無料で、取...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2kbbsqeGB4jUyb_xQvajG3yV9Ze89l-PtG0wDkSh2C7rDoAdA0zmB9dijvEnjHSjUkTWJ9CYSMpf5ryrhFXpJWk8xLwt35w--CTBm6C0MKb715wUeTuP2qwq0iFK9Zg5VJgbDDEVE6z_rZOc4JW3kYsMybg"
+      },
+      {
+        "index": 2,
+        "title": "Agentforceは中小企業で使えるのか、機能を実務目線で分解した - note",
+        "link": "https://note.com/iszkdisk1981/n/ne0f48375f7b2",
+        "snippet": "Agentforceは「System 2推論」を実現するAtlas Reasoning Engineを搭載し、業務の理解、アクションのプランニング、実行、フィードバックといったフローを自律的に処理します。 構成要素は次のとおりです。 ・Topics・Instructions・Actions：エージェントの役割、行動内容、使用...",
+        "source": "note",
+        "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3LTc3NzcrNzc3Nzc1Nzc3Nzc3Nzc3Nzc1Nzc3Nzc3Nys3Nzc3NzU3NzctNy03Ny03Nf_AABEIACAAIAMBIgACEQEDEQH_xAAYAAADAQEAAAAAAAAAAAAAAAAFBgcIA__EAC4QAAEDAgQEBQMFAAAAAAAAAAECAwQFEQAGEiEiMVFxExRBYYGhseEHFSMyUv_EABgBAAIDAAAAAAAAAAAAAAAAAAIDAAEE_8QAGhEAAgMBAQAAAAAAAAAAAAAAAREAAyECMf_aAAwDAQACEQMRAD8AqzUoKmJQFblBNvkfnArPkqSzl53yiFrWtQCkoNiUeu45D0-cCKfmKE_XYURt4l9wr4dJ3SEG-_e2Oecs0JiKdp7AQtYR_KVC9iRsO9t8LBctKKf6VTp0bNrzLTT6IMhCg8yTwtr_ALBVj0sRf37YsZfSDzxnCZnCfDmhdIc8s42ricFlE9RY7W74oGSM_qryFx6ghtqc1uQ3slxP-gDy35j3HXE1Mwuk8iQ646usR_JqUl4cAsTe55fbBqqUKpyS-9TUGcdZRq1BKtQ66j9QcOuYWKbSWPHiQIv7m-rRFDbSUrKlcNyq2w4t1e_qSAQ7MGU7TUUqS8mSo2BcUykJbPzzSLHvjML-Rpj-qiRnsnVdXmKpRkxJlBeCoCyFONQFhSNrFJUBa3I_AOB1Eg1BMV-tQ3mmm4gJ1KWQVG26QBz2Pr1GLBl_MWaEZYlIjzKLKEJXgMzJJU34h1aRsm9-t9gbjvgJGocnMdObaqKDHYUVOOqbUkLW4SSo7Ap3UScNtvADMCqpkz__2Q.jpg",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8C-LzKkQRWqdiArRHr8Rdp13nd0rHKQOyHidf0CYWuPmHKXqJdrqtr7Zc4fEguhXIZv2DkwHgmmcUQNdJY-Ui4vArQ0ay99PtIUo0leYmlWx2YNo_4Dw9wuDAkQDESwFIOPRMUPEX08fi"
+      },
+      {
+        "index": 3,
+        "title": "Salesforce、日本の中堅中小企業がAIエージェントとデータ活用 ...",
+        "link": "https://www.salesforce.com/jp/news/press-releases/2025/10/29/smb-agentforce-news/",
+        "snippet": "これにより、顧客一人ひとりに合わせた最適なアプローチを導き出し、属人化を排除したデータ統合や管理が可能となります。さらにAgentforceを活用することで、営業やカスタマーサービス業務でAIエージェントが自律的に推論しアクションを取り、中小企業の深刻な人手不足を補うことが可能となります。これにより、ルーチンワークを効率化し...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7V7JX5byetoFZ4WhXm2zJeXqe18FHwzFF-S9jiWiSIl1C4E3go0s3lMOrn1NU6c1mlfAFC4wv6zIpHnbFump0DM3HROpqHOeR-3zcnAuEEutz7wgBsZgh5F8H25yGcspF4WJwIZHZjhExboIBbHfS_JbUzw"
+      },
+      {
+        "index": 4,
+        "title": "AIエージェント活用事例｜業界別の成功・失敗例と導入ポイントを解説",
+        "link": "https://www.salesforce.com/jp/blog/jp-small-business-ai-agent-facts/",
+        "snippet": "国内で初めてAgentforceを本番稼働させた保険会社と、中小企業を支える政府系金融機関の2社を見ていきます。 アフラック生命保険株式会社. アフラック生命保険株式会社は、国内で初めてSalesforceのAIエージェント「Agentforce」を本番稼働させた企業です。保険営業の現場では、営業社員と代理店の募集人が扱う商...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMs_M1VNv5MmtXGHi5Lb7AoVOfRwe77xZnroNJd7IxvzB_tGUi-UXE-KvUGLp2wcbdqdL70D9UeLWHx0FceL5ju-rK5VUhjuQU5XB6pZwbOAUpdZH_0_iyzMbLGhvqvN0roU_jyS9wpIYk9Pa_YHTLtC_eVA"
+      },
+      {
+        "index": 5,
+        "title": "【実録】AIエージェントが現場の疲弊を救う！中小企業のAgentforce ...",
+        "link": "https://www.youtube.com/watch?v=wZB3_uqUC1U",
+        "snippet": "# 【実録】AIエージェントが現場の疲弊を救う！中小 ...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTQCujwTUEtSyli7rODyJ4DuNVUD-nVUwNkUG9aQugQ7cRbGziEp8uD4fnMa3zb8KdC7U7k_LKGPYz_PDjpDpyeF-lMY7PlvpcCWvfTCoe51MMJhcfcWqYeLCfvs64tAa5ELNQPfkRakKo_JTiLColexjm6A"
+      },
+      {
+        "index": 6,
+        "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断 ...",
+        "link": "https://cross-com.jp/agentforce-guide/",
+        "snippet": "任せられる業務の型で答えるほうが、自社に当てはめて考えやすくなるためです。 Agentforceに任せられる業務は、社内外のデータから必要な情報を調べる、依頼にもとづいて文面の下書きを作る、問い合わせに対して一次回答を返す、対応の結果をレコードとして記録する、という4つの型に整理できます。 どの型も、担当者が今すでに行ってい...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyAcfpuBw_il_brGxNye3FsMX4N2Xwe3XugJeh6-ouofCIrY6Fw2SRM0BXvpKNDJSoVaSHTQbv8qlfG7r7vEccdxvNQuNySrUYOey9pG0bSgNaaLWk6HYJzWs4WsEpPgc8X-AeogPDjMhx"
+      },
+      {
+        "index": 7,
+        "title": "【Agentforce事例】AIが社員を育てる！？受注率15ptアップの裏側",
+        "link": "https://www.youtube.com/watch?t=796&v=wpUSCkBacH4",
+        "snippet": "【Agentforce事例】AIが社員を育てる！？受注率15ptアップの裏側 | Salesforce そちらではなくはいAIに社員を育てもらおうっていう方向に家事を取りました。 でできるかどうかわかんないやってもらおうっていうこと。 で。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIX5lWINx-RRdiy_L2x7sfe4AxPbGmkJflZYpDty_8GuEFizGViT7_NRhnCx2SR9VXkwJOZdIqRoM4d6I"
+      },
+      {
+        "index": 8,
+        "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+        "link": "https://upward.jp/weblog/salesforce-agentforce/",
+        "snippet": "Agentforceでは、Atlas推論エンジンを基盤に、AIによる柔軟な推論と業務ルールを組み合わせて処理を実行します。2026年9月時点では、音声対話機能のAgentforce Voiceが日本語に対応しているほか、Agentforce Coworkerも日本語の自然言語で利用できます。 この記事では、Einsteinと...",
+        "source": "upward.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://upward.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-MvrDSIgcGkFa_usRESHzdAtmJt7YICCWJwT0hF0vt1KGTVpd2tDjUE5TRgSu99Xe8jelctVcW24AS1k"
+      },
+      {
+        "index": 9,
+        "title": "中堅・中小企業 アーカイブ - Salesforce",
+        "link": "https://www.salesforce.com/jp/blog/category/small-business/",
+        "snippet": "中堅・中小企業. お客様事例 · 【月間アプローチ数2倍】入社4か月の23歳が、Agentforceで「セールスAI社員」をつくった · Tsuyoshi Kimura. 2026年11月12日. 営業未経験、入社4か月の社員が「Agentforce（エージェントフォース）」で自社開発したインサイドセールス（SDR）のAI「",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ866Y2GVWC7KyiH0auDB_bNB3f37Ji6WtmCE0mFKRa9CkSFNlNbjqUSCKnHg8xQtNNyfFtroeQ1xXzI5c"
+      },
+      {
+        "index": 10,
+        "title": "中堅・中小企業のAIエージェント活用術！Agentforceで現場の疲弊をゼロに",
+        "link": "https://www.youtube.com/shorts/5_1bTKfggW8",
+        "snippet": "中堅・中小企業のAIエージェント活用術！Agentforceで現場の疲弊をゼロに｜Salesforce 自立型のエージェントをちゃんと育てて1人の従業員として業務してもらえるそんな取り組みを中小企業だからこそ早くに取り組むことで恩恵を受けられます。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0MYOwZcEct_UXWqCA9OcNpJEciFsKPUhEnKEv7VP1OglG6JJxYQzOVLkC7JXikzjAPWjvUQbBefIT3MY"
+      },
+      {
+        "index": 11,
+        "title": "【中小企業DX事例】紙・FAXからAIエージェントへ！従業員33名 ...",
+        "link": "https://www.youtube.com/watch?v=zJE2Y-uVX4U",
+        "snippet": "紙・電話・FAXが中心だった従業員33名の会社は、どうやってAIエージェントにたどり着いたのか？ 2019年当時の東浜商事は、注文書は紙、在庫確認は電話とFAX、営業は属人化した「個人商店」の状態でした。その後、Salesforceを導入し、Slackと連携させて、営業から製造・出荷までを一つのデータでつなぎました。その結果...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______7g7_ehzuySxejn8PX___v9_P7___p0u-UAktkAmdsAmd4AmtspndwAndtYqua73O5Yr98AnN0CntsAndwBnt4Al9qAwOhEp94Om9XE4fRosuJutuFfreMAm98AntaRxuSwzu6bye3U5Pei0euw2O6Jweqz2fPy-PiqzeUAhNbJ5OxntdzH3PMAmNUMPNl7AAABaklEQVR4AdWShZqDMAyAKU5D1mNJWqadu7z_0035uJu8wP04cQn-D-rl0TxfUGEUR4lKVaCyNMjS7EWaZ2mhoUQdB0nRMT9VnqkXJ2nQBWIW67oALAJF_ua_AnlCz4ere33qDtLWz7CUFxiErLhRm3SHjbAhZmMYicmIZSMEcaOhxt6yJXHee5oAsLFirSHUYRNkiuAJeeag73Fea4-kJyUyRjcFpdTCQbTsrdaz1abejMP1pl7Uq2K1ARw9FLZuAsNqvZtFYTTcjOfV_rBZj4-nJdDwHkHNUXC-KaJ4PZ8XuzjuVsNYTsUsRloGKkjVCMSiIwAERF11pCQwgECok5uDLB2htDCdSRq8xM_JrZz8Yp_dJBLQtWpm27t_U9NryyTiba9zXLRj3471uWS5Yzx7Q4jhffItKg03TRxi7iIOk5v4r8LtyNcOmXiiN41EvQ5cBWlcAjp9b-43sjwLnlv3Kn-J0rr-f1wBcSIg9yWjvn0AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPKwnsrIdQ5MCPuvR7WYPGhOkXkWZz8wdRhW1U4HTQbGm3vxPnopQ1TTxZzeNIlLhK-86xnZ5pjbIZm7k"
+      }
+    ]
+  }
+}

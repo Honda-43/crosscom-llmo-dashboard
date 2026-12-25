@@ -1,0 +1,329 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bd66b036f86250fa90c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/emCkFaOzWPlR9IONS1QSKpnUCkohevkauWsuWN4PNPk/6b2e1bd66b036f86250fa90c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/emCkFaOzWPlR9IONS1QSKpnUCkohevkauWsuWN4PNPk/6b2e1bd66b036f86250fa90c.md",
+    "created_at": "2026-12-25 07:31:34 UTC",
+    "processed_at": "2026-12-25 07:31:34 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&gl=jp&source=chrome.ob&hl=ja&yv=3&cs=0&ei=0hsua8ruIMibwbkPzPuk6QI&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&mlro=0a72CFZAIZIhwstcMYX2-IfTPgWVw3HNpeVmlkRj6UY8TggybJdRiRGreqAd9ffEpR55NrGh1dl255-4tsghY26bJXx5Oqiw8T3g8XgsY5pDSh09gdMbpH49QeS_hEowOtoB8blZTUJfcNnKyThdoJyNAA5RE0mKuqgvNV75amHZL_U&mlros=22i7LfhHyYA&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjKn6WAhe6YAxXITTABHcw9KS0Q54gQ&vet=10ahUKEwjKn6WAhe6YAxXITTABHcw9KS0Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/emCkFaOzWPlR9IONS1QSKpnUCkohevkauWsuWN4PNPk/6b2e1bd66b036f86250fa90c.html",
+    "total_time_taken": 5.74
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "EP2cF3icjVLLctowFF30M7qWuknANn7IzGg6V8Qpj4TEBBJgw_ghyw42AtvguMt-S1f9ke76Af2aGgKdLjujOzpz7jn3ntHo2_c02ax_f_gUl-W26LbbVVW1hJQi5a1AZm2vqDdBO5JpkQfx50Lu84AnIQ3iXGYci5S-bvE7e-Za0sdxQ3u4PtAODgqqYJ5QJS72Hsn3g_vEr_z149fH_dp0B_g0n66irOxmXpherZKwy7RhWYdXq4aQXR7iHQXBN2Ukmy3IMRBTEHGOgBgIDOR0EFEROJOHwQlryNaQYyEgyL5FDkFwc7ScZdappSMGZ8a2Ly12AY3rFrHeyW4hZiFye57MOhfw7moO-RvgFMk8pjouJRexesTHFpxcJrIdZPf-cZmINfreeXIjO2oa0sZZmkuqeJbWu13CYDmIq6IM7hdz7XoQTR_Fy3PV6Y-3_DlL15NXc7YgUyFqfxhOksmXnO8gtKPI2U4MY5x_idUw1QzjWi8LES800x_O34yHXVKRaUeQuSgWxvbmKVZsEd77275uu_xpFTuyeiglI366nM6GUTDejOppHMphPQYwJo6SjfY7cRg_W4aX9Zd3q9kpdEE1LbHuorhfLwBneUB7ALqAsQsvAB6wCoaCwQjYZNfcd8DAlwzc_gLcG9GUBBdwEXgrXhyoHuka8fRQJxZRSdDBmSjrLbUVXGxyquLAK7mQeU0L7jXf9FpVVHzgYfNy8WzkVK-jjfkCMTcX8DYfTKfA-kFlj54U19CF2yhLqv6XtNVKfgQ5b7aFK6_8tW59_PkHuxf7BQ"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce導入の稟議を通すには、 [ハイライトの開始] 「総コストを費目別に漏れなく出し」「金額換算する効果と定性KPIを分け」「PoC〜本格展開のフェーズ別・3パターン（控えめ／標準／好調）でROIと回収期間を示す」 [ハイライトの終了] のが最も効果的です。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/how-it-works/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「総コストを費目別に漏れなく出し」「金額換算する効果と定性KPIを分け」「PoC〜本格展開のフェーズ別・3パターン（控えめ／標準／好調）でROIと回収期間を示す」 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Salesforceの基盤上で動く特性上、ライセンス単体だけでなく「前提データの整備」や「例外対応・運用保守」をコストに含めておくことで、承認時の突っ込み（精度・隠れコスト・使われないリスク）を先回りして潰せます。",
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 総コスト（TCO）の内訳"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "稟議では「初期費用」「継続費用」「社内工数（隠れコスト）」の3層で整理します。",
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "初期費用",
+            "list": [
+              {
+                "snippet": "導入・設計・構築支援（エージェント設計、プロンプト／アクション定義、外部連携）"
+              },
+              {
+                "snippet": "データ整備・クレンジング費用（古いナレッジ整理、CRM項目の名寄せ・権限見直し）"
+              },
+              {
+                "snippet": "教育・マニュアル作成・移行テスト",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "継続費用（ランニング）",
+            "list": [
+              {
+                "snippet": "Agentforce関連のライセンス／従量・クレジット系費用（契約形態に応じた見積もりベース）"
+              },
+              {
+                "snippet": "既存Salesforce基盤・データ連携の維持費（必要に応じて）"
+              },
+              {
+                "snippet": "保守・チューニング・追加開発費"
+              }
+            ]
+          },
+          {
+            "snippet": "社内工数（金額換算して併記）",
+            "list": [
+              {
+                "snippet": "管理者・情シスの運用／モニタリング時間"
+              },
+              {
+                "snippet": "人が最終確認・例外対応（エスカレーション）する時間"
+              },
+              {
+                "snippet": "担当者交代時の引き継ぎ・再教育コスト",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 効果の測り方（定量と定性を分ける）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "「削減時間×時給」だけで押し切ると、削減分が利益に直結しないケースで反論されやすくなります。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "金額換算する効果（ROI・回収期間の分子）",
+            "list": [
+              {
+                "snippet": "工数削減：対象業務の「件数 × 1件あたり短縮時間 × 人件費単価」（※立ち上がり期間の遅延や、人の確認時間を差し引いて計算）"
+              },
+              {
+                "snippet": "外注費・残業代の削減：BPOやピーク時の残業が実際に減る分"
+              },
+              {
+                "snippet": "売上・粗利寄与（根拠がある場合のみ）：一次対応の自動化による商談化率改善や解約抑止（※控えめ試算では0または低めに置く）",
+                "reference_indexes": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1,
+              2
+            ]
+          },
+          {
+            "snippet": "金額に無理に換算しないKPI（別枠で併記）",
+            "list": [
+              {
+                "snippet": "自己解決率・自動クローズ率、初回応答時間（FRT）、差し戻し件数、属人化解消（休職・異動時の稼働維持）",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 稟議を通す構成と計算の型"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "計算式（基本）",
+            "list": [
+              {
+                "snippet": "ROI（%） =（累計効果額 − 累計総コスト）÷ 累計総コスト × 100"
+              },
+              {
+                "snippet": "投資回収期間（月） = 初期費用 ÷（月次効果額 − 月次コスト）"
+              },
+              {
+                "snippet": "1年と3年の両軸で見せ、立ち上がり期間（例：最初の数か月は効果減）を織り込みます。",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "3シナリオ＋撤退・見直し基準",
+            "list": [
+              {
+                "snippet": "控えめ／標準／好調の3通りを並べ、下振れ時の回収月数も明記します。"
+              },
+              {
+                "snippet": "「PoC（例：2〜3か月）で目標の〇%に届かなければ対象業務や設定を見直す」というゲート基準を入れると承認ハードルが下がります。",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "Q&Aの先回り",
+            "list": [
+              {
+                "snippet": "精度・ハルシネーション → ヒューマンインザループ（確認工程）とコスト計上"
+              },
+              {
+                "snippet": "セキュリティ・情報漏洩 → 参照権限・入力禁止範囲・データ取り扱い条件"
+              },
+              {
+                "snippet": "定着 → オーナー設置、月次レビュー、ナレッジ更新フロー",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. 稟議書にそのまま使える骨子例"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象業務と現状：〇〇業務（月△△件、現状▲▲時間）"
+          },
+          {
+            "snippet": "フェーズ計画：PoC（対象限定・実測）→ 段階展開"
+          },
+          {
+            "snippet": "総コスト：初期／月額／社内工数（3年累計）"
+          },
+          {
+            "snippet": "効果試算（3パターン）：ROI・回収月数＋非金額KPI"
+          },
+          {
+            "snippet": "リスク対策と撤退基準：ガードレール、監査、見直し時期",
+            "reference_indexes": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "実務の整理には Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果 や AI導入の費用対効果の出し方｜ROI計算の5手順と稟議のコツ も参考になります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果",
+            "link": "https://cross-com.jp/agentforce-roi/"
+          },
+          {
+            "text": "AI導入の費用対効果の出し方｜ROI計算の5手順と稟議のコツ",
+            "link": "https://shiiiro.co.jp/blog/ai-roi-calculation"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の稟議向けに試算表やドラフトを作るなら、次の情報を教えてください:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象部門と業務（例：CSの一次対応、インサイドセールスの事前調査）"
+          },
+          {
+            "snippet": "月間件数と現在の平均処理時間"
+          },
+          {
+            "snippet": "見積もり済みの費用感（初期・月額・想定人数）と重視する評価軸（短期回収／全社基盤化）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果の ...",
+        "link": "https://cross-com.jp/agentforce-roi/",
+        "snippet": "Agentforceの稟議は、総コストを費目に分け、効果として数える対象を決め、フェーズで区切って示すと通ります。 費用対効果が読めない原因は、費用を ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrdAXVU3yhulbHS_kxup56hrya-Yy0CkelxywhCp9Hh0KsrXiU_JgsBRL7QWcOVydPcc-41vkiXyfTndxUcOAVsDpqkQ"
+      },
+      {
+        "index": 1,
+        "title": "AI導入の費用対効果の出し方｜ROI計算の5手順と稟議のコツ",
+        "link": "https://shiiiro.co.jp/blog/ai-roi-calculation",
+        "snippet": "# AI導入の費用対効果の出し方｜ROI計算の5手順と稟議のコツ * AI導入の費用対効果とは｜ROIと投資回収期間の基本 * 2つの指標の計算式 * よくある失敗は「削減時間だけ」で考えること * 計算は5つの手順で進める * 社内の誰に何を確認するか * 手順1｜対象業務を1つ決めて現状の時間を測る * 対象業務の選び方...",
+        "source": "株式会社Shiiiro",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://shiiiro.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtPqOZJuoIf9x7h1w8Nbg80mhiC1NTzCA0fHb1lnakbB5G75wUHgf3g_QVSZo_T847kHK8q5OVAtPkXEogOSPszgxT0HgiPFjW6YtueTk"
+      },
+      {
+        "index": 2,
+        "title": "AI投資、導入のROI・費用対効果 | 測定方法から稟議の通し方 ...",
+        "link": "https://www.unionai.co.jp/blog/ai-investment-roi",
+        "snippet": "#### 自社の情報を「#入力情報」に埋めるだけで、稟議書の本文を自動生成できる構成です 以下の指示に従い、経営層が承認判断しやすい稟議書を作成してください。 # 制約条件・出力は稟議書本文のみ（前置き・まとめ不要） ・形式：①件名／②提案背景・課題／③目的／④導入内容／ ⑤期待効果（ROI）／⑥運用体制／⑦費用／ ⑧スケジ...",
+        "source": "株式会社UnionAI",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.unionai.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSODb8jfzG-TydJIq5OM6J4ow-Y2OP8kp08rmau9u7gxCY1G-6wtc96YR9W9OaBxtgN4AjugT9r96_8wMe-XikJktqe4Vlekjwc-2X0IxE"
+      }
+    ]
+  }
+}

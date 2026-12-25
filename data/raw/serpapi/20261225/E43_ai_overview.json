@@ -1,0 +1,243 @@
+{
+  "search_metadata": {
+    "id": "6b2e1fb2c0714e9871e61bcf",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/2TrX2NuMETDCDQ1GoAMtYoNo1aMOUwEq2MBrjr1Zgg4/6b2e1fb2c0714e9871e61bcf.json",
+    "markdown_endpoint": "https://serpapi.com/searches/2TrX2NuMETDCDQ1GoAMtYoNo1aMOUwEq2MBrjr1Zgg4/6b2e1fb2c0714e9871e61bcf.md",
+    "created_at": "2026-12-25 07:48:02 UTC",
+    "processed_at": "2026-12-25 07:48:02 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&sourceid=chrome&source=chrome.ob&hl=ja&yv=3&cs=0&ei=sR8ua4TUL-6Ywt0Ptsz9kAc&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AF%E9%96%8B%E7%99%BA%E8%80%85%E3%81%AA%E3%81%97%E3%81%A7%E5%96%B6%E6%A5%AD%E9%83%A8%E9%96%80%E3%81%A0%E3%81%91%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%9F%E9%96%8B%E7%99%BA%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AB%E3%81%AA%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8B%E3%82%89%EF%BC%9F&mlro=0a69IymvNAmx919aoftzgF5dXTezBPAWVdZDAUyQhAUo7MndWUP1oVKPpE01KGFSZUlGhdOHBqVCX-da2ZAqm53fJekdWTud6SKwZSxskjrdO-kYo3HjLGWbsWhrvm_aXsvL2n_QNpyh5atHyl2X6CdSclsOK4D03bS4RAV0WfCTEw&mlros=zkQ4F0b2VH8&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjE8PnYiO6YAxVujLAFHTZmH3IQ54gQ&vet=10ahUKEwjE8PnYiO6YAxVujLAFHTZmH3IQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/2TrX2NuMETDCDQ1GoAMtYoNo1aMOUwEq2MBrjr1Zgg4/6b2e1fb2c0714e9871e61bcf.html",
+    "total_time_taken": 8.33
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "6iYYuXicjVPLjtowFF30Q7pyVgPkRXCQouoawjADM5DhzQaZOCRAgiEOZMKyi35JpUr9mH5Av6aBIdWM1EUlW773-txzzrXkr9_D9W77-9O3IEn2ol6ppGla9jn3Q6_s8qhCRbZzKyseitgNvvihtdlLgh9j11szyw1iHnm3_JaV-VIKchiVspOlSa6wZMlbW-IFH6k-HHVLxixN5H4izuYWXOnKby1WUVKPKAvvFmtWJ-pjkrG7RV7gdY9JBwt8b5eseK6CbA1hBYGNbIwgX01kVy-pCcVVC9kmMg2ECbJryDQRgQsYywhXC0wBNmtFpXbhybuIgWwDQfXKbCKsXVRuhHIBLgJTedf-McDNa6BebbQQaSDzn8bewI2LOmldHeZDGZfijZB89Kze2vMxsX71TBBR383-FpiFQ62QIEW7-dePFIUxt2RqmA9ZdHqG6NVUTMpXydlvVdl06J1JHyZjNm_CKHMCGPHa045NRn2Fjzv9vS0rnfvWYD4K7wPWa5PDuDEtMarO4RBVtdWjt2WT4ZEZg046H7yK7SZmvdJ2xrX2pns_WYpJEJ-iBZ2KU1fdLZznfRZUadLOQnVqNNjADUWvozdlbTnQX2AsT1aNoZ1ePQvrvHX0lrxUx20sRbFrNQB0H54dmABQICk8-gQ6QF4O-dkFAktOwGnPwGn6-ebggCRcuvDEydJXuoqpznRcwwp2NSnyk2xv6bokdrGlSC5NPJ_HmSU8mv-CkiIr0slj-cMFo46dbmzc383WPWMGr-Pjpgut9nAetbUHp6r7To5MLOW_oOXy-qcbe7kaW9Dk17b8-ccfG6kN5w"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "[ハイライトの開始] 営業部門だけでも初期構築や基本的な利用開始は可能ですが、自社独自の業務処理や外部システム連携を組み込む段階から開発（FlowやApexの実装）が必要になります [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 営業部門だけでも初期構築や基本的な利用開始は可能ですが、自社独自の業務処理や外部システム連携を組み込む段階から開発（FlowやApexの実装）が必要になります [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "分かれ目は、エージェントに「何をさせるか（呼び出す処理の複雑さ）」にあります。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 営業部門（非エンジニア）だけで設定できる範囲"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceの構築画面（Agentforce Builder）はノーコード・ローコードで設計されており、標準機能や自然言語の指示（プロンプト）だけで以下を設定できます。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Builder",
+            "link": "https://www.salesforce.com/jp/agentforce/agent-builder/"
+          }
+        ],
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "標準テンプレートを使った作成。 営業支援（SDRやセールスコーチなど）の既製テンプレートを選び、役割やトーンを日本語の指示文で調整できます。"
+          },
+          {
+            "snippet": "標準アクションの組み込み。 レコードの要約、メール下書き作成、商談の活動履歴の取得など、Salesforceが標準で用意しているアクションの組み合わせは設定だけで完結します。"
+          },
+          {
+            "snippet": "社内ナレッジ（FAQ・資料）の参照。 営業マニュアルや製品資料（KnowledgeやPDFなど）を読み込ませ、質問に回答させる設定（グラウンディング）は管理画面から行えます。",
+            "reference_indexes": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※ただし、本番環境への有効化や権限付与には、社内のSalesforceシステム管理者の操作・承認が必要になります。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 開発（システム部門・外部パートナー）が必要になる範囲"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "標準機能だけでは対応できず、エージェントに「特定の処理」を実行させたい場合は、裏側で動くFlow（フロー）やApex（プログラム）の開発が必要です。",
+        "reference_indexes": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "レベル",
+            "具体的なやりたいこと（例）",
+            "必要なスキル・開発手法"
+          ],
+          [
+            "ローコード開発（Admin / 情シス領域）",
+            "・特定の条件で商談フェーズや項目を自動更新する・複数のSalesforceレコードを検索・集計して回答させる・承認申請のプロセスを起動する",
+            "Salesforce Flow（画面上でブロックをつなぐ自動化の設計）"
+          ],
+          [
+            "プロコード開発（エンジニア領域）",
+            "・基幹システム（ERP）の在庫や請求データをリアルタイムに照会する・複雑な計算ロジックで見積書データを生成する・外部のチャットツールやAPIと双方向連携する",
+            "Apex / MuleSoft API（プログラミングによるカスタムアクション開発）"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "レベル"
+            },
+            {
+              "snippet": "具体的なやりたいこと（例）"
+            },
+            {
+              "snippet": "必要なスキル・開発手法"
+            }
+          ],
+          [
+            {
+              "snippet": "ローコード開発（Admin / 情シス領域）"
+            },
+            {
+              "snippet": "・特定の条件で商談フェーズや項目を自動更新する・複数のSalesforceレコードを検索・集計して回答させる・承認申請のプロセスを起動する"
+            },
+            {
+              "snippet": "Salesforce Flow（画面上でブロックをつなぐ自動化の設計）"
+            }
+          ],
+          [
+            {
+              "snippet": "プロコード開発（エンジニア領域）"
+            },
+            {
+              "snippet": "・基幹システム（ERP）の在庫や請求データをリアルタイムに照会する・複雑な計算ロジックで見積書データを生成する・外部のチャットツールやAPIと双方向連携する"
+            },
+            {
+              "snippet": "Apex / MuleSoft API（プログラミングによるカスタムアクション開発）"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "レベル": "ローコード開発（Admin / 情シス領域）",
+            "具体的なやりたいこと_例": "・特定の条件で商談フェーズや項目を自動更新する・複数のSalesforceレコードを検索・集計して回答させる・承認申請のプロセスを起動する",
+            "必要なスキル_開発手法": "Salesforce Flow（画面上でブロックをつなぐ自動化の設計）"
+          },
+          {
+            "レベル": "プロコード開発（エンジニア領域）",
+            "具体的なやりたいこと_例": "・基幹システム（ERP）の在庫や請求データをリアルタイムに照会する・複雑な計算ロジックで見積書データを生成する・外部のチャットツールやAPIと双方向連携する",
+            "必要なスキル_開発手法": "Apex / MuleSoft API（プログラミングによるカスタムアクション開発）"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "営業部門だけで始める際の注意点"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "プロンプトの言語化スキルが必要。 コードは書かなくても、「どんな時にどのアクションを使うか」「回答してはいけないNG事項（ガードレール）」を論理的かつ明確な日本語で指示する設計力が求められます。"
+          },
+          {
+            "snippet": "データ整備と権限設計。 AIが誤った回答をしないよう、前提となるSalesforce上の顧客・商談データの整理や、閲覧権限の制御を事前に確認する必要があります。",
+            "reference_indexes": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは「商談の要約」や「営業資料からのQ&A」など、データを読み取って回答するだけの業務から営業部門主導でスモールスタートし、レコード更新や他システム連携が必要になったタイミングで情報システム部門や開発者に引き継ぐ進め方がスムーズです。",
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "よろしければ、以下の点について教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Agentforceに任せたい具体的な営業業務（例：商談の要約、見積作成、日程調整など）"
+          },
+          {
+            "snippet": "社内のSalesforce運用体制（専任の管理者がいるか、外部ベンダーがいるか）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "実現したい業務が「設定だけ」で収まるか「開発が必要」かを具体的に切り分けてご案内できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforceの使い方4ステップ｜最初のエージェント1体を作る ...",
+        "link": "https://cross-com.jp/agentforce-usage/",
+        "snippet": "# Agentforceの使い方4ステップ｜最初のエージェント1体を作るまでの設定手順 * AgentforceのAgent Builderで1体を作る3ステップ ステップ①テンプレートを選んでエージェントを作成する ステップ②エージェントの役割と指示文を設定する ステップ③業務に対応するトピックを追加する * プロンプトビ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStA2KIttmMtQQ0TDZvwrMHsTARQNw-SmJdISarr-pv28SOXtDApvFbaFauzyKhu8Q89LBA3VQda8SCgfj9lvn2oLLjekDfRpWjcbC4kM4"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce開発とは？業務に組み込む作り方と費用を解説",
+        "link": "https://lassic.co.jp/media/column/agentforce-development/",
+        "snippet": "## 設定で作る範囲と開発が要る範囲 分かれ目は、エージェントが「何を呼び出すか」です。 社内の決まりに答えるだけなら設定の範囲で収まりやすい一方、基幹システムの在庫を見に行く、見積もりを作るといった処理は、呼び出される側のフローやApex（Salesforce上で動くプログラム）を作る開発になります。 Builderは、フ...",
+        "source": "株式会社LASSIC",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://lassic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvcIhURru-x_oegakB2FQ_0SWcvRIdjYZ2Nikt0-AXiKulLDXbpV5-fQSVbbEh5UhnHaP6qKR4GMrWXXttGwyu_8418KdiHc9drUqZ_tU"
+      },
+      {
+        "index": 2,
+        "title": "【Salesforce】Agentforceのカスタムアクション、ApexとFlow ...",
+        "link": "https://qiita.com/ubakichi_sr_mc_ai_06/items/e75531176c3c4b1a3620",
+        "snippet": "【Salesforce】Agentforceのカスタムアクション、ApexとFlowどちらで作る？｜@InvocableMethod実装ガイド. Salesforce · flow · Apex · Agentforce. 0. Posted at 2026-06-26. Agentforceのカスタムアクションを作るとき、",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHZyCNBZPwH5L6YIoJbjnvpIk0sDqnmycej1tmzHlrK1xq2oEWpJ4xLNsHazzWBAUsQSCzkhQscitxWKTUQIyZ1VyGKYdWWNx-VHQCnLw"
+      },
+      {
+        "index": 3,
+        "title": "Agentforceのアクションはフローで作るかApexで作るか",
+        "link": "https://mitsutsu.jp/knowledge/article-407/",
+        "snippet": "筆者はAgentforceの自作アクションを、レコードを探す・作る・書き換えるだけならフローで、番号付きの一覧を文字で返すものはApexで作っています。どちらもアクションには60秒の時間制限があり、過ぎると打ち切られます。",
+        "source": "株式会社ミツツ",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://mitsutsu.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ]
+  }
+}

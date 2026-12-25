@@ -1,0 +1,198 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c9e98cf65e51d79c366",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PrstKaSMWvbBl-4wKaPev0OsbvqVO4YPBAEZJILiTT4/6b2e1c9e98cf65e51d79c366.json",
+    "markdown_endpoint": "https://serpapi.com/searches/PrstKaSMWvbBl-4wKaPev0OsbvqVO4YPBAEZJILiTT4/6b2e1c9e98cf65e51d79c366.md",
+    "created_at": "2026-12-25 07:34:54 UTC",
+    "processed_at": "2026-12-25 07:34:54 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%83%86%E3%82%B9%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/PrstKaSMWvbBl-4wKaPev0OsbvqVO4YPBAEZJILiTT4/6b2e1c9e98cf65e51d79c366.html",
+    "prettify_html_file": "https://serpapi.com/searches/PrstKaSMWvbBl-4wKaPev0OsbvqVO4YPBAEZJILiTT4/6b2e1c9e98cf65e51d79c366.prettify",
+    "total_time_taken": 3.7
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceテストセンターとは？AIエージェントの品質保証はどう設計する？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceテストセンターは、 [ハイライトの開始] SalesforceのAIエージェントやプロンプトテンプレートを大規模に自動・バッチ検証するためのテスト基盤 [ハイライトの終了] です。サブエージェントの認識、アクション実行、Knowledge取得、会話品質などをまとめて評価でき、リリース前の回帰テストやチューニングに役立ちます。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforceテストセンターの主な特徴"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "テストケースの生成・取り込み：サブエージェント、アクション、Knowledgeコンテンツ、Agentforce Data Libraryなどからシナリオを生成できるほか、独自テストケースのアップロードにも対応します。"
+        },
+        {
+          "snippet": "バッチ評価とシミュレーション：複数ケースの一括実行や会話シミュレーションを行い、応答精度、完全性、一貫性、簡潔さ、指示追従、レイテンシなどを計測します。"
+        },
+        {
+          "snippet": "スコアラーによる採点：デフォルトの品質スコアラーに加えてカスタムスコアラーを組め、どこで期待とズレたかを洗い出せます。"
+        },
+        {
+          "snippet": "安全上の前提：テスト実行でCRMデータが書き換わる可能性があるため、Sandbox環境での利用が前提です（また、リクエストやクレジットを消費します）。詳細はSalesforce ヘルプの Agentforce テストセンターで確認できます。",
+          "snippet_links": [
+            {
+              "text": "Salesforce ヘルプの Agentforce テストセンター",
+              "link": "https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=ja&type=5"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "AIエージェントの品質保証（QA）設計フレームワーク"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "従来のシステムQAが「入力→確定出力」の網羅だったのに対し、AIエージェントQAは「推論・検索・ツール実行の確率的な挙動」を分解して守る設計にします。"
+    },
+    {
+      "type": "heading",
+      "snippet": "1. 評価軸を4層に分ける"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "ルーティング・意図理解：正しいトピック／サブエージェントを選べているか。"
+        },
+        {
+          "snippet": "グラウンディング（検索・参照）：Knowledgeやデータソースから根拠を拾えているか、ハルシネーションがないか。"
+        },
+        {
+          "snippet": "アクション・副作用：呼ぶべきAPI／フローを正しい引数で呼ぶか、二重実行や権限逸脱がないか。"
+        },
+        {
+          "snippet": "会話品質・安全性：文脈維持、トーン、指示追従、禁止事項（PII漏洩・越権操作）のガードレールが効いているか。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. テストセットを「型」で揃える"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "ゴールデンセット（回帰用）：主要業務の代表シナリオを固定し、プロンプト・モデル・Knowledge更新のたびに必ず流す。"
+        },
+        {
+          "snippet": "境界・意地悪セット：曖昧な質問、表記ゆれ、複数要件の同時依頼、権限不足ユーザー、欠損データ。"
+        },
+        {
+          "snippet": "本番ログ由来のセット：実際の問い合わせや失敗トレースを匿名化して追加し続ける。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 採点方法のハイブリッド化"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "決定論的チェック（Pass/Fail）：選択されたアクション名、必須パラメータ、JSONスキーマ、禁止ワード、HTTPステータス。"
+        },
+        {
+          "snippet": "LLM-as-a-Judge／スコアラー：回答の妥当性、網羅性、丁寧さ。ただし採点基準のブレを防ぐため、 Rubric（減点理由）を明文化する。"
+        },
+        {
+          "snippet": "人手レビュー（サンプリング）：高リスク業務（返金、契約変更、外部送信）や低スコア帯のみ重点確認。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "4. 環境分離とリリースゲート"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "テストデータの隔離：Sandbox上でテストし、外部送信系（メール・決済・Slack通知）はモック化または隔離アカウントを使う。"
+        },
+        {
+          "snippet": "定量ゲート：アクション正答率、重大違反（0件許容）、P95レイテンシなどで合否ラインを決める。"
+        },
+        {
+          "snippet": "本番後のループ：トレースやイベントログで失敗パターンを監視し、テストケースへ還元する。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的なQA設計に落とし込むなら、次の点を教えてください："
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象エージェントの 主な業務とアクション種別（参照のみ／CRM更新／外部連携）"
+        },
+        {
+          "snippet": "現在の 開発フェーズ（PoC／改修中／本番運用後の回帰テスト）"
+        },
+        {
+          "snippet": "重視したい KPIや許容リスク（誤案内・誤更新・応答速度など）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "構成に合わせて、テストケース一覧の雛形や 合否基準（ゲート案） を作成できます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce テストセンター | Salesforce ヘルプ",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=ja&type=5",
+      "snippet": "カスタム テスト シナリオを簡単に生成し、エキスパートによる評価ツールを活用して、応答の精度、会話の品質、サブエージェントの認識、アクションの実行、Knowledge取得を評価します。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Testing Center | Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=en_US&type=5",
+      "snippet": "Test AI agents or prompt templates at scale; generate test cases from subagents, actions, knowledge content, Agentforce Data Library, or custom uploads",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceテストセンターは、 \\[ハイライトの開始\\] SalesforceのAIエージェントやプロンプトテンプレートを大規模に自動・バッチ検証するためのテスト基盤 \\[ハイライトの終了\\] です。サブエージェントの認識、アクション実行、Knowledge取得、会話品質などをまとめて評価でき、リリース前の回帰テストやチューニングに役立ちます。 [0] [1]\n\n### Agentforceテストセンターの主な特徴\n\n- テストケースの生成・取り込み：サブエージェント、アクション、Knowledgeコンテンツ、Agentforce Data Libraryなどからシナリオを生成できるほか、独自テストケースのアップロードにも対応します。\n- バッチ評価とシミュレーション：複数ケースの一括実行や会話シミュレーションを行い、応答精度、完全性、一貫性、簡潔さ、指示追従、レイテンシなどを計測します。\n- スコアラーによる採点：デフォルトの品質スコアラーに加えてカスタムスコアラーを組め、どこで期待とズレたかを洗い出せます。\n- 安全上の前提：テスト実行でCRMデータが書き換わる可能性があるため、Sandbox環境での利用が前提です（また、リクエストやクレジットを消費します）。詳細は[Salesforce ヘルプの Agentforce テストセンター](https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=ja&type=5)で確認できます。 [0] [1]\n\n### AIエージェントの品質保証（QA）設計フレームワーク\n\n従来のシステムQAが「入力→確定出力」の網羅だったのに対し、AIエージェントQAは「推論・検索・ツール実行の確率的な挙動」を分解して守る設計にします。\n\n### 1. 評価軸を4層に分ける\n\n- ルーティング・意図理解：正しいトピック／サブエージェントを選べているか。\n- グラウンディング（検索・参照）：Knowledgeやデータソースから根拠を拾えているか、ハルシネーションがないか。\n- アクション・副作用：呼ぶべきAPI／フローを正しい引数で呼ぶか、二重実行や権限逸脱がないか。\n- 会話品質・安全性：文脈維持、トーン、指示追従、禁止事項（PII漏洩・越権操作）のガードレールが効いているか。 [0] [1]\n\n### 2. テストセットを「型」で揃える\n\n- ゴールデンセット（回帰用）：主要業務の代表シナリオを固定し、プロンプト・モデル・Knowledge更新のたびに必ず流す。\n- 境界・意地悪セット：曖昧な質問、表記ゆれ、複数要件の同時依頼、権限不足ユーザー、欠損データ。\n- 本番ログ由来のセット：実際の問い合わせや失敗トレースを匿名化して追加し続ける。\n\n### 3. 採点方法のハイブリッド化\n\n- 決定論的チェック（Pass/Fail）：選択されたアクション名、必須パラメータ、JSONスキーマ、禁止ワード、HTTPステータス。\n- LLM\\-as\\-a\\-Judge／スコアラー：回答の妥当性、網羅性、丁寧さ。ただし採点基準のブレを防ぐため、 Rubric（減点理由）を明文化する。\n- 人手レビュー（サンプリング）：高リスク業務（返金、契約変更、外部送信）や低スコア帯のみ重点確認。 [0] [1]\n\n### 4. 環境分離とリリースゲート\n\n- テストデータの隔離：Sandbox上でテストし、外部送信系（メール・決済・Slack通知）はモック化または隔離アカウントを使う。\n- 定量ゲート：アクション正答率、重大違反（0件許容）、P95レイテンシなどで合否ラインを決める。\n- 本番後のループ：トレースやイベントログで失敗パターンを監視し、テストケースへ還元する。 [0] [1]\n\n具体的なQA設計に落とし込むなら、次の点を教えてください：\n\n- 対象エージェントの 主な業務とアクション種別（参照のみ／CRM更新／外部連携）\n- 現在の 開発フェーズ（PoC／改修中／本番運用後の回帰テスト）\n- 重視したい KPIや許容リスク（誤案内・誤更新・応答速度など）\n\n構成に合わせて、テストケース一覧の雛形や 合否基準（ゲート案） を作成できます。\n\n\n### References\n\n[0] [Agentforce テストセンター \\| Salesforce ヘルプ](https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=ja&type=5) — カスタム テスト シナリオを簡単に生成し、エキスパートによる評価ツールを活用して、応答の精度、会話の品質、サブエージェントの認識、アクションの実行、Knowledge取得を評価します。\n\n[1] [Agentforce Testing Center \\| Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&language=en_US&type=5) — Test AI agents or prompt templates at scale; generate test cases from subagents, actions, knowledge content, Agentforce Data Library, or custom uploads\n"
+}

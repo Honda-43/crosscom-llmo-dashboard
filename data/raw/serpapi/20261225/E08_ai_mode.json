@@ -1,0 +1,215 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c0dec900d8d5deef9a7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/faoe1Py2-7JUa9YLKuWiIU8bHp_wpnlgGG3BQ7WNbUY/6b2e1c0dec900d8d5deef9a7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/faoe1Py2-7JUa9YLKuWiIU8bHp_wpnlgGG3BQ7WNbUY/6b2e1c0dec900d8d5deef9a7.md",
+    "created_at": "2026-12-25 07:32:29 UTC",
+    "processed_at": "2026-12-25 07:32:29 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/faoe1Py2-7JUa9YLKuWiIU8bHp_wpnlgGG3BQ7WNbUY/6b2e1c0dec900d8d5deef9a7.html",
+    "prettify_html_file": "https://serpapi.com/searches/faoe1Py2-7JUa9YLKuWiIU8bHp_wpnlgGG3BQ7WNbUY/6b2e1c0dec900d8d5deef9a7.prettify",
+    "total_time_taken": 3.48
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "中小企業でもAgentforceは使いこなせる？向いている理由と成果が出やすい業務",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "中小企業でもAgentforceは使いこなせます。2026年4月にSalesforceスイートの全プラン（Free・Starter・Pro）へ統合されたことで、専任のIT担当者がいなくても、スモールスタートで自律型AIエージェントを試せる環境が整っています。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "ただし、最初から全社で複雑な業務を任せるというより、「CRMにデータがある定型・準備業務」から段階的に噛ませるのが現実的です。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "中小企業に向いている理由"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "プランのハードルが下がっている：Free Suite（0円・最大2ユーザーでレコード要約やメール下書きなど）、Starter Suite（3,000円/ユーザー）、Pro Suite（12,000円/ユーザー）と段階があり、いきなり大型投資をしなくても始められます。"
+        },
+        {
+          "snippet": "プロンプト職人技が前提ではない：Salesforce上の顧客データに接続した状態で動かせ、複雑な設定やローコード/ノーコード寄りの運用で日々の業務に組み込みやすい設計です。"
+        },
+        {
+          "snippet": "属人化と人手不足の穴を埋めやすい：少人数で兼務が多い中小企業ほど、商談履歴の整理や一次対応をAIが肩代わりする恩恵が大きくなります。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "成果が出やすい業務"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "領域",
+          "任せやすい業務",
+          "期待できる変化"
+        ],
+        [
+          "営業準備・フォロー",
+          "商談前の過去履歴・メール要約、フォローメール下書き、提案のたたき台作成",
+          "1件あたり15〜30分かかりがちな準備を短縮し、経験差を縮めやすい"
+        ],
+        [
+          "一次問い合わせ対応",
+          "資料送付・価格案内などの定型対応、24時間の初期受付、文脈付きエスカレーション",
+          "人が判断すべき案件に集中でき、営業時間外の放置や聞き直しを減らせる"
+        ],
+        [
+          "社内共有・ケース処理",
+          "Slack連携での情報引き継ぎ・対応フローの短縮",
+          "画面を行き来せずに状況把握から次アクションまで進めやすい"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "領域"
+          },
+          {
+            "snippet": "任せやすい業務"
+          },
+          {
+            "snippet": "期待できる変化"
+          }
+        ],
+        [
+          {
+            "snippet": "営業準備・フォロー"
+          },
+          {
+            "snippet": "商談前の過去履歴・メール要約、フォローメール下書き、提案のたたき台作成"
+          },
+          {
+            "snippet": "1件あたり15〜30分かかりがちな準備を短縮し、経験差を縮めやすい"
+          }
+        ],
+        [
+          {
+            "snippet": "一次問い合わせ対応"
+          },
+          {
+            "snippet": "資料送付・価格案内などの定型対応、24時間の初期受付、文脈付きエスカレーション"
+          },
+          {
+            "snippet": "人が判断すべき案件に集中でき、営業時間外の放置や聞き直しを減らせる"
+          }
+        ],
+        [
+          {
+            "snippet": "社内共有・ケース処理"
+          },
+          {
+            "snippet": "Slack連携での情報引き継ぎ・対応フローの短縮"
+          },
+          {
+            "snippet": "画面を行き来せずに状況把握から次アクションまで進めやすい"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "領域": "営業準備・フォロー",
+          "任せやすい業務": "商談前の過去履歴・メール要約、フォローメール下書き、提案のたたき台作成",
+          "期待できる変化": "1件あたり15〜30分かかりがちな準備を短縮し、経験差を縮めやすい"
+        },
+        {
+          "領域": "一次問い合わせ対応",
+          "任せやすい業務": "資料送付・価格案内などの定型対応、24時間の初期受付、文脈付きエスカレーション",
+          "期待できる変化": "人が判断すべき案件に集中でき、営業時間外の放置や聞き直しを減らせる"
+        },
+        {
+          "領域": "社内共有・ケース処理",
+          "任せやすい業務": "Slack連携での情報引き継ぎ・対応フローの短縮",
+          "期待できる変化": "画面を行き来せずに状況把握から次アクションまで進めやすい"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "逆に「つまずきやすい」ケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "顧客・商談データが散らばっている：AgentforceはSalesforce上の文脈を前提に動くため、メモが個人のPCや口頭のままでは精度が出にくくなります。"
+        },
+        {
+          "snippet": "ルールがあいまいな例外処理：返金や値引き判断など、社内規定が未整備な領域をいきなり自律化すると手戻りが増えます。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "まずはSalesforceブログ：中小企業向けAgentforce活用ガイドで自社のプラン要件と事例を見比べつつ、1チーム・1業務に絞って検証するのが安全です。",
+      "snippet_links": [
+        {
+          "text": "Salesforceブログ：中小企業向けAgentforce活用ガイド",
+          "link": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/"
+        }
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "自社の状況に合わせて絞り込むなら、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "現在のCRM利用状況（Salesforce導入済みか、他ツール・Excel中心か）"
+        },
+        {
+          "snippet": "一番削りたい業務（商談準備、問い合わせ一次対応、社内連携など）"
+        },
+        {
+          "snippet": "想定ユーザー数（まずは何人で試すか）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "前提がわかれば、どのプランから始めるかと最初の検証シナリオを具体化できます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "中小企業向けAgentforce活用ガイド｜人手不足・営業課題をAIエージェントで解決する方法を解説 - Salesforceブログ",
+      "link": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/",
+      "snippet": "プラン: Free Suite(0円/永年無料、最大2ユーザー、レコード要約・メール下書き作成)、Starter Suite(3,000円/ユーザー、対話. Pro Suite(12,000円/ユーザー",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQABEtfacocJCCjUukKuYbqDsSP2b-qr_ELN4XsH8SvhU4tYBTTdZkkC3aaLxUTbNsosGziilMKfhzK7-ugiu9y6VcRc3lY2g-UHtuS"
+    }
+  ],
+  "reconstructed_markdown": "中小企業でもAgentforceは使いこなせます。2026年4月にSalesforceスイートの全プラン（Free・Starter・Pro）へ統合されたことで、専任のIT担当者がいなくても、スモールスタートで自律型AIエージェントを試せる環境が整っています。 [0]\n\nただし、最初から全社で複雑な業務を任せるというより、「CRMにデータがある定型・準備業務」から段階的に噛ませるのが現実的です。 [0]\n\n### 中小企業に向いている理由\n\n- プランのハードルが下がっている：Free Suite（0円・最大2ユーザーでレコード要約やメール下書きなど）、Starter Suite（3,000円/ユーザー）、Pro Suite（12,000円/ユーザー）と段階があり、いきなり大型投資をしなくても始められます。\n- プロンプト職人技が前提ではない：Salesforce上の顧客データに接続した状態で動かせ、複雑な設定やローコード/ノーコード寄りの運用で日々の業務に組み込みやすい設計です。\n- 属人化と人手不足の穴を埋めやすい：少人数で兼務が多い中小企業ほど、商談履歴の整理や一次対応をAIが肩代わりする恩恵が大きくなります。 [0]\n\n### 成果が出やすい業務\n\n| 領域 | 任せやすい業務 | 期待できる変化 |\n| --- | --- | --- |\n| 営業準備・フォロー | 商談前の過去履歴・メール要約、フォローメール下書き、提案のたたき台作成 | 1件あたり15〜30分かかりがちな準備を短縮し、経験差を縮めやすい |\n| 一次問い合わせ対応 | 資料送付・価格案内などの定型対応、24時間の初期受付、文脈付きエスカレーション | 人が判断すべき案件に集中でき、営業時間外の放置や聞き直しを減らせる |\n| 社内共有・ケース処理 | Slack連携での情報引き継ぎ・対応フローの短縮 | 画面を行き来せずに状況把握から次アクションまで進めやすい |\n\n### 逆に「つまずきやすい」ケース\n\n- 顧客・商談データが散らばっている：AgentforceはSalesforce上の文脈を前提に動くため、メモが個人のPCや口頭のままでは精度が出にくくなります。\n- ルールがあいまいな例外処理：返金や値引き判断など、社内規定が未整備な領域をいきなり自律化すると手戻りが増えます。 [0]\n\nまずは[Salesforceブログ：中小企業向けAgentforce活用ガイド](https://www.salesforce.com/jp/blog/agentforce-for-small-business/)で自社のプラン要件と事例を見比べつつ、1チーム・1業務に絞って検証するのが安全です。 [0]\n\n自社の状況に合わせて絞り込むなら、次の点を教えてください。\n\n- 現在のCRM利用状況（Salesforce導入済みか、他ツール・Excel中心か）\n- 一番削りたい業務（商談準備、問い合わせ一次対応、社内連携など）\n- 想定ユーザー数（まずは何人で試すか）\n\n前提がわかれば、どのプランから始めるかと最初の検証シナリオを具体化できます。\n\n\n### References\n\n[0] [中小企業向けAgentforce活用ガイド｜人手不足・営業課題をAIエージェントで解決する方法を解説 \\- Salesforceブログ](https://www.salesforce.com/jp/blog/agentforce-for-small-business/) — プラン: Free Suite\\(0円/永年無料、最大2ユーザー、レコード要約・メール下書き作成\\)、Starter Suite\\(3,000円/ユーザー、対話. Pro Suite\\(12,000円/ユーザー\n"
+}

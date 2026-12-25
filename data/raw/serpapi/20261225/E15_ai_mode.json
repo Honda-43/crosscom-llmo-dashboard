@@ -1,0 +1,256 @@
+{
+  "search_metadata": {
+    "id": "6b2e1cd635db2b7f7561acc9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/O7tkLhoMN-n-4igre41vkMctxTsYo3EhpTXl0_7ZWX4/6b2e1cd635db2b7f7561acc9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/O7tkLhoMN-n-4igre41vkMctxTsYo3EhpTXl0_7ZWX4/6b2e1cd635db2b7f7561acc9.md",
+    "created_at": "2026-12-25 07:35:50 UTC",
+    "processed_at": "2026-12-25 07:35:50 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B9%E3%83%88%E8%B3%87%E6%A0%BC%E3%81%AE%E8%A9%A6%E9%A8%93%E5%86%85%E5%AE%B9%E3%81%A8%E5%8B%89%E5%BC%B7%E6%B3%95%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/O7tkLhoMN-n-4igre41vkMctxTsYo3EhpTXl0_7ZWX4/6b2e1cd635db2b7f7561acc9.html",
+    "prettify_html_file": "https://serpapi.com/searches/O7tkLhoMN-n-4igre41vkMctxTsYo3EhpTXl0_7ZWX4/6b2e1cd635db2b7f7561acc9.prettify",
+    "total_time_taken": 3.08
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceスペシャリスト資格の試験内容と勉強法は？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce 認定 Agentforce スペシャリスト試験は、Agentforce を用いた AI エージェントの設計・構築、グラウンディング、ガバナンス、運用までを測る資格試験で、 [ハイライトの開始] 多肢選択60問（採点対象外最大5問）・105分・合格ライン72% [ハイライトの終了] です。前提資格はなく、最新ガイドでは AI エージェント（35%） と Data 360・プロンプトエンジニアリング（各20%） が配点の中心になります。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 多肢選択60問（採点対象外最大5問）・105分・合格ライン72% [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "試験概要（現行ガイド基準）"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "項目",
+          "内容"
+        ],
+        [
+          "出題形式",
+          "多肢選択60問（採点対象外最大5問）"
+        ],
+        [
+          "試験時間",
+          "105分"
+        ],
+        [
+          "合格点",
+          "72%"
+        ],
+        [
+          "受験料 / 再受験料",
+          "30,000円（200 USD）/ 15,000円（100 USD）"
+        ],
+        [
+          "前提条件",
+          "なし（LLMのファインチューニングや高度なコーディング基礎は必須ではない）"
+        ],
+        [
+          "資格維持",
+          "Trailhead での年1回のメンテナンスバッジ完了が必要"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "項目"
+          },
+          {
+            "snippet": "内容"
+          }
+        ],
+        [
+          {
+            "snippet": "出題形式"
+          },
+          {
+            "snippet": "多肢選択60問（採点対象外最大5問）"
+          }
+        ],
+        [
+          {
+            "snippet": "試験時間"
+          },
+          {
+            "snippet": "105分"
+          }
+        ],
+        [
+          {
+            "snippet": "合格点"
+          },
+          {
+            "snippet": "72%"
+          }
+        ],
+        [
+          {
+            "snippet": "受験料 / 再受験料"
+          },
+          {
+            "snippet": "30,000円（200 USD）/ 15,000円（100 USD）"
+          }
+        ],
+        [
+          {
+            "snippet": "前提条件"
+          },
+          {
+            "snippet": "なし（LLMのファインチューニングや高度なコーディング基礎は必須ではない）"
+          }
+        ],
+        [
+          {
+            "snippet": "資格維持"
+          },
+          {
+            "snippet": "Trailhead での年1回のメンテナンスバッジ完了が必要"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "項目": "出題形式",
+          "内容": "多肢選択60問（採点対象外最大5問）"
+        },
+        {
+          "項目": "試験時間",
+          "内容": "105分"
+        },
+        {
+          "項目": "合格点",
+          "内容": "72%"
+        },
+        {
+          "項目": "受験料 / 再受験料",
+          "内容": "30,000円（200 USD）/ 15,000円（100 USD）"
+        },
+        {
+          "項目": "前提条件",
+          "内容": "なし（LLMのファインチューニングや高度なコーディング基礎は必須ではない）"
+        },
+        {
+          "項目": "資格維持",
+          "内容": "Trailhead での年1回のメンテナンスバッジ完了が必要"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "※リリース準拠や細かな仕様は更新されることがあるため、受験前に Salesforce 認定 Agentforce スペシャリスト受験ガイド で最新要件を確認してください。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "出題範囲と重点ポイント"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "AI エージェント（35%）：エージェントの設計・構築、ライフサイクル管理など"
+        },
+        {
+          "snippet": "プロンプトエンジニアリング（20%）：Prompt Builder の使い分け、テンプレート種別（フィールド生成や Flex など）、グラウンディング手法、アクセス制御"
+        },
+        {
+          "snippet": "Data 360 の基礎（20%）：チャンキング、インデックス作成、リトリーバーなどを用いた高度なグラウンディング"
+        },
+        {
+          "snippet": "テスト・リリース・メンテナンス（10%）：検証、デプロイ、運用保守"
+        },
+        {
+          "snippet": "ガバナンスとオブザーバビリティ（10%）：Trust Layer のセキュリティ/プライバシー機能、モデルアクセス制御、監視"
+        },
+        {
+          "snippet": "マルチエージェントオーケストレーション（5%）：MCP や A2A などのプロトコルやマルチエージェント構成の判断",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "合格に向けた勉強法"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "最新の公式ガイドで「捨てる論点・深掘り論点」を切る\nまずは受験ガイドの出題比率を確認し、配点の高い AI エージェント・Data 360・Prompt Builder に時間を寄せます。旧バージョンの5領域前提の教材は現行範囲とズレる場合があるため注意が必要です。"
+        },
+        {
+          "snippet": "Trailhead（Agentblazer 系・試験対策モジュール）で基礎を固める\n公式の学習コンテンツや試験対策（Cert Prep）を活用し、用語と機能の役割を整理します。"
+        },
+        {
+          "snippet": "実機（ハンズオン）で「どの機能を選ぶべきか」を体感する\nシナリオ問題が多いため、プロンプトテンプレートの作成〜有効化、グラウンディング設定、権限・Trust Layer 周りの挙動を実際に触って結びつけると正答率が上がります。"
+        },
+        {
+          "snippet": "練習問題で「なぜ誤りか」を潰す\n本番は要件の制約（セキュリティ、データ鮮度、スケーラビリティ）で選択肢が絞られるため、正解暗記ではなく「別の手段を選ぶべき条件」をメモ化するのがおすすめです。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "学習計画を具体化するために、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "現在の Salesforce / Trailhead 経験値（未経験・Admin相当・開発寄りなど）"
+        },
+        {
+          "snippet": "受験予定時期 と1週間に確保できる学習時間"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "これらに合わせて、優先順位付きの学習ロードマップを組めます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Salesforce 認定 Agentforce スペシャリスト受験ガイド | Salesforce ヘルプ",
+      "link": "https://help.salesforce.com/s/articleView?id=005298924&language=ja&type=1",
+      "snippet": "Salesforce 認定 Agentforce …",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "【2026年最新】Agentforceスペシャリスト資格の試験概要や ...",
+      "link": "https://cross-com.jp/agentforce-certification/",
+      "snippet": "公式試験ガイドが学習の中心として推奨しているのは、Agentblazer Statusの取得です。 Become an Agentblazer Champion …",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJFTyyrSiTdHDSMuu4ACCsGyi0AT6Wl4ojd31Qdxd0zCbQP7SgdLuW3NDFKDPUijVALaIYE63lJkgyaUHXLjmPNBjXmaS1YzAc6t1-"
+    }
+  ],
+  "reconstructed_markdown": "Salesforce 認定 Agentforce スペシャリスト試験は、Agentforce を用いた AI エージェントの設計・構築、グラウンディング、ガバナンス、運用までを測る資格試験で、 \\[ハイライトの開始\\] 多肢選択60問（採点対象外最大5問）・105分・合格ライン72% \\[ハイライトの終了\\] です。前提資格はなく、最新ガイドでは AI エージェント（35%） と Data 360・プロンプトエンジニアリング（各20%） が配点の中心になります。 [0]\n\n### 試験概要（現行ガイド基準）\n\n| 項目 | 内容 |\n| --- | --- |\n| 出題形式 | 多肢選択60問（採点対象外最大5問） |\n| 試験時間 | 105分 |\n| 合格点 | 72% |\n| 受験料 / 再受験料 | 30,000円（200 USD）/ 15,000円（100 USD） |\n| 前提条件 | なし（LLMのファインチューニングや高度なコーディング基礎は必須ではない） |\n| 資格維持 | Trailhead での年1回のメンテナンスバッジ完了が必要 |\n\n※リリース準拠や細かな仕様は更新されることがあるため、受験前に Salesforce 認定 Agentforce スペシャリスト受験ガイド で最新要件を確認してください。 [0] [1]\n\n### 出題範囲と重点ポイント\n\n- AI エージェント（35%）：エージェントの設計・構築、ライフサイクル管理など\n- プロンプトエンジニアリング（20%）：Prompt Builder の使い分け、テンプレート種別（フィールド生成や Flex など）、グラウンディング手法、アクセス制御\n- Data 360 の基礎（20%）：チャンキング、インデックス作成、リトリーバーなどを用いた高度なグラウンディング\n- テスト・リリース・メンテナンス（10%）：検証、デプロイ、運用保守\n- ガバナンスとオブザーバビリティ（10%）：Trust Layer のセキュリティ/プライバシー機能、モデルアクセス制御、監視\n- マルチエージェントオーケストレーション（5%）：MCP や A2A などのプロトコルやマルチエージェント構成の判断 [0]\n\n### 合格に向けた勉強法\n\n- 最新の公式ガイドで「捨てる論点・深掘り論点」を切る\nまずは受験ガイドの出題比率を確認し、配点の高い AI エージェント・Data 360・Prompt Builder に時間を寄せます。旧バージョンの5領域前提の教材は現行範囲とズレる場合があるため注意が必要です。\n- Trailhead（Agentblazer 系・試験対策モジュール）で基礎を固める\n公式の学習コンテンツや試験対策（Cert Prep）を活用し、用語と機能の役割を整理します。\n- 実機（ハンズオン）で「どの機能を選ぶべきか」を体感する\nシナリオ問題が多いため、プロンプトテンプレートの作成〜有効化、グラウンディング設定、権限・Trust Layer 周りの挙動を実際に触って結びつけると正答率が上がります。\n- 練習問題で「なぜ誤りか」を潰す\n本番は要件の制約（セキュリティ、データ鮮度、スケーラビリティ）で選択肢が絞られるため、正解暗記ではなく「別の手段を選ぶべき条件」をメモ化するのがおすすめです。 [0] [1]\n\n学習計画を具体化するために、次の点を教えてください。\n\n- 現在の Salesforce / Trailhead 経験値（未経験・Admin相当・開発寄りなど）\n- 受験予定時期 と1週間に確保できる学習時間\n\nこれらに合わせて、優先順位付きの学習ロードマップを組めます。\n\n\n### References\n\n[0] [Salesforce 認定 Agentforce スペシャリスト受験ガイド \\| Salesforce ヘルプ](https://help.salesforce.com/s/articleView?id=005298924&language=ja&type=1) — Salesforce 認定 Agentforce …\n\n[1] [【2026年最新】Agentforceスペシャリスト資格の試験概要や ...](https://cross-com.jp/agentforce-certification/) — 公式試験ガイドが学習の中心として推奨しているのは、Agentblazer Statusの取得です。 Become an Agentblazer Champion …\n"
+}

@@ -1,0 +1,197 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f00c2adc7f98fc0dfa6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-iq2jgcsKXY9zjZ_GKD0zAlnrUGDzvsxXW8UEBu8ffw/6b2e1f00c2adc7f98fc0dfa6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-iq2jgcsKXY9zjZ_GKD0zAlnrUGDzvsxXW8UEBu8ffw/6b2e1f00c2adc7f98fc0dfa6.md",
+    "created_at": "2026-12-25 07:45:04 UTC",
+    "processed_at": "2026-12-25 07:45:04 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&sourceid=chrome&hl=ja&yv=3&cs=0&ei=_x4ua7nbD7DIkPIPqZLpIQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&mlro=0a6TGnwvVnBvFFK6tRVSm5QoolZM6SR7qRRBp6-9DY0fuAL4oqwQ_IWI0BdSZZHNxlE6zXv0_d5X_Nqx5SwYuWrqjab3XP4khkLSzGl6kwIbArP2_SbQQyvvB-oHZXJLwn7c4uYnL8X35c6RzYqm6haUv88kZva3gR2kwAAg-u1Oag&mlros=fBqUatrVXrE&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQ54gQ&vet=10ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/-iq2jgcsKXY9zjZ_GKD0zAlnrUGDzvsxXW8UEBu8ffw/6b2e1f00c2adc7f98fc0dfa6.html",
+    "total_time_taken": 23.47
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "qamslnicjVJLctowGF70Ht1JqwA2fjOj6UjBBAMlGEoCbDzCNjbxQ_gNWfYsXfUwPUDP0QNUcWCmu2ah0Tff4__-0ej7j_iYRr8_zcOyPBWDXq9pmm7AWBD7XZclPVpcUrd3YHGRu-GXglW56yM3zFnid9keBjF6OcF3-uhdBRhylsJLjSToFkiA_hE5Z7miWrofakMrWliLbDc7WTZsxyPnkJSDhHrxnXP0BqQ_KS_encMJNvA9mCFgKsBQgK4CUweYAF0DpgR0CWDxBvotEIF-_2YmZgveGdKCPtCNNo4BHl4lbrtKNzNXrym5BcKb-p9Uv6348IaYxw2A-WQFmBowSMu8S6MbMG5r8IEqILwU37rEf0pHgNwDYwSTOGdIoOq3h7Spn1JSj0ZTtVw-rRLFZizefVVXSy1bLslJ7RjDrXCo8ExmWWM71rMlEG-1243n59hUXze14HjKxplnZ2XVbKvnPHuhe2mzkKMwmq1eH2I1aqw9zhd9Z7W37Utdkw4b7zaTWZNqrlxt05m-kRRXXb5us0QN6brW9WhXUylY9qMG46BTiY80aHcu0IFka1rmT5vchEnuonuM5QDPbfyMCcWkwbuA4Ckmy4zfM0zwnhFsj7fYHgb8MGxjWLjU8YsayQe5r1PZk3VNF3VXgklQXk5IlmGR5kiELi39gOUXVPiU_-aOKIiw9j3-cOF6ajYvilglw-OjusXndTMxbWu8iiePgW0rcmBzZ4nED1m73eNPN_d5m-fQ8lfU_fznL3ndAU8"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "商談メモが後から読まれない最大の原因は、「会話の時系列（議事録）」をそのまま書いてしまい、読む側が知りたい「結論と次のアクション」が埋もれていることにあります。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "私が項目の設計を担当するなら、「次のアクション・結論・懸念点の3点だけ」を最上部に固定するテンプレートにします。読む人（上司・他部署・未来の自分）が「30秒で状況を把握して動けるか」を基準に項目を絞り込むのが鉄則です。"
+      },
+      {
+        "type": "heading",
+        "snippet": "読まれる商談メモの必須項目（基本型）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは以下の5項目だけに絞って運用することをおすすめします。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "【結論・ステータス】 受注確度、フェーズ変化、今回のゴール達成度（例：「次回見積提示へ前進」「予算面で保留」）"
+          },
+          {
+            "snippet": "【Next Action（誰が・いつまでに・何を）】 自社側・顧客側それぞれの宿題と期限"
+          },
+          {
+            "snippet": "【顧客の課題・ニーズ（一次情報）】 顧客が実際に発した「生の言葉」や、解決したい本質的な悩み"
+          },
+          {
+            "snippet": "【懸念点・失注リスク】 競合の存在、予算不足、決裁者の不在など、今つぶすべき障壁"
+          },
+          {
+            "snippet": "【BANTC情報（差分のみ）】 予算・決裁権・ニーズ・導入時期・競合について、今回新しく判明した事実"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "項目を決める際の3つの判断基準"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社に合わせて項目をカスタマイズする際は、以下のルールで取捨選択すると形骸化を防げます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「誰が・何のために読むか」から逆算する",
+            "list": [
+              {
+                "snippet": "マネージャーが読む場合： 「案件の進捗」「失注リスク」「フォローすべき点」が必要。"
+              },
+              {
+                "snippet": "インサイドセールスやCSに引き継ぐ場合： 「顧客の温度感」「絶対に触れてはいけないNG事項」「導入後の期待値」が必要。"
+              },
+              {
+                "snippet": "※「自分の備忘録」だけの項目は削ります。"
+              }
+            ]
+          },
+          {
+            "snippet": "「前回からの変化（差分）」だけを書く",
+            "list": [
+              {
+                "snippet": "毎回同じ会社概要や基本情報を書くと長くなり、読まれなくなります。「今回の商談で新しくわかったこと」「前回と状況が変わった点」に限定します。"
+              }
+            ]
+          },
+          {
+            "snippet": "1項目3行以内（箇条書き）をルール化する",
+            "list": [
+              {
+                "snippet": "長文のストーリーは読まれません。事実（ファクト）と解釈を分け、体言止めや箇条書きで短く収まる項目設計にします。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "運用のコツ：詳細ログは分ける"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "「念のため会話の細かい内容も残したい」という場合は、メモの枠を2つに分けます。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "エリア",
+            "書く内容",
+            "読む人"
+          ],
+          [
+            "上部（サマリー）",
+            "結論・Next Action・懸念点（必須・3行以内）",
+            "全員（上司・他部署）"
+          ],
+          [
+            "下部（詳細ログ）",
+            "発言の書き起こし・AI要約・細かいやり取り",
+            "担当者本人・必要な時だけ"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "エリア"
+            },
+            {
+              "snippet": "書く内容"
+            },
+            {
+              "snippet": "読む人"
+            }
+          ],
+          [
+            {
+              "snippet": "上部（サマリー）"
+            },
+            {
+              "snippet": "結論・Next Action・懸念点（必須・3行以内）"
+            },
+            {
+              "snippet": "全員（上司・他部署）"
+            }
+          ],
+          [
+            {
+              "snippet": "下部（詳細ログ）"
+            },
+            {
+              "snippet": "発言の書き起こし・AI要約・細かいやり取り"
+            },
+            {
+              "snippet": "担当者本人・必要な時だけ"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "エリア": "上部（サマリー）",
+            "書く内容": "結論・Next Action・懸念点（必須・3行以内）",
+            "読む人": "全員（上司・他部署）"
+          },
+          {
+            "エリア": "下部（詳細ログ）",
+            "書く内容": "発言の書き起こし・AI要約・細かいやり取り",
+            "読む人": "担当者本人・必要な時だけ"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは「サマリーだけ読めば次の動きがわかる状態」を作ることで、チーム全体でメモが活用されるようになります。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の運用に合わせてさらに具体的なテンプレートを作成できますので、以下を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "商材のタイプ（無形・有形、単価感、検討期間の長さなど）"
+          },
+          {
+            "snippet": "メモの主な閲覧者（営業マネージャー、他部署への引き継ぎ、自分用など）"
+          },
+          {
+            "snippet": "現在使っているツール（Salesforce、HubSpot、Notion、Excelなど）"
+          }
+        ]
+      }
+    ]
+  }
+}

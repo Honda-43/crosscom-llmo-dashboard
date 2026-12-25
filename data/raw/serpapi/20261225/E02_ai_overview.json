@@ -1,0 +1,172 @@
+{
+  "search_metadata": {
+    "id": "6b2e196d7fab9320153ff2e7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/AolmN_gy1gI_2EuBGm8UwCpXmYgSwjFbrqnzKadEavc/6b2e196d7fab9320153ff2e7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/AolmN_gy1gI_2EuBGm8UwCpXmYgSwjFbrqnzKadEavc/6b2e196d7fab9320153ff2e7.md",
+    "created_at": "2026-12-25 07:21:17 UTC",
+    "processed_at": "2026-12-25 07:21:17 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&sourceid=chrome&gl=jp&source=chrome.ob&yv=3&cs=0&ei=bBkua4XXOaOtw8cPzd7D8AQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AB%E7%8F%BE%E5%A0%B4%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E5%AE%9A%E7%9D%80%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE3%E3%83%B6%E6%9C%88%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%81%AF%EF%BC%9F&mlro=0a52RubhNfyD_3vNpFryyHQR-e6kI7undDSRq3f42QsiJgsll_T29Op0sKCeXqfN1fBGA3aZVUOfLrL5-kbtlP-DNYmFN45kvIhW4V83E-MlZnDle79LCFlsUnL-8ClSLoEHXfcJuSrMN3dfUAVu_4lYaoDTiVOOTdon6BM1QM5SV2k&mlros=kYon0ZJe75A&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=cf5d3ac63db5d277&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwiFvdrbgu6YAxWj1vACHU3vEE4Q54gQ&vet=10ahUKEwiFvdrbgu6YAxWj1vACHU3vEE4Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/AolmN_gy1gI_2EuBGm8UwCpXmYgSwjFbrqnzKadEavc/6b2e196d7fab9320153ff2e7.html",
+    "total_time_taken": 7.42
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "z34Gf3icjZJJjptAFIYXOUUOUKzaA5MBS6WoiiFuj42ntnuDMFVgmqFswDhkmbNklcPkADlNsBs66l0kSnz63__e_yjx42ccptGfT-WxKE75sNe7Xq_dgLEgpl2PJT03r1Kv57M4z7zjl2MMX10uZ5fMoyGB3jFjCeWCWj01aqN12YGrSihyXg77HA3hAUcXV9rtFu6iuKre03eiGCqyuft86PhJMUxcEj84IRliYVxU5MGpBTakhDtDFNC08Fk9H5giUAWgCcBUAaofA5gyQCbQ0L3EA01pwWqgrjaAgakA1QLYvHf1AZbaUt0lAWwAbDUR6jvoraeNUN-6-rfqv3QFaMZNbNLlFnA7B39cTLhxu6F4JxHgATAHQNOBqn7cXrx_6ptHb0DVGtBaj9rOeb8FVIdZtxbN4pI4Y7DvysLycjjO_cpwxHJ-srKqGtnLDh1Ej8olJcZqeRZ9SbDzcBzkceysBW1x6ucTne7O_pz38Vckui_bzcKfZlO5Ex2K-KljzPeJNZfkqHw8PktbVTQ7s_glNWKqaFPdivNNOu2oeryaMnO0873xZZXN5iLxN2h7caR47zJjHW4XizVh6QDPeHsmr7ZCdF86h9Gepf2XMVVkxCWZB3WEpADNbfSMkIvwFY0DjCYIL8_1e4owOjCM7NEe2UZQH4ZsxOWe69C8hJ4vE9H1BiI5yERQFC4JiuoEJYnL0wzynOcWNGBZBXPq1n99h-_zXElJfXPHzcS8hlZJskNwGezRt-dXvkT6aCOWpinZshTYtbOA_H9Zu93wl5fROo04bvE76n5e_wXmMgnp"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceの定着には、単なる機能説明ではなく「特定業務のペイン（苦痛）を1つ確実に解決する成功体験」を最初の1ヶ月で作ることが最も重要です。私なら、全社一斉展開ではなく「一部の熱心な現場チーム（パイロット層）」に絞り、プロンプトの型（テンプレート）を提供するところから始めます。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現場の定着を実現するための3ヶ月ロードマップは以下の通りです。"
+      },
+      {
+        "type": "heading",
+        "snippet": "1ヶ月目：成功体験の創出と「型」の提供（パイロット運用）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "最初から万能なAIとして使わせようとすると失敗します。まずは業務の1シーンに限定して「これを使うと10分短縮できる」という実感を現場に与えます。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "取り組み",
+            "具体的なアクション"
+          ],
+          [
+            "対象業務の絞り込み",
+            "商談後の議事録要約、メール下書き、FAQ検索など「毎日発生し、少し面倒な作業」を1〜2個選ぶ"
+          ],
+          [
+            "チャンピオン（推進役）の選定",
+            "現場の若手や新しいツールに前向きなメンバーを数名巻き込み、先行利用してもらう"
+          ],
+          [
+            "プロンプトのテンプレート化",
+            "ゼロから指示文を考えさせず、ボタン一つやコピペで使える「指示の型」を用意する"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "取り組み"
+            },
+            {
+              "snippet": "具体的なアクション"
+            }
+          ],
+          [
+            {
+              "snippet": "対象業務の絞り込み"
+            },
+            {
+              "snippet": "商談後の議事録要約、メール下書き、FAQ検索など「毎日発生し、少し面倒な作業」を1〜2個選ぶ"
+            }
+          ],
+          [
+            {
+              "snippet": "チャンピオン（推進役）の選定"
+            },
+            {
+              "snippet": "現場の若手や新しいツールに前向きなメンバーを数名巻き込み、先行利用してもらう"
+            }
+          ],
+          [
+            {
+              "snippet": "プロンプトのテンプレート化"
+            },
+            {
+              "snippet": "ゼロから指示文を考えさせず、ボタン一つやコピペで使える「指示の型」を用意する"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "取り組み": "対象業務の絞り込み",
+            "具体的なアクション": "商談後の議事録要約、メール下書き、FAQ検索など「毎日発生し、少し面倒な作業」を1〜2個選ぶ"
+          },
+          {
+            "取り組み": "チャンピオン（推進役）の選定",
+            "具体的なアクション": "現場の若手や新しいツールに前向きなメンバーを数名巻き込み、先行利用してもらう"
+          },
+          {
+            "取り組み": "プロンプトのテンプレート化",
+            "具体的なアクション": "ゼロから指示文を考えさせず、ボタン一つやコピペで使える「指示の型」を用意する"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2ヶ月目：摩擦の解消とワークフローへの組み込み"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "使われない最大の原因は「別画面を開くのが面倒」「回答の精度がいまいち」という小さなストレスです。これを徹底的に潰します。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "動線の短縮：普段使っているSalesforceのレコード画面やSlack上から直接呼び出せるようにUI配置を見直す。"
+          },
+          {
+            "snippet": "ナレッジ（Data Cloud等）のチューニング：現場からの「この質問に答えられない」というフィードバックを週次で回収し、参照元のドキュメントやFAQを最新化する。"
+          },
+          {
+            "snippet": "成功事例の横展開：1ヶ月目に推進役が出した「1日30分残業が減った」などの具体的な成果を、社内チャットや朝礼で共有する。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3ヶ月目：習慣化と自走体制の構築"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "「使った方が楽」という状態を定着させ、管理者が手を引きながら現場主導で改善が回る仕組みを作ります。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用状況の可視化：ダッシュボードで「誰が・どのアクションを・何回使っているか」を計測し、利用率が低い部署へ個別フォローを入れる。"
+          },
+          {
+            "snippet": "プロンプト共有会の開催：現場が独自に編み出した「便利な使い方」を月1回シェアし、良いものは全社標準のテンプレートに昇格させる。"
+          },
+          {
+            "snippet": "業務ルールへの組み込み：「商談完了時はAgentforceで要約を作成してから上長に報告する」など、標準プロセスに組み込む。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "補足：定着を阻むよくある落とし穴\n「精度が100%になるまで現場に出さない」と完璧主義になると、改善サイクルが回りません。「80%の出来の下書きをAIに作らせ、人間が20%手直しするツール」として期待値を調整することが定着の鍵です。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "貴社の状況に合わせて具体的なアクションやテンプレート案を作成できますので、よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "主な利用部門（営業、カスタマーサポート、社内ヘルプデスクなど）"
+          },
+          {
+            "snippet": "現場からよく聞く「使わない理由」（精度への不満、操作がわからない、そもそも存在を忘れている等）"
+          },
+          {
+            "snippet": "連携しているツール（Slack、Teams、Data Cloudの有無など）"
+          }
+        ]
+      }
+    ]
+  }
+}

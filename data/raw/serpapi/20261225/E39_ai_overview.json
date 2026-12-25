@@ -1,0 +1,105 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f4faa2554e8e77230cf",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/je-CA_Njzyj9mAVpPkR3971ZEbAfoAEZX7ojRbkaIu4/6b2e1f4faa2554e8e77230cf.json",
+    "markdown_endpoint": "https://serpapi.com/searches/je-CA_Njzyj9mAVpPkR3971ZEbAfoAEZX7ojRbkaIu4/6b2e1f4faa2554e8e77230cf.md",
+    "created_at": "2026-12-25 07:46:23 UTC",
+    "processed_at": "2026-12-25 07:46:23 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&gl=jp&sourceid=chrome&yv=3&cs=0&ei=Th8ua5f_GJLk5NoPwZeA0QU&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Salesforce%E3%81%AE%E5%AE%9A%E7%9D%80%E5%8C%96%E3%81%8C%E9%80%B2%E3%81%BE%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1%E3%81%A8%E3%80%81%E5%85%A5%E5%8A%9B%E3%82%92%E4%BF%83%E3%81%99%E4%BB%A5%E5%A4%96%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%EF%BC%9F&mlro=0a491NbGjk_xJKg4616C1dvoEY3O36LDs3JL6XP9ky5c713vrFQW6KPuBYtwgnN_kGM1i_XmIb7mvvAK-E6SzzTPDaKokEFvcgVZNYCK-TfJLwGfgPzgh_hZ8ghDm6HcM_6c_yFRdHRo9ZxWOLGChXCeB191TL8Ii_Fbj1QHahI3l6I&mlros=B-7zwcAcb4U&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwiX3sipiO6YAxUSMlkFHcELIFoQ54gQ&vet=10ahUKEwiX3sipiO6YAxUSMlkFHcELIFoQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/je-CA_Njzyj9mAVpPkR3971ZEbAfoAEZX7ojRbkaIu4/6b2e1f4faa2554e8e77230cf.html",
+    "total_time_taken": 13.87
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "eAnQPHicjVLLkppAFF3kM7LIqnsVlRZEsKor1Sj4gHFkRjPqhsIGGwawHWBgcJlvySofkw_I16QlTiXLLPr2qXPPufdUV3_7nsan5NeHj1FZnotRr1fXdZdxztKwS3nW84vmRHtHnhY5jb4U_DWnIaZRzrOwyw8wSvGzD5moZ_inGQe3NmwqLENaYAmGMV5H2qs_OHrThZMMlnxV70MiuRvYzsfeMStHmR-kn704GBn9RdkEnz1B8FEYwBf86KdhceRiPDBloCFATGAOrlUnwBwCfQI06cpoY6CrN43Apn7ljf6NMcx3O3nXKK1dApraAgUY6F2jtUC64utksW7QAgJ0o231gS4mC4sFNPnm0vWWMW5iovzNc8tstTGGgEz-aVnAFLwIb8EszTmWfEVHy8P0OfHeFjZTVKSOUVBxcyffy6ozKeSFo25XetIM6BDJVW65T6q9ejV2Zc1OSy-Z3qHY22bzwzCrKmJ3TPXxclmvJr7NE9OqKPu6X-7Gdmd9XDj19MhWFxZ50V5j0SRTZ_TOU6nXWA_B7IHr-7ene2c6jrbj0EA6WjvaPPaswzNyZ340l1N13oYusNEZXmpK6EHZwCyneEyIwsjSJU-E-MSoyYIZxCbGw4u4HWKQAzeIO9sRd8LE4cQlsKC-FxYVVo5KX_OVQNGGGtKoDDNWNmesKLA45RhB6pch43mDi9AXX7ODJASrMBAvF21ss463chGf43t1R942j3dpYs2o6cwt7g4U5gplidF_Sbvd-AfNQ7Et8PzyZ9L9NP4NmtP18w"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforceの定着化が進まない最大の理由は、「現場のメリット（業務の効率化）よりも入力の負担が上回っていること」です。入力を促す（精神論やルール化）のではなく、 [ハイライトの開始] 「入力したくなる・入力せざるを得ない仕組み」を作ることが解決策になります [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「入力したくなる・入力せざるを得ない仕組み」を作ることが解決策になります [ハイライトの終了]"
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 定着化が進まない主な理由"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現場にメリットがない： 「上司の管理のためにデータを入れさせられている」と感じると、入力は後回しになります。"
+          },
+          {
+            "snippet": "入力項目が多すぎる： 最初から完璧なデータを求めると、1件の入力に時間がかかり現場が疲弊します。"
+          },
+          {
+            "snippet": "業務フローと分断されている： 普段使っているツール（メール、チャット、名刺管理、Excelなど）と連携しておらず、二重入力が発生しています。"
+          },
+          {
+            "snippet": "入力されたデータが活用されていない： 会議でExcelの資料が使われていたり、入力したデータに対するフィードバックがなかったりすると、入力の意味が失われます。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 「入力を促す」以外の具体的な対策"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "私なら、まず「入力項目の削減と自動化」から着手し、次に「会議での利用強制」を行います。"
+      },
+      {
+        "type": "heading",
+        "snippet": "① 入力の手間を極限まで減らす（システム改修）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "必須項目を3〜5個に絞る： 「会社名・フェーズ・金額・完了予定日」など、本当に必要な項目以外は思い切って非表示にするか、入力を任意にします。"
+          },
+          {
+            "snippet": "外部ツールと自動連携する： GmailやOutlook、Slack、Teams、名刺管理ツール（Sansanなど）と連携させ、メールや商談履歴が自動でSalesforceに記録される仕組みを作ります。"
+          },
+          {
+            "snippet": "モバイル対応・音声入力の活用： 外出先からスマホで簡単に更新できる画面レイアウト（コンパクトレイアウト）に最適化します。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "② 業務プロセスに組み込む（運用・ルール変更）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "営業会議はSalesforceの画面だけで行う： Excelでの報告資料作成を禁止し、ダッシュボードを見ながら会議を進めます。「入力していない案件＝存在しない（評価されない）」という状態を作ります。"
+          },
+          {
+            "snippet": "承認プロセスと連動させる： 見積書の発行や値引きの承認、契約書の申請などをSalesforce上のワークフローに一本化します。業務を進めるために「使わざるを得ない」状況を作ります。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "③ 現場のメリットを可視化する（価値の還元）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現場が喜ぶ機能を先に提供する： 例えば「過去の類似案件の提案書がすぐ見つかる」「失注理由が分析できて次の商談に活かせる」「日報を自動生成できる」など、営業担当者が楽になる機能を用意します。"
+          },
+          {
+            "snippet": "データに基づくフィードバックをする： マネージャーが入力された商談履歴を見て「このフェーズなら次はこれを提案しよう」と具体的なアドバイスをすることで、入力の価値を実感させます。"
+          }
+        ]
+      }
+    ]
+  }
+}

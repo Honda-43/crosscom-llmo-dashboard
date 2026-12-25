@@ -1,0 +1,238 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ba40c3a080ea8b7641c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/yE99dpQiJrtardwx_ai7qEOC7wldyOQqt-bEhQS0kQw/6b2e1ba40c3a080ea8b7641c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/yE99dpQiJrtardwx_ai7qEOC7wldyOQqt-bEhQS0kQw/6b2e1ba40c3a080ea8b7641c.md",
+    "created_at": "2026-12-25 07:30:44 UTC",
+    "processed_at": "2026-12-25 07:30:44 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/yE99dpQiJrtardwx_ai7qEOC7wldyOQqt-bEhQS0kQw/6b2e1ba40c3a080ea8b7641c.html",
+    "prettify_html_file": "https://serpapi.com/searches/yE99dpQiJrtardwx_ai7qEOC7wldyOQqt-bEhQS0kQw/6b2e1ba40c3a080ea8b7641c.prettify",
+    "total_time_taken": 6.54
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce Observabilityとは？定着と精度を測る指標はどう設計する？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce Observabilityは、SalesforceのAIエージェント（Agentforce）を本番稼働させたあとに、 [ハイライトの開始] 会話ログ・実行ステップ・稼働状況をほぼリアルタイムで監視・分析・改善するための可観測性（オブザーバビリティ）基盤 [ハイライトの終了] です。従来のシステム監視（死活・レイテンシ）に加えて、「意図を正しく汲めたか」「適切なアクションを選んだか」「業務完了まで導けたか」というエージェント固有の振る舞いを追えるのが特徴です。詳細は Agentforceオブザーバビリティ | セールスフォース・ジャパン や Understand Agentforce Observability KPIs and Tools - Salesforce Help で確認できます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 会話ログ・実行ステップ・稼働状況をほぼリアルタイムで監視・分析・改善するための可観測性（オブザーバビリティ）基盤 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforce Observabilityで押さえるべき3つの視点"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "全体把握（分析・ヘルス）：セッション数、稼働状態、エスカレーションやエラーの傾向を数値で把握する。"
+        },
+        {
+          "snippet": "深掘り（最適化・トレーシング）：ターンごとの推論・サブエージェント遷移・アクション実行を追い、インテントやセンチメントのクラスター単位でボトルネックや設定漏れを特定する。"
+        },
+        {
+          "snippet": "回答品質（スコア評価）：関連性・有用性などの品質スコアで「誤解釈」「遠回りなフロー」を検出し、トピック・指示・アクションの修正につなげる。",
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "定着と精度を測る指標の設計フレーム"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "「使われているか（定着）」と「正しく動いているか（精度）」を混ぜて追うと、“エスカレーションが減ったのに誤回答が増えている”といった見落としが起きます。以下のように4層＋ガードレールで分けるのが実務的です。"
+    },
+    {
+      "type": "heading",
+      "snippet": "1. 定着指標（使われ方・業務への組み込み）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "アクティブセッション／対象チャネルカバレッジ：想定チャネル・部署での利用広がり"
+        },
+        {
+          "snippet": "エンゲージ率（Engaged Sessions比率）：挨拶や離脱だけで終わらず、実際の業務対話に入った割合"
+        },
+        {
+          "snippet": "継続利用・リピート率：単発の物珍しさで終わらず、定常業務で再訪されているか"
+        },
+        {
+          "snippet": "部門別・ロール別の人手代替率：対象タスクのうちエージェント経由で処理された比率",
+          "reference_indexes": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 精度・タスク達成指標（正しく解けたか）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "アクション成功率（エラーなし実行率）：アクションステップがエラーなく完了したターン比率（Agentforce Observability Measure Formulas の Success Rate 系の考え方）"
+        },
+        {
+          "snippet": "タスク完遂率（FCR / 自己解決率）：再問い合わせや手戻りを伴わずに目的達成した割合"
+        },
+        {
+          "snippet": "検索・ルーティング精度：ナレッジ取得、トピック／サブエージェント選択、引数抽出の妥当性"
+        },
+        {
+          "snippet": "品質スコア（関連性・有用性）：自動評価＋サンプリング人手監査の乖離幅",
+          "reference_indexes": [
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 引き継ぎ・体験指標（CX／現場負荷）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "エスカレーション率：有人対応へ流れた割合（トピック別・時間帯別に分解して見る）"
+        },
+        {
+          "snippet": "ターン数・解決時間：目的達成までの往復回数と処理時間（短ければ良いわけではない点に注意）"
+        },
+        {
+          "snippet": "センチメント変化：会話前後のネガティブ比率・不満シグナル",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "4. ガードレール指標（止まらない・壊さない）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "例外／ツールエラー率・レイテンシ：API失敗、タイムアウト、モデル遅延"
+        },
+        {
+          "snippet": "ポリシー違反・ハルシネーション検知率：禁止アクション試行、根拠のない回答のサンプリング発生率"
+        },
+        {
+          "snippet": "コスト効率（1完了あたりコスト）：リトライやループによるトークン浪費の監視"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "運用に落とすときの設計ステップ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "トピック（業務単位）でKPIを切る：全体平均ではなく、「FAQ」「ステータス照会」「手続き起票」などアクションの重み別に目標値を分ける。"
+        },
+        {
+          "snippet": "「良いエスカレーション」を定義する：高リスク業務や本人確認が必要なケースは、無理に下げず適切なタイミングでの引き継ぎ率を正解指標にする。"
+        },
+        {
+          "snippet": "リリース前後の評価セットを固定する：本番ログのクラスター分析から失敗例を回収し、テストスイートへ還流させる。"
+        },
+        {
+          "snippet": "レビュー cadence を決める：日次／リアルタイムはヘルスとエラー、週次はクラスターと品質スコア、月次で定着率とROIを見直す。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "KPIのたたき台やダッシュボード構成まで具体化したいので、次の点を教えてください："
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "想定ユースケース（顧客サポート、社内ヘルプデスク、営業支援など）"
+        },
+        {
+          "snippet": "主語となる対象（エンドユーザー向けか、オペレーター／社員の業務補助か）"
+        },
+        {
+          "snippet": "重視するゴール（コスト削減、対応スピード、品質・コンプライアンス順守のどれが最優先か）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforceオブザーバビリティ | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/observability/",
+      "snippet": "Agentforceのあらゆるインタラクションを分析 Agentforceセッションの追跡 すべてのAgentforceセッションを詳細に調査し …",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm3f_C_8M6Zq9twt-zBCVsCGuujtU_Z77qnT_BREbV-dCQvR6AtT6GXqiLIFmairOoLg5JgTuL3H8KqgPtOTPaP-0OsbIZl5wmwT9k"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Observability完全ガイド｜エージェント品質を改善する",
+      "link": "https://zenn.dev/pacific_creator/articles/5813ac7a23732a",
+      "snippet": "Agent Health Monitoring:稼働状態を常時把握する",
+      "source": "Zenn",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvnalRJXcf_IOJ1ZR0RhixtJVtjq8V-4Wzvy5mAnV6xCqZcM9awaTkvIhOZcjscvQfYCoFsLzGdGgt3HP3Z_QwLXT5AZxeYrjIXdek"
+    },
+    {
+      "index": 2,
+      "title": "Understand Agentforce Observability KPIs and Tools - Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agentforce_understand_observability_kpis_and_tools.htm&language=en_US&type=5",
+      "snippet": "The primary workspace for iterative agent development and testing. Run conversations in Simulate mode without writing data, or Live Test mode against real data end...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 3,
+      "title": "Agentforce Observability Measure Formulas",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_agent_analytics_measure_formulas.htm&language=en_US&type=5",
+      "snippet": "Shows the share of engaged sessions that are escalated. Shows the share of turn interactions that include an action step without an error. Counts unique turn inter...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce Observabilityは、SalesforceのAIエージェント（Agentforce）を本番稼働させたあとに、 \\[ハイライトの開始\\] 会話ログ・実行ステップ・稼働状況をほぼリアルタイムで監視・分析・改善するための可観測性（オブザーバビリティ）基盤 \\[ハイライトの終了\\] です。従来のシステム監視（死活・レイテンシ）に加えて、「意図を正しく汲めたか」「適切なアクションを選んだか」「業務完了まで導けたか」というエージェント固有の振る舞いを追えるのが特徴です。詳細は Agentforceオブザーバビリティ \\| セールスフォース・ジャパン や Understand Agentforce Observability KPIs and Tools \\- Salesforce Help で確認できます。 [0] [1] [2]\n\n### Agentforce Observabilityで押さえるべき3つの視点\n\n- 全体把握（分析・ヘルス）：セッション数、稼働状態、エスカレーションやエラーの傾向を数値で把握する。\n- 深掘り（最適化・トレーシング）：ターンごとの推論・サブエージェント遷移・アクション実行を追い、インテントやセンチメントのクラスター単位でボトルネックや設定漏れを特定する。\n- 回答品質（スコア評価）：関連性・有用性などの品質スコアで「誤解釈」「遠回りなフロー」を検出し、トピック・指示・アクションの修正につなげる。 [0] [1] [2] [3]\n\n### 定着と精度を測る指標の設計フレーム\n\n「使われているか（定着）」と「正しく動いているか（精度）」を混ぜて追うと、“エスカレーションが減ったのに誤回答が増えている”といった見落としが起きます。以下のように4層＋ガードレールで分けるのが実務的です。\n\n### 1. 定着指標（使われ方・業務への組み込み）\n\n- アクティブセッション／対象チャネルカバレッジ：想定チャネル・部署での利用広がり\n- エンゲージ率（Engaged Sessions比率）：挨拶や離脱だけで終わらず、実際の業務対話に入った割合\n- 継続利用・リピート率：単発の物珍しさで終わらず、定常業務で再訪されているか\n- 部門別・ロール別の人手代替率：対象タスクのうちエージェント経由で処理された比率 [3]\n\n### 2. 精度・タスク達成指標（正しく解けたか）\n\n- アクション成功率（エラーなし実行率）：アクションステップがエラーなく完了したターン比率（Agentforce Observability Measure Formulas の Success Rate 系の考え方）\n- タスク完遂率（FCR / 自己解決率）：再問い合わせや手戻りを伴わずに目的達成した割合\n- 検索・ルーティング精度：ナレッジ取得、トピック／サブエージェント選択、引数抽出の妥当性\n- 品質スコア（関連性・有用性）：自動評価＋サンプリング人手監査の乖離幅 [0] [2] [3]\n\n### 3. 引き継ぎ・体験指標（CX／現場負荷）\n\n- エスカレーション率：有人対応へ流れた割合（トピック別・時間帯別に分解して見る）\n- ターン数・解決時間：目的達成までの往復回数と処理時間（短ければ良いわけではない点に注意）\n- センチメント変化：会話前後のネガティブ比率・不満シグナル [0] [3]\n\n### 4. ガードレール指標（止まらない・壊さない）\n\n- 例外／ツールエラー率・レイテンシ：API失敗、タイムアウト、モデル遅延\n- ポリシー違反・ハルシネーション検知率：禁止アクション試行、根拠のない回答のサンプリング発生率\n- コスト効率（1完了あたりコスト）：リトライやループによるトークン浪費の監視\n\n### 運用に落とすときの設計ステップ\n\n- トピック（業務単位）でKPIを切る：全体平均ではなく、「FAQ」「ステータス照会」「手続き起票」などアクションの重み別に目標値を分ける。\n- 「良いエスカレーション」を定義する：高リスク業務や本人確認が必要なケースは、無理に下げず適切なタイミングでの引き継ぎ率を正解指標にする。\n- リリース前後の評価セットを固定する：本番ログのクラスター分析から失敗例を回収し、テストスイートへ還流させる。\n- レビュー cadence を決める：日次／リアルタイムはヘルスとエラー、週次はクラスターと品質スコア、月次で定着率とROIを見直す。 [0] [1] [2]\n\nKPIのたたき台やダッシュボード構成まで具体化したいので、次の点を教えてください：\n\n- 想定ユースケース（顧客サポート、社内ヘルプデスク、営業支援など）\n- 主語となる対象（エンドユーザー向けか、オペレーター／社員の業務補助か）\n- 重視するゴール（コスト削減、対応スピード、品質・コンプライアンス順守のどれが最優先か）\n\n\n### References\n\n[0] [Agentforceオブザーバビリティ \\| セールスフォース・ジャパン](https://www.salesforce.com/jp/agentforce/observability/) — Agentforceのあらゆるインタラクションを分析 Agentforceセッションの追跡 すべてのAgentforceセッションを詳細に調査し …\n\n[1] [Agentforce Observability完全ガイド｜エージェント品質を改善する](https://zenn.dev/pacific_creator/articles/5813ac7a23732a) — Agent Health Monitoring:稼働状態を常時把握する\n\n[2] [Understand Agentforce Observability KPIs and Tools \\- Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.agentforce_understand_observability_kpis_and_tools.htm&language=en_US&type=5) — The primary workspace for iterative agent development and testing. Run conversations in Simulate mode without writing data, or Live Test mode against real data end...\n\n[3] [Agentforce Observability Measure Formulas](https://help.salesforce.com/s/articleView?id=ai.generative_ai_agent_analytics_measure_formulas.htm&language=en_US&type=5) — Shows the share of engaged sessions that are escalated. Shows the share of turn interactions that include an action step without an error. Counts unique turn inter...\n"
+}

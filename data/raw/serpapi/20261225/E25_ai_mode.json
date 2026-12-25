@@ -1,0 +1,218 @@
+{
+  "search_metadata": {
+    "id": "6b2e1de635db2b68742bcc42",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/I4aC0Dl5o9Jt-vo4_smjQDOaKadT8J4mD4pnyFjJFNM/6b2e1de635db2b68742bcc42.json",
+    "markdown_endpoint": "https://serpapi.com/searches/I4aC0Dl5o9Jt-vo4_smjQDOaKadT8J4mD4pnyFjJFNM/6b2e1de635db2b68742bcc42.md",
+    "created_at": "2026-12-25 07:40:22 UTC",
+    "processed_at": "2026-12-25 07:40:22 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+for+Marketing%E3%81%A7%E4%BD%95%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E5%96%B6%E6%A5%AD%E3%81%B8%E3%81%AE%E5%BC%95%E3%81%8D%E6%B8%A1%E3%81%97%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/I4aC0Dl5o9Jt-vo4_smjQDOaKadT8J4mD4pnyFjJFNM/6b2e1de635db2b68742bcc42.html",
+    "prettify_html_file": "https://serpapi.com/searches/I4aC0Dl5o9Jt-vo4_smjQDOaKadT8J4mD4pnyFjJFNM/6b2e1de635db2b68742bcc42.prettify",
+    "total_time_taken": 3.33
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce for Marketingで何を任せられる？営業への引き渡しはどう設計する？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce for Marketingでは、キャンペーンの企画・作成から配信準備、セグメント案出しなどの実務をAIエージェントに任せつつ、ブランド毀損リスクや最終判断は人が握る分担が基本です。営業への引き渡しは、単なるスコア到達ではなく [ハイライトの開始] 「商談化の根拠（会話履歴・同意・対象範囲）」をセットでCRMに渡す設計 [ハイライトの終了] にすると現場が回ります。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「商談化の根拠（会話履歴・同意・対象範囲）」をセットでCRMに渡す設計 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "任せられること／任せない方がいいこと"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "区分",
+          "主な領域・具体例"
+        ],
+        [
+          "任せやすい領域",
+          "・キャンペーン作成（企画たたき、セグメント抽出案、文面・LP下書き、ジャーニー骨子などの工程支援）・チャネル展開のたたき台（メール、LP、外部連携向け文案など）・配信後の振り返り・改善案の抽出（レポート要約、次施策の仮説出し）"
+        ],
+        [
+          "人が残すべき領域",
+          "・ブランド表現や法務・コンプライアンスの最終承認（誤情報・誇張のチェック）・配信停止／同意（オプトアウト）や権限・データガバナンスのルール決定・大型案件の価格交渉や例外対応など、関係性前提の意思決定"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "区分"
+          },
+          {
+            "snippet": "主な領域・具体例"
+          }
+        ],
+        [
+          {
+            "snippet": "任せやすい領域"
+          },
+          {
+            "snippet": "・キャンペーン作成（企画たたき、セグメント抽出案、文面・LP下書き、ジャーニー骨子などの工程支援）・チャネル展開のたたき台（メール、LP、外部連携向け文案など）・配信後の振り返り・改善案の抽出（レポート要約、次施策の仮説出し）"
+          }
+        ],
+        [
+          {
+            "snippet": "人が残すべき領域"
+          },
+          {
+            "snippet": "・ブランド表現や法務・コンプライアンスの最終承認（誤情報・誇張のチェック）・配信停止／同意（オプトアウト）や権限・データガバナンスのルール決定・大型案件の価格交渉や例外対応など、関係性前提の意思決定"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "区分": "任せやすい領域",
+          "主な領域_具体例": "・キャンペーン作成（企画たたき、セグメント抽出案、文面・LP下書き、ジャーニー骨子などの工程支援）・チャネル展開のたたき台（メール、LP、外部連携向け文案など）・配信後の振り返り・改善案の抽出（レポート要約、次施策の仮説出し）"
+        },
+        {
+          "区分": "人が残すべき領域",
+          "主な領域_具体例": "・ブランド表現や法務・コンプライアンスの最終承認（誤情報・誇張のチェック）・配信停止／同意（オプトアウト）や権限・データガバナンスのルール決定・大型案件の価格交渉や例外対応など、関係性前提の意思決定"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "※具体的なエージェント機能や従量課金（会話単位の考え方など）は契約プランや実装範囲で変わるため、導入時は対象ユースケースとガードレールを先に決めるのが安全です。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "営業への引き渡し設計（5つのパーツ）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "引き渡しトリガー（MQL/SQLの二重条件）",
+          "list": [
+            {
+              "snippet": "行動・スコアだけでなく、「直近の意図（資料請求・価格問い合わせ・高エンゲージメント）」と「対象外条件（競合・既存担当あり・学生等）」を組み合わせてノイズを減らします。"
+            }
+          ]
+        },
+        {
+          "snippet": "文脈パック（引き渡し情報）の標準化",
+          "list": [
+            {
+              "snippet": "営業が架電前に1分で状況を掴めるよう、①閲覧・反応履歴、②エージェントとのやり取り要約、③想定課題・興味製品、④希望連絡手段をCRM（Sales Cloud等）の項目またはメモに自動集約します。",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "snippet": "ルーティングとSLA（初動ルール）",
+          "list": [
+            {
+              "snippet": "事業部・地域・企業規模・担当有無でアサイン先を振り分け、「通知から何時間以内に一次連絡するか（例：ホットは当日中）」と、未対応時のエスカレーション先を定義します。"
+            }
+          ]
+        },
+        {
+          "snippet": "ナーチャリング戻し（失注・時期尚早のループ）",
+          "list": [
+            {
+              "snippet": "営業が「まだ早い」と判断したリードを放置せず、理由タグ（予算未定・時期未定・決裁者不在）に応じてマーケティング側へ戻し、再加熱したら再通知する仕組みを作ります。"
+            }
+          ]
+        },
+        {
+          "snippet": "フィードバックループ（品質改善）",
+          "list": [
+            {
+              "snippet": "営業側の「架電不能・要件不一致・商談化」の理由をマーケ側へ返し、セグメント条件やエージェントの質問設計（ヒアリング項目）を定期チューニングします。",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "導入時に詰まりやすいポイント"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "ID・同意データの分断：CRM・Web行動・配信基盤の統合やオプトアウト同期があいまいだと、誤送信や二重架電が起きます。"
+        },
+        {
+          "snippet": "「丸投げ」による品質低下：最初は社内レビューを挟む運用から始め、精度と承認フローを固めてから自動化範囲を広げる方が定着しやすいです。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "現在の状況に合わせて引き渡し要件を具体化できます。よろしければ次を教えてください:"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "BtoB / BtoC の別と主な商材単価"
+        },
+        {
+          "snippet": "連携先の CRM・MA構成（例：Sales Cloud、Account Engagement / Marketing Cloud、Data 360 など）"
+        },
+        {
+          "snippet": "営業側の インサイドセールス有無 と現在の引き渡し基準"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce Marketing／Marketing Cloud構築・活用支援",
+      "link": "https://deca.marketing/partner/salesforce/agentforce-marketing/",
+      "snippet": "AIによるキャンペーン企画、コンテンツ制作、顧客セグメント作成、配信、分析・改善を、顧客データとSalesforce上でつなぎます。",
+      "source": "deca.marketing",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://deca.marketing&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxiHXh3Z4ePoksZb3lFy1vNDqVt1mw435fb9wcuPM4a7p-tDQ-nqt_j5adcQ4Ckkt-oQf1DdtkhvYwdGY0vikJTS2ieF1_wca-kxxd"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce for Marketingとは？任せる範囲と営業への引き渡し ...",
+      "link": "https://cross-com.jp/agentforce-marketing/",
+      "snippet": "Agentforce for Marketingとは、マーケティング部門向けのAIエージェントです。Campaign Creationで担う4つの工程、任せない3つの領域、1会話240円からの費用の考え方",
+      "source": "cross-com.jp",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce for Marketingでは、キャンペーンの企画・作成から配信準備、セグメント案出しなどの実務をAIエージェントに任せつつ、ブランド毀損リスクや最終判断は人が握る分担が基本です。営業への引き渡しは、単なるスコア到達ではなく \\[ハイライトの開始\\] 「商談化の根拠（会話履歴・同意・対象範囲）」をセットでCRMに渡す設計 \\[ハイライトの終了\\] にすると現場が回ります。 [0] [1]\n\n### 任せられること／任せない方がいいこと\n\n| 区分 | 主な領域・具体例 |\n| --- | --- |\n| 任せやすい領域 | ・キャンペーン作成（企画たたき、セグメント抽出案、文面・LP下書き、ジャーニー骨子などの工程支援）・チャネル展開のたたき台（メール、LP、外部連携向け文案など）・配信後の振り返り・改善案の抽出（レポート要約、次施策の仮説出し） |\n| 人が残すべき領域 | ・ブランド表現や法務・コンプライアンスの最終承認（誤情報・誇張のチェック）・配信停止／同意（オプトアウト）や権限・データガバナンスのルール決定・大型案件の価格交渉や例外対応など、関係性前提の意思決定 |\n\n※具体的なエージェント機能や従量課金（会話単位の考え方など）は契約プランや実装範囲で変わるため、導入時は対象ユースケースとガードレールを先に決めるのが安全です。 [0] [1]\n\n### 営業への引き渡し設計（5つのパーツ）\n\n- 引き渡しトリガー（MQL/SQLの二重条件）\n  - 行動・スコアだけでなく、「直近の意図（資料請求・価格問い合わせ・高エンゲージメント）」と「対象外条件（競合・既存担当あり・学生等）」を組み合わせてノイズを減らします。\n- 文脈パック（引き渡し情報）の標準化 [0] [1]\n  - 営業が架電前に1分で状況を掴めるよう、①閲覧・反応履歴、②エージェントとのやり取り要約、③想定課題・興味製品、④希望連絡手段をCRM（Sales Cloud等）の項目またはメモに自動集約します。 [0] [1]\n- ルーティングとSLA（初動ルール）\n  - 事業部・地域・企業規模・担当有無でアサイン先を振り分け、「通知から何時間以内に一次連絡するか（例：ホットは当日中）」と、未対応時のエスカレーション先を定義します。\n- ナーチャリング戻し（失注・時期尚早のループ）\n  - 営業が「まだ早い」と判断したリードを放置せず、理由タグ（予算未定・時期未定・決裁者不在）に応じてマーケティング側へ戻し、再加熱したら再通知する仕組みを作ります。\n- フィードバックループ（品質改善） [0]\n  - 営業側の「架電不能・要件不一致・商談化」の理由をマーケ側へ返し、セグメント条件やエージェントの質問設計（ヒアリング項目）を定期チューニングします。 [0]\n\n### 導入時に詰まりやすいポイント\n\n- ID・同意データの分断：CRM・Web行動・配信基盤の統合やオプトアウト同期があいまいだと、誤送信や二重架電が起きます。\n- 「丸投げ」による品質低下：最初は社内レビューを挟む運用から始め、精度と承認フローを固めてから自動化範囲を広げる方が定着しやすいです。 [0]\n\n現在の状況に合わせて引き渡し要件を具体化できます。よろしければ次を教えてください:\n\n- BtoB / BtoC の別と主な商材単価\n- 連携先の CRM・MA構成（例：Sales Cloud、Account Engagement / Marketing Cloud、Data 360 など）\n- 営業側の インサイドセールス有無 と現在の引き渡し基準\n\n\n### References\n\n[0] [Agentforce Marketing／Marketing Cloud構築・活用支援](https://deca.marketing/partner/salesforce/agentforce-marketing/) — AIによるキャンペーン企画、コンテンツ制作、顧客セグメント作成、配信、分析・改善を、顧客データとSalesforce上でつなぎます。\n\n[1] [Agentforce for Marketingとは？任せる範囲と営業への引き渡し ...](https://cross-com.jp/agentforce-marketing/) — Agentforce for Marketingとは、マーケティング部門向けのAIエージェントです。Campaign Creationで担う4つの工程、任せない3つの領域、1会話240円からの費用の考え方\n"
+}

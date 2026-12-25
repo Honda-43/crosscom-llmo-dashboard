@@ -1,0 +1,383 @@
+{
+  "search_metadata": {
+    "id": "6b2e1cfce7b2d31871f474b6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/gMtSLJLQc9rHVsWNcLYNsudeF1yf1Mo5R927PXwXvag/6b2e1cfce7b2d31871f474b6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/gMtSLJLQc9rHVsWNcLYNsudeF1yf1Mo5R927PXwXvag/6b2e1cfce7b2d31871f474b6.md",
+    "created_at": "2026-12-25 07:36:28 UTC",
+    "processed_at": "2026-12-25 07:36:28 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&hl=ja&source=chrome.ob&gl=jp&yv=3&cs=0&ei=-xwua6iBMJijqtsPvuu2oA8&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%A8ChatGPT%E3%83%BBMicrosoft+Copilot%E3%81%AF%E4%BD%95%E3%81%8C%E9%81%95%E3%81%86%EF%BC%9F%E5%96%B6%E6%A5%AD%E9%83%A8%E9%96%80%E3%81%A7%E4%BD%BF%E3%81%86%E3%81%AA%E3%82%89%E3%81%A9%E3%82%8C%EF%BC%9F&mlro=0a4ada3F4Ks5H2MCRdeLmIZDXeNo92CL31hZcyLvYzYZtD7HPKVV304fK6exR_naZAARd4kkAQbtaooAIwB9w3hm4wAJ3Yd3RNQFYM2_4v1l4_GSFSLqh1p1tO9ti9RkZWEkwMt9YukJQ78k6WPem-mA-EtcAlz3aNOmerAMabl1vPo&mlros=v5NaMxk0PQw&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjo6oOOhu6YAxWYkWoFHb61DfQQ54gQ&vet=10ahUKEwjo6oOOhu6YAxWYkWoFHb61DfQQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/gMtSLJLQc9rHVsWNcLYNsudeF1yf1Mo5R927PXwXvag/6b2e1cfce7b2d31871f474b6.html",
+    "total_time_taken": 9.6
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "eoRjLnicjZJPcpswGMUXnekpupU2jf9gZAye0XQ-sB3H_3HauHjDyCADASwbZLCzzFm66mF6gJ6iRyhx4rbLLjR6-n1v3tNo9PwtiXbxz3fvQyn3ebfRKMuyHggRJLzuibTB8vPOa2xFkmde-CkXx8zjkU-9MBMpx2FCHxl-pW-sLjY4qPAenwuqYi-nTcwjWjuVR6ZF5nQUPR5kviiOx5YAHV_yqbtNZTdlfnLjRn7XbI3k2b9xKyC63McHCgHfya2oWlBfRbqCQLdCJm8Xny9nFZnmNPIykYut_GiJfZQIeXUOUJ8gs4eM9hvRLdQ3XsRfoqH-AJkWMipzGxkaMiuiIWgj6F3MatX4IqqR3rwmd96SzcE_Oa8juIgW0o0rMa7E-tOF0yQTtMkI85k6IOO8PWxNraXPJ-nduveVz4TRsiaqEq6986Rwnpy17HWGi_HDg9ok27HGT0t3x9YAS5_EMdgbyYSAu9I0SjVMSQkj1fHV5cweONOWSwolIe7t_eB-cgiVvSLnhoyMZbxe9eNyKg3nGI_sjh5rqwVPaynU-tKD5Ells3nKM5iyTaIUC3G5dE6L9oxNT3FzYZc4zTxqAZAAZjasABiYVXdgwhjM5aHaJ2DCRphgDx2we0G1BNiAc4-5PC8o2ZKWzohP9I6u6J6K00Ce95QQnO8yqmCPSR6I7ExzzqpfWFOaCi64X71c-GXcLx-FJubz8Kg5cFo58UoMhhtN6W1tu00Cu3JKqvyXtV6PvnsZr9p8l8kfcf3Dr99yb_fx"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "営業部門で使うなら、 [ハイライトの開始] すでにSalesforceを本格運用しているなら「Agentforce」、日々のメール・会議・資料作成を効率化したいなら「Microsoft Copilot」、まずは低コストで幅広い営業企画や調査に使いたいなら「ChatGPT」 [ハイライトの終了] を選ぶのが最適です。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/how-it-works/"
+          },
+          {
+            "text": "Microsoft Copilot",
+            "link": "https://www.microsoft.com/ja-jp/copilot"
+          },
+          {
+            "text": "ChatGPT",
+            "link": "https://openai.com/ja-JP/index/chatgpt/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] すでにSalesforceを本格運用しているなら「Agentforce」、日々のメール・会議・資料作成を効率化したいなら「Microsoft Copilot」、まずは低コストで幅広い営業企画や調査に使いたいなら「ChatGPT」 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "この3つの最大の違いは、「AIがどこに組み込まれていて、何を実行できるか（自律性・連携先）」にあります。",
+        "reference_indexes": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3つのツールの違い比較"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "比較項目",
+            "Agentforce（Salesforce）",
+            "Microsoft Copilot",
+            "ChatGPT（OpenAI）"
+          ],
+          [
+            "役割のイメージ",
+            "CRM内で自律的に動く「デジタル営業担当」",
+            "Office作業を横で助ける「優秀なアシスタント」",
+            "ツールに縛られない「万能な相談役・壁打ち相手」"
+          ],
+          [
+            "主な連携先",
+            "Salesforce（SFA/CRM）、Data Cloud",
+            "Teams、Outlook、Word、Excel、PowerPoint",
+            "単体で完結（特定のソフトに依存しない）"
+          ],
+          [
+            "できること（自律性）",
+            "顧客データの読み取りから、CRMの更新・リード対応・商談フォローまで自動実行",
+            "会議の議事録作成、メール下書き、資料の要約など人の作業を補助",
+            "提案のアイデア出し、競合調査、文章作成、データ分析など汎用的な知的作業"
+          ],
+          [
+            "導入のハードル",
+            "高い（Salesforceのデータ整備や管理者の設定が必要）",
+            "低い（Microsoft 365を使っていればすぐ馴染む）",
+            "非常に低い（アカウント発行ですぐ使える）"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "比較項目"
+            },
+            {
+              "snippet": "Agentforce（Salesforce）"
+            },
+            {
+              "snippet": "Microsoft Copilot"
+            },
+            {
+              "snippet": "ChatGPT（OpenAI）"
+            }
+          ],
+          [
+            {
+              "snippet": "役割のイメージ"
+            },
+            {
+              "snippet": "CRM内で自律的に動く「デジタル営業担当」"
+            },
+            {
+              "snippet": "Office作業を横で助ける「優秀なアシスタント」"
+            },
+            {
+              "snippet": "ツールに縛られない「万能な相談役・壁打ち相手」"
+            }
+          ],
+          [
+            {
+              "snippet": "主な連携先"
+            },
+            {
+              "snippet": "Salesforce（SFA/CRM）、Data Cloud"
+            },
+            {
+              "snippet": "Teams、Outlook、Word、Excel、PowerPoint"
+            },
+            {
+              "snippet": "単体で完結（特定のソフトに依存しない）"
+            }
+          ],
+          [
+            {
+              "snippet": "できること（自律性）"
+            },
+            {
+              "snippet": "顧客データの読み取りから、CRMの更新・リード対応・商談フォローまで自動実行"
+            },
+            {
+              "snippet": "会議の議事録作成、メール下書き、資料の要約など人の作業を補助"
+            },
+            {
+              "snippet": "提案のアイデア出し、競合調査、文章作成、データ分析など汎用的な知的作業"
+            }
+          ],
+          [
+            {
+              "snippet": "導入のハードル"
+            },
+            {
+              "snippet": "高い（Salesforceのデータ整備や管理者の設定が必要）"
+            },
+            {
+              "snippet": "低い（Microsoft 365を使っていればすぐ馴染む）"
+            },
+            {
+              "snippet": "非常に低い（アカウント発行ですぐ使える）"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "比較項目": "役割のイメージ",
+            "agentforce_salesforce": "CRM内で自律的に動く「デジタル営業担当」",
+            "microsoft_copilot": "Office作業を横で助ける「優秀なアシスタント」",
+            "chat_gpt_open_ai": "ツールに縛られない「万能な相談役・壁打ち相手」"
+          },
+          {
+            "比較項目": "主な連携先",
+            "agentforce_salesforce": "Salesforce（SFA/CRM）、Data Cloud",
+            "microsoft_copilot": "Teams、Outlook、Word、Excel、PowerPoint",
+            "chat_gpt_open_ai": "単体で完結（特定のソフトに依存しない）"
+          },
+          {
+            "比較項目": "できること（自律性）",
+            "agentforce_salesforce": "顧客データの読み取りから、CRMの更新・リード対応・商談フォローまで自動実行",
+            "microsoft_copilot": "会議の議事録作成、メール下書き、資料の要約など人の作業を補助",
+            "chat_gpt_open_ai": "提案のアイデア出し、競合調査、文章作成、データ分析など汎用的な知的作業"
+          },
+          {
+            "比較項目": "導入のハードル",
+            "agentforce_salesforce": "高い（Salesforceのデータ整備や管理者の設定が必要）",
+            "microsoft_copilot": "低い（Microsoft 365を使っていればすぐ馴染む）",
+            "chat_gpt_open_ai": "非常に低い（アカウント発行ですぐ使える）"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "営業部門での選び方・使い分け"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "私であれば、自社のIT環境と「営業のどこを楽にしたいか」に合わせて次のように選びます。"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. Agentforce を選ぶべきケース"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "条件： すでにSalesforceに顧客データや商談履歴が集約されている企業。"
+          },
+          {
+            "snippet": "向いている業務： インバウンドリードの自動一次対応、商談後のCRMデータ自動更新、過去の取引データに基づいた次のアクション提案と実行。"
+          },
+          {
+            "snippet": "注意点： 導入コストが高めで、社内のCRMデータが散らかっていると期待通りの精度が出ないため、事前のデータ整備が欠かせません。",
+            "reference_indexes": [
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Microsoft Copilot を選ぶべきケース"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "条件： 普段の業務でTeams・Outlook・Excel・PowerPointを日常的に使っている企業。"
+          },
+          {
+            "snippet": "向いている業務： Teams商談の自動議事録とネクストアクション抽出、過去のメールや社内資料を参照した提案書（PowerPoint）のたたき台作成、顧客へのフォローメール作成。"
+          },
+          {
+            "snippet": "注意点： あくまで「人間の作業をスピードアップさせる」ツールであり、CRMの複雑な自動更新などをさせるには別途「Copilot Studio」での構築が必要です。",
+            "reference_indexes": [
+              2,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. ChatGPT（法人向けプラン）を選ぶべきケース"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "条件： 特定のツールに縛られず、まずは営業全体の生産性を底上げしたい企業。"
+          },
+          {
+            "snippet": "向いている業務： 訪問前の企業リサーチ・課題仮説の壁打ち、トークスクリプト作成、失注理由の分析など。"
+          },
+          {
+            "snippet": "注意点： 社内データやCRMと自動でつながるわけではないため、個々の営業担当者がプロンプト（指示文）を工夫したり、情報を入力したりする手間が発生します。",
+            "reference_indexes": [
+              1,
+              2,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "おすすめの導入ステップ"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "迷った場合は、「まずChatGPT（または既存のMicrosoft環境があればCopilot）で個人の提案・事務作業を時短し、CRMの入力負荷やリード対応の自動化まで踏み込みたくなったらAgentforceを検討する」という順番が最も失敗が少なく現実的です。",
+        "reference_indexes": [
+          2,
+          6
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より具体的な選定や構成を提案できますので、よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現在お使いのSFA/CRM（Salesforce、HubSpot、Excel管理など）"
+          },
+          {
+            "snippet": "日常の業務ツール（Microsoft 365 または Google Workspace）"
+          },
+          {
+            "snippet": "一番解決したい営業の課題（CRM入力の手間、資料作成の時間、リード対応の遅れなど）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce vs. Microsoft Copilot (2026) | SkySync — The AI-ROI Firm",
+        "link": "https://www.skysync.nyc/guides/agentforce-vs-microsoft-copilot",
+        "snippet": "# Agentforce vs. Microsoft Copilot They sound similar but solve different problems. Agentforce builds autonomous agents that take actions across your CRM and data",
+        "source": "www.skysync.nyc",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.skysync.nyc&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyZ9bENlxVs5uEeDIC4uBPxzMTeQCbZiDOnfnrDvXZ9GgWhpK1cK9ic7ViUb9bWFTmaepyh8qOvBsFdT6wlKkz-wROEpcRq9G-cej5n2k"
+      },
+      {
+        "index": 1,
+        "title": "Best AI Tools for B2B Sales Teams in 2026 | Clustr",
+        "link": "https://getclustr.ai/blog/best-ai-tools-for-sales-teams",
+        "snippet": "# At a glance | Tool | Best for | Price (as of Oct 2026) | Watch out for | | --- | --- | --- | --- | | General assistant (ChatGPT, Claude, Copilot) | Account resea...",
+        "source": "getclustr.ai",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://getclustr.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5C3JXmRtGXsFd5piFgtP8X5GIHthwKo3fkKNLd8qs8rN1UsZ4O0FWqDEEF7FrJXk6v5cS9IbhvqZVTGPTdQ1CQHF5Xw"
+      },
+      {
+        "index": 2,
+        "title": "【2026年最新】ChatGPT・Copilot・Gemini比較｜法人の違い ...",
+        "link": "https://horiemon.ai/school/column/chatgpt-copilot-gemini-hikaku/",
+        "snippet": "## 3つの違いは「頭の良さ」より「どこにつながっているか」 | | ChatGPT | Microsoft Copilot | Gemini | Claude | | --- | --- | --- | --- | --- | | 作っている会社 | OpenAI | Microsoft | Google | Anthro...",
+        "source": "ホリエモンAI学校",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://horiemon.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8Nc6vd6yK0MZ_OrNvyhDlpYVsBMgBBKQJPIsWM6qkV-DYWjwCc3zapvcnrd08G8yzhC5EP94-XgGxkQfWCLbX5TM9K6RUU8rxuzxnILA"
+      },
+      {
+        "index": 3,
+        "title": "Salesforce Agentforce Features: 2026 Capabilities Guide",
+        "link": "https://unboxx.io/articles/salesforce-agentforce-features",
+        "snippet": "# Salesforce Success Plan: What a Global Rollout Needs Key Takeaways Salesforce Agentforce features fall into seven groups, from agent building to monitoring. Agen...",
+        "source": "Unboxx",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unboxx.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Best AI Agent Builder Platforms in 2026 (Ranked Honestly)",
+        "link": "https://dapta.ai/blog-posts/best-ai-agent-platforms-2026/",
+        "snippet": "# Honorable mention: Salesforce Agentforce We left Salesforce Agentforce off the top six on purpose, but it deserves a mention because the numbers are real. It cro...",
+        "source": "Dapta AI",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://dapta.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRLz7_yglj6nf5vDmfOHiHiR2PzF-4hvub03Oks8at22dCPEBVlBah08nW8VVKjQRcg_676pMlkxYUDFGQAhjPF4W3UnO_jCflRMI_jEU"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce Versus Microsoft Copilot | TELUS Digital",
+        "link": "https://www.telusdigital.com/insights/customer-experience/article/agentforce-vs-microsoft-copilot",
+        "snippet": "# Use cases for Agentforce and Microsoft Copilot Agentforce versus Microsoft Copilot: the comparison chart Dimension Agentforce Microsoft Copilot Architectural fou...",
+        "source": "TELUS Digital",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.telusdigital.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIjA5u_Fqxnw-HtglvUqaVT97opwq38RT8EDXQko79Mpv4KnqLTqC6i6JbHbZqQbOnshY14eGYrI-tCGoKK59ZaxAeQJDToggaZ7YTg6g"
+      },
+      {
+        "index": 6,
+        "title": "Copilot Studio・Dify・ChatGPTの違い｜社内AIエージェント ...",
+        "link": "https://catorce.jp/st/knowledge-copilot-dify-chatgpt",
+        "snippet": "## そもそも社内AIエージェントとは？ 例えば営業支援AIエージェントなら、顧客名と商談テーマの入力 → 過去の商談履歴や提案書を検索 → 顧客課題と類似事例を整理 → 商談アジェンダ作成 → 提案書のたたき台作成 → 商談後の議事録作成 → CRMへ活動履歴を登録 → フォローメールの下書き、という動きが考えられます。 ...",
+        "source": "カトルセ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://catorce.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREEeeqATj4rw5nLtI5NyAUWAlqIFrAkrdbnCrOtaa5hIFTghUoeMGJByS_YXN9JocilPyfa_takeKU6fHWIttA-FN5u2auzja_DGUeW88"
+      },
+      {
+        "index": 7,
+        "title": "CopilotとChatGPT、ビジネスに最適なAIはどっち？",
+        "link": "https://jp.ext.hp.com/techdevice/casestudy/ai_explained_05/",
+        "snippet": "## 【一目でわかる】CopilotとChatGPTの違い | 項目 | Microsoft Copilot | OpenAI ChatGPT | | --- | --- | --- | | 開発元 | Microsoft社（OpenAI技術提携） | OpenAI社 | | 基盤モデル | GPTモデル（Microsoft...",
+        "source": "HP",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://jp.ext.hp.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU3TPkDjhHe47isRI0EugJU1S9Jae3jq_LzYqqo4HbWU00rj0jDkuaBVGRV0qohm-7xWPq9v1RCUwBE834bbNia2UFLtJkTnnxz8KSj_4"
+      },
+      {
+        "index": 8,
+        "title": "【2026年版】主要生成AI比較｜ChatGPT・Gemini・Claude ...",
+        "link": "https://www.ntt.com/bizon/ai-compare.html",
+        "snippet": "##### 大きく変わらない普遍的なポイントです * 4サービスの強みを「型」で直感理解する 4つの生成AIを「型（キャラクター）」で捉える 各AIの得意領域の傾向をキャラクターで表現したものです。性能の優劣を断定するものではありません。 ChatGPT 万能の発想支援役 発想 汎用対話 GPTs連携 壁打ち オフィスソフト...",
+        "source": "NTTドコモビジネス",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.ntt.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8wPfzDK5wNxu0wVykmGO6-RQdPzxhcCPdjbZRf5RgGCKjDAYp7yRoxL9s-ZTHvk4Axcz5zIMlYDg_U4A"
+      }
+    ]
+  }
+}

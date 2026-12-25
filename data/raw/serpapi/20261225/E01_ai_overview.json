@@ -1,0 +1,338 @@
+{
+  "search_metadata": {
+    "id": "6b2e194b951d734705d36664",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ycnn0Dj-hVTXytCIHch26ZSeqgujjJ77Vm9aueATp6Q/6b2e194b951d734705d36664.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ycnn0Dj-hVTXytCIHch26ZSeqgujjJ77Vm9aueATp6Q/6b2e194b951d734705d36664.md",
+    "created_at": "2026-12-25 07:20:43 UTC",
+    "processed_at": "2026-12-25 07:20:43 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&hl=ja&sourceid=chrome&yv=3&cs=0&ei=Shkua-TzCpzW5NoP3ee86Qw&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+for+Sales%E3%81%AESDR%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%A8Sales+Coach%E3%81%AF%E5%96%B6%E6%A5%AD%E3%81%A7%E3%81%A9%E3%81%86%E4%BD%BF%E3%81%86%EF%BC%9F%E6%B4%BB%E7%94%A8%E4%BA%8B%E4%BE%8B%E3%82%82%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&mlro=0a4K72ZCRonGJZB3KEAIwpzPqHXbVOpd91rgwGhUPpG9Ndnys5dRklzkidxHRAlTmCinU7WOGsBbNvh-8HODqHR1opsETo2AfOs_ZQ9fsHnjMR3JL5S_-mK1-hlVxxRTXFbkSM8I8RiFYeB39TASdUE8J-_fnp9hWWx5udLxYogayqP2&mlros=tLAx8yZPjuY&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=cf5d3ac63db5d277&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjkwJDLgu6YAxUcK1kFHd0zL80Q54gQ&vet=10ahUKEwjkwJDLgu6YAxUcK1kFHd0zL80Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/ycnn0Dj-hVTXytCIHch26ZSeqgujjJ77Vm9aueATp6Q/6b2e194b951d734705d36664.html",
+    "total_time_taken": 5.64
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "Axo8R3icjVJNkqIwGF3MKeYAyabbH0QUrEp1JQptq62C2rZuKCQIyE-QoIjLOcus5jBzgDnNIKNTs5yq_Ly89_K-r1L59j304-DXF-RlWcJ7jUae53WXMTd06jaLGhYvYruxZyFPbe-Fs1NqO8j2UhY5dbaDbogOCfTK1YJ_RJ_eZVickQhtjprQ8dHCC05WbXntJ9e1NGVz0XHkjp7DKh-Z-yjrRRYNn02f9khrlBX02SwJ1nMoPCLsOnG2Z2X8U7k-LazQ4UAVgSwArC4GRoVbAMsVEAHp3xkiP6TuQxLvQJYfCXKV99Rnlu09OA2oElA6gHSA2gFYAnjwkLoPoNyBXHragAwA0f5htFsXina7TkqVALULlHbVY3nEQCYVUCtQ9ViOm0e7lbsz-B6o_E1uwyhMGWpa7XG3te0bLH4dbYk4VvFbnlznx-Hn7mOWUEVI3fzVW82TV2VK44JL1AjCa-DTy9DA4TLq-_Gqu569crKbnr2aPJwNjkNDYAlXl6yF9zNubnVlz4fx4d0QRxNpYdaisVDzwo_LxVh-artg8S6_yYavbRwiKku8oCtVHtXMfZwo3np9kU50ctkw1yqO81bVNUfZBF_kYjs_nDYwSm3Ux7jt4qmO1xhbmOR45BI8xsQ4lvsEE7xjBOvDDdYHbjkZ1jHktmU6_IzsvURFy-6IdCfRVrcLIzcrEqQ0IY9TJEDbyhyXpQXijlV-3prQFODZoeXTeauxmh-CfDSYuKfOBl9W9lgItCFtXidyU5farl46MyT8l7Ve93_YqVNWo6aV_QzqX19-A8BnA5c"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce for Salesの [ハイライトの開始] SDRエージェントは「見込み客への初動対応・評価・日程調整」を自動化し、Sales Coachは「CRM上の実案件データを使った模擬商談（ロープレ）とフィードバック」で営業担当者の交渉力を鍛えます [ハイライトの終了] 。一言でいうと、入り口（商談創出）を広げるのがSDR、商談の勝ち筋（成約率・育成）を高めるのがSales Coachです。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] SDRエージェントは「見込み客への初動対応・評価・日程調整」を自動化し、Sales Coachは「CRM上の実案件データを使った模擬商談（ロープレ）とフィードバック」で営業担当者の交渉力を鍛えます [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2つのエージェントの役割と使い分け"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "観点",
+            "Agentforce SDR",
+            "Agentforce Sales Coach"
+          ],
+          [
+            "主な役割",
+            "リード対応、条件確認（評価）、資料送付、ミーティング予約",
+            "顧客役AIとの音声ロープレ、要約、評価基準に基づく改善提案"
+          ],
+          [
+            "動く起点",
+            "リード・問い合わせ・休眠顧客データ",
+            "商談レコード画面"
+          ],
+          [
+            "主な対象",
+            "インサイドセールス／マーケティング連携",
+            "フィールドセールス、若手〜中堅、CS（アップセル・更新）"
+          ],
+          [
+            "成果指標（例）",
+            "初動スピード、商談化数、休眠掘り起こし率",
+            "商談突破率、立ち上がり期間短縮、提案品質の均一化"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "観点"
+            },
+            {
+              "snippet": "Agentforce SDR"
+            },
+            {
+              "snippet": "Agentforce Sales Coach"
+            }
+          ],
+          [
+            {
+              "snippet": "主な役割"
+            },
+            {
+              "snippet": "リード対応、条件確認（評価）、資料送付、ミーティング予約"
+            },
+            {
+              "snippet": "顧客役AIとの音声ロープレ、要約、評価基準に基づく改善提案"
+            }
+          ],
+          [
+            {
+              "snippet": "動く起点"
+            },
+            {
+              "snippet": "リード・問い合わせ・休眠顧客データ"
+            },
+            {
+              "snippet": "商談レコード画面"
+            }
+          ],
+          [
+            {
+              "snippet": "主な対象"
+            },
+            {
+              "snippet": "インサイドセールス／マーケティング連携"
+            },
+            {
+              "snippet": "フィールドセールス、若手〜中堅、CS（アップセル・更新）"
+            }
+          ],
+          [
+            {
+              "snippet": "成果指標（例）"
+            },
+            {
+              "snippet": "初動スピード、商談化数、休眠掘り起こし率"
+            },
+            {
+              "snippet": "商談突破率、立ち上がり期間短縮、提案品質の均一化"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "観点": "主な役割",
+            "agentforce_sdr": "リード対応、条件確認（評価）、資料送付、ミーティング予約",
+            "agentforce_sales_coach": "顧客役AIとの音声ロープレ、要約、評価基準に基づく改善提案"
+          },
+          {
+            "観点": "動く起点",
+            "agentforce_sdr": "リード・問い合わせ・休眠顧客データ",
+            "agentforce_sales_coach": "商談レコード画面"
+          },
+          {
+            "観点": "主な対象",
+            "agentforce_sdr": "インサイドセールス／マーケティング連携",
+            "agentforce_sales_coach": "フィールドセールス、若手〜中堅、CS（アップセル・更新）"
+          },
+          {
+            "観点": "成果指標（例）",
+            "agentforce_sdr": "初動スピード、商談化数、休眠掘り起こし率",
+            "agentforce_sales_coach": "商談突破率、立ち上がり期間短縮、提案品質の均一化"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "営業現場での具体的な使い方"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. SDRエージェントの使い方"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "CRM上の顧客属性や過去の接点履歴を参照しながら、自律的にアウトリーチと一次対応を進めます。",
+        "reference_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "初回アプローチとQ&A：メールやチャット等で連絡し、製品カタログやマニュアルをもとに質問へ回答。"
+          },
+          {
+            "snippet": "温度感・条件の判定：課題やニーズをヒアリングし、商談化ラインに達しているかを見極め。"
+          },
+          {
+            "snippet": "カレンダー連携と引き継ぎ：空き枠を提示して日程を確定し、会話内容をもとにアジェンダを作って担当者へ通知。管理側はダッシュボードで進捗を確認し、必要に応じて介入できます。",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Sales Coachの使い方"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "商談レコードからワンクリックで起動し、実案件の文脈に沿った練習ができます。",
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "実データベースの音声ロープレ：取引先情報・フェーズ・金額・業界などを踏まえた顧客役AIとブラウザ上で音声対話。"
+          },
+          {
+            "snippet": "自社メソッドでの採点：BANTやMEDDICCなどの評価観点をプロンプトに組み込み、商談要約・注意点・次アクションを即座に整理。"
+          },
+          {
+            "snippet": "CRMデータとの整合性チェック：商談レコード上の情報と担当者の発言に食い違いがないかを確認する運用も検討できます（データ構造やプロンプト次第で精度が変わるため、PoCでの検証が前提）。",
+            "reference_indexes": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "活用事例・ユースケース"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "問い合わせ対応の高速化（インバウンド）：Webフォームやチャットからの問い合わせに即座に返信し、ヒアリング〜資料提示〜日程調整までを自動化。初動遅れによる温度感低下を防ぎます。"
+          },
+          {
+            "snippet": "休眠リードの掘り起こし：放置されていた過去リードへ再アプローチし、反応をもとに有望案件だけを抽出して営業へ引き渡し。"
+          },
+          {
+            "snippet": "ソリューション営業の商談準備・育成：複雑な提案や高難易度フェーズの前に、実際の商談レコードからロープレを実施。ベテランの暗黙知を評価基準に落とし込み、若手でも一定の質で臨めるようにします。"
+          },
+          {
+            "snippet": "CSのアップセル・クロスセル／契約更新交渉：新規開拓だけでなく、既存顧客の拡張提案や更新折衝のシミュレーションに活用。",
+            "reference_indexes": [
+              0,
+              1,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "仕組みの全体像や選び方はAgentforce for Salesとは？SDRとSales Coachの使い分け、Sales Coachの具体的な設定手順や注意点は営業ロープレAI「Agentforce Sales Coach」設定手順と注意点も参考になります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce for Salesとは？SDRとSales Coachの使い分け",
+            "link": "https://cross-com.jp/agentforce-for-sales-sdr-sales-coach/"
+          },
+          {
+            "text": "営業ロープレAI「Agentforce Sales Coach」設定手順と注意点",
+            "link": "https://www.sunbridge.com/blog/column/salesforce_role-play_ai/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入前に押さえておきたいポイント"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "CRMデータの整備が前提：どちらのエージェントもSalesforce上の項目・履歴を参照するため、抜け漏れや表記ゆれがあると出力や判定の質が落ちます。"
+          },
+          {
+            "snippet": "「任せる線引き」を決める：SDRはNGワードやエスカレーション条件、Sales Coachは評価基準と整合性チェックの精度を小さく検証（PoC）してから広げると定着しやすくなります。",
+            "reference_indexes": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の状況に合わせてより具体的に整理したい場合は、以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "営業スタイル（インバウンド中心、アウトバウンド中心、エンタープライズ／SMB）"
+          },
+          {
+            "snippet": "最優先の課題（商談数不足、初動遅延、商談の成約率・育成）"
+          },
+          {
+            "snippet": "CRMの運用状況（リード／商談項目の入力ルールや履歴の蓄積度合い）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "営業ロープレAI「Agentforce Sales Coach」設定手順と注意点",
+        "link": "https://www.sunbridge.com/blog/column/salesforce_role-play_ai/",
+        "snippet": "## Salesforceの営業AI「Agentforce Sales Coach」の特徴と強み 世の中には多くの汎用AIロープレツールが存在しますが、Salesforceユーザーにとって有力な選択肢となるのが「Agentforce Sales Coach（以下、Sales Coach）」です。 SalesforceのCRM...",
+        "source": "株式会社サンブリッジ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.sunbridge.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStvUUhYAUWR6ZK8mgXHJpW8tr3FHiuSa9VQFG-9aHVxjyBcFU-Qn9PT3FeLOZehf6QOAvtU76AndcI6zjMlhclUdvfNkx39TqblzSeYKQ"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce SDRとは？SalesforceのAI営業エージェントの機能 ...",
+        "link": "https://tobem.jp/pardot_blog/agentforce-sdr-salesforce-ai",
+        "snippet": "### ３．業務設計が重要 この比較からわかる最大の違いは、Agentforce SDRが「CRMに組み込まれた自律型AIエージェント」である点です。 多くのAI SDRツールは、営業活動の一部（メール送信やリード対応など）を効率化する“支援ツール”として設計されています。 一方で、Agentforce SDRはリード対応か...",
+        "source": "toBeマーケティング株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tobem.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_YKxT1IkOnxnO10p-XJIiy9Rf6zq4QwcDhZ-z-BzOUDgBDQsHjDPU8hjnDJtIwoshKL8x23UWZ1Bwz9lVcHplIPnznGJbea3-EnzPefw"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce and Sales Cloud Setup Guide - Trailhead",
+        "link": "https://trailhead.salesforce.com/ja/content/learn/modules/agentforce-specialist-certification-maintenance-summer-25/learn-whats-new-with-agentforce-and-sales-cloud",
+        "snippet": "Agentforce セールスデベロップメント担当 (SDR) と Agentforce セールスコーチの違いを説明する。 これらのエージェントを使い分ける状況を特定する。 Agentforce SDR と Agentforce セールスコーチの選択. 営業組織は、特定の役割に合わせて調整された AI 駆動のアシスタントを活...",
+        "source": "trailhead.salesforce.com",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "営業効率化の決定版！AIエージェント『Agentforceセールス ...",
+        "link": "https://www.youtube.com/watch?t=17&v=Tu7Wi13xP64",
+        "snippet": "営業効率化の決定版！AIエージェント『Agentforceセールスディベロップメント』を徹底解説",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOM2H58i2uk0uCzQJ1bujp-DydugfJRJEnToAQEmvSiGQwkIixAJQiuWAR_TFr5LlrKIZUwg6suLY19LqYCL9AjP1xIp1R61UoVDKufCM"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce for Salesとは？SDRとSales Coachの使い分け",
+        "link": "https://cross-com.jp/agentforce-for-sales-sdr-sales-coach/",
+        "snippet": "本記事では、Agentforce for Salesでできる5つのこと、SDRとSales Coachの仕組みと選び方、ソリューション営業での3つの活用事例、導入前の確認事項までを ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMRM6A6VDEZ9OdrfyALNTcwDk-HdwanIbWywJTWtETWIWFEmydWDQh-dIg6VFyDE6mY-AL0v-tvILAW6g3WYqI42lXjg"
+      }
+    ]
+  }
+}

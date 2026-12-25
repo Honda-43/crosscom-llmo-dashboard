@@ -1,0 +1,182 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d89f9bee90e909408ac",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/mvy521Y8ei1E7ElCF_g0-1xTVl5W1KdfSQAgNQtcJ7A/6b2e1d89f9bee90e909408ac.json",
+    "markdown_endpoint": "https://serpapi.com/searches/mvy521Y8ei1E7ElCF_g0-1xTVl5W1KdfSQAgNQtcJ7A/6b2e1d89f9bee90e909408ac.md",
+    "created_at": "2026-12-25 07:38:49 UTC",
+    "processed_at": "2026-12-25 07:38:49 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E5%87%BA%E5%8A%9B%E3%81%8C%E6%AF%8E%E5%9B%9E%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%AA%E3%81%84%E3%80%82%E3%83%A2%E3%83%87%E3%83%AB%E9%81%B8%E6%8A%9E%E3%81%A8%E6%8E%A8%E8%AB%96%E5%88%B6%E5%BE%A1%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/mvy521Y8ei1E7ElCF_g0-1xTVl5W1KdfSQAgNQtcJ7A/6b2e1d89f9bee90e909408ac.html",
+    "prettify_html_file": "https://serpapi.com/searches/mvy521Y8ei1E7ElCF_g0-1xTVl5W1KdfSQAgNQtcJ7A/6b2e1d89f9bee90e909408ac.prettify",
+    "total_time_taken": 4.49
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceの出力が毎回変わって安定しない。モデル選択と推論制御の設定は？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceの出力を安定させるには、推論エンジン側のモデル選択（全体／エージェント単位）と、アクション側（Prompt Template等）のモデル・パラメータ制御を組み合わせて調整します。",
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. モデル選択（推論エンジン・エージェント単位）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "組織全体の既定モデル：Salesforce ヘルプ（Agentforce モデルオプションの選択） の手順に従い、Einstein Audit, Analytics, and Monitoring Setup から推論エンジン全体で使うモデルオプションを指定します。",
+          "snippet_links": [
+            {
+              "text": "Salesforce ヘルプ（Agentforce モデルオプションの選択）",
+              "link": "https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=ja&type=5"
+            }
+          ],
+          "list": [
+            {
+              "snippet": "Salesforce デフォルト（新ビルダーは GPT-4.1、従来ビルダーは GPT-4o 系の管理ミックス）"
+            },
+            {
+              "snippet": "AWS ホスト（Amazon Bedrock 上の Anthropic Claude Haiku 4.5 等）"
+            },
+            {
+              "snippet": "Google Gemini（Vertex AI 上の Gemini 3.5 Flash 等、新ビルダー対象）",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "snippet": "エージェント／サブエージェント単位の上書き：設計画面や Agent Script 側の設定で、特定エージェントだけ別モデルを指定できます（Salesforce Help: Select Agentforce Model Option 参照）。",
+          "snippet_links": [
+            {
+              "text": "Salesforce Help: Select Agentforce Model Option",
+              "link": "https://help.salesforce.com/s/articleView?language=en_US&id=ai.agent_setup_select_model_provider.htm&type=5"
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 推論・出力のブレを抑える制御ポイント"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Prompt Template 側へロジックを寄せる：推論エンジン自体の細かいサンプリング制御が露出していない場合でも、Agent Action に紐づく Prompt Template 側でモデルを選び、出力フォーマットや禁止事項を固定すると揺れが減ります。"
+        },
+        {
+          "snippet": "Temperature の調整（対応モデル／構成時）：モデル構成側で Temperature を下げると（例：0.3 付近など）、創造性より決定論的な応答寄りになります。"
+        },
+        {
+          "snippet": "トピック・指示の競合整理：出力が毎回変わる原因がモデルではなく「トピックの分類曖昧さ」や「指示の重複・矛盾」にあるケースも多いです。",
+          "reference_indexes": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 切り分けの進め方"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "再現テスト：同じ入力・同じコンテキストで複数回実行し、「ツール/アクション選択がぶれる」のか「文章表現だけぶれる」のかを切り分ける。"
+        },
+        {
+          "snippet": "アクション化：計算・判定・整形など固定ルール部分は、自由生成ではなく Flow / Apex / 厳格な Prompt Template に逃がす。"
+        },
+        {
+          "snippet": "モデル比較：同一プロンプト・同一テストケースでモデルオプションを切り替え、精度とレイテンシのバランスを確認する。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "原因の切り分けをさらに進めるため、次の情報を教えていただけますか？"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "揺れている箇所（アクション選択／推論手順／最終文面のどれか）"
+        },
+        {
+          "snippet": "利用中のビルダー種別（新 Agentforce Builder か従来構成か）"
+        },
+        {
+          "snippet": "制約条件（レイテンシ要件、データ所在地・ゼロデータ保存要件など）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce モデルオプションの選択 | Salesforce ヘルプ",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=ja&type=5",
+      "snippet": "Agentforce モデルオプション: Salesforce. Einstein Audit, Analytics, and Monitoring Setup …",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRGiFZgxNc6_qb-t0zpC-kvuJr5uPPJUGxPe99f-oTrPmzyg1mQKRjkWA0DupLIVu-m0FZgYLwRAp0AxEKMjBFgiocUyJcZruOp6Iq"
+    },
+    {
+      "index": 1,
+      "title": "Select Agentforce Model Option | Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=en_US&type=5",
+      "snippet": "Configure via Einstein Audit, Analytics, and Monitoring Setup; applies to reasoning engine across agents, with overrides possible per agent/subagent and zero-da...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRGiFZgxNc6_qb-t0zpC-kvuJr5uPPJUGxPe99f-oTrPmzyg1mQKRjkWA0DupLIVu-m0FZgYLwRAp0AxEKMjBFgiocUyJcZruOp6Iq"
+    },
+    {
+      "index": 2,
+      "title": "AgentforceのAgent制御ノウハウ第2弾",
+      "link": "https://cloud.flect.co.jp/entry/2025/06/25/100000",
+      "snippet": "All Agentforce reasoning engine calls use OpenAI GPT-4o, and in some cases Azure OpenAI GPT-4o. You can't select a different model for AI agents.",
+      "source": "株式会社フレクト",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://cloud.flect.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7g-6LjrAmQ-zm4pO6yW9mVCVYxzbSvCp3QkUCqqjVKWA_vDl_F8UHOr2tiWVAsCLA7LIUpUgMySo5zJpwJESh22SU0OhjUs9MCZRJ"
+    },
+    {
+      "index": 3,
+      "title": "Prepare Your Agent for Success with Customization Skills",
+      "link": "https://trailhead.salesforce.com/content/learn/projects/customize-a-service-agent-with-prompts-flows-and-actions/get-agent-ready",
+      "snippet": "With the AI Models editor open, click the Edit button. In the Model Configuration side panel, select the Create model radio button. Change the Temperature to 0.",
+      "source": "Trailhead",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqhzXhuS0e3NFAFvzlWo0ZY4YPIdProN6Qe2E1wiHi_eRqE0O3a9C0o3psrvmlIuws8GuCqLWCSy3xC9dEubPVFLCtfB8ZCw2JtvQI"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceの出力を安定させるには、推論エンジン側のモデル選択（全体／エージェント単位）と、アクション側（Prompt Template等）のモデル・パラメータ制御を組み合わせて調整します。 [0] [1] [2]\n\n### 1. モデル選択（推論エンジン・エージェント単位）\n\n- 組織全体の既定モデル：[Salesforce ヘルプ（Agentforce モデルオプションの選択）](https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=ja&type=5) の手順に従い、Einstein Audit, Analytics, and Monitoring Setup から推論エンジン全体で使うモデルオプションを指定します。 [0] [1]\n  - Salesforce デフォルト（新ビルダーは GPT\\-4.1、従来ビルダーは GPT\\-4o 系の管理ミックス）\n  - AWS ホスト（Amazon Bedrock 上の Anthropic Claude Haiku 4.5 等）\n  - Google Gemini（Vertex AI 上の Gemini 3.5 Flash 等、新ビルダー対象） [0] [1]\n- エージェント／サブエージェント単位の上書き：設計画面や Agent Script 側の設定で、特定エージェントだけ別モデルを指定できます（[Salesforce Help: Select Agentforce Model Option](https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=en_US&type=5) 参照）。 [1]\n\n### 2. 推論・出力のブレを抑える制御ポイント\n\n- Prompt Template 側へロジックを寄せる：推論エンジン自体の細かいサンプリング制御が露出していない場合でも、Agent Action に紐づく Prompt Template 側でモデルを選び、出力フォーマットや禁止事項を固定すると揺れが減ります。\n- Temperature の調整（対応モデル／構成時）：モデル構成側で Temperature を下げると（例：0.3 付近など）、創造性より決定論的な応答寄りになります。\n- トピック・指示の競合整理：出力が毎回変わる原因がモデルではなく「トピックの分類曖昧さ」や「指示の重複・矛盾」にあるケースも多いです。 [2] [3]\n\n### 3. 切り分けの進め方\n\n- 再現テスト：同じ入力・同じコンテキストで複数回実行し、「ツール/アクション選択がぶれる」のか「文章表現だけぶれる」のかを切り分ける。\n- アクション化：計算・判定・整形など固定ルール部分は、自由生成ではなく Flow / Apex / 厳格な Prompt Template に逃がす。\n- モデル比較：同一プロンプト・同一テストケースでモデルオプションを切り替え、精度とレイテンシのバランスを確認する。 [0] [1]\n\n原因の切り分けをさらに進めるため、次の情報を教えていただけますか？\n\n- 揺れている箇所（アクション選択／推論手順／最終文面のどれか）\n- 利用中のビルダー種別（新 Agentforce Builder か従来構成か）\n- 制約条件（レイテンシ要件、データ所在地・ゼロデータ保存要件など）\n\n\n### References\n\n[0] [Agentforce モデルオプションの選択 \\| Salesforce ヘルプ](https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=ja&type=5) — Agentforce モデルオプション: Salesforce. Einstein Audit, Analytics, and Monitoring Setup …\n\n[1] [Select Agentforce Model Option \\| Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.agent_setup_select_model_provider.htm&language=en_US&type=5) — Configure via Einstein Audit, Analytics, and Monitoring Setup; applies to reasoning engine across agents, with overrides possible per agent/subagent and zero\\-da...\n\n[2] [AgentforceのAgent制御ノウハウ第2弾](https://cloud.flect.co.jp/entry/2025/06/25/100000) — All Agentforce reasoning engine calls use OpenAI GPT\\-4o, and in some cases Azure OpenAI GPT\\-4o. You can't select a different model for AI agents.\n\n[3] [Prepare Your Agent for Success with Customization Skills](https://trailhead.salesforce.com/content/learn/projects/customize-a-service-agent-with-prompts-flows-and-actions/get-agent-ready) — With the AI Models editor open, click the Edit button. In the Model Configuration side panel, select the Create model radio button. Change the Temperature to 0.\n"
+}

@@ -1,0 +1,427 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c85951d736e906d454a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/pxWsQr33QQ2WyjEKdEFpkor3qkFQpwZV8NMNqQYc-q4/6b2e1c85951d736e906d454a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/pxWsQr33QQ2WyjEKdEFpkor3qkFQpwZV8NMNqQYc-q4/6b2e1c85951d736e906d454a.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/pxWsQr33QQ2WyjEKdEFpkor3qkFQpwZV8NMNqQYc-q4/6b2e1c85951d736e906d454a.json_with_pixel_position",
+    "created_at": "2026-12-25 07:34:29 UTC",
+    "processed_at": "2026-12-25 07:34:29 UTC",
+    "google_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&oq=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/pxWsQr33QQ2WyjEKdEFpkor3qkFQpwZV8NMNqQYc-q4/6b2e1c85951d736e906d454a.html",
+    "total_time_taken": 11.24
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Agentforceの機能一覧を整理して教えて。360・Coworker・Voiceの違いも",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Agentforceの機能一覧を整理して教えて。360・Coworker・Voiceの違いも",
+    "total_results": 1990,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://successjp.salesforce.com/article/NAI-001332",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoDpnylZnWynXopVeErgdlbzWHnWLIWSRfJ0ZOiDBURghC7RQZI8Dscow&s",
+      "original": "https://res.cloudinary.com/hqvhlyexn/image/upload/v1790727303/google_docs_images/inlined_d453d47715aaf16f85443666899da89ff06e448a.png",
+      "title": "Coworker をどう活用する？業務活用の第一歩｜Agentforce ...",
+      "source_name": "サクセスナビ - Salesforce"
+    },
+    {
+      "source": "https://cross-com.jp/agentforce-coworker/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE77sA99XoUGSNYdmq_svBYjz28mR3g97oNNtsPUEpt2g1MHzxraf_N3s&s",
+      "original": "https://cross-com.jp/wp-content/uploads/2026/10/cw_fig6-scaled.png",
+      "title": "2026年8月時点】Agentforce Coworkerとは？営業の照会場面と任せ ...",
+      "source_name": "合同会社クロスコム"
+    },
+    {
+      "source": "https://successjp.salesforce.com/article/NAI-001340",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjyWhcjY7HsBjICfY4v4bnwEwAoay2YELZ8VYHbJ3-_AiO42zg_hyAXCg&s",
+      "original": "https://res.cloudinary.com/hqvhlyexn/image/upload/v1792991436/google_docs_images/inlined_0b5c93c6113a8325e1341fca4569ef665fadffe3.png",
+      "title": "Agentforce Coworker と Employee Agent の違い｜Agentforce ...",
+      "source_name": "サクセスナビ - Salesforce"
+    },
+    {
+      "source": "https://successjp.salesforce.com/article/NAI-001340",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEvOyWap1m66dDjXVYyvHlKDOCldTNYvTuaKs61NPN6GonFgKtdXLwmAA&s",
+      "original": "https://res.cloudinary.com/hqvhlyexn/image/upload/v1792629251/google_docs_images/inlined_11be6181932ea4c500fec3d6fd08e94c9eb1d279.png",
+      "title": "Agentforce Coworker と Employee Agent の違い｜Agentforce ...",
+      "source_name": "サクセスナビ - Salesforce"
+    },
+    {
+      "source": "https://cross-com.jp/agentforce-coworker/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfz2ybwQMup8M_grLWGO0zAOOGkgdKRQX-7oYfNksgxF2-Y3paq316jGU&s",
+      "original": "https://cross-com.jp/wp-content/uploads/2026/10/cover_agentforce_960x540.png",
+      "title": "2026年8月時点】Agentforce Coworkerとは？営業の照会場面と任せ ...",
+      "source_name": "合同会社クロスコム"
+    },
+    {
+      "source": "https://successjp.salesforce.com/ai-solution/agentforcecoworker",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwfPLZkTo8VWW3ZvbwCVJ0Yd2Qpx-beSSJ-QORrfvJ5IZpi4mihBAmIgQ&s",
+      "original": "https://play.vidyard.com/38FAJuQUvsgqQPbsoFsQYN.jpg",
+      "title": "Agentforce Coworker はじめてガイド｜Salesforce サクセスナビ",
+      "source_name": "サクセスナビ - Salesforce"
+    },
+    {
+      "source": "https://cross-com.jp/agentforce-voice/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTnSPntS8tNoZf6NlwlIsKS__-0wv-BjjYuUpwL04rt4lNbd8ndHxStf4&s",
+      "original": "https://cross-com.jp/wp-content/uploads/2026/09/agentforce-voice-eyecatch-20260907-1.webp",
+      "title": "Agentforce Voiceとは？電話業務のどこまでを任せるかの設計 ...",
+      "source_name": "合同会社クロスコム"
+    },
+    {
+      "source": "https://upward.jp/weblog/salesforce-agentforce/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5-RKeRe5RSVIy7BvP0WVNGopeM8vlfGjXOOhJa0FcjRBDKbK2i4caFwA&s",
+      "original": "https://upward.jp/wp-content/uploads/2026/09/agentforce-up.jpg",
+      "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+      "source_name": "UPWARD"
+    },
+    {
+      "source": "https://successjp.salesforce.com/article/NAI-001340",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf6ZYhV4hvoZaDPljfWlKdEXA80IW60XbJJJlJ5OWQzV3JVygd6vgZq2A&s",
+      "original": "https://res.cloudinary.com/hqvhlyexn/image/upload/v1792629250/google_docs_images/inlined_263aae60806c080dd262baf0d0d7ad3b05b2e140.png",
+      "title": "Agentforce Coworker と Employee Agent の違い｜Agentforce ...",
+      "source_name": "サクセスナビ - Salesforce"
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "【CRM激変！】Agentforce Coworkerとは？ | Salesforce",
+      "link": "https://www.youtube.com/watch?v=ogR66R1oo6w",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c85951d736e906d454a/images/68iGSREzRl_rlt75q65T2dt2A2ZnrevbJDejMiOAyek.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "57:24",
+      "platform": "YouTube",
+      "date": "2026/07/27",
+      "snippet": "Agentforce Coworkerは、AIエージェントがCRM業務を理解し、データ検索だけでなくアクション実行までサポート。ユーザーは普段使う場所から安全に利用でき、管理者は統制しやすい。"
+    },
+    {
+      "position": 2,
+      "title": "【LIVEアーカイブ】今日から使うAgentforce Coworker 活用ガイド",
+      "link": "https://www.youtube.com/watch?v=MRhhxUfhUP4",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c85951d736e906d454a/images/wHvJ00ALuH37vsg2suuypmcV1mg1ZYzGM2q6EaMtLT4.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "30:58",
+      "platform": "YouTube",
+      "date": "2026/07/31",
+      "snippet": "Agentforce Coworkerは、Salesforce上で動作する頼れるAIエージェントで、分析やアクション実行、他のAIエージェントへの委任も可能です。",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQs6gYh5Yvu3akDycSxqaXQCQMYGdY6m947tg"
+    },
+    {
+      "position": 3,
+      "title": "【CRM激変！】Agentforce Coworkerとは？",
+      "link": "https://www.salesforce.com/jp/news/stories/video/agentforce-coworker-briefing/",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c85951d736e906d454a/images/ae-Bzg9QO2FYRy4Ub2NH6pHhEhQyLN0cR2rNMVCw5so.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "57:24",
+      "platform": "Salesforce",
+      "date": "2026/07/27",
+      "snippet": "Agentforce Coworkerは、AIエージェントがCRM業務を理解し、データ検索だけでなくアクション実行までサポート。ユーザーは普段使う場所から安全に利用でき、管理者は統制しやすい。"
+    },
+    {
+      "position": 4,
+      "title": "[For Admins] Agentforce Coworker Setup Guide",
+      "link": "https://www.youtube.com/watch?v=tINVAz-qjqg",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c85951d736e906d454a/images/sZ7lJQoFH11X-8Hxex9tE_JNlA9NKTxGaLwhODT9VS8.jpg",
+      "channel": "Salesforce Developers Japan",
+      "duration": "13:49",
+      "platform": "YouTube",
+      "date": "2026/08/25",
+      "snippet": "Agentforce Coworkerのセットアップ手順を解説。管理者権限の割り当て、機能の有効化、利用者の設定、データソースの管理方法を紹介。",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQvpn_EwKiuykJ1OcszpJt4TMdgNTc6o4YQ3Q"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Salesforceが「使いにくい」と言われる理由は?",
+      "type": "ai_overview",
+      "page_token": "mWtDfXicXVPLcqs4EN3Mrzir5AbxcEyqUlMC8zA2EB6SQBsXIDDmYTs2Cdi7-y_zVfM1o2TGm1m0zqk-3X2qWtW__-r2h_bvP5J6GE6X1-fncRx_7Y7HXVf-Ko79c3a5Horn6tjtqz_L7ly86efV0rUMiTY4YoS-hxFIi3Y1eLowFAjbZEnlsAvGHNeN205dJExmYajnQAwntPRcenAsT3BcKtVyFNfrIEZT1A-EIVDnkqllvapnnVNlN9an4mkdmyEgiRdGNyZ5YqhHgqN4B2-TCUqPCJJSjBGyDZkszVUiKg2xQ9k12RgcNG0T0yjC6j621NYlhVhI5lfYKyAmhhB2XkXIaeReQYqGNrdxhW87kAsnCy-xGyTOHMWhlQpKFDRs7hmLMQGa7gnmGLTKIYuZWxrKKktWEhU8FAjqR2kxl_ueybK9xnx2ges0iMNrnIRNAmi_SU4ms9xrkKRieqjrDNNP3z5d4h6vsz240EhQin4ychHfYhDOGaA4jQ1pg4DuE9q4TV3jG7OjxBAiECZMBBG2wmveKho9QDkA9cU31EvYhYDvOo5BFzGJAhJj4lnYRD1NcEN9ZMMhBqmcSziILZrQhK1RzMzs4LkuCXuXgFMqnFyMqIDaqUr70-h1hkDbyfYkZgaAvqctnYhdE2KGZ0RcKb8C0cOGVBKmMUmjBQEDbYuR3bBLCEhzfHpHnTOPsbMvWyMyxUFnEq75H8lRqyb5Evs5gArfhex1ZmjtBsEV2xHFncRadZ-ODx9vUdaVl-p4LsqZIc0WYLbQf4jwQ-SZtpxp5l2S_yNQu2f-J_Gu5b1mMTMW3y9PfmfEe7F4t-CEz3mZqbxr_kO4Hbi3mzPJfOi_zwOuZGV0AkggzKA2whXUIN1pcM1xzXHDcXPU4G5ljNDQrjyEnfGCRPNCE6_PJaehpa81vg8bP1K_nnyt9n3tg2PzL4cN1z_8_XHn-zrP6bxW3z-VQf1ZogvXzrdtCoPlDgb2kcfIQ4aB8fBzy2_bqh9e-4x1j1v-Hl9L9rjds9efE9-22viZPc0nxyed4h3fVa-c5kGwBY_b6XKuXqH9_vJZyaxuVpXsiL7jypJkg-3cgOWXlZTGbiZB8KIuwEIWFsJirv4DAlldKw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=mWtDfXicXVPLcqs4EN3Mrzir5AbxcEyqUlMC8zA2EB6SQBsXIDDmYTs2Cdi7-y_zVfM1o2TGm1m0zqk-3X2qWtW__-r2h_bvP5J6GE6X1-fncRx_7Y7HXVf-Ko79c3a5Horn6tjtqz_L7ly86efV0rUMiTY4YoS-hxFIi3Y1eLowFAjbZEnlsAvGHNeN205dJExmYajnQAwntPRcenAsT3BcKtVyFNfrIEZT1A-EIVDnkqllvapnnVNlN9an4mkdmyEgiRdGNyZ5YqhHgqN4B2-TCUqPCJJSjBGyDZkszVUiKg2xQ9k12RgcNG0T0yjC6j621NYlhVhI5lfYKyAmhhB2XkXIaeReQYqGNrdxhW87kAsnCy-xGyTOHMWhlQpKFDRs7hmLMQGa7gnmGLTKIYuZWxrKKktWEhU8FAjqR2kxl_ueybK9xnx2ges0iMNrnIRNAmi_SU4ms9xrkKRieqjrDNNP3z5d4h6vsz240EhQin4ychHfYhDOGaA4jQ1pg4DuE9q4TV3jG7OjxBAiECZMBBG2wmveKho9QDkA9cU31EvYhYDvOo5BFzGJAhJj4lnYRD1NcEN9ZMMhBqmcSziILZrQhK1RzMzs4LkuCXuXgFMqnFyMqIDaqUr70-h1hkDbyfYkZgaAvqctnYhdE2KGZ0RcKb8C0cOGVBKmMUmjBQEDbYuR3bBLCEhzfHpHnTOPsbMvWyMyxUFnEq75H8lRqyb5Evs5gArfhex1ZmjtBsEV2xHFncRadZ-ODx9vUdaVl-p4LsqZIc0WYLbQf4jwQ-SZtpxp5l2S_yNQu2f-J_Gu5b1mMTMW3y9PfmfEe7F4t-CEz3mZqbxr_kO4Hbi3mzPJfOi_zwOuZGV0AkggzKA2whXUIN1pcM1xzXHDcXPU4G5ljNDQrjyEnfGCRPNCE6_PJaehpa81vg8bP1K_nnyt9n3tg2PzL4cN1z_8_XHn-zrP6bxW3z-VQf1ZogvXzrdtCoPlDgb2kcfIQ4aB8fBzy2_bqh9e-4x1j1v-Hl9L9rjds9efE9-22viZPc0nxyed4h3fVa-c5kGwBY_b6XKuXqH9_vJZyaxuVpXsiL7jypJkg-3cgOWXlZTGbiZB8KIuwEIWFsJirv4DAlldKw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZeOBjOOAjOS9v+OBhOOBq+OBj+OBhOOAjeOBqOiogOOCj+OCjOOCi+eQhueUseOBrz8iLCJsayI6IkdoeHpZV3hsY3lCbWIzSmpaU0RrdmJfamdZUWc0NEdyNDRHUDQ0R0UiLCJicyI6ImMtT0s1YklPVHN4SkxVN0xMMHBPZmR6WTg3aWg1OG5lX1k4Yld4NDNybjdjMkE5aU5QUS1ibHp4WWtYRDQ2Yi14MDA5ajV1Nm4wOW9lejVsNC1QRzlmWkdjbEl5eFNEdENtRDlDaEN0Q25DOVhERmNXc2pHcjNOTVQ4MHJnWEpXQUUxNHNuZnE0OGJsanh0blBtN3N0amZTazlKNTNMVDdjZk9leDgyckh6ZnRWSGpjUFBWeDAwb1FIOGhKaEdzRm1yOENpTmR6cFhHNUlVeFhRRFo3M2VPbXpZLWIxNE8xcmdhUmpldWVUWnY1c24waVVCdlljMEN2ZENMWkxDTWxoV1ItY241NWZsRjJhcEVDUkEtWE81Y2F3bkFGWjZnc05oX0lTa2xqTXdmcVlBRkdBQSIsImlkIjoiZmNfa0J3dWEtNnhKT1dsNU5vUDlOZXg2UVFfNCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZeOBjOOAjOS9v%2BOBhOOBq%2BOBj%2BOBhOOAjeOBqOiogOOCj%2BOCjOOCi%2BeQhueUseOBrz8iLCJsayI6IkdoeHpZV3hsY3lCbWIzSmpaU0RrdmJfamdZUWc0NEdyNDRHUDQ0R0UiLCJicyI6ImMtT0s1YklPVHN4SkxVN0xMMHBPZmR6WTg3aWg1OG5lX1k4Yld4NDNybjdjMkE5aU5QUS1ibHp4WWtYRDQ2Yi14MDA5ajV1Nm4wOW9lejVsNC1QRzlmWkdjbEl5eFNEdENtRDlDaEN0Q25DOVhERmNXc2pHcjNOTVQ4MHJnWEpXQUUxNHNuZnE0OGJsanh0blBtN3N0amZTazlKNTNMVDdjZk9leDgyckh6ZnRWSGpjUFBWeDAwb1FIOGhKaEdzRm1yOENpTmR6cFhHNUlVeFhRRFo3M2VPbXpZLWIxNE8xcmdhUmpldWVUWnY1c24waVVCdlljMEN2ZENMWkxDTWxoV1ItY241NWZsRjJhcEVDUkEtWE81Y2F3bkFGWjZnc05oX0lTa2xqTXdmcVlBRkdBQSIsImlkIjoiZmNfa0J3dWEtNnhKT1dsNU5vUDlOZXg2UVFfNCJ9"
+    },
+    {
+      "question": "SalesforceのAgentforceとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "Jn6tZXicVZPLjqM4FIYX8yypVXUX11SIVBpBwAQSTAAbB28i7gTMpROqIdnNu8wzzWKeZuhW92IW3_l__ZasY-ucv_5m1675949_qnEc7tu3t2mavpZ9X7L8a9q3b_H90aVvRc-uxZ85u6UfuyHVHdMQsR4G2X44-Ts-Spt0hDtuTHG4JzqVfOZNSVjVTjOzgJtBaig3T_BnrEOHdrYJOduhYiUFqDp4CM9BO5IM81UiAi1ulV3M7CJ-Zm0kDAcEfJ6coR88MxEK_i7gbBl28Bjz9nKOxSgMMd5bEtGBBQW5JnsYOyCbvE7zj4gGQahcI9zwiTDOzjniqLl5QMMfUVcdoTlMcRtCTwS31MgsrGt9xLER6ZUOgSJhMhvRUzt4bJARHsKMVRpsACYt_CSmjMIO7kMTFC4AV68BhkuAkzf-mjaV7nXL-9mAqAAl1MgA8umYkJEQ4knhXhtzk_FxM83ZebgGJtx5T9uKcfigdSlmvPZM-H52z-Ex5dgOCrabAPagok88XFmBCJ8ex8u5YVs5aoSk4UX8hC6uHSnmKi7YsyNCNjgSiimvoOjKQ2pUhqNXJ59BCwmhB5tJTJ72CerZjLiqDwXpmRGZZgKUIe-jBGd2cK6KxJQBMUsub-Qr4gBD-2zAoX_NiSMfiY0wGQSCsgIircAt5Jy6DIAw7jIxrJb_l4JGOSd66Ca8KqM2lCADvlmOdYrHGPKDgDtbd9WXbx9BzPJ70d_SfGWIqw2_Ug21zLvxf9HmtwErQ1pp-kqRfyfvv4yi_DIbbSWCl_bHzKqWJE-2pxJVjVVtUi1VU2mpqYdFD4seFz32mlpaxqQa2mOBK41vWAB3eoZtIto1zV3t1oCOEpmjrfKIhHNdxvXCpflOf_iiLmlXl9H9IiytS8sd64XNwpeFl5-b9HEp2nHbxhl7vSy13-bZ6-WabX8u2KXRps_4y3q2XcJk2J8UmM9rz7uIr5f5fiu26v70_llIWVVbhWQLru1IorjnL2tDzb-b59woV6LKvysbfiNxG26zVv4DVmo-mQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Jn6tZXicVZPLjqM4FIYX8yypVXUX11SIVBpBwAQSTAAbB28i7gTMpROqIdnNu8wzzWKeZuhW92IW3_l__ZasY-ucv_5m1675949_qnEc7tu3t2mavpZ9X7L8a9q3b_H90aVvRc-uxZ85u6UfuyHVHdMQsR4G2X44-Ts-Spt0hDtuTHG4JzqVfOZNSVjVTjOzgJtBaig3T_BnrEOHdrYJOduhYiUFqDp4CM9BO5IM81UiAi1ulV3M7CJ-Zm0kDAcEfJ6coR88MxEK_i7gbBl28Bjz9nKOxSgMMd5bEtGBBQW5JnsYOyCbvE7zj4gGQahcI9zwiTDOzjniqLl5QMMfUVcdoTlMcRtCTwS31MgsrGt9xLER6ZUOgSJhMhvRUzt4bJARHsKMVRpsACYt_CSmjMIO7kMTFC4AV68BhkuAkzf-mjaV7nXL-9mAqAAl1MgA8umYkJEQ4knhXhtzk_FxM83ZebgGJtx5T9uKcfigdSlmvPZM-H52z-Ex5dgOCrabAPagok88XFmBCJ8ex8u5YVs5aoSk4UX8hC6uHSnmKi7YsyNCNjgSiimvoOjKQ2pUhqNXJ59BCwmhB5tJTJ72CerZjLiqDwXpmRGZZgKUIe-jBGd2cK6KxJQBMUsub-Qr4gBD-2zAoX_NiSMfiY0wGQSCsgIircAt5Jy6DIAw7jIxrJb_l4JGOSd66Ca8KqM2lCADvlmOdYrHGPKDgDtbd9WXbx9BzPJ70d_SfGWIqw2_Ug21zLvxf9HmtwErQ1pp-kqRfyfvv4yi_DIbbSWCl_bHzKqWJE-2pxJVjVVtUi1VU2mpqYdFD4seFz32mlpaxqQa2mOBK41vWAB3eoZtIto1zV3t1oCOEpmjrfKIhHNdxvXCpflOf_iiLmlXl9H9IiytS8sd64XNwpeFl5-b9HEp2nHbxhl7vSy13-bZ6-WabX8u2KXRps_4y3q2XcJk2J8UmM9rz7uIr5f5fiu26v70_llIWVVbhWQLru1IorjnL2tDzb-b59woV6LKvysbfiNxG26zVv4DVmo-mQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZeOBrkFnZW50Zm9yY2Xjgajjga/kvZXjgafjgZnjgYs/IiwibGsiOiJjNVBTZWR5MC0zSHpuc2ZOcXg4MzdWUjQzRHoxY2ROS0VCX0lTVXhQelN0Snl5OUtUbFY0M0xnQ2lOY0RBQSIsImJzIjoiYy1PSzViSU9Uc3hKTFU3TEwwcE9mZHpZODdpaDU4bmVfWThiV3g0M3JuN2MyQTlpTlBRLWJsenhZa1hENDZiLXgwMDlqNXU2bjA5b2V6NWw0LVBHOWZaR2NsSXl4U0R0Q21EOUNoQ3RDbkM5WERGY1dzakdyM05NVDgwcmdYSldBRTE0c25mcTQ4YmxqeHRuUG03c3RqZlNrOUo1M0xUN2NmT2V4ODJySHpmdFZIamNQUFZ4MDBvUUg4aEpoR3NGbXI4Q2lOZHpwWEc1SVV4WFFEWjczZU9telktYjE0TzFyZ2FSamV1ZVRadjVzbjBpVUJ2WWMwQ3ZkQ0xaTENNbGhXUi1jbjU1ZmxGMmFwRUNSQS1YTzVjYXduQUZaNmdzTmhfSVNrbGpNd2ZxWUFGR0FBIiwiaWQiOiJmY19rQnd1YS02eEpPV2w1Tm9QOU5leDZRUV80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZeOBrkFnZW50Zm9yY2Xjgajjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJjNVBTZWR5MC0zSHpuc2ZOcXg4MzdWUjQzRHoxY2ROS0VCX0lTVXhQelN0Snl5OUtUbFY0M0xnQ2lOY0RBQSIsImJzIjoiYy1PSzViSU9Uc3hKTFU3TEwwcE9mZHpZODdpaDU4bmVfWThiV3g0M3JuN2MyQTlpTlBRLWJsenhZa1hENDZiLXgwMDlqNXU2bjA5b2V6NWw0LVBHOWZaR2NsSXl4U0R0Q21EOUNoQ3RDbkM5WERGY1dzakdyM05NVDgwcmdYSldBRTE0c25mcTQ4YmxqeHRuUG03c3RqZlNrOUo1M0xUN2NmT2V4ODJySHpmdFZIamNQUFZ4MDBvUUg4aEpoR3NGbXI4Q2lOZHpwWEc1SVV4WFFEWjczZU9telktYjE0TzFyZ2FSamV1ZVRadjVzbjBpVUJ2WWMwQ3ZkQ0xaTENNbGhXUi1jbjU1ZmxGMmFwRUNSQS1YTzVjYXduQUZaNmdzTmhfSVNrbGpNd2ZxWUFGR0FBIiwiaWQiOiJmY19rQnd1YS02eEpPV2w1Tm9QOU5leDZRUV80In0%3D"
+    },
+    {
+      "question": "Salesforce Agentforceのコワーカーの料金はいくらですか?",
+      "type": "ai_overview",
+      "page_token": "ZuXoaHicVZPPcqs2FMY3fRWyaXoDCBzITKYDBoGxkc0fSUYbD0ZgYgvDtUnA3vVd-lR9mtLcZNEZffp-cz5JZ6E5f_0t3s6nf35r677vri9PT8Mw_Di07UGUP4q2ecqvt3PxVLXirfqzFJfidX6xnNBzAXFIwk_dJt6SrDjxDZrLfYGJTx2mxSIa9qQ-hqdRJPIIC9e8RGo8YgeF7Bx4SA5CBmotSetllOIxaXrKsVLvAbTzxpznIqjyO28ytVumMFboFsXJnQOkxvNEDnR0RqtcQVOOQUYIxj5E1IGLUNWP1I-1EPIhasw2PNaYkviY4ZOyV_sx3GbyGosLgnHFz3AkHgeYXscIXzXq8gV27DaTRZ86tYOgqWE6utndXkai01PcES5qG50gjilbRnf7Z-5DPwKsDwWcJVgBawKXuasvwlOtJJ5yJyrb5k7cJ00k54RX6R16a4rGSDFr4ne3RIYXDg0tPbN16NQkUo1-lYqEExMWMqIRCWiW1s2ahnroLfR9yurS07cYQJrDDqZbGxFXA3kq5NBBM0JJHjbaGLtolQAyQ6cOl43OsrOdlEJc9xDSvdvX1DNuMWEoV-u0oB3OFBjvhXlJ_WAVNwYIG32VQPuWYuPO5OuduWSeNEHAKHpDgDepWtwTrLPiVCe5GwcJbEHu2wqico9l4uU-Q9NfbJHC9BgzhxLuFh5rCtjpBdZnbs0v0ZkrWSKrpdttiDooaWNGa6yL0mExjtsV8nmCVDak5HRDBD_8fE1yUV6r9lKUv1uH8tx_ouQCyVAky_0EVbLBJwDJgl9gz78iy_5_5detmWROy5RcUzKeJVP5juAXGNo3wK93DPP7zPMXmN8Vw5YAfGj-GxNroelDEFnUsnLLHqyFZVvsYFvLyZeTryZftbZ1WLiD5dq3SfIBeliFV7ZFzR4ER5bYNlPJO_fYR9EgoWneu6Yt75q2_phkTHz55d673uVslpXxxFPmuZM2Ux5Mfp7EJq025tR3PfUtJ68mryaPHj5H_HVXNf1Lk3PxuJv29qXkj7s3_vI5-buTPbznf8zGYE2FjtqNicpxFkU77XE3Xi_Vi-Vvnt8rjdfHRaUF6joINQB8ZTdzrfLD25buQQKW8mwaiqHJhmzMzH8BY7pg3Q",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZuXoaHicVZPPcqs2FMY3fRWyaXoDCBzITKYDBoGxkc0fSUYbD0ZgYgvDtUnA3vVd-lR9mtLcZNEZffp-cz5JZ6E5f_0t3s6nf35r677vri9PT8Mw_Di07UGUP4q2ecqvt3PxVLXirfqzFJfidX6xnNBzAXFIwk_dJt6SrDjxDZrLfYGJTx2mxSIa9qQ-hqdRJPIIC9e8RGo8YgeF7Bx4SA5CBmotSetllOIxaXrKsVLvAbTzxpznIqjyO28ytVumMFboFsXJnQOkxvNEDnR0RqtcQVOOQUYIxj5E1IGLUNWP1I-1EPIhasw2PNaYkviY4ZOyV_sx3GbyGosLgnHFz3AkHgeYXscIXzXq8gV27DaTRZ86tYOgqWE6utndXkai01PcES5qG50gjilbRnf7Z-5DPwKsDwWcJVgBawKXuasvwlOtJJ5yJyrb5k7cJ00k54RX6R16a4rGSDFr4ne3RIYXDg0tPbN16NQkUo1-lYqEExMWMqIRCWiW1s2ahnroLfR9yurS07cYQJrDDqZbGxFXA3kq5NBBM0JJHjbaGLtolQAyQ6cOl43OsrOdlEJc9xDSvdvX1DNuMWEoV-u0oB3OFBjvhXlJ_WAVNwYIG32VQPuWYuPO5OuduWSeNEHAKHpDgDepWtwTrLPiVCe5GwcJbEHu2wqico9l4uU-Q9NfbJHC9BgzhxLuFh5rCtjpBdZnbs0v0ZkrWSKrpdttiDooaWNGa6yL0mExjtsV8nmCVDak5HRDBD_8fE1yUV6r9lKUv1uH8tx_ouQCyVAky_0EVbLBJwDJgl9gz78iy_5_5detmWROy5RcUzKeJVP5juAXGNo3wK93DPP7zPMXmN8Vw5YAfGj-GxNroelDEFnUsnLLHqyFZVvsYFvLyZeTryZftbZ1WLiD5dq3SfIBeliFV7ZFzR4ER5bYNlPJO_fYR9EgoWneu6Yt75q2_phkTHz55d673uVslpXxxFPmuZM2Ux5Mfp7EJq025tR3PfUtJ68mryaPHj5H_HVXNf1Lk3PxuJv29qXkj7s3_vI5-buTPbznf8zGYE2FjtqNicpxFkU77XE3Xi_Vi-Vvnt8rjdfHRaUF6joINQB8ZTdzrfLD25buQQKW8mwaiqHJhmzMzH8BY7pg3Q",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZSBBZ2VudGZvcmNl44Gu44Kz44Ov44O844Kr44O844Gu5paZ6YeR44Gv44GE44GP44KJ44Gn44GZ44GLPyIsImxrIjoiR2hwaFoyVnVkR1p2Y21ObElHTnZkMjl5YTJWeUlPYVdtZW1Ia1EiLCJicyI6ImMtT0s1YklPVHN4SkxVN0xMMHBPZmR6WTg3aWg1OG5lX1k4Yld4NDNybjdjMkE5aU5QUS1ibHp4WWtYRDQ2Yi14MDA5ajV1Nm4wOW9lejVsNC1QRzlmWkdjbEl5eFNEdENtRDlDaEN0Q25DOVhERmNXc2pHcjNOTVQ4MHJnWEpXQUUxNHNuZnE0OGJsanh0blBtN3N0amZTazlKNTNMVDdjZk9leDgyckh6ZnRWSGpjUFBWeDAwb1FIOGhKaEdzRm1yOENpTmR6cFhHNUlVeFhRRFo3M2VPbXpZLWIxNE8xcmdhUmpldWVUWnY1c24waVVCdlljMEN2ZENMWkxDTWxoV1ItY241NWZsRjJhcEVDUkEtWE81Y2F3bkFGWjZnc05oX0lTa2xqTXdmcVlBRkdBQSIsImlkIjoiZmNfa0J3dWEtNnhKT1dsNU5vUDlOZXg2UVFfNCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiU2FsZXNmb3JjZSBBZ2VudGZvcmNl44Gu44Kz44Ov44O844Kr44O844Gu5paZ6YeR44Gv44GE44GP44KJ44Gn44GZ44GLPyIsImxrIjoiR2hwaFoyVnVkR1p2Y21ObElHTnZkMjl5YTJWeUlPYVdtZW1Ia1EiLCJicyI6ImMtT0s1YklPVHN4SkxVN0xMMHBPZmR6WTg3aWg1OG5lX1k4Yld4NDNybjdjMkE5aU5QUS1ibHp4WWtYRDQ2Yi14MDA5ajV1Nm4wOW9lejVsNC1QRzlmWkdjbEl5eFNEdENtRDlDaEN0Q25DOVhERmNXc2pHcjNOTVQ4MHJnWEpXQUUxNHNuZnE0OGJsanh0blBtN3N0amZTazlKNTNMVDdjZk9leDgyckh6ZnRWSGpjUFBWeDAwb1FIOGhKaEdzRm1yOENpTmR6cFhHNUlVeFhRRFo3M2VPbXpZLWIxNE8xcmdhUmpldWVUWnY1c24waVVCdlljMEN2ZENMWkxDTWxoV1ItY241NWZsRjJhcEVDUkEtWE81Y2F3bkFGWjZnc05oX0lTa2xqTXdmcVlBRkdBQSIsImlkIjoiZmNfa0J3dWEtNnhKT1dsNU5vUDlOZXg2UVFfNCJ9"
+    },
+    {
+      "question": "Agentforce Coworkerとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "UR0KNHicNVPLcqNIEDzst8iXsce8ZAtFODYaQYOQaESj7gYuCkQjIdE8JGODue2_7MfsN-zXDDMxc8jKjMw6VEVU_fOvuNTl_3_9V3Rd-758fu77_vu5ac4i_5411XP6_lVnz6dGXE5_5-Keva3as-nZlopNGnJGd9ihcVYWO7SSuoxQh5mJhkXQH2lx9cpBhNIAM0u_BwoeiIm8pHZtJLleohZauC82wZ4MYdUxTuTiqEIjrfRVKtxTOvIqVtrNHmKZRQiHI1eRgleh5M5Rjbap_DMnakwpIY6LmAnXeTW_MgelHuR9UOmady0Io_gak1I-Kt3gRbHkE3FHEJ94DQdqcy24YpgzNIb2wPYKuk19O3YVX3HUYhZBh0PXJXXcxeUA4xLBacdPYuJNJmgc1NAJ1KTzBHwJiaz6FG5Sa75GopBDWyCqJFFq4nlYoYTLONhGhoFo0tFyUDyTilyAIWRthCP0TqJ2jcrsi-8FyffUwBSxgEGPWyJCEa6DCqNp_9PRKsR-f5ZTabh5pPVI1Y_HCl3DiJfcnHIb-hiilpjrHjsGJZGbxLTFxEpux5H71EJeSPVbInUXXOGtb7sqYd2YqeIjF0WSO9z0RktBNu2TycM29WIZj6GkSdlFTsOxIJgJxWN0zAlcJVIxstq1ErWtctvqMfMGq-D3oOZyHEpKbrU7qvTyvtIDn8xFbiaY4GabEewhNe5Q5F6TPXi4vYFzXnen5p7l31ZN39zL_D6z1NlCnoHFHwFnljYzzJk-_-O8_ha6_lssjJkKH6qfpwrW2rx3A8AASIHRgzUwQHI2wGbizcTbibeNAc5rqweW8TVBOltVwLg41rg6qtNooWEeVf6ZVZ3IPnzj5vvG_SnURe4b7ZNvVBNfxkMMAvMMAqeZ0E_QQGA9_Pqdt8Op6pZVysXjYarNMuePhwtf_nqpQ2n0H-nTy-D6TMxRs9NRPrwEwUF5PAzv99MSOLvXj5PGi-v6pLmK73qaqjry4cUC-acd5dZ5pgL5VV_IC01aSIsX_QeCIz_Y",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UR0KNHicNVPLcqNIEDzst8iXsce8ZAtFODYaQYOQaESj7gYuCkQjIdE8JGODue2_7MfsN-zXDDMxc8jKjMw6VEVU_fOvuNTl_3_9V3Rd-758fu77_vu5ac4i_5411XP6_lVnz6dGXE5_5-Keva3as-nZlopNGnJGd9ihcVYWO7SSuoxQh5mJhkXQH2lx9cpBhNIAM0u_BwoeiIm8pHZtJLleohZauC82wZ4MYdUxTuTiqEIjrfRVKtxTOvIqVtrNHmKZRQiHI1eRgleh5M5Rjbap_DMnakwpIY6LmAnXeTW_MgelHuR9UOmady0Io_gak1I-Kt3gRbHkE3FHEJ94DQdqcy24YpgzNIb2wPYKuk19O3YVX3HUYhZBh0PXJXXcxeUA4xLBacdPYuJNJmgc1NAJ1KTzBHwJiaz6FG5Sa75GopBDWyCqJFFq4nlYoYTLONhGhoFo0tFyUDyTilyAIWRthCP0TqJ2jcrsi-8FyffUwBSxgEGPWyJCEa6DCqNp_9PRKsR-f5ZTabh5pPVI1Y_HCl3DiJfcnHIb-hiilpjrHjsGJZGbxLTFxEpux5H71EJeSPVbInUXXOGtb7sqYd2YqeIjF0WSO9z0RktBNu2TycM29WIZj6GkSdlFTsOxIJgJxWN0zAlcJVIxstq1ErWtctvqMfMGq-D3oOZyHEpKbrU7qvTyvtIDn8xFbiaY4GabEewhNe5Q5F6TPXi4vYFzXnen5p7l31ZN39zL_D6z1NlCnoHFHwFnljYzzJk-_-O8_ha6_lssjJkKH6qfpwrW2rx3A8AASIHRgzUwQHI2wGbizcTbibeNAc5rqweW8TVBOltVwLg41rg6qtNooWEeVf6ZVZ3IPnzj5vvG_SnURe4b7ZNvVBNfxkMMAvMMAqeZ0E_QQGA9_Pqdt8Op6pZVysXjYarNMuePhwtf_nqpQ2n0H-nTy-D6TMxRs9NRPrwEwUF5PAzv99MSOLvXj5PGi-v6pLmK73qaqjry4cUC-acd5dZ5pgL5VV_IC01aSIsX_QeCIz_Y",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiQWdlbnRmb3JjZSBDb3dvcmtlcuOBqOOBr+S9leOBp+OBmeOBiz8iLCJsayI6IkdodGhaMlZ1ZEdadmNtTmxJR052ZDI5eWEyVnlJT09CcUNEamdhOCIsImJzIjoiYy1PSzViSU9Uc3hKTFU3TEwwcE9mZHpZODdpaDU4bmVfWThiV3g0M3JuN2MyQTlpTlBRLWJsenhZa1hENDZiLXgwMDlqNXU2bjA5b2V6NWw0LVBHOWZaR2NsSXl4U0R0Q21EOUNoQ3RDbkM5WERGY1dzakdyM05NVDgwcmdYSldBRTE0c25mcTQ4YmxqeHRuUG03c3RqZlNrOUo1M0xUN2NmT2V4ODJySHpmdFZIamNQUFZ4MDBvUUg4aEpoR3NGbXI4Q2lOZHpwWEc1SVV4WFFEWjczZU9telktYjE0TzFyZ2FSamV1ZVRadjVzbjBpVUJ2WWMwQ3ZkQ0xaTENNbGhXUi1jbjU1ZmxGMmFwRUNSQS1YTzVjYXduQUZaNmdzTmhfSVNrbGpNd2ZxWUFGR0FBIiwiaWQiOiJmY19rQnd1YS02eEpPV2w1Tm9QOU5leDZRUV80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE1rVlliRFZoY1VSWFVXaGtRUzFKUTJkblp5MHliazFJZFhwM2VtaFVhekY2V1VzeWFsOUhOelJEUnpGQmRsQmtWRlY0VTIxa1IwZzRRbTVNTW1NNVNFTTFaMnRRVFZkVk1VUkxURXd3VW1kTVNHeEhXVloxWTNZNWR4SVhhMEozZFdFdE5uaEtUMWRzTlU1dlVEbE9aWGcyVVZFYUlrRklUakJGTjBoRmRtMXhkbTUxTmpWRmFuVnRhbXB3ZFdFeWNHUklXbmROYkhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtT0tTVXhQelN0Snl5OUtUbFY0M0xoTzRkbkstUy1hOXlvODJkSHdZdGx5aGNkTmt4U2VUZDN5ZkVJYlVISTZFQzhEY21jLWJ1d0FNNDNOREJTUzg4dnppN0pUaXhUSzhqT2hScnhzblBxNHNRV290MG1BbzNhUmhiYzlBQSIsInF1ZXN0aW9uIjoiQWdlbnRmb3JjZSBDb3dvcmtlcuOBqOOBr%2BS9leOBp%2BOBmeOBiz8iLCJsayI6IkdodGhaMlZ1ZEdadmNtTmxJR052ZDI5eWEyVnlJT09CcUNEamdhOCIsImJzIjoiYy1PSzViSU9Uc3hKTFU3TEwwcE9mZHpZODdpaDU4bmVfWThiV3g0M3JuN2MyQTlpTlBRLWJsenhZa1hENDZiLXgwMDlqNXU2bjA5b2V6NWw0LVBHOWZaR2NsSXl4U0R0Q21EOUNoQ3RDbkM5WERGY1dzakdyM05NVDgwcmdYSldBRTE0c25mcTQ4YmxqeHRuUG03c3RqZlNrOUo1M0xUN2NmT2V4ODJySHpmdFZIamNQUFZ4MDBvUUg4aEpoR3NGbXI4Q2lOZHpwWEc1SVV4WFFEWjczZU9telktYjE0TzFyZ2FSamV1ZVRadjVzbjBpVUJ2WWMwQ3ZkQ0xaTENNbGhXUi1jbjU1ZmxGMmFwRUNSQS1YTzVjYXduQUZaNmdzTmhfSVNrbGpNd2ZxWUFGR0FBIiwiaWQiOiJmY19rQnd1YS02eEpPV2w1Tm9QOU5leDZRUV80In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "loITzHicjVLdbtowGJX2HLu1r1rIHyFBsia7DbTQAIFCoTfIdRwn5MeQBEJ6OWlvsqs9zB5gL7OljE7b3S5sfzrn6JyjT_78NYmy-MeHn2FZ7opeu11VVUtIKRLeYjJt06LOWDuQSZGz8FMhDznjkY9YmMuUwzBBWwpFc-_gb-7CtOQLrI9Ih6xACuQRikl1oNfmaTh5SjpjObXH_GR6Hjz7o02Qlr2U-snVJvJ7RBuWtX-1aQDZ4z7cIyx4Vgay8QeODiwVYAc4JsA2sPvAsYClA3ILHAOQZlbeENyw3bNYA7b2JrY7gBjA6QJbAZZ58bG774bmRWPbF8Sy_qL0N1tL003lPDdx5EZWMo95_gdYyuiffvY5oPNuZ1zaWBpMk1wihXZdtyhrz1BXJKcnz9FncexO9SmxvJTrUb0cmHixtR7DpVzP7cltP1skU98d3bNxZzCapM_3U2m6kbjOYhwwc_5Kpb58cJim37vpieh7M12lzwkj_aSKsapRh87TZzfbOS-eEZE01O7U1WO13o7YcLx8zdd2JxvE6mBYHl9XorMJNLGezIU22g1mN-G5dYFEsYy4GOqzRQXTnKEbjA2Bxx5-wphiUuGhIHiEyWzfvA-Y4BdJsHe3xt6taI7EHoYFoxteHJERGJpFDd-wupZqMR2moqx3yFZgkeVIhYyWXMi8RgWnzfe7VhUVHrnfrC5cjJxqezgEKxpyc41Pq8RJ4v5dMMsfHMXrGMJrlCVS_0vaakXfWM6bNH9Dy-9x6-OXX3j_9dA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=loITzHicjVLdbtowGJX2HLu1r1rIHyFBsia7DbTQAIFCoTfIdRwn5MeQBEJ6OWlvsqs9zB5gL7OljE7b3S5sfzrn6JyjT_78NYmy-MeHn2FZ7opeu11VVUtIKRLeYjJt06LOWDuQSZGz8FMhDznjkY9YmMuUwzBBWwpFc-_gb-7CtOQLrI9Ih6xACuQRikl1oNfmaTh5SjpjObXH_GR6Hjz7o02Qlr2U-snVJvJ7RBuWtX-1aQDZ4z7cIyx4Vgay8QeODiwVYAc4JsA2sPvAsYClA3ILHAOQZlbeENyw3bNYA7b2JrY7gBjA6QJbAZZ58bG774bmRWPbF8Sy_qL0N1tL003lPDdx5EZWMo95_gdYyuiffvY5oPNuZ1zaWBpMk1wihXZdtyhrz1BXJKcnz9FncexO9SmxvJTrUb0cmHixtR7DpVzP7cltP1skU98d3bNxZzCapM_3U2m6kbjOYhwwc_5Kpb58cJim37vpieh7M12lzwkj_aSKsapRh87TZzfbOS-eEZE01O7U1WO13o7YcLx8zdd2JxvE6mBYHl9XorMJNLGezIU22g1mN-G5dYFEsYy4GOqzRQXTnKEbjA2Bxx5-wphiUuGhIHiEyWzfvA-Y4BdJsHe3xt6taI7EHoYFoxteHJERGJpFDd-wupZqMR2moqx3yFZgkeVIhYyWXMi8RgWnzfe7VhUVHrnfrC5cjJxqezgEKxpyc41Pq8RJ4v5dMMsfHMXrGMJrlCVS_0vaakXfWM6bNH9Dy-9x6-OXX3j_9dA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "【2026年8月時点】Agentforce Coworkerとは？営業の照会 ...",
+      "link": "https://cross-com.jp/agentforce-coworker/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/agentforce-coworker/&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECCQQAQ&usg=AOvVaw1UK1ZHcXK2-Tal9EtTXymj",
+      "displayed_link": "https://cross-com.jp › agentforce-coworker",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/08/26",
+      "snippet": "Agentforce Coworkerとは、CRMとSlackを横断して社内の情報を引き出すAIエージェントです。営業が使う照会場面、承認を挟む判断軸、費用の2つの型 ...",
+      "snippet_highlighted_words": [
+        "Agentforce Coworker",
+        "して"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Coworkerとは、CRMとSlackを横断して\n社内の情報を引き出すAIエージェントです。営業が使う照会場面、承認を挟む判断軸、費用の2つの型 ...",
+          "source_info_link": "https://cross-com.jp/agentforce-coworker/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CilodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLWNvd29ya2VyLxIEGgIIABr5BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVIcPGQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70VMGp2PyoYCgbkuIDopqcVG40HPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhWrGbA_GgnnqI7nkIblo6sqGgoD44GXFa8fHUAaA-W4ghoJ56iO55CG5aOrKg8KA-OBphXZKkxAGgPmiYsqGwoG5pWZ44GIFRJ8Sz4aDOOBiuOBl-OBiOOBpioPCgPjgaYV2SpMQBoD5omLKgoKAzM2MBUUndA_KhoKCGNvd29ya2VyFa3fzUAaCWNvd29ya2VycyoyCgV2b2ljZRX7s4k-Ggnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFf5QE0AaCeOBoeOBjOOBhCoKCgPjgoIV3N-rPzIpaHR0cHM6Ly9jcm9zcy1jb20uanAvYWdlbnRmb3JjZS1jb3dvcmtlci86TeOAkDIwMjblubQ45pyI5pmC54K544CRPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgajjga_vvJ_llrbmpa3jga7nhafkvJogLi4uQtQBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgajjga_jgIFDUk3jgahTbGFja-OCkuaoquaWrTxiPuOBl-OBpjwvYj7npL7lhoXjga7mg4XloLHjgpLlvJXjgY3lh7rjgZlBSeOCqOODvOOCuOOCp-ODs-ODiOOBp-OBmeOAguWWtualreOBjOS9v-OBhueFp-S8muWgtOmdouOAgeaJv-iqjeOCkuaMn-OCgOWIpOaWrei7uOOAgeiyu-eUqOOBrjLjgaTjga7lnosmbmJzcDsuLi5KA-OCkkoD44GuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CilodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLWNvd29ya2VyLxIEGgIIABr5BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVIcPGQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70VMGp2PyoYCgbkuIDopqcVG40HPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhWrGbA_GgnnqI7nkIblo6sqGgoD44GXFa8fHUAaA-W4ghoJ56iO55CG5aOrKg8KA-OBphXZKkxAGgPmiYsqGwoG5pWZ44GIFRJ8Sz4aDOOBiuOBl-OBiOOBpioPCgPjgaYV2SpMQBoD5omLKgoKAzM2MBUUndA_KhoKCGNvd29ya2VyFa3fzUAaCWNvd29ya2VycyoyCgV2b2ljZRX7s4k-Ggnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFf5QE0AaCeOBoeOBjOOBhCoKCgPjgoIV3N-rPzIpaHR0cHM6Ly9jcm9zcy1jb20uanAvYWdlbnRmb3JjZS1jb3dvcmtlci86TeOAkDIwMjblubQ45pyI5pmC54K544CRPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgajjga_vvJ_llrbmpa3jga7nhafkvJogLi4uQtQBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgajjga_jgIFDUk3jgahTbGFja-OCkuaoquaWrTxiPuOBl-OBpjwvYj7npL7lhoXjga7mg4XloLHjgpLlvJXjgY3lh7rjgZlBSeOCqOODvOOCuOOCp-ODs-ODiOOBp-OBmeOAguWWtualreOBjOS9v-OBhueFp-S8muWgtOmdouOAgeaJv-iqjeOCkuaMn-OCgOWIpOaWrei7uOOAgeiyu-eUqOOBrjLjgaTjga7lnosmbmJzcDsuLi5KA-OCkkoD44GuIgIQAUgAWABoAA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 2,
+      "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+      "link": "https://upward.jp/weblog/salesforce-agentforce/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://upward.jp/weblog/salesforce-agentforce/&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECCIQAQ&usg=AOvVaw3BXah_tczjR1e2EjpvnphE",
+      "displayed_link": "https://upward.jp › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png",
+      "date": "2026/09/18",
+      "snippet": "2026年9月時点では、音声対話機能のAgentforce Voiceが日本語に対応しているほか、Agentforce Coworkerも日本語の自然言語で利用できます。 この記事では ...",
+      "snippet_highlighted_words": [
+        "機能",
+        "Agentforce Voice",
+        "して",
+        "Agentforce Coworker"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "2026年9月時点では、音声対話機能のAgentforce Voiceが日本語に対応しているほか、Agentforce Coworkerも日本語の自然言語で利用できます。 この記事では ...",
+          "source_info_link": "https://upward.jp/weblog/salesforce-agentforce/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1hZ2VudGZvcmNlLxIEGgIIABqbBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3BQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVq0TBQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70V1_3APyoYCgbkuIDopqcVGyR1PRoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhXuGHE_GgnnqI7nkIblo6sqGgoD44GXFQMJW0AaA-W4ghoJ56iO55CG5aOrKg8KA-OBphV38FdAGgPmiYsqGwoG5pWZ44GIFQAAAAAaDOOBiuOBl-OBiOOBpioPCgPjgaYVmZ5MQBoD5omLKgoKAzM2MBW17Ds_KhoKCGNvd29ya2VyFdWiKj8aCWNvd29ya2VycyoyCgV2b2ljZRX3ZSc_Ggnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFXwg-z4aCeOBoeOBjOOBhCoKCgPjgoIVHDvJPzIvaHR0cHM6Ly91cHdhcmQuanAvd2VibG9nL3NhbGVzZm9yY2UtYWdlbnRmb3JjZS86VjxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yf44Gn44GN44KL44GT44Go44O75pel5pys6Kqe5a--5b-c44O75bCO5YWl44Gu6KaB54K544KS6Kej6KqsQucBMjAyNuW5tDnmnIjmmYLngrnjgafjga_jgIHpn7Plo7Dlr77oqbE8Yj7mqZ_og708L2I-44GuPGI-QWdlbnRmb3JjZSBWb2ljZTwvYj7jgYzml6XmnKzoqp7jgavlr77lv5w8Yj7jgZfjgaY8L2I-44GE44KL44G744GL44CBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgoLml6XmnKzoqp7jga7oh6rnhLboqIDoqp7jgafliKnnlKjjgafjgY3jgb7jgZnjgIIg44GT44Gu6KiY5LqL44Gn44GvJm5ic3A7Li4uSgPjgpJKA-OBriICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1hZ2VudGZvcmNlLxIEGgIIABqbBhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3BQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVq0TBQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70V1_3APyoYCgbkuIDopqcVGyR1PRoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhXuGHE_GgnnqI7nkIblo6sqGgoD44GXFQMJW0AaA-W4ghoJ56iO55CG5aOrKg8KA-OBphV38FdAGgPmiYsqGwoG5pWZ44GIFQAAAAAaDOOBiuOBl-OBiOOBpioPCgPjgaYVmZ5MQBoD5omLKgoKAzM2MBW17Ds_KhoKCGNvd29ya2VyFdWiKj8aCWNvd29ya2VycyoyCgV2b2ljZRX3ZSc_Ggnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFXwg-z4aCeOBoeOBjOOBhCoKCgPjgoIVHDvJPzIvaHR0cHM6Ly91cHdhcmQuanAvd2VibG9nL3NhbGVzZm9yY2UtYWdlbnRmb3JjZS86VjxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yf44Gn44GN44KL44GT44Go44O75pel5pys6Kqe5a--5b-c44O75bCO5YWl44Gu6KaB54K544KS6Kej6KqsQucBMjAyNuW5tDnmnIjmmYLngrnjgafjga_jgIHpn7Plo7Dlr77oqbE8Yj7mqZ_og708L2I-44GuPGI-QWdlbnRmb3JjZSBWb2ljZTwvYj7jgYzml6XmnKzoqp7jgavlr77lv5w8Yj7jgZfjgaY8L2I-44GE44KL44G744GL44CBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgoLml6XmnKzoqp7jga7oh6rnhLboqIDoqp7jgafliKnnlKjjgafjgY3jgb7jgZnjgIIg44GT44Gu6KiY5LqL44Gn44GvJm5ic3A7Li4uSgPjgpJKA-OBriICEAFIAFgAaAA",
+      "source": "upward.jp"
+    },
+    {
+      "position": 3,
+      "title": "Agentforce - サクセスナビ",
+      "link": "https://successjp.salesforce.com/ai-solution",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://successjp.salesforce.com/ai-solution&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECC8QAQ&usg=AOvVaw2rkQec3BLwLQsXDR7qmhly",
+      "displayed_link": "https://successjp.salesforce.com › ai-solution",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "snippet": "Agentforce Coworkerを利用する方へ、データソースの接続方法や考慮事項を整理。フェデレーション接続とData 360接続の違いが理解できます。 スキルを活用しようイメージ.",
+      "snippet_highlighted_words": [
+        "Agentforce Coworker",
+        "整理",
+        "360",
+        "違い"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Coworkerを利用する方へ、データソースの接続方法や考慮事項を整理。フェデレーション接続とData 360接続の違いが理解できます。 スキルを活用しようイメージ.",
+          "source_info_link": "https://successjp.salesforce.com/ai-solution",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9haS1zb2x1dGlvbhIEGgIIABr9BRIAGgAiACoAMgYIAxICanA6AEIECAEQCEoAWgByAHoAgkDZBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVppuNQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70V9BmYPyoYCgbkuIDopqcVE6WlPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhWksNk_GgnnqI7nkIblo6sqGgoD44GXFZJtMUAaA-W4ghoJ56iO55CG5aOrKg8KA-OBphVSL2E_GgPmiYsqGwoG5pWZ44GIFQAAAAAaDOOBiuOBl-OBiOOBpioPCgPjgaYVpV7CPhoD5omLKgoKAzM2MBUeO-U-KhoKCGNvd29ya2VyFdkbgj8aCWNvd29ya2VycyoyCgV2b2ljZRUAAAAAGgnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFdasIT8aCeOBoeOBjOOBhCoKCgPjgoIV1IrMPDIsaHR0cHM6Ly9zdWNjZXNzanAuc2FsZXNmb3JjZS5jb20vYWktc29sdXRpb246JjxiPkFnZW50Zm9yY2U8L2I-IC0g44K144Kv44K744K544OK44OTQvwBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgpLliKnnlKjjgZnjgovmlrnjgbjjgIHjg4fjg7zjgr_jgr3jg7zjgrnjga7mjqXntprmlrnms5XjgoTogIPmha7kuovpoIXjgpI8Yj7mlbTnkIY8L2I-44CC44OV44Kn44OH44Os44O844K344On44Oz5o6l57aa44GoRGF0YSA8Yj4zNjA8L2I-5o6l57aa44GuPGI-6YGV44GEPC9iPuOBjOeQhuino-OBp-OBjeOBvuOBmeOAgiDjgrnjgq3jg6vjgpLmtLvnlKjjgZfjgojjgYbjgqTjg6Hjg7zjgrguSgPjga5KA-OCkiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9haS1zb2x1dGlvbhIEGgIIABr9BRIAGgAiACoAMgYIAxICanA6AEIECAEQCEoAWgByAHoAgkDZBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UVppuNQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70V9BmYPyoYCgbkuIDopqcVE6WlPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhWksNk_GgnnqI7nkIblo6sqGgoD44GXFZJtMUAaA-W4ghoJ56iO55CG5aOrKg8KA-OBphVSL2E_GgPmiYsqGwoG5pWZ44GIFQAAAAAaDOOBiuOBl-OBiOOBpioPCgPjgaYVpV7CPhoD5omLKgoKAzM2MBUeO-U-KhoKCGNvd29ya2VyFdkbgj8aCWNvd29ya2VycyoyCgV2b2ljZRUAAAAAGgnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFdasIT8aCeOBoeOBjOOBhCoKCgPjgoIV1IrMPDIsaHR0cHM6Ly9zdWNjZXNzanAuc2FsZXNmb3JjZS5jb20vYWktc29sdXRpb246JjxiPkFnZW50Zm9yY2U8L2I-IC0g44K144Kv44K744K544OK44OTQvwBPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgpLliKnnlKjjgZnjgovmlrnjgbjjgIHjg4fjg7zjgr_jgr3jg7zjgrnjga7mjqXntprmlrnms5XjgoTogIPmha7kuovpoIXjgpI8Yj7mlbTnkIY8L2I-44CC44OV44Kn44OH44Os44O844K344On44Oz5o6l57aa44GoRGF0YSA8Yj4zNjA8L2I-5o6l57aa44GuPGI-6YGV44GEPC9iPuOBjOeQhuino-OBp-OBjeOBvuOBmeOAgiDjgrnjgq3jg6vjgpLmtLvnlKjjgZfjgojjgYbjgqTjg6Hjg7zjgrguSgPjga5KA-OCkiICEAFIAFgAaAA",
+      "source": "Salesforce サクセスナビ"
+    },
+    {
+      "position": 4,
+      "title": "Agentforce Coworker と Employee Agent の違い - サクセスナビ",
+      "link": "https://successjp.salesforce.com/article/NAI-001340",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://successjp.salesforce.com/article/NAI-001340&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECDAQAQ&usg=AOvVaw3NbtklsaY9gWNAjaG9NfHD",
+      "displayed_link": "https://successjp.salesforce.com › article › NAI-001340",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "date": "2026/10/26",
+      "snippet": "Coworker と Employee Agent の役割を整理し、業務の効率化を図る方法を解説します。各エージェントの使い分けのポイントが理解できます。",
+      "snippet_highlighted_words": [
+        "Coworker",
+        "整理し"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Coworker と Employee Agent の役割を整理し\n、業務の効率化を図る方法を解説します。各エージェントの使い分けのポイントが理解できます。",
+          "source_info_link": "https://successjp.salesforce.com/article/NAI-001340",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9hcnRpY2xlL05BSS0wMDEzNDASBBoCCAAa-gUSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UV_3KVQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70VhmawPSoYCgbkuIDopqcV2hJaPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhUAAAAAGgnnqI7nkIblo6sqGgoD44GXFdCd3j8aA-W4ghoJ56iO55CG5aOrKg8KA-OBphW-VwpAGgPmiYsqGwoG5pWZ44GIFUjSCz0aDOOBiuOBl-OBiOOBpioPCgPjgaYVvlcKQBoD5omLKgoKAzM2MBWPo-g-KhoKCGNvd29ya2VyFdVuNkAaCWNvd29ya2VycyoyCgV2b2ljZRUAAAAAGgnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFfClKkAaCeOBoeOBjOOBhCoKCgPjgoIVmLyrPjIzaHR0cHM6Ly9zdWNjZXNzanAuc2FsZXNmb3JjZS5jb20vYXJ0aWNsZS9OQUktMDAxMzQwOlM8Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPiDjgaggRW1wbG95ZWUgQWdlbnQg44GuPGI-6YGV44GEPC9iPiAtIOOCteOCr-OCu-OCueODiuODk0LDATxiPkNvd29ya2VyPC9iPiDjgaggRW1wbG95ZWUgQWdlbnQg44Gu5b255Ymy44KSPGI-5pW055CG44GXPC9iPuOAgealreWLmeOBruWKueeOh-WMluOCkuWbs-OCi-aWueazleOCkuino-iqrOOBl-OBvuOBmeOAguWQhOOCqOODvOOCuOOCp-ODs-ODiOOBruS9v-OBhOWIhuOBkeOBruODneOCpOODs-ODiOOBjOeQhuino-OBp-OBjeOBvuOBmeOAgkoD44KSSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3N1Y2Nlc3NqcC5zYWxlc2ZvcmNlLmNvbS9hcnRpY2xlL05BSS0wMDEzNDASBBoCCAAa-gUSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUBQgIEAAYACAAKiwKCmFnZW50Zm9yY2UV_3KVQBoFYWdlbnQaEuOCqOODvOOCuOOCp-ODs-ODiCoKCgPjga4VAAAAACoNCgbmqZ_og70VhmawPSoYCgbkuIDopqcV2hJaPxoJ44Oq44K544OIKgoKA-OCkhUAAAAAKhgKBuaVtOeQhhUAAAAAGgnnqI7nkIblo6sqGgoD44GXFdCd3j8aA-W4ghoJ56iO55CG5aOrKg8KA-OBphW-VwpAGgPmiYsqGwoG5pWZ44GIFUjSCz0aDOOBiuOBl-OBiOOBpioPCgPjgaYVvlcKQBoD5omLKgoKAzM2MBWPo-g-KhoKCGNvd29ya2VyFdVuNkAaCWNvd29ya2VycyoyCgV2b2ljZRUAAAAAGgnjg5zjgqTjgrkaDOODtOOCqeOCpOOCuRoD5aOwGgbpn7Plo7AqCgoD44GuFQAAAAAqGAoG6YGV44GEFfClKkAaCeOBoeOBjOOBhCoKCgPjgoIVmLyrPjIzaHR0cHM6Ly9zdWNjZXNzanAuc2FsZXNmb3JjZS5jb20vYXJ0aWNsZS9OQUktMDAxMzQwOlM8Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPiDjgaggRW1wbG95ZWUgQWdlbnQg44GuPGI-6YGV44GEPC9iPiAtIOOCteOCr-OCu-OCueODiuODk0LDATxiPkNvd29ya2VyPC9iPiDjgaggRW1wbG95ZWUgQWdlbnQg44Gu5b255Ymy44KSPGI-5pW055CG44GXPC9iPuOAgealreWLmeOBruWKueeOh-WMluOCkuWbs-OCi-aWueazleOCkuino-iqrOOBl-OBvuOBmeOAguWQhOOCqOODvOOCuOOCp-ODs-ODiOOBruS9v-OBhOWIhuOBkeOBruODneOCpOODs-ODiOOBjOeQhuino-OBp-OBjeOBvuOBmeOAgkoD44KSSgPjga4iAhABSABYAGgA",
+      "source": "Salesforce サクセスナビ"
+    },
+    {
+      "position": 5,
+      "title": "【備忘録】Agentforce Coworkerを試す前に整理する",
+      "link": "https://qiita.com/Tadataka_Takahashi/items/c87e82c62bbb17b3b53f",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://qiita.com/Tadataka_Takahashi/items/c87e82c62bbb17b3b53f&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECC0QAQ&usg=AOvVaw1nlPxzR-JAbcWhc3K9L5cU",
+      "displayed_link": "https://qiita.com › Security",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX____8_vri89rV78r-__2246RtzDpBwABFwQBHwgBLwwBVxQByzUNfyCBOwwCe24PS7cfn9uDH6bmA0VnC6LKz4p54z02t4JeR13HQ7cT2-_Kh3IiZ2XyJ1GXa8NBkySnp9uPx-u2N1WuD0l295aul3YyYizlEAAABOUlEQVR4Ab3SV5aDMBBE0SJK3QXtnLOB_W9x4Iw4ltOvr01-ZPBrSZplaYIv8qJ0XsS7ssjxQSHKQKXAq7wSRqTKX7bXxp6JFzWpalqdI1YZjaaT6SydL5aYGK1CZCVcb8otkM53ewAHI2UV3Z2nHQGktRdxpxwbIemTxwGUJHB2HOgFuAzT8RBhEWCgx_NsaC8I9o7UzawQjuZYGOn2ITgL6a-3rTHwKeZCyjkEuyHA9WAMHHDzpOyi4BKucSAnAC4Ksv8Ad2c9dcN2CClZCG6OVPSmk-Y0aW_oJY50NwQ16ceF6LQ1Rp0-nkqwdCYd4gdhORDrJosb4kPYGg_XPV5cjHZJEbTR9xLszUh_6ZbzZdeI0qx9LWolaSo6pNT6hlcHZwzMHfDB7UAvquJ5uOGL62653F3xY3_W-hbRhoxP_wAAAABJRU5ErkJggg.png",
+      "date": "2026/08/19",
+      "snippet": "... Agentforceとの違いの整理と導入前チェックリストです。 ... それ以外の外部ソースは、Data 360側で接続してインデックスを作る作業が別途必要です。",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "違い",
+        "整理",
+        "360",
+        "して"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Agentforceとの違いの整理と導入前チェックリストです。 ... それ以外の外部ソースは、Data 360側で接続して\nインデックスを作る作業が別途必要です。",
+          "source_info_link": "https://qiita.com/Tadataka_Takahashi/items/c87e82c62bbb17b3b53f",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX____8_vri89rV78r-__2246RtzDpBwABFwQBHwgBLwwBVxQByzUNfyCBOwwCe24PS7cfn9uDH6bmA0VnC6LKz4p54z02t4JeR13HQ7cT2-_Kh3IiZ2XyJ1GXa8NBkySnp9uPx-u2N1WuD0l295aul3YyYizlEAAABOUlEQVR4Ab3SV5aDMBBE0SJK3QXtnLOB_W9x4Iw4ltOvr01-ZPBrSZplaYIv8qJ0XsS7ssjxQSHKQKXAq7wSRqTKX7bXxp6JFzWpalqdI1YZjaaT6SydL5aYGK1CZCVcb8otkM53ewAHI2UV3Z2nHQGktRdxpxwbIemTxwGUJHB2HOgFuAzT8RBhEWCgx_NsaC8I9o7UzawQjuZYGOn2ITgL6a-3rTHwKeZCyjkEuyHA9WAMHHDzpOyi4BKucSAnAC4Ksv8Ad2c9dcN2CClZCG6OVPSmk-Y0aW_oJY50NwQ16ceF6LQ1Rp0-nkqwdCYd4gdhORDrJosb4kPYGg_XPV5cjHZJEbTR9xLszUh_6ZbzZdeI0qx9LWolaSo6pNT6hlcHZwzMHfDB7UAvquJ5uOGL62653F3xY3_W-hbRhoxP_wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL3FpaXRhLmNvbS9UYWRhdGFrYV9UYWthaGFzaGkvaXRlbXMvYzg3ZTgyYzYyYmJiMTdiM2I1M2YSBBoCCAAarQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQYICBAAGAAgACosCgphZ2VudGZvcmNlFfMVnUAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FbgS6D0qGAoG5LiA6KanFQAAAAAaCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVXoVZQBoJ56iO55CG5aOrKhoKA-OBlxUqC98_GgPluIIaCeeojueQhuWjqyoPCgPjgaYVpUI1QBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFblYHkAaA-aJiyoKCgMzNjAV6n1ZPioaCghjb3dvcmtlchVQ0CRAGgljb3dvcmtlcnMqMgoFdm9pY2UVAAAAABoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBU11QdAGgnjgaHjgYzjgYQqCgoD44KCFQLrdz8yP2h0dHBzOi8vcWlpdGEuY29tL1RhZGF0YWthX1Rha2FoYXNoaS9pdGVtcy9jODdlODJjNjJiYmIxN2IzYjUzZjpT44CQ5YKZ5b-Y6Yyy44CRPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgpLoqabjgZnliY3jgas8Yj7mlbTnkIY8L2I-44GZ44KLIC0gUWlpdGFC7AEuLi4gPGI-QWdlbnRmb3JjZTwvYj7jgajjga48Yj7pgZXjgYQ8L2I-44GuPGI-5pW055CGPC9iPuOBqOWwjuWFpeWJjeODgeOCp-ODg-OCr-ODquOCueODiOOBp-OBmeOAgiAuLi4g44Gd44KM5Lul5aSW44Gu5aSW6YOo44K944O844K544Gv44CBRGF0YSA8Yj4zNjA8L2I-5YG044Gn5o6l57aaPGI-44GX44GmPC9iPuOCpOODs-ODh-ODg-OCr-OCueOCkuS9nOOCi-S9nOalreOBjOWIpemAlOW_heimgeOBp-OBmeOAgkoD44GuSgPjgpIiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj9odHRwczovL3FpaXRhLmNvbS9UYWRhdGFrYV9UYWthaGFzaGkvaXRlbXMvYzg3ZTgyYzYyYmJiMTdiM2I1M2YSBBoCCAAarQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQYICBAAGAAgACosCgphZ2VudGZvcmNlFfMVnUAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FbgS6D0qGAoG5LiA6KanFQAAAAAaCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVXoVZQBoJ56iO55CG5aOrKhoKA-OBlxUqC98_GgPluIIaCeeojueQhuWjqyoPCgPjgaYVpUI1QBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFblYHkAaA-aJiyoKCgMzNjAV6n1ZPioaCghjb3dvcmtlchVQ0CRAGgljb3dvcmtlcnMqMgoFdm9pY2UVAAAAABoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBU11QdAGgnjgaHjgYzjgYQqCgoD44KCFQLrdz8yP2h0dHBzOi8vcWlpdGEuY29tL1RhZGF0YWthX1Rha2FoYXNoaS9pdGVtcy9jODdlODJjNjJiYmIxN2IzYjUzZjpT44CQ5YKZ5b-Y6Yyy44CRPGI-QWdlbnRmb3JjZSBDb3dvcmtlcjwvYj7jgpLoqabjgZnliY3jgas8Yj7mlbTnkIY8L2I-44GZ44KLIC0gUWlpdGFC7AEuLi4gPGI-QWdlbnRmb3JjZTwvYj7jgajjga48Yj7pgZXjgYQ8L2I-44GuPGI-5pW055CGPC9iPuOBqOWwjuWFpeWJjeODgeOCp-ODg-OCr-ODquOCueODiOOBp-OBmeOAgiAuLi4g44Gd44KM5Lul5aSW44Gu5aSW6YOo44K944O844K544Gv44CBRGF0YSA8Yj4zNjA8L2I-5YG044Gn5o6l57aaPGI-44GX44GmPC9iPuOCpOODs-ODh-ODg-OCr-OCueOCkuS9nOOCi-S9nOalreOBjOWIpemAlOW_heimgeOBp-OBmeOAgkoD44GuSgPjgpIiAhABSABYAGgA",
+      "source": "Qiita"
+    },
+    {
+      "position": 6,
+      "title": "【Salesforce】新機能！Agentforce CoworkerのAIスキルを ...",
+      "link": "https://note.com/crefil/n/n6e62974b58ac",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/crefil/n/n6e62974b58ac&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECC4QAQ&usg=AOvVaw1oedlTO0c1KOUjmyK6CdKJ",
+      "displayed_link": "1 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "先日突如リリースされたAgentforce CoworkerのAIスキル機能を使ってみました。 AIスキルとは、繰り返し行う業務の手順を、あらかじめ普段の言葉で書き出し ...",
+      "snippet_highlighted_words": [
+        "Agentforce Coworker",
+        "機能"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "先日突如リリースされたAgentforce CoworkerのAIスキル機能を使ってみました。 AIスキルとは、繰り返し行う業務の手順を、あらかじめ普段の言葉で書き出し ...",
+          "source_info_link": "https://note.com/crefil/n/n6e62974b58ac",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CidodHRwczovL25vdGUuY29tL2NyZWZpbC9uL242ZTYyOTc0YjU4YWMSBBoCCAAajwYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6wUICBAAGAAgACosCgphZ2VudGZvcmNlFeC_mEAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FdC8dUAqGAoG5LiA6KanFXG9ij4aCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVgYuIPxoJ56iO55CG5aOrKhoKA-OBlxUFUlVAGgPluIIaCeeojueQhuWjqyoPCgPjgaYVNhXLQBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFQ5ow0AaA-aJiyoKCgMzNjAVAAAAACoaCghjb3dvcmtlchUoBldAGgljb3dvcmtlcnMqMgoFdm9pY2UVAAAAABoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBUAAAAAGgnjgaHjgYzjgYQqCgoD44KCFavgyT8yJ2h0dHBzOi8vbm90ZS5jb20vY3JlZmlsL24vbjZlNjI5NzRiNThhYzpW44CQU2FsZXNmb3JjZeOAkeaWsDxiPuapn-iDvTwvYj7vvIE8Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPuOBrkFJ44K544Kt44OrIC4uLiAtIG5vdGVC4wHlhYjml6XnqoHlpoLjg6rjg6rjg7zjgrnjgZXjgozjgZ88Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPuOBrkFJ44K544Kt44OrPGI-5qmf6IO9PC9iPuOCkuS9v-OBo-OBpuOBv-OBvuOBl-OBn-OAgiBBSeOCueOCreODq-OBqOOBr-OAgee5sOOCiui_lOOBl-ihjOOBhualreWLmeOBruaJi-mghuOCkuOAgeOBguOCieOBi-OBmOOCgeaZruauteOBruiogOiRieOBp-abuOOBjeWHuuOBlyZuYnNwOy4uLkoD44KSSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CidodHRwczovL25vdGUuY29tL2NyZWZpbC9uL242ZTYyOTc0YjU4YWMSBBoCCAAajwYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6wUICBAAGAAgACosCgphZ2VudGZvcmNlFeC_mEAaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FdC8dUAqGAoG5LiA6KanFXG9ij4aCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVgYuIPxoJ56iO55CG5aOrKhoKA-OBlxUFUlVAGgPluIIaCeeojueQhuWjqyoPCgPjgaYVNhXLQBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFQ5ow0AaA-aJiyoKCgMzNjAVAAAAACoaCghjb3dvcmtlchUoBldAGgljb3dvcmtlcnMqMgoFdm9pY2UVAAAAABoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBUAAAAAGgnjgaHjgYzjgYQqCgoD44KCFavgyT8yJ2h0dHBzOi8vbm90ZS5jb20vY3JlZmlsL24vbjZlNjI5NzRiNThhYzpW44CQU2FsZXNmb3JjZeOAkeaWsDxiPuapn-iDvTwvYj7vvIE8Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPuOBrkFJ44K544Kt44OrIC4uLiAtIG5vdGVC4wHlhYjml6XnqoHlpoLjg6rjg6rjg7zjgrnjgZXjgozjgZ88Yj5BZ2VudGZvcmNlIENvd29ya2VyPC9iPuOBrkFJ44K544Kt44OrPGI-5qmf6IO9PC9iPuOCkuS9v-OBo-OBpuOBv-OBvuOBl-OBn-OAgiBBSeOCueOCreODq-OBqOOBr-OAgee5sOOCiui_lOOBl-ihjOOBhualreWLmeOBruaJi-mghuOCkuOAgeOBguOCieOBi-OBmOOCgeaZruauteOBruiogOiRieOBp-abuOOBjeWHuuOBlyZuYnNwOy4uLkoD44KSSgPjga4iAhABSABYAGgA",
+      "source": "note · CREFIL"
+    },
+    {
+      "position": 7,
+      "title": "Agentforce Voiceの仕組みを解剖！Agentforce Builderで対話 ...",
+      "link": "https://base.terrasky.co.jp/articles/6GWsi",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://base.terrasky.co.jp/articles/6GWsi&sa=U&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0QFnoECDEQAQ&usg=AOvVaw1MSX5E3xBStGG26kLdz9Jg",
+      "displayed_link": "https://base.terrasky.co.jp › articles",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX____39_rT1OHn5-4xOoSKjbL6-vxlap13e6eusMk4QIbw8fVTWZOytMtgZKR6fbHg4eqlqMPDxdfl5e1CSYsuN4L8_P3DxdvLzN9ZX5aRlLadoL5tcaEoMoC-v9NVWZ_S0-NLUo-dn8Q_RJWMjrq8vdY0O4y0tdGnqMlOU5xGS5iChbR9gapucaojLX4aJnzeOkFMAAAA80lEQVR4Aa3PA7IDQRRA0dvDjG3Hzv5X9xGzmFNqPPJdQuIzWVE__2noo_u74MYwLWyHC831AN8IQg0i4cT4SXrJI8uxiris6sahTYRaUbenNKnrNazEOMYNAUYhEhyVo_FkCnXA0WwuE_uFlNfn-2KBrAAsvW61qmj9VhY9V-Fxdm-9Wm10nrVbgDyT8Aue-fF1S5UXdshJLPHCb06P9ZY3JGXbhoGp8p5uD2YPEMlvZpL0QAXy3S5_SSyjQt77wHrNk1CvB9tUdRB9L3gU18KxU6cJeRWMnGRb2HUb8yI9yIjtkENt8MICfBtINd6KdL7kF6dcDwG8bzX7AAAAAElFTkSuQmCC.png",
+      "date": "2026/10/26",
+      "snippet": "Agentforce Voiceの基本機能や従来方式との違いを整理したうえで、デモも交えて受電から処理に至る内部メカニズム（仕組み）を解説します。",
+      "snippet_highlighted_words": [
+        "Agentforce Voice",
+        "機能",
+        "違い",
+        "整理"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Voiceの基本機能や従来方式との違いを整理したうえで、デモも交えて受電から処理に至る内部メカニズム（仕組み）を解説します。",
+          "source_info_link": "https://base.terrasky.co.jp/articles/6GWsi",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX____39_rT1OHn5-4xOoSKjbL6-vxlap13e6eusMk4QIbw8fVTWZOytMtgZKR6fbHg4eqlqMPDxdfl5e1CSYsuN4L8_P3DxdvLzN9ZX5aRlLadoL5tcaEoMoC-v9NVWZ_S0-NLUo-dn8Q_RJWMjrq8vdY0O4y0tdGnqMlOU5xGS5iChbR9gapucaojLX4aJnzeOkFMAAAA80lEQVR4Aa3PA7IDQRRA0dvDjG3Hzv5X9xGzmFNqPPJdQuIzWVE__2noo_u74MYwLWyHC831AN8IQg0i4cT4SXrJI8uxiris6sahTYRaUbenNKnrNazEOMYNAUYhEhyVo_FkCnXA0WwuE_uFlNfn-2KBrAAsvW61qmj9VhY9V-Fxdm-9Wm10nrVbgDyT8Aue-fF1S5UXdshJLPHCb06P9ZY3JGXbhoGp8p5uD2YPEMlvZpL0QAXy3S5_SSyjQt77wHrNk1CvB9tUdRB9L3gU18KxU6cJeRWMnGRb2HUb8yI9yIjtkENt8MICfBtINd6KdL7kF6dcDwG8bzX7AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CipodHRwczovL2Jhc2UudGVycmFza3kuY28uanAvYXJ0aWNsZXMvNkdXc2kSBBoCCAAahQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QUICBAAGAAgACosCgphZ2VudGZvcmNlFZvHy0AaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FSD4jD8qGAoG5LiA6KanFQAAAAAaCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVB0IDPxoJ56iO55CG5aOrKhoKA-OBlxVr6h9AGgPluIIaCeeojueQhuWjqyoPCgPjgaYVjKEzQBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFcAqJ0AaA-aJiyoKCgMzNjAVAAAAACoaCghjb3dvcmtlchUAAAAAGgljb3dvcmtlcnMqMgoFdm9pY2UVKJRPQBoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBWPWKc_GgnjgaHjgYzjgYQqCgoD44KCFQpXLT0yKmh0dHBzOi8vYmFzZS50ZXJyYXNreS5jby5qcC9hcnRpY2xlcy82R1dzaTpVPGI-QWdlbnRmb3JjZSBWb2ljZTwvYj7jga7ku5XntYTjgb_jgpLop6PliZbvvIE8Yj5BZ2VudGZvcmNlPC9iPiBCdWlsZGVy44Gn5a--6KmxIC4uLkLXATxiPkFnZW50Zm9yY2UgVm9pY2U8L2I-44Gu5Z-65pysPGI-5qmf6IO9PC9iPuOChOW-k-adpeaWueW8j-OBqOOBrjxiPumBleOBhDwvYj7jgpI8Yj7mlbTnkIY8L2I-44GX44Gf44GG44GI44Gn44CB44OH44Oi44KC5Lqk44GI44Gm5Y-X6Zu744GL44KJ5Yem55CG44Gr6Iez44KL5YaF6YOo44Oh44Kr44OL44K644Og77yI5LuV57WE44G_77yJ44KS6Kej6Kqs44GX44G-44GZ44CCSgPjga5KA-OCkiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CipodHRwczovL2Jhc2UudGVycmFza3kuY28uanAvYXJ0aWNsZXMvNkdXc2kSBBoCCAAahQYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QUICBAAGAAgACosCgphZ2VudGZvcmNlFZvHy0AaBWFnZW50GhLjgqjjg7zjgrjjgqfjg7Pjg4gqCgoD44GuFQAAAAAqDQoG5qmf6IO9FSD4jD8qGAoG5LiA6KanFQAAAAAaCeODquOCueODiCoKCgPjgpIVAAAAACoYCgbmlbTnkIYVB0IDPxoJ56iO55CG5aOrKhoKA-OBlxVr6h9AGgPluIIaCeeojueQhuWjqyoPCgPjgaYVjKEzQBoD5omLKhsKBuaVmeOBiBUAAAAAGgzjgYrjgZfjgYjjgaYqDwoD44GmFcAqJ0AaA-aJiyoKCgMzNjAVAAAAACoaCghjb3dvcmtlchUAAAAAGgljb3dvcmtlcnMqMgoFdm9pY2UVKJRPQBoJ44Oc44Kk44K5Ggzjg7TjgqnjgqTjgrkaA-WjsBoG6Z-z5aOwKgoKA-OBrhUAAAAAKhgKBumBleOBhBWPWKc_GgnjgaHjgYzjgYQqCgoD44KCFQpXLT0yKmh0dHBzOi8vYmFzZS50ZXJyYXNreS5jby5qcC9hcnRpY2xlcy82R1dzaTpVPGI-QWdlbnRmb3JjZSBWb2ljZTwvYj7jga7ku5XntYTjgb_jgpLop6PliZbvvIE8Yj5BZ2VudGZvcmNlPC9iPiBCdWlsZGVy44Gn5a--6KmxIC4uLkLXATxiPkFnZW50Zm9yY2UgVm9pY2U8L2I-44Gu5Z-65pysPGI-5qmf6IO9PC9iPuOChOW-k-adpeaWueW8j-OBqOOBrjxiPumBleOBhDwvYj7jgpI8Yj7mlbTnkIY8L2I-44GX44Gf44GG44GI44Gn44CB44OH44Oi44KC5Lqk44GI44Gm5Y-X6Zu744GL44KJ5Yem55CG44Gr6Iez44KL5YaF6YOo44Oh44Kr44OL44K644Og77yI5LuV57WE44G_77yJ44KS6Kej6Kqs44GX44G-44GZ44CCSgPjga5KA-OCkiICEAFIAFgAaAA",
+      "source": "TerraSkyBase"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Agentforce Coworker 何ができる",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDj5P74c0XmUeEzKqP45xW3qWvbjGA:1798184080605&q=Agentforce+Coworker+%E4%BD%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B&sa=X&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+Coworker+%E4%BD%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B"
+    },
+    {
+      "block_position": 1,
+      "query": "Coworker AI",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDj5P74c0XmUeEzKqP45xW3qWvbjGA:1798184080605&q=Coworker+AI&sa=X&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Coworker+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "Agentforce 使い方",
+      "link": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDj5P74c0XmUeEzKqP45xW3qWvbjGA:1798184080605&q=Agentforce+%E4%BD%BF%E3%81%84%E6%96%B9&sa=X&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+%E4%BD%BF%E3%81%84%E6%96%B9"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDj5P74c0XmUeEzKqP45xW3qWvbjGA:1798184080605&ei=kBwua-6xJOWl5NoP9Nex6QQ&start=10&sa=N&sstk=AYl2yk8DZv7fRCkDYwzgpAD2XzQxCDjlhSKHwteNVJqf2KzDL83hi65mwCUnehKJh1Y0bcqQ8ZPhQrMeKfSXqHa9qlLVz0GgLbhpjQ&ved=2ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q8NMDegQIKBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&start=10"
+  }
+}

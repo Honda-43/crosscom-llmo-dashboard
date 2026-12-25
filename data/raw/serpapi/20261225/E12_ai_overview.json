@@ -1,0 +1,487 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c91fde8121fcae0e891",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/M4hj6ZWnTECPF_LS294YLiAIX5g8qJGt2njaehLC8u8/6b2e1c91fde8121fcae0e891.json",
+    "markdown_endpoint": "https://serpapi.com/searches/M4hj6ZWnTECPF_LS294YLiAIX5g8qJGt2njaehLC8u8/6b2e1c91fde8121fcae0e891.md",
+    "created_at": "2026-12-25 07:34:41 UTC",
+    "processed_at": "2026-12-25 07:34:41 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&hl=ja&gl=jp&source=chrome.ob&yv=3&cs=0&ei=kBwua-6xJOWl5NoP9Nex6QQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&mlro=0a7MMstyQ41XBraxQE3RkkMP3PB8Qme3iyVG6AUj8ThVoYS9ODFnUlPdMKIcN5GKOmZIPo6Mig-nkAfc6Szao3VLEc23IMmxB3q6mXmZlcBFlwkA12aEaSmZMnpEbQ4iBmh2H1XTwYjKcJNVzrY95nGk1GJtvzXg5_f2gYOSg2KpGRCh&mlros=gsViegJ3RUw&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q54gQ&vet=10ahUKEwjuufXahe6YAxXlElkFHfRrLE0Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/M4hj6ZWnTECPF_LS294YLiAIX5g8qJGt2njaehLC8u8/6b2e1c91fde8121fcae0e891.html",
+    "total_time_taken": 12.45
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "loITzHicjVLdbtowGJX2HLu1r1rIHyFBsia7DbTQAIFCoTfIdRwn5MeQBEJ6OWlvsqs9zB5gL7OljE7b3S5sfzrn6JyjT_78NYmy-MeHn2FZ7opeu11VVUtIKRLeYjJt06LOWDuQSZGz8FMhDznjkY9YmMuUwzBBWwpFc-_gb-7CtOQLrI9Ih6xACuQRikl1oNfmaTh5SjpjObXH_GR6Hjz7o02Qlr2U-snVJvJ7RBuWtX-1aQDZ4z7cIyx4Vgay8QeODiwVYAc4JsA2sPvAsYClA3ILHAOQZlbeENyw3bNYA7b2JrY7gBjA6QJbAZZ58bG774bmRWPbF8Sy_qL0N1tL003lPDdx5EZWMo95_gdYyuiffvY5oPNuZ1zaWBpMk1wihXZdtyhrz1BXJKcnz9FncexO9SmxvJTrUb0cmHixtR7DpVzP7cltP1skU98d3bNxZzCapM_3U2m6kbjOYhwwc_5Kpb58cJim37vpieh7M12lzwkj_aSKsapRh87TZzfbOS-eEZE01O7U1WO13o7YcLx8zdd2JxvE6mBYHl9XorMJNLGezIU22g1mN-G5dYFEsYy4GOqzRQXTnKEbjA2Bxx5-wphiUuGhIHiEyWzfvA-Y4BdJsHe3xt6taI7EHoYFoxteHJERGJpFDd-wupZqMR2moqx3yFZgkeVIhYyWXMi8RgWnzfe7VhUVHrnfrC5cjJxqezgEKxpyc41Pq8RJ4v5dMMsfHMXrGMJrlCVS_0vaakXfWM6bNH9Dy-9x6-OXX3j_9dA"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "SalesforceのAgentforceは、自律型AIエージェントの構築・運用基盤であり、Agentforce 360（全体ポートフォリオ／基盤）、Agentforce Coworker（社内向けの横断型AIチームメイト）、Agentforce Voice（音声対話レイヤー）は [ハイライトの開始] 役割とレイヤーが異なります [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 役割とレイヤーが異なります [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agentforce 機能一覧"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "領域",
+            "主な機能・コンポーネント",
+            "概要"
+          ],
+          [
+            "構築・制御",
+            "Agentforce Studio / Builder",
+            "ローコードでのエージェント作成・テスト・公開、会話型ビルダーでの設計支援"
+          ],
+          [
+            "サブエージェント（旧トピック）",
+            "担当領域や役割の定義（2026年4月に「トピック」から名称変更）"
+          ],
+          [
+            "アクション",
+            "Flow、Apex、外部APIなどを通じたレコード取得・更新・業務実行"
+          ],
+          [
+            "Agentforce Script",
+            "指示・アクション・サブエージェントを宣言的に構造化し、推論のブレやエラーを抑える仕組み"
+          ],
+          [
+            "データ・連携",
+            "Data 360 / メタデータ連携",
+            "CRMデータや非構造化データ、外部ソースの統合とコンテキスト共有"
+          ],
+          [
+            "標準テンプレート・業務エージェント",
+            "Service Agent、SDR、Sales Coach、Merchandiser、Personal Shopper、業界特化型など"
+          ],
+          [
+            "信頼性・監視",
+            "Agentforce Trust Layer / Shield",
+            "データ保護、共有ルール・権限の継承、暗号化・監査・ログ蓄積"
+          ],
+          [
+            "オブザーバビリティ / Tableau連携",
+            "稼働状況の分析・最適化ダッシュボードやインサイト可視化"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "領域"
+            },
+            {
+              "snippet": "主な機能・コンポーネント"
+            },
+            {
+              "snippet": "概要"
+            }
+          ],
+          [
+            {
+              "snippet": "構築・制御"
+            },
+            {
+              "snippet": "Agentforce Studio / Builder"
+            },
+            {
+              "snippet": "ローコードでのエージェント作成・テスト・公開、会話型ビルダーでの設計支援"
+            }
+          ],
+          [
+            {
+              "snippet": "サブエージェント（旧トピック）"
+            },
+            {
+              "snippet": "担当領域や役割の定義（2026年4月に「トピック」から名称変更）"
+            }
+          ],
+          [
+            {
+              "snippet": "アクション"
+            },
+            {
+              "snippet": "Flow、Apex、外部APIなどを通じたレコード取得・更新・業務実行"
+            }
+          ],
+          [
+            {
+              "snippet": "Agentforce Script"
+            },
+            {
+              "snippet": "指示・アクション・サブエージェントを宣言的に構造化し、推論のブレやエラーを抑える仕組み"
+            }
+          ],
+          [
+            {
+              "snippet": "データ・連携"
+            },
+            {
+              "snippet": "Data 360 / メタデータ連携"
+            },
+            {
+              "snippet": "CRMデータや非構造化データ、外部ソースの統合とコンテキスト共有"
+            }
+          ],
+          [
+            {
+              "snippet": "標準テンプレート・業務エージェント"
+            },
+            {
+              "snippet": "Service Agent、SDR、Sales Coach、Merchandiser、Personal Shopper、業界特化型など"
+            }
+          ],
+          [
+            {
+              "snippet": "信頼性・監視"
+            },
+            {
+              "snippet": "Agentforce Trust Layer / Shield"
+            },
+            {
+              "snippet": "データ保護、共有ルール・権限の継承、暗号化・監査・ログ蓄積"
+            }
+          ],
+          [
+            {
+              "snippet": "オブザーバビリティ / Tableau連携"
+            },
+            {
+              "snippet": "稼働状況の分析・最適化ダッシュボードやインサイト可視化"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "領域": "構築・制御",
+            "主な機能_コンポーネント": "Agentforce Studio / Builder",
+            "概要": "ローコードでのエージェント作成・テスト・公開、会話型ビルダーでの設計支援"
+          },
+          {
+            "領域": "サブエージェント（旧トピック）",
+            "主な機能_コンポーネント": "担当領域や役割の定義（2026年4月に「トピック」から名称変更）"
+          },
+          {
+            "領域": "アクション",
+            "主な機能_コンポーネント": "Flow、Apex、外部APIなどを通じたレコード取得・更新・業務実行"
+          },
+          {
+            "領域": "Agentforce Script",
+            "主な機能_コンポーネント": "指示・アクション・サブエージェントを宣言的に構造化し、推論のブレやエラーを抑える仕組み"
+          },
+          {
+            "領域": "データ・連携",
+            "主な機能_コンポーネント": "Data 360 / メタデータ連携",
+            "概要": "CRMデータや非構造化データ、外部ソースの統合とコンテキスト共有"
+          },
+          {
+            "領域": "標準テンプレート・業務エージェント",
+            "主な機能_コンポーネント": "Service Agent、SDR、Sales Coach、Merchandiser、Personal Shopper、業界特化型など"
+          },
+          {
+            "領域": "信頼性・監視",
+            "主な機能_コンポーネント": "Agentforce Trust Layer / Shield",
+            "概要": "データ保護、共有ルール・権限の継承、暗号化・監査・ログ蓄積"
+          },
+          {
+            "領域": "オブザーバビリティ / Tableau連携",
+            "主な機能_コンポーネント": "稼働状況の分析・最適化ダッシュボードやインサイト可視化"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "360・Coworker・Voice の違い"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "比較軸",
+            "Agentforce 360",
+            "Agentforce Coworker",
+            "Agentforce Voice"
+          ],
+          [
+            "位置づけ",
+            "人・AIエージェント・アプリ・データをつなぐ包括ポートフォリオ／基盤",
+            "社内向けの横断型AIチームメイト（オーケストレーター）",
+            "電話・Web・モバイル向けのリアルタイム音声対話レイヤー"
+          ],
+          [
+            "主な対象・利用シーン",
+            "営業・サービス・マーケティング・コマース等の全社業務自動化",
+            "商談準備、社内データ横断検索、依頼に応じた専門エージェント呼び出し",
+            "コンタクトセンターの受電・一次対応、CRM更新、有人オペレーター転送"
+          ],
+          [
+            "導入・運用の特徴",
+            "200超のテンプレートやビルダーで用途別に設計・拡張",
+            "有効化・権限付与で始めやすく、Salesforce／Slack／外部ソースを横断",
+            "Agentforce Builderから音声機能を有効化、CTI連携や日本語音声基盤に対応"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "比較軸"
+            },
+            {
+              "snippet": "Agentforce 360"
+            },
+            {
+              "snippet": "Agentforce Coworker"
+            },
+            {
+              "snippet": "Agentforce Voice"
+            }
+          ],
+          [
+            {
+              "snippet": "位置づけ"
+            },
+            {
+              "snippet": "人・AIエージェント・アプリ・データをつなぐ包括ポートフォリオ／基盤"
+            },
+            {
+              "snippet": "社内向けの横断型AIチームメイト（オーケストレーター）"
+            },
+            {
+              "snippet": "電話・Web・モバイル向けのリアルタイム音声対話レイヤー"
+            }
+          ],
+          [
+            {
+              "snippet": "主な対象・利用シーン"
+            },
+            {
+              "snippet": "営業・サービス・マーケティング・コマース等の全社業務自動化"
+            },
+            {
+              "snippet": "商談準備、社内データ横断検索、依頼に応じた専門エージェント呼び出し"
+            },
+            {
+              "snippet": "コンタクトセンターの受電・一次対応、CRM更新、有人オペレーター転送"
+            }
+          ],
+          [
+            {
+              "snippet": "導入・運用の特徴"
+            },
+            {
+              "snippet": "200超のテンプレートやビルダーで用途別に設計・拡張"
+            },
+            {
+              "snippet": "有効化・権限付与で始めやすく、Salesforce／Slack／外部ソースを横断"
+            },
+            {
+              "snippet": "Agentforce Builderから音声機能を有効化、CTI連携や日本語音声基盤に対応"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "比較軸": "位置づけ",
+            "agentforce_360": "人・AIエージェント・アプリ・データをつなぐ包括ポートフォリオ／基盤",
+            "agentforce_coworker": "社内向けの横断型AIチームメイト（オーケストレーター）",
+            "agentforce_voice": "電話・Web・モバイル向けのリアルタイム音声対話レイヤー"
+          },
+          {
+            "比較軸": "主な対象・利用シーン",
+            "agentforce_360": "営業・サービス・マーケティング・コマース等の全社業務自動化",
+            "agentforce_coworker": "商談準備、社内データ横断検索、依頼に応じた専門エージェント呼び出し",
+            "agentforce_voice": "コンタクトセンターの受電・一次対応、CRM更新、有人オペレーター転送"
+          },
+          {
+            "比較軸": "導入・運用の特徴",
+            "agentforce_360": "200超のテンプレートやビルダーで用途別に設計・拡張",
+            "agentforce_coworker": "有効化・権限付与で始めやすく、Salesforce／Slack／外部ソースを横断",
+            "agentforce_voice": "Agentforce Builderから音声機能を有効化、CTI連携や日本語音声基盤に対応"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "使い分けの目安"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "業務ごとの専用エージェントや基盤全体を整えたい：Agentforce 360プラットフォーム を軸に設計。",
+            "snippet_links": [
+              {
+                "text": "Agentforce 360プラットフォーム",
+                "link": "https://www.salesforce.com/jp/platform/agentforce-platform/"
+              }
+            ]
+          },
+          {
+            "snippet": "社員が自然言語で社内横断の調査や初動を任せたい：Agentforce Coworker はじめてガイド のような入口型運用を優先。",
+            "snippet_links": [
+              {
+                "text": "Agentforce Coworker はじめてガイド",
+                "link": "https://successjp.salesforce.com/ai-solution/agentforcecoworker"
+              }
+            ]
+          },
+          {
+            "snippet": "電話や音声チャットで顧客対応を自動化したい：Agentforce Voice公式ページ の機能で既存エージェントへ音声を拡張。",
+            "snippet_links": [
+              {
+                "text": "Agentforce Voice公式ページ",
+                "link": "https://www.salesforce.com/jp/agentforce/voice/"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce Coworkerの全体像と、外部資産開放・ガバナンスとの関係を短時間で把握したい場合はこちらの動画をご覧ください："
+      },
+      {
+        "type": "paragraph",
+        "snippet": "検討中のフェーズに合わせてさらに絞り込めます。よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "主な利用対象（社内従業員向け、顧客サポート／電話窓口、営業支援など）"
+          },
+          {
+            "snippet": "検討中の基盤・連携先（Salesforceエディション、Slack、CTI／電話システム、外部データソース）"
+          },
+          {
+            "snippet": "重視するポイント（構築の手軽さ、厳密な制御・承認フロー、ライセンス／クレジット試算）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforce」の音声対話機能「Agentforce Voice」の日本語版の一般 ...",
+        "link": "https://www.salesforce.com/jp/news/press-releases/2026/08/07/agentforcevoice-japan-ga/",
+        "snippet": "自然でなめらかな日本語音声対話で、より信頼性の高い顧客体験を実現 株式会社セールスフォース・ジャパン（本社：東京都千代田区、代表取締役会長 兼 社長：小出 Agentforce Voiceは、電話・Web・モバイルの音声対応を横断展開し、かつ自動化するAIエージェント機能です。日本語音声基盤「Koto」の採用により、自然な日...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqfOZm9F_VnkUblFz4PZTyWyDMwqoEmFCNYW4X02IWUzmlBGLwd-uioh03KQYQNKjiv4rAi6F51Gnn3RCvK8wDPIPenRuUwgVm8c3xqnU"
+      },
+      {
+        "index": 1,
+        "title": "Salesforce、人とAIエージェントが信頼性の高い単一のシステムで ...",
+        "link": "https://www.salesforce.com/jp/news/press-releases/2025/11/20/agentforce-360-japan-announcement/",
+        "snippet": "日本で利用可能な「Agentforce 360」の4つの要素と機能. （1）Agentforce 360 Platform：エンタープライズグレードのAIエージェント基盤です。新たに会話型ビルダー、より高い制御性と精度を実現するハイブリッド推論、音声機能を備えています。 ; （1）Agentforce 360 Platfor...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXV57RRaqSEaUjAVI-fpoDmkDcDwZt0yXxgsP_3j_SOIFku3AhsXPzXhSi-sS_ba5BJXJ3LBBX8FimDoeH7dozw5XVkmd1lqER3zl-XdA"
+      },
+      {
+        "index": 2,
+        "title": "【2026年8月時点】Agentforce Coworkerとは？営業の照会 ...",
+        "link": "https://cross-com.jp/agentforce-coworker/",
+        "snippet": "## Agentforce Coworkerの照会場面3選 * 型②Flex Creditsで使用量に応じて課金される型 2つ目は「Flex Creditsで使用量に応じて課金される型」です。Agentforce CoworkerとData 360のクエリの使用量に応じて、クレジットが消費されます。 Flex Credits...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHdN6fvX8ISjqgVIhms0gcrXfWmwfMJHwQ5u3R85sI5zIRhf9io9dlt5dup44rWTuhwK_2Z9zHHGOQ5ynZR3jLQcirpnsx6Akm-SH389M"
+      },
+      {
+        "index": 3,
+        "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+        "link": "https://upward.jp/weblog/salesforce-agentforce/",
+        "snippet": "#### Agentforceとは、自律型AIエージェントを構築・運用するプラットフォーム * Customer 360 Apps：エージェントが仕事をする業務アプリの層 Sales、Service、Field Service、Marketing、Commerceなどの業務アプリケーションの層です。エージェントはこの層のレコ...",
+        "source": "upward.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://upward.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSWCLPTaLsrS1eog6VnEQbg4bRYwpYWvEnxkbF-Hj1gbgi_KwF4cX4kqCH0a1KcTHauD67NvL9Vew-dpiglZqzhrOhBeJJtu6DS8hL8fo"
+      },
+      {
+        "index": 4,
+        "title": "【CRM激変！】Agentforce Coworkerとは？",
+        "link": "https://www.salesforce.com/jp/news/stories/video/agentforce-coworker-briefing/",
+        "snippet": "# 【CRM激変！】Agentforce Coworkerとは？ | Salesforce 【CRM激変！】 Agentforce Coworkerとは？ | Salesforce - Salesforce 戻る ## 製品 製品情報 戻る ## Agentforce 360 Salesforce製品の包括的なポートフォリオ...",
+        "source": "Salesforce",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStQfHeeJlkcUZgrtrbkhqQQpmYUU3FSibcvE2BeGFpzu0TYSlkQGof2SHxasf8RlGKHZrWf6_VUKzCOu6MvKd-BIjJr1W2VMxPo__bTTA"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce Voice：あらゆるチャネルに対応するAI音声エージェント",
+        "link": "https://www.salesforce.com/jp/agentforce/voice/",
+        "snippet": "使い慣れたAgentforce Builderから直接、新しいAIエージェントを作成したり、既存のAIエージェントで音声機能を有効にしたりできます。同じローコードツールをAI音声エージェントにも拡張することで、プラットフォームを切り替えることなく、AIエージェントをより迅速に設計、テスト、導入できます。これにより、すべてのチ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_SqyA0CruLM7mdAYrgG8eMpnChgs-RRzj0AO9Wnvm69jULgNW28zYyyUbpQMLLI9CZnTW7lu9vAUuWXSeDpLRMDwoG5NVxpmmATAc4bM"
+      },
+      {
+        "index": 6,
+        "title": "【第437回】 Agentforce ： 拡張チャット v2 にボイス機能を搭載 ...",
+        "link": "https://note.com/nobuyukiwatanabe/n/n321dc86d1235",
+        "snippet": "【第437回】 Agentforce ： 拡張チャット v2 にボイス機能を搭載する方法. Nobuyuki Watanabe. 2026年1月18日 08:01. 2026 年 6 月の新機能リリース では、拡張チャット v2 に Agentforce Voice を簡単に追加できるようになりました。 これにより、利用者は...",
+        "source": "note",
+        "source_icon": "https://serpapi.com/searches/6b2e1c91fde8121fcae0e891/images/b7-kDTlOUOerazHfdLtQ_5MgSncgWrKoIw_n9U-HbFO8i7uaWsQS_zma9RpLSfYp.jpg",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMhCZysQ9JwHIhlzvZktidqDrtzfkmcmWVl0Od1QevRoo1wNR452hr0jLHck8KTDPqwUCLTVy856g0TXj53TIWddvRXcCDuUwCEkZcLjg"
+      },
+      {
+        "index": 7,
+        "title": "Agentforce 360プラットフォーム – AIエージェント機能 - Salesforce",
+        "link": "https://www.salesforce.com/jp/platform/agentforce-platform/",
+        "snippet": "Continue to \"アナリティクスとインサイト\". アプリケーション. すべてのCustomer 360アプリでAIエージェントによる自動化を導入. Agentforceは営業、サービス、マーケティング、コマース全体でCustomer 360とシームレスに連携。あらゆるワークフローでインテリジェントな自動化を実現します...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGB5xDEUJ6ibLhmdl-O_NYY4VpCkcWDJpOx9HstmORpcFjCeJSGx2wvy30JMitnil-kBeGYuirQ2US-pq9bKc1-N9mtQp2cRYpCYbU2Qs"
+      },
+      {
+        "index": 8,
+        "title": "Agentforce Coworker と Employee Agent の違い",
+        "link": "https://successjp.salesforce.com/article/NAI-001340",
+        "snippet": "# Agentforce Coworker と Employee Agent の違い Agentforce Coworker と Employee Agent の違い｜Agentforce｜Salesforce サクセスナビ * はじめてガイドセミナー ＆自走のヒント動画集 * Agentforce * Sales Clou...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU6EU83VATV1axgMD_73tFqGHnUx0pQNg6HuNcJSWquVMSqGPBg3QzfE4RxqwYoAhN9ELnbG-tgRt9B47XeyymKYez5s1KE3S1ZXFQ23s"
+      },
+      {
+        "index": 9,
+        "title": "Agentforce Coworker はじめてガイド - サクセスナビ",
+        "link": "https://successjp.salesforce.com/ai-solution/agentforcecoworker",
+        "snippet": "Agentforce Coworker は、Salesforce に組み込まれたあなた専用の AI チームメイトです。 商談準備や顧客情報の収集・整理など、日々の業務をその場でサポートします。",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBD1g3OqMyTkkvRqgsWHsjA5l1hjzUtbTGPjp0yTD_QHwp0kBEsDf4F3_qgFS-oAfsuCN_Ti2FeZt8LnN0e3LZPOlNlB7xvonHqeNK6eM"
+      },
+      {
+        "index": 10,
+        "title": "【備忘録】Agentforce Coworkerを試す前に整理する",
+        "link": "https://qiita.com/Tadataka_Takahashi/items/c87e82c62bbb17b3b53f",
+        "snippet": "#### 振り分けるもの 公式は Coworker を 「あなたのチームが作るすべてのエージェントへの単一の入口（single entry point）」 と説明しています。 エージェントが増えるほど、どの専門エージェントを起動すべきかをCoworker側が判断していく、という位置づけです。 ### 対比表 観点 普通のAg...",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyi_bdMHLPx_nJPHd0Zp3sYLlni_r0ydADP0D6CBBfd1kk696AQizwpPy11EzOpxMJzmG7RIBUfixkt0Qja7ZPQWPgzDW440LyCVJ1mLo"
+      }
+    ]
+  }
+}

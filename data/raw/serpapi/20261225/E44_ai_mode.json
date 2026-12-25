@@ -1,0 +1,235 @@
+{
+  "search_metadata": {
+    "id": "6b2e1fbbba172cf8db70e630",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/5-fXp1KErCfX-1WApLPsEgyJEX2PqhDplsScE-yUiA0/6b2e1fbbba172cf8db70e630.json",
+    "markdown_endpoint": "https://serpapi.com/searches/5-fXp1KErCfX-1WApLPsEgyJEX2PqhDplsScE-yUiA0/6b2e1fbbba172cf8db70e630.md",
+    "created_at": "2026-12-25 07:48:11 UTC",
+    "processed_at": "2026-12-25 07:48:11 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=CRM%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E5%B0%91%E3%81%AA%E3%81%84%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%88%E3%82%8B%EF%BC%9F%E5%A7%8B%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E6%9D%A1%E4%BB%B6&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/5-fXp1KErCfX-1WApLPsEgyJEX2PqhDplsScE-yUiA0/6b2e1fbbba172cf8db70e630.html",
+    "prettify_html_file": "https://serpapi.com/searches/5-fXp1KErCfX-1WApLPsEgyJEX2PqhDplsScE-yUiA0/6b2e1fbbba172cf8db70e630.prettify",
+    "total_time_taken": 10.4
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "CRMのデータが少ない会社でもAgentforceは使える？始める前に確認すべき条件",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "[ハイライトの開始] CRMのデータが少ない会社でもAgentforceは使えます [ハイライトの終了] 。Agentforceは大量の過去データ学習を前提とするだけでなく、ルール（トピック・アクション・プロンプト）や参照先（ナレッジ記事やPDF、外部連携など）をベースに動作する仕組みを持つため、データ量の少なさ自体が即座に利用不可の理由にはなりません。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "ただし、「CRMのレコードが少ない」ことと「AIが参照できる根拠・ルール・業務プロセスが未整理」なことは別問題です。始める前に、技術・契約・運用の条件を確認しておく必要があります。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. データ量が少なくても動きやすいケース・注意が必要なケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "動きやすいケース",
+          "list": [
+            {
+              "snippet": "定型の案内や一次対応、既存レコードの登録・更新・検索など、手順や条件が明確な業務を任せる場合"
+            },
+            {
+              "snippet": "CRM上の顧客・商談データは少なくても、社内ナレッジやFAQ、マニュアル（PDFや記事など）が整っており、それらを根拠に回答させる構成にする場合",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "注意が必要なケース",
+          "list": [
+            {
+              "snippet": "過去の履歴やデータ傾向を前提にした判断を期待している場合（データが少なすぎると出力の材料が不足します）"
+            },
+            {
+              "snippet": "項目名が曖昧、重複レコードが多い、入力ルールがバラバラな場合（データ量よりデータの正確さ・整理度が精度に直結します）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 始める前に確認すべき条件・チェックリスト"
+    },
+    {
+      "type": "heading",
+      "snippet": "① ライセンス・エディションと有効化条件"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "契約中のエディションや対象クラウド（Sales Cloud、Service Cloud、Industriesなど）がAgentforceの対象かを確認します。"
+        },
+        {
+          "snippet": "初期設定として、Foundations、Einstein 生成 AI、Agentforce の有効化や、対象ユーザーへのライセンス・権限付与が必要です。詳細は Salesforce サクセスナビ（Agentforce 利用開始に必要な初期設定を進めよう） で手順を確認できます。",
+          "snippet_links": [
+            {
+              "text": "Salesforce サクセスナビ（Agentforce 利用開始に必要な初期設定を進めよう）",
+              "link": "https://successjp.salesforce.com/article/NAI-001213"
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "② 参照データと Data 360 の要否"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Agentforceのすべての機能にData 360が必須というわけではありませんが、ナレッジ記事やPDFなどの文書を検索インデックス化して根拠に使う機能（RAG・Agentforce Data Libraryなど）ではData 360側の構成が関係します。"
+        },
+        {
+          "snippet": "自社が任せたい業務で「CRMレコードのみを使うのか」「ドキュメントや外部データも参照させるのか」を切り分け、必要な構成と提供条件を確認しましょう。",
+          "reference_indexes": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "③ データガバナンス・セキュリティ・監査設定"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "AIが誤った情報や権限外のデータにアクセス・出力しないよう、アクセス権限（項目レベル・レコードレベル）やデータガバナンスの前提条件を整えます。"
+        },
+        {
+          "snippet": "Trust Layer の設定確認や、監査・フィードバックのデータ収集の有効化も検討・実施します。前提条件は Salesforce Help（データガバナンスの使用開始） を参照してください。",
+          "snippet_links": [
+            {
+              "text": "Salesforce Help（データガバナンスの使用開始）",
+              "link": "https://help.salesforce.com/s/articleView?language=ja&id=data.c360_a_getting_started_data_gov.htm&type=5"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "④ 消費量管理とスモールスタートの設計"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "消費量ベース課金やクレジット消費が発生する機能・プランでは、Digital Wallet の初期設定とアラート通知（閾値）の設定が強く推奨されています。"
+        },
+        {
+          "snippet": "最初から全社・全業務に広げず、まずは1つの業務（例：問い合わせの一次仕分け、商談メモの整理など）に絞って検証する進め方が現実的です。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 今すぐできる確認ステップ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "任せる業務を1つ決める：CRMデータが少ない現状でも「入力の手間を減らす」「FAQや資料をもとに案内する」など、ゴールを具体化します。"
+        },
+        {
+          "snippet": "現在の環境・契約を確認する：自社のエディションや対象機能、Data 360の要否を整理し、不明点はSalesforceの営業担当者や管理者に確認します。"
+        },
+        {
+          "snippet": "権限と参照元を整える：AIに触れさせてよいデータ範囲と、根拠にする資料・項目を最小限で用意します。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な導入イメージや優先順位を整理するために、よろしければ以下を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "任せたい業務（例：営業対応の補助、カスタマーサポートの一次対応、データ入力の省力化など）"
+        },
+        {
+          "snippet": "今あるデータや資料の状況（CRMの件数感や、FAQ・マニュアルなどの有無）"
+        },
+        {
+          "snippet": "現在のSalesforceの契約・利用状況"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce 利用開始に必要な初期設定を進めよう",
+      "link": "https://successjp.salesforce.com/article/NAI-001213",
+      "snippet": "# Agentforce 利用開始に必要な初期設定を進めよう 重要度 設定 必須 Foundations の有効化 Einstein 生成 AI の有効化 Agentforce の有効化 Agentforce for X ライセンスの権限付与 強く推奨 Digital Wallet の初期設定と閾値アラート設定 Agentf...",
+      "source": "Salesforce サクセスナビ",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS23rPkO8RZ70vnWuygJOWDzQeiC1W34udhv7zZwFHuI-23EYc0e-WwRuGeN94ZxbI_qs2rhNWFfXXQxS4RmH2mIGduFjCB1RUMbG9p"
+    },
+    {
+      "index": 1,
+      "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断 ...",
+      "link": "https://cross-com.jp/agentforce-guide/",
+      "snippet": "Agentforceのすべての機能にData 360が必要になるわけではありません。日本市場では2025年11月20日から提供が始まっており、Data 360が要るかどうかは使う機能ごとに判断します。ただし、資料を検索インデックスに載せて回答の根拠として使うRAGの機能や、Agentforce Data Libraryのよう...",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz3uGb8ReEoVGoIhLHUx6xAE0gBwCPJ-PmnCu94pbx_sBQDP4b79L6go_LhyEFpQ6g5zmUuwHAJ-whWaLEtPQNW_9c"
+    },
+    {
+      "index": 2,
+      "title": "データガバナンスの使用開始 - Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=data.c360_a_getting_started_data_gov.htm&language=ja&type=5",
+      "snippet": "データガバナンスの使用開始. データガバナンス機能を使用する前に、組織のデータ全体のガバナンスを有効にするために必要な前提条件と手順を確認することが重要です。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "\\[ハイライトの開始\\] CRMのデータが少ない会社でもAgentforceは使えます \\[ハイライトの終了\\] 。Agentforceは大量の過去データ学習を前提とするだけでなく、ルール（トピック・アクション・プロンプト）や参照先（ナレッジ記事やPDF、外部連携など）をベースに動作する仕組みを持つため、データ量の少なさ自体が即座に利用不可の理由にはなりません。 [0] [1]\n\nただし、「CRMのレコードが少ない」ことと「AIが参照できる根拠・ルール・業務プロセスが未整理」なことは別問題です。始める前に、技術・契約・運用の条件を確認しておく必要があります。 [0] [1]\n\n### 1. データ量が少なくても動きやすいケース・注意が必要なケース\n\n- 動きやすいケース [1]\n  - 定型の案内や一次対応、既存レコードの登録・更新・検索など、手順や条件が明確な業務を任せる場合\n  - CRM上の顧客・商談データは少なくても、社内ナレッジやFAQ、マニュアル（PDFや記事など）が整っており、それらを根拠に回答させる構成にする場合 [1]\n- 注意が必要なケース\n  - 過去の履歴やデータ傾向を前提にした判断を期待している場合（データが少なすぎると出力の材料が不足します）\n  - 項目名が曖昧、重複レコードが多い、入力ルールがバラバラな場合（データ量よりデータの正確さ・整理度が精度に直結します）\n\n### 2. 始める前に確認すべき条件・チェックリスト\n\n### ① ライセンス・エディションと有効化条件\n\n- 契約中のエディションや対象クラウド（Sales Cloud、Service Cloud、Industriesなど）がAgentforceの対象かを確認します。\n- 初期設定として、Foundations、Einstein 生成 AI、Agentforce の有効化や、対象ユーザーへのライセンス・権限付与が必要です。詳細は [Salesforce サクセスナビ（Agentforce 利用開始に必要な初期設定を進めよう）](https://successjp.salesforce.com/article/NAI-001213) で手順を確認できます。 [0]\n\n### ② 参照データと Data 360 の要否\n\n- Agentforceのすべての機能にData 360が必須というわけではありませんが、ナレッジ記事やPDFなどの文書を検索インデックス化して根拠に使う機能（RAG・Agentforce Data Libraryなど）ではData 360側の構成が関係します。\n- 自社が任せたい業務で「CRMレコードのみを使うのか」「ドキュメントや外部データも参照させるのか」を切り分け、必要な構成と提供条件を確認しましょう。 [1]\n\n### ③ データガバナンス・セキュリティ・監査設定\n\n- AIが誤った情報や権限外のデータにアクセス・出力しないよう、アクセス権限（項目レベル・レコードレベル）やデータガバナンスの前提条件を整えます。\n- Trust Layer の設定確認や、監査・フィードバックのデータ収集の有効化も検討・実施します。前提条件は [Salesforce Help（データガバナンスの使用開始）](https://help.salesforce.com/s/articleView?id=data.c360_a_getting_started_data_gov.htm&language=ja&type=5) を参照してください。 [0] [2]\n\n### ④ 消費量管理とスモールスタートの設計\n\n- 消費量ベース課金やクレジット消費が発生する機能・プランでは、Digital Wallet の初期設定とアラート通知（閾値）の設定が強く推奨されています。\n- 最初から全社・全業務に広げず、まずは1つの業務（例：問い合わせの一次仕分け、商談メモの整理など）に絞って検証する進め方が現実的です。 [0]\n\n### 3. 今すぐできる確認ステップ\n\n- 任せる業務を1つ決める：CRMデータが少ない現状でも「入力の手間を減らす」「FAQや資料をもとに案内する」など、ゴールを具体化します。\n- 現在の環境・契約を確認する：自社のエディションや対象機能、Data 360の要否を整理し、不明点はSalesforceの営業担当者や管理者に確認します。\n- 権限と参照元を整える：AIに触れさせてよいデータ範囲と、根拠にする資料・項目を最小限で用意します。 [0] [1] [2]\n\n具体的な導入イメージや優先順位を整理するために、よろしければ以下を教えてください。\n\n- 任せたい業務（例：営業対応の補助、カスタマーサポートの一次対応、データ入力の省力化など）\n- 今あるデータや資料の状況（CRMの件数感や、FAQ・マニュアルなどの有無）\n- 現在のSalesforceの契約・利用状況\n\n\n### References\n\n[0] [Agentforce 利用開始に必要な初期設定を進めよう](https://successjp.salesforce.com/article/NAI-001213) — \\# Agentforce 利用開始に必要な初期設定を進めよう 重要度 設定 必須 Foundations の有効化 Einstein 生成 AI の有効化 Agentforce の有効化 Agentforce for X ライセンスの権限付与 強く推奨 Digital Wallet の初期設定と閾値アラート設定 Agentf...\n\n[1] [【2026年8月時点】Agentforceとは？仕組み・料金・導入判断 ...](https://cross-com.jp/agentforce-guide/) — Agentforceのすべての機能にData 360が必要になるわけではありません。日本市場では2025年11月20日から提供が始まっており、Data 360が要るかどうかは使う機能ごとに判断します。ただし、資料を検索インデックスに載せて回答の根拠として使うRAGの機能や、Agentforce Data Libraryのよう...\n\n[2] [データガバナンスの使用開始 \\- Salesforce Help](https://help.salesforce.com/s/articleView?id=data.c360_a_getting_started_data_gov.htm&language=ja&type=5) — データガバナンスの使用開始. データガバナンス機能を使用する前に、組織のデータ全体のガバナンスを有効にするために必要な前提条件と手順を確認することが重要です。\n"
+}

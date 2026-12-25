@@ -1,0 +1,234 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bf5b7ff9db372439d43",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/aqkeEruj63i1GHhkau1ROxGjTRqAw9529QL362GLJT8/6b2e1bf5b7ff9db372439d43.json",
+    "markdown_endpoint": "https://serpapi.com/searches/aqkeEruj63i1GHhkau1ROxGjTRqAw9529QL362GLJT8/6b2e1bf5b7ff9db372439d43.md",
+    "created_at": "2026-12-25 07:32:05 UTC",
+    "processed_at": "2026-12-25 07:32:05 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Salesforce+Einstein%E3%81%A8Agentforce%E3%81%AE%E9%81%95%E3%81%84%E3%81%AF%EF%BC%9F%E3%81%A9%E3%81%A1%E3%82%89%E3%82%92%E4%BD%BF%E3%81%86%E3%81%B9%E3%81%8D%E3%81%8B%E3%81%AE%E5%88%A4%E6%96%AD%E8%BB%B8&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/aqkeEruj63i1GHhkau1ROxGjTRqAw9529QL362GLJT8/6b2e1bf5b7ff9db372439d43.html",
+    "prettify_html_file": "https://serpapi.com/searches/aqkeEruj63i1GHhkau1ROxGjTRqAw9529QL362GLJT8/6b2e1bf5b7ff9db372439d43.prettify",
+    "total_time_taken": 2.73
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Salesforce EinsteinとAgentforceの違いは？どちらを使うべきかの判断軸",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce Einsteinは「予測・分析して判断材料を出すAI」、Agentforceは「自律的に対話・業務実行まで担うAIエージェント」です。どちらを使うべきかは、競合というより [ハイライトの開始] 「意思決定の支援が必要か」「定型〜複合的な業務の完遂が必要か」 [ハイライトの終了] で決まります。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "主な違い"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "比較軸",
+          "Einstein",
+          "Agentforce"
+        ],
+        [
+          "役割",
+          "予測分析・スコアリング・インサイト提示（アナリスト寄り）",
+          "自律的な対話・タスク実行・ワークフロー推進（実務アシスタント寄り）"
+        ],
+        [
+          "主なアプローチ",
+          "機械学習・統計モデル中心（一部生成AI連携）",
+          "生成AI・自然言語処理ベースのAgentic AI"
+        ],
+        [
+          "得意な業務",
+          "商談勝率予測、リード優先度付け、売上見込み、キャンペーン分析",
+          "問い合わせ対応の自動化、条件に応じた手続き・フォロー実行"
+        ],
+        [
+          "導入・運用の捉え方",
+          "既存エディション／上位プランの枠組みで活用しやすく、データ解釈力が重要",
+          "専用ライセンスやガードレール設計・有人エスカレーション体制が鍵"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "比較軸"
+          },
+          {
+            "snippet": "Einstein"
+          },
+          {
+            "snippet": "Agentforce"
+          }
+        ],
+        [
+          {
+            "snippet": "役割"
+          },
+          {
+            "snippet": "予測分析・スコアリング・インサイト提示（アナリスト寄り）"
+          },
+          {
+            "snippet": "自律的な対話・タスク実行・ワークフロー推進（実務アシスタント寄り）"
+          }
+        ],
+        [
+          {
+            "snippet": "主なアプローチ"
+          },
+          {
+            "snippet": "機械学習・統計モデル中心（一部生成AI連携）"
+          },
+          {
+            "snippet": "生成AI・自然言語処理ベースのAgentic AI"
+          }
+        ],
+        [
+          {
+            "snippet": "得意な業務"
+          },
+          {
+            "snippet": "商談勝率予測、リード優先度付け、売上見込み、キャンペーン分析"
+          },
+          {
+            "snippet": "問い合わせ対応の自動化、条件に応じた手続き・フォロー実行"
+          }
+        ],
+        [
+          {
+            "snippet": "導入・運用の捉え方"
+          },
+          {
+            "snippet": "既存エディション／上位プランの枠組みで活用しやすく、データ解釈力が重要"
+          },
+          {
+            "snippet": "専用ライセンスやガードレール設計・有人エスカレーション体制が鍵"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "比較軸": "役割",
+          "einstein": "予測分析・スコアリング・インサイト提示（アナリスト寄り）",
+          "agentforce": "自律的な対話・タスク実行・ワークフロー推進（実務アシスタント寄り）"
+        },
+        {
+          "比較軸": "主なアプローチ",
+          "einstein": "機械学習・統計モデル中心（一部生成AI連携）",
+          "agentforce": "生成AI・自然言語処理ベースのAgentic AI"
+        },
+        {
+          "比較軸": "得意な業務",
+          "einstein": "商談勝率予測、リード優先度付け、売上見込み、キャンペーン分析",
+          "agentforce": "問い合わせ対応の自動化、条件に応じた手続き・フォロー実行"
+        },
+        {
+          "比較軸": "導入・運用の捉え方",
+          "einstein": "既存エディション／上位プランの枠組みで活用しやすく、データ解釈力が重要",
+          "agentforce": "専用ライセンスやガードレール設計・有人エスカレーション体制が鍵"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "どちらを使うべきかの判断軸"
+    },
+    {
+      "type": "heading",
+      "snippet": "Einsteinを選ぶべきケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "数値ベースの優先順位付けが最優先：営業の「どれから追うか」「今月の着地見込みはいくらか」を可視化したいとき。"
+        },
+        {
+          "snippet": "外部への自動アクションは慎重にしたい：コンプライアンスや誤送信リスクを踏まえ、まずは人が判断する材料を増やしたいとき。"
+        },
+        {
+          "snippet": "データ基盤の整備・分析文化から始めたい：既存CRMデータの精度を高めつつ、段階的にAIを定着させたいとき。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforceを選ぶべきケース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対応〜処理の完遂を自動化したい：FAQの案内にとどまらず、文脈を踏まえたやり取りや後続アクションまで任せたいとき。"
+        },
+        {
+          "snippet": "人手不足のボトルネックが明確：問い合わせ対応や初期フォローの待ち時間・工数を削りたいとき。"
+        },
+        {
+          "snippet": "運用ガードレールを作れる：権限設計、ログ監視、難解ケースの有人引き継ぎを設計できる体制があるとき。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "現実的なベストプラクティス"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "多くの現場では併用が噛み合います。たとえば「Einsteinで有望リードや離脱兆候を検知し、Agentforceで初動対応やフォローを回す」形にすると、分析が数字で終わらず実務成果につながりやすくなります。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "自社の状況に合わせて絞り込むなら、次の点を教えてください："
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "最優先の課題（商談予測、問い合わせ削減、リード育成など）"
+        },
+        {
+          "snippet": "対象部門と規模"
+        },
+        {
+          "snippet": "エディションやデータ整備状況（CRM項目の入力率・権限管理の厳しさ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "優先順位付きの導入ステップと、最初に避けるべき落とし穴まで具体化できます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "SalesforceのAI比較！AgentforceとEinsteinの違いとは？",
+      "link": "https://www.fsi.co.jp/Salesforce/column/column18.html",
+      "snippet": "Einsteinは従来の機械学習と統計的手法を基盤としており、大量のデータから価値ある情報を抽出することに長けています。",
+      "source": "富士ソフト",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.fsi.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_82lcuQa55Z_XuM_h9wxpd4moBiXMBaotb2uQI3zkkVossUpa_cCiLAXitztW9eOeG7UcnyAqm0XJjXHGkU3DekrDQZKF3rFJqX74"
+    }
+  ],
+  "reconstructed_markdown": "Salesforce Einsteinは「予測・分析して判断材料を出すAI」、Agentforceは「自律的に対話・業務実行まで担うAIエージェント」です。どちらを使うべきかは、競合というより \\[ハイライトの開始\\] 「意思決定の支援が必要か」「定型〜複合的な業務の完遂が必要か」 \\[ハイライトの終了\\] で決まります。 [0]\n\n### 主な違い\n\n| 比較軸 | Einstein | Agentforce |\n| --- | --- | --- |\n| 役割 | 予測分析・スコアリング・インサイト提示（アナリスト寄り） | 自律的な対話・タスク実行・ワークフロー推進（実務アシスタント寄り） |\n| 主なアプローチ | 機械学習・統計モデル中心（一部生成AI連携） | 生成AI・自然言語処理ベースのAgentic AI |\n| 得意な業務 | 商談勝率予測、リード優先度付け、売上見込み、キャンペーン分析 | 問い合わせ対応の自動化、条件に応じた手続き・フォロー実行 |\n| 導入・運用の捉え方 | 既存エディション／上位プランの枠組みで活用しやすく、データ解釈力が重要 | 専用ライセンスやガードレール設計・有人エスカレーション体制が鍵 |\n\n### どちらを使うべきかの判断軸\n\n### Einsteinを選ぶべきケース\n\n- 数値ベースの優先順位付けが最優先：営業の「どれから追うか」「今月の着地見込みはいくらか」を可視化したいとき。\n- 外部への自動アクションは慎重にしたい：コンプライアンスや誤送信リスクを踏まえ、まずは人が判断する材料を増やしたいとき。\n- データ基盤の整備・分析文化から始めたい：既存CRMデータの精度を高めつつ、段階的にAIを定着させたいとき。 [0]\n\n### Agentforceを選ぶべきケース\n\n- 対応〜処理の完遂を自動化したい：FAQの案内にとどまらず、文脈を踏まえたやり取りや後続アクションまで任せたいとき。\n- 人手不足のボトルネックが明確：問い合わせ対応や初期フォローの待ち時間・工数を削りたいとき。\n- 運用ガードレールを作れる：権限設計、ログ監視、難解ケースの有人引き継ぎを設計できる体制があるとき。 [0]\n\n### 現実的なベストプラクティス\n\n多くの現場では併用が噛み合います。たとえば「Einsteinで有望リードや離脱兆候を検知し、Agentforceで初動対応やフォローを回す」形にすると、分析が数字で終わらず実務成果につながりやすくなります。 [0]\n\n自社の状況に合わせて絞り込むなら、次の点を教えてください：\n\n- 最優先の課題（商談予測、問い合わせ削減、リード育成など）\n- 対象部門と規模\n- エディションやデータ整備状況（CRM項目の入力率・権限管理の厳しさ）\n\n優先順位付きの導入ステップと、最初に避けるべき落とし穴まで具体化できます。\n\n\n### References\n\n[0] [SalesforceのAI比較！AgentforceとEinsteinの違いとは？](https://www.fsi.co.jp/Salesforce/column/column18.html) — Einsteinは従来の機械学習と統計的手法を基盤としており、大量のデータから価値ある情報を抽出することに長けています。\n"
+}

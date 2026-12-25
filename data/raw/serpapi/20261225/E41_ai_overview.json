@@ -1,0 +1,210 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f7f7d1a138ccd21fbb7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Bv2t6DWoeXWQCx1Syjp4SNjzzYzsKweYdS4tzCihWJ4/6b2e1f7f7d1a138ccd21fbb7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Bv2t6DWoeXWQCx1Syjp4SNjzzYzsKweYdS4tzCihWJ4/6b2e1f7f7d1a138ccd21fbb7.md",
+    "created_at": "2026-12-25 07:47:11 UTC",
+    "processed_at": "2026-12-25 07:47:11 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&sourceid=chrome&gl=jp&source=chrome.ob&yv=3&cs=0&ei=fh8ua-v2Fp3WkvQPn8Ki4As&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&mlro=0a7tCCo5tiBsQFAqJsDEdZAWInRCB6iEYt8fwoalicfOR-pDwgQrV92AIzw9R-DZVaiaZ0UwA-eOJKBHQVYhONM9xrQnZfsXAisX2IpoKmEGTTOR5-KqoOiVl9fO3IwWbS_FL3_8DbLPXZI2j9OY7cq6_dK3PvDqdoptHMy7-YClaQE&mlros=twEouzArhhs&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQ54gQ&vet=10ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/Bv2t6DWoeXWQCx1Syjp4SNjzzYzsKweYdS4tzCihWJ4/6b2e1f7f7d1a138ccd21fbb7.html",
+    "total_time_taken": 6.04
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "-u9XbHicjVNLctpAFFzkIFmNVhagD2iGKlXqjRABgy2L2GDYqIT-WGLQx8h46bNklcPkADlNRgpKtqnSlF71dPfrVpU-vqfJ8eXXp4-4qk7luN-v67oXMRalQc9jWd8tL0evH7K0LLz4S5zqB1co2WvhBYmve3HBskCIOHq6olesx_bC5awrglfqAyFI9DDGr654lqcnZfNyth-OeJGoUAqtv-6EWTXOXD-9cRJ_TOXb6uLfOBxg48AXch2ZQ0RGiI6QOUIwRDBBpoKwhMBsrqiECB9URKF5OIKNht9wZERkZGIEGgKlkXMTjK9yonXD9DpgtR0GjZCTMUGYIpMg4Ei7nVBE8dUZq8bqrl03bFI1AzSEJgm9IqB2SXha2plLMO8wrdXhhtjYj7pyf4LzcrzKsEvHr7SmASFd8MFVRUlbTvlHhr-d5C4v3z9tDadClhZMH7haZRhsWCW0tKeQ35YT09_BZn5cGXSUmNsKhzVz08QLrZV4mtSRXayJDPP3mqzEyW7tJu5u8FSDGFi3Czqz19vYur8jb4V93IXlMyTlszw_sUVmfn18tFZDcZEzK1mnJLSUeb3Zf3OmS8XBk_3y4Xk3lw_E2mpePnL8hfJwnuQ-O1Wzu4smbo3Utc02dKlXtcle36GI41LICk83ANQI7m3YAHWB1rCLKCyArnL-XgKFPaNgz7ZgTyJ-GNgglJ7rBOVZV0NVxq7qq1jDEvYUIYuqy0knA6E8FrokeG4VRKy46GXg8j9AlAaScA58_uXip4VZH4pif4DEGm3h7cnPVXs-W4mxsaztoRrZnFnp0n9Re73kh1cEfJvvuNXPl97n_DfRewvU"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "あります。手順書やCRM入力で「事実」を揃えるのではなく、 [ハイライトの開始] 過去の判断ログから「なぜその手を選んだか（文脈・例外・分岐）」をAIで抽出し、商談や案件の場でそのまま再現・提示する仕組みを作れば、判断そのものを引き継ぎやすくなります [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 過去の判断ログから「なぜその手を選んだか（文脈・例外・分岐）」をAIで抽出し、商談や案件の場でそのまま再現・提示する仕組みを作れば、判断そのものを引き継ぎやすくなります [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 「判断の分岐点」を商談ログから逆抽出する"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "マニュアルに書ききれないのは、値引きの可否や提案の切り替えタイミングといった「例外処理」です。",
+        "reference_indexes": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "やり方: 商談の文字起こし、メール、提案書の差分をAIに読ませ、「顧客の反応が変わった瞬間」「条件変更を飲んだ理由」「失注・見送りになった決定打」を抽出させます。"
+          },
+          {
+            "snippet": "引き継ぎ方: 案件ごとの「判断メモ（根拠と前提条件）」として残し、後任が同じ条件に当たったときにAIへ類似ケースを照会できるようにします。",
+            "reference_indexes": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. AIインタビューで暗黙の判断基準を掘り起こす"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "トップ営業に「書いて」と頼むと、当たり前の前提が抜け落ちがちです。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "やり方: 音声・チャット型のヒアリングAIに「いつ・何を見て・どう決めたか」「NGにした条件は何か」を対話形式で聞き取らせ、判断フローや比較表へ変換します。"
+          },
+          {
+            "snippet": "引き継ぎ方: 属人化している担当者ごとの判断の違いを並べて可視化し、チームとして採用する基準を揃えます。",
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 「次の一手」をAIエージェントに下書きさせる"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "判断を引き継ぐ一番の実用形は、引き継ぎ資料を読むことではなく、案件コンテキストを食わせたAIにネクストアクション案を出させることです。",
+        "reference_indexes": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "やり方: 過去の受注・失注パターン、社内規定、直近のやり取りをAIに渡し、「今この温度感なら見積を出すべきか、要件定義に戻すべきか」「想定される反論と回答」を案出しさせます。"
+          },
+          {
+            "snippet": "引き継ぎ方: 最終決断と対人折衝は人が担いつつ、AIの提案をたたき台にすることで、担当者交代直後の判断ブレを抑えます。",
+            "reference_indexes": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. 商談中のリアルタイム「判断ガードレール」化"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "引き継ぎ後に起きやすいのが、過去の経緯を知らないままNGな約束をしてしまうケースです。",
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "やり方: 商談支援・議事録AIに「過去に断った条件」「決裁ラインの目安」「競合比較の勝ち筋」を紐づけ、該当ワードが出たときに注意点や確認事項を画面に出します。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "現実的な注意点"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "AIで判断を引き継ぐ場合も、「誰が・いつの時点で・どの前提で下した判断か」（例：当時の在庫状況やキャンペーン条件）が欠けると誤判断につながります。まずは全案件ではなく、失注や値引き交渉が多い特定フェーズだけに絞って試すのが無難です。",
+        "reference_indexes": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より具体的な引き継ぎ設計やツール選定の方向性を出すために、次の点を教えてもらえますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "商材・営業形態（BtoB/BtoC、単価感、商談の長さ）"
+          },
+          {
+            "snippet": "引き継ぎたい判断の種類（価格・条件交渉、提案構成、見切り・架電優先度など）"
+          },
+          {
+            "snippet": "今あるデータ資産（通話録音・文字起こし、メール履歴、Slack/Teamsログの有無）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "営業の属人化を解消するには？引き継ぎが止まる原因と現場で ...",
+        "link": "https://stockwork.ai/sales-knowledge/column/eliminate-person-dependency/",
+        "snippet": "営業の属人化解消とは専任の担当制をやめることではなく、商談の経緯や次の約束、判断基準を周囲へ共有し、担当者以外でも引き継げる状態をつくる取り組み ...",
+        "source": "stockwork.ai",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://stockwork.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdWOdPCWINjVKNhE5QmYcUJCwyY08iXlz6DJeJWBkVX7u1gFfZmJxZMeYzwQe7WrjRuHwzhX134inZOi3h1lpIMdcxMTVpg-gB-kpxDeU"
+      },
+      {
+        "index": 1,
+        "title": "属人化の解消法｜原因と業務を標準化・引き継ぐ手順",
+        "link": "https://rpa-technologies.com/blog/zokujinka/",
+        "snippet": "## 属人化はどんな手順で解消する？ 業務の洗い出しのやり方は「業務の棚卸しのやり方」で詳しく紹介しています。 ## 担当者の頭の中にある知識をどう引き出す？ 聞き取りの型を決めて、「いつ・何をきっかけに・何を見て・どう判断するか」を順に聞きます。 担当者に書いてもらうより、聞き取って図にするほうが、本人が当たり前だと思って...",
+        "source": "rpa-technologies.com",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://rpa-technologies.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8024TkYx7e-iIKMdDXacpxl23oV1Z4BO_hHAv3z0zIebd4PIqolNGkBJFbZILb6zFx28ECmKDuRABvl8L6mS_L6iPJ7E7E-86LhBmcVI"
+      },
+      {
+        "index": 2,
+        "title": "営業の属人化を脱却する仕組み化の進め方｜失敗する3つの罠 ...",
+        "link": "https://fazom.ai/blog/sales-ai-dx/sales-systematization-depersonalization/",
+        "snippet": "トップ営業が経験をもとに判断していることを調べるときは、AIを使って、顧客の反応が変わった場面や提案に入る直前のやり取りを商談記録から探します。",
+        "source": "fazom.ai",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://fazom.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtS9N-S21lSZ4VxVbobe-6oHQSm8C_q1LZh1yKOCLqQ9gTIokkmyp4Qh9SwWNV5ZnUFN8bwB5deGneTOo72KCsKiUnhw"
+      },
+      {
+        "index": 3,
+        "title": "属人化をAIで解消する方法｜営業で使う3つの場面と5ステップ",
+        "link": "https://weeva.co.jp/column/sales/depersonalization-ai/",
+        "snippet": "AIで営業の属人化を解消するとは、記録・整理・参照の手間をAIに任せ、判断と検証を人に残すことです。進め方は、対象を絞り、項目と置き場を決め、AIで ...",
+        "source": "株式会社WEEVA",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://weeva.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "営業の属人化を解消するには？明日から見直せる7つの実践 ...",
+        "link": "https://tobem.jp/pardot_blog/20260622_sales-dep",
+        "snippet": "営業の属人化を解消するには、情報共有だけでなく、営業プロセスの標準化、次回アクション管理、Salesforceの入力設計、営業活動の自動記録が重要です。本記事では、属人化を解消する7つの実践ステップとMagic Moment活用のポイントを解説します。",
+        "source": "tobem.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tobem.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ]
+  }
+}

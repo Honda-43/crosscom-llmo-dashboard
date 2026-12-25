@@ -1,0 +1,323 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c27636cb0bda85d0fdb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/pWAmEvFISR7BJEqT_-oi6LcqmbdMdpGHrurwTX-GpTI/6b2e1c27636cb0bda85d0fdb.json",
+    "markdown_endpoint": "https://serpapi.com/searches/pWAmEvFISR7BJEqT_-oi6LcqmbdMdpGHrurwTX-GpTI/6b2e1c27636cb0bda85d0fdb.md",
+    "created_at": "2026-12-25 07:32:55 UTC",
+    "processed_at": "2026-12-25 07:32:55 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Salesforce+MCP%E3%81%A8%E3%81%AF%EF%BC%9FAgentforce%E3%81%A8%E5%A4%96%E9%83%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%8E%A5%E7%B6%9A%E6%96%B9%E5%BC%8F%E3%81%A8%E5%A2%83%E7%95%8C%E3%81%AE%E8%A8%AD%E8%A8%88&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/pWAmEvFISR7BJEqT_-oi6LcqmbdMdpGHrurwTX-GpTI/6b2e1c27636cb0bda85d0fdb.html",
+    "prettify_html_file": "https://serpapi.com/searches/pWAmEvFISR7BJEqT_-oi6LcqmbdMdpGHrurwTX-GpTI/6b2e1c27636cb0bda85d0fdb.prettify",
+    "total_time_taken": 3.27
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Salesforce MCPとは？Agentforceと外部システムの接続方式と境界の設計",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce MCP は、 [ハイライトの開始] AIモデルやエージェントと外部ツール・データ・サービスを標準化プロトコル（MCP: Model Context Protocol）で接続するための仕組み [ハイライトの終了] であり、Agentforce においては外部システムとの連携を「クライアント／サーバーの役割分担」と「認証・ツール境界」で統制するアーキテクチャの中核になります。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] AIモデルやエージェントと外部ツール・データ・サービスを標準化プロトコル（MCP: Model Context Protocol）で接続するための仕組み [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "MCPはREST APIを置き換えるものではなく、既存APIや連携基盤を土台にしつつ、エージェントが扱えるツール定義や実行コンテキストを揃えるレイヤーとして位置づけられます。",
+      "reference_indexes": [
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. Salesforce MCPの基本と役割"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "MCP（Model Context Protocol）の位置づけ：AIと外部ツール・データを相互運用するためのオープンスタンダード。詳細は Salesforce公式 MCP解説 を参照できます。",
+          "reference_indexes": [
+            0
+          ]
+        },
+        {
+          "snippet": "Agentforceとの関係：AgentforceはMCPの枠組みで主にクライアント側として振る舞い、外部MCPサーバーのツールを呼び出します。一方、Salesforce側のデータやロジック・組織管理を外部へ公開する側はMCPサーバー側（Platform-Hosted MCP Servers 等）になります。",
+          "reference_indexes": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "snippet": "ホスティング形態の違い：ローカル（手元プロセス起動・OSS等）とリモート（ネットワーク越しのホスト型／マネージド）があり、本番のAgentforce連携では運用・認証・監査の観点からリモート／ホスト型が前提になりやすいです。比較は CDataのSalesforce MCPサーバー比較 が参考になります。",
+          "reference_indexes": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. Agentforceと外部システムの接続方式"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce公式ブログでは、Agentforce／Slackbotと外部MCPサーバーをつなぐ代表的な接続パターンとして次の3系統が整理されています。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "接続方式",
+          "経路・特徴",
+          "適したユースケース",
+          "設計上の注意点"
+        ],
+        [
+          "Agentforce → 外部MCP",
+          "Agentforceの接続経由で外部MCPサーバーへ到達し、外部IDを解決。",
+          "Salesforceの顧客・商談コンテキストを踏まえた外部操作。",
+          "外部IDマッピングとエージェントごとのツール公開制御が必須。"
+        ],
+        [
+          "Slackbot直結（ネイティブMCPクライアント）",
+          "Salesforceを経由せず、Slack側のMCPクライアントから外部MCPへ直行。",
+          "Figma参照、PagerDuty確認、DocuSign下書きなどSalesforce不要の作業。",
+          "Salesforceの監査・ガードレールを通らないため、機密境界を明確化。"
+        ],
+        [
+          "Agentforce接続＋サブエージェント公開",
+          "Agentforce側で外部MCP接続を持ちつつ、厳選したサブエージェントだけをSlackbotへ公開。",
+          "チャット窓口はSlackにしつつ、統制やコンテキストはAgentforce側に残したい場合。",
+          "二重の権限制御（Agent側・Slack公開範囲）のドリフト防止が必要。"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "接続方式"
+          },
+          {
+            "snippet": "経路・特徴"
+          },
+          {
+            "snippet": "適したユースケース"
+          },
+          {
+            "snippet": "設計上の注意点"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce → 外部MCP"
+          },
+          {
+            "snippet": "Agentforceの接続経由で外部MCPサーバーへ到達し、外部IDを解決。"
+          },
+          {
+            "snippet": "Salesforceの顧客・商談コンテキストを踏まえた外部操作。"
+          },
+          {
+            "snippet": "外部IDマッピングとエージェントごとのツール公開制御が必須。"
+          }
+        ],
+        [
+          {
+            "snippet": "Slackbot直結（ネイティブMCPクライアント）"
+          },
+          {
+            "snippet": "Salesforceを経由せず、Slack側のMCPクライアントから外部MCPへ直行。"
+          },
+          {
+            "snippet": "Figma参照、PagerDuty確認、DocuSign下書きなどSalesforce不要の作業。"
+          },
+          {
+            "snippet": "Salesforceの監査・ガードレールを通らないため、機密境界を明確化。"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce接続＋サブエージェント公開"
+          },
+          {
+            "snippet": "Agentforce側で外部MCP接続を持ちつつ、厳選したサブエージェントだけをSlackbotへ公開。"
+          },
+          {
+            "snippet": "チャット窓口はSlackにしつつ、統制やコンテキストはAgentforce側に残したい場合。"
+          },
+          {
+            "snippet": "二重の権限制御（Agent側・Slack公開範囲）のドリフト防止が必要。"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "接続方式": "Agentforce → 外部MCP",
+          "経路_特徴": "Agentforceの接続経由で外部MCPサーバーへ到達し、外部IDを解決。",
+          "適したユースケース": "Salesforceの顧客・商談コンテキストを踏まえた外部操作。",
+          "設計上の注意点": "外部IDマッピングとエージェントごとのツール公開制御が必須。"
+        },
+        {
+          "接続方式": "Slackbot直結（ネイティブMCPクライアント）",
+          "経路_特徴": "Salesforceを経由せず、Slack側のMCPクライアントから外部MCPへ直行。",
+          "適したユースケース": "Figma参照、PagerDuty確認、DocuSign下書きなどSalesforce不要の作業。",
+          "設計上の注意点": "Salesforceの監査・ガードレールを通らないため、機密境界を明確化。"
+        },
+        {
+          "接続方式": "Agentforce接続＋サブエージェント公開",
+          "経路_特徴": "Agentforce側で外部MCP接続を持ちつつ、厳選したサブエージェントだけをSlackbotへ公開。",
+          "適したユースケース": "チャット窓口はSlackにしつつ、統制やコンテキストはAgentforce側に残したい場合。",
+          "設計上の注意点": "二重の権限制御（Agent側・Slack公開範囲）のドリフト防止が必要。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 境界設計の重要ポイント"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "外部MCPをAgentforceに繋ぐときは、「つながるか」よりもどこで認証・認可・データ漏洩・副作用を止めるかを先に決めます。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "IDと権限の境界（Per-user vs Service Account）",
+          "list": [
+            {
+              "snippet": "ユーザー単位（per-user）で外部IDを解決するか、サービスアカウントを使うかで「誰の権限で外部APIが叩かれるか」が変わります。"
+            },
+            {
+              "snippet": "サーバー登録＝全ツール許可にせず、Agent Builder等のサブエージェント設定でエージェント×ツール単位に絞ります。",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "コンテキストとホップの境界",
+          "list": [
+            {
+              "snippet": "Salesforceのレコードや権限チェックが不要なタスクは無理にAgentforce経由にせず、Slackネイティブ等の別経路へ逃がすことでレイテンシと不要な権限集約を避けます。",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "API・データ境界（REST/Integration基盤との共存）",
+          "list": [
+            {
+              "snippet": "MCPサーバーの裏側には引き続きREST APIや既存連携基盤が存在します。レート制限、PIIマスキング、読み取り専用／書き込み分離はMCP層だけでなく下位API・プロキシ側でも担保します。",
+              "reference_indexes": [
+                2
+              ]
+            }
+          ],
+          "reference_indexes": [
+            2
+          ]
+        },
+        {
+          "snippet": "実行・監査の境界",
+          "list": [
+            {
+              "snippet": "外部ツール呼び出しの引数・結果・実行主体をどこでログ化するか（Salesforce側か、MCPゲートウェイ／外部システム側か）を決め、障害時の切り分け線を引きます。",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な設計に落とし込むために、以下を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "連携先の外部システム種別と読み取り／更新の有無（書き込み系があるか、リスクとガードレール設計を具体化するため）"
+        },
+        {
+          "snippet": "認証方式の要件（ユーザーごとのSSO/OAuthか、サービスアカウントか）"
+        },
+        {
+          "snippet": "主な利用チャネル（Salesforce画面内のAgentforceか、Slackbot併用か）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "モデルコンテキストプロトコル： 生成AI向けMCPとは？ - Salesforce",
+      "link": "https://www.salesforce.com/jp/agentforce/mcp-support/model-context-protocol/",
+      "snippet": "モデルコンテキストプロトコル(MCP)は、AIモデルを外部のツールやデータ、サービスと接続するためのオープンスタンダードです。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHUDWHFtbkj5NScobKEj6tLw879_ItoBxJQewsjGGC7VSc9ypdPXJ_kFJGkmed2tQy5mSmy6O6ankYuC70_aVJ-w_u"
+    },
+    {
+      "index": 1,
+      "title": "3 Ways Agentforce and Slackbot Connect to External MCP Servers",
+      "link": "https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/",
+      "snippet": "There are currently three ways to put an external MCP server in front of your Salesforce agents or Slackbot. One resolves external identity through Agentforce's co...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSawtG7jMvRtEiA8nqdOwcrSjBuUX-l_2GUgGP0f_qV4gUcWkNBI1XMjwiJuD40xIAFax0BIQZXrc3Ts34gcwiz2xI2IYF4l5AqFCCI"
+    },
+    {
+      "index": 2,
+      "title": "Salesforce MCPサーバーを徹底比較 公式・OSS・マネージド ...",
+      "link": "https://jp.cdata.com/blog/salesforce-mcp-server-overview",
+      "snippet": "Agentforce と MCP:Agentforce は Salesforce 上で動く AI エージェントであり、MCP の枠組みで言えばクライアント側にあたります。",
+      "source": "CData Software Japan",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://jp.cdata.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxkiqffHXwZPUNrcgo7lpd_lw5RIDwE3HnXtKtuaxg6PDA4jffXhCTZ_BXclUfVnFqrO-msyEPj6WauEre7SekmHOVKrsz5FNa9-e"
+    },
+    {
+      "index": 3,
+      "title": "組織管理・利用の新しいカタチ — Agentforce を使用した設定 / Platform- ...",
+      "link": "https://www.youtube.com/watch?v=wDKWhv2imgE",
+      "snippet": "Agentforce を使って Salesforce 組織設定・管理を自然言語で行う方法* Platform-Hosted MCP Servers",
+      "source": "YouTube",
+      "source_icon": "https://serpapi.com/searches/6b2e1c27636cb0bda85d0fdb/images/Ai2CIZIDCKRtJ5R8MDdjcjfWC8Aj-JLdoJYWUaGBHRE.png",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbOaTes7X3huosSsLwb5fxaxm__fQCY2u04vpwl3LsoXpoWPADA5kbOaiiH9OmiLFYRJtnnGUVDIs9CVvvdLr_tA-M003STiBFYsDn"
+    }
+  ],
+  "reconstructed_markdown": "Salesforce MCP は、 \\[ハイライトの開始\\] AIモデルやエージェントと外部ツール・データ・サービスを標準化プロトコル（MCP: Model Context Protocol）で接続するための仕組み \\[ハイライトの終了\\] であり、Agentforce においては外部システムとの連携を「クライアント／サーバーの役割分担」と「認証・ツール境界」で統制するアーキテクチャの中核になります。 [0] [1] [2]\n\nMCPはREST APIを置き換えるものではなく、既存APIや連携基盤を土台にしつつ、エージェントが扱えるツール定義や実行コンテキストを揃えるレイヤーとして位置づけられます。 [2]\n\n### 1. Salesforce MCPの基本と役割\n\n- MCP（Model Context Protocol）の位置づけ：AIと外部ツール・データを相互運用するためのオープンスタンダード。詳細は Salesforce公式 MCP解説 を参照できます。 [0]\n- Agentforceとの関係：AgentforceはMCPの枠組みで主にクライアント側として振る舞い、外部MCPサーバーのツールを呼び出します。一方、Salesforce側のデータやロジック・組織管理を外部へ公開する側はMCPサーバー側（Platform\\-Hosted MCP Servers 等）になります。 [1] [2] [3]\n- ホスティング形態の違い：ローカル（手元プロセス起動・OSS等）とリモート（ネットワーク越しのホスト型／マネージド）があり、本番のAgentforce連携では運用・認証・監査の観点からリモート／ホスト型が前提になりやすいです。比較は CDataのSalesforce MCPサーバー比較 が参考になります。 [2]\n\n### 2. Agentforceと外部システムの接続方式\n\nSalesforce公式ブログでは、Agentforce／Slackbotと外部MCPサーバーをつなぐ代表的な接続パターンとして次の3系統が整理されています。 [1]\n\n| 接続方式 | 経路・特徴 | 適したユースケース | 設計上の注意点 |\n| --- | --- | --- | --- |\n| Agentforce → 外部MCP | Agentforceの接続経由で外部MCPサーバーへ到達し、外部IDを解決。 | Salesforceの顧客・商談コンテキストを踏まえた外部操作。 | 外部IDマッピングとエージェントごとのツール公開制御が必須。 |\n| Slackbot直結（ネイティブMCPクライアント） | Salesforceを経由せず、Slack側のMCPクライアントから外部MCPへ直行。 | Figma参照、PagerDuty確認、DocuSign下書きなどSalesforce不要の作業。 | Salesforceの監査・ガードレールを通らないため、機密境界を明確化。 |\n| Agentforce接続＋サブエージェント公開 | Agentforce側で外部MCP接続を持ちつつ、厳選したサブエージェントだけをSlackbotへ公開。 | チャット窓口はSlackにしつつ、統制やコンテキストはAgentforce側に残したい場合。 | 二重の権限制御（Agent側・Slack公開範囲）のドリフト防止が必要。 |\n\n### 3. 境界設計の重要ポイント\n\n外部MCPをAgentforceに繋ぐときは、「つながるか」よりもどこで認証・認可・データ漏洩・副作用を止めるかを先に決めます。 [1]\n\n- IDと権限の境界（Per\\-user vs Service Account） [1]\n  - ユーザー単位（per\\-user）で外部IDを解決するか、サービスアカウントを使うかで「誰の権限で外部APIが叩かれるか」が変わります。\n  - サーバー登録＝全ツール許可にせず、Agent Builder等のサブエージェント設定でエージェント×ツール単位に絞ります。 [1]\n- コンテキストとホップの境界 [1]\n  - Salesforceのレコードや権限チェックが不要なタスクは無理にAgentforce経由にせず、Slackネイティブ等の別経路へ逃がすことでレイテンシと不要な権限集約を避けます。 [1]\n- API・データ境界（REST/Integration基盤との共存） [2]\n  - MCPサーバーの裏側には引き続きREST APIや既存連携基盤が存在します。レート制限、PIIマスキング、読み取り専用／書き込み分離はMCP層だけでなく下位API・プロキシ側でも担保します。 [2]\n- 実行・監査の境界 [1] [2]\n  - 外部ツール呼び出しの引数・結果・実行主体をどこでログ化するか（Salesforce側か、MCPゲートウェイ／外部システム側か）を決め、障害時の切り分け線を引きます。 [1] [2]\n\n具体的な設計に落とし込むために、以下を教えてください。\n\n- 連携先の外部システム種別と読み取り／更新の有無（書き込み系があるか、リスクとガードレール設計を具体化するため）\n- 認証方式の要件（ユーザーごとのSSO/OAuthか、サービスアカウントか）\n- 主な利用チャネル（Salesforce画面内のAgentforceか、Slackbot併用か）\n\n\n### References\n\n[0] [モデルコンテキストプロトコル： 生成AI向けMCPとは？ \\- Salesforce](https://www.salesforce.com/jp/agentforce/mcp-support/model-context-protocol/) — モデルコンテキストプロトコル\\(MCP\\)は、AIモデルを外部のツールやデータ、サービスと接続するためのオープンスタンダードです。\n\n[1] [3 Ways Agentforce and Slackbot Connect to External MCP Servers](https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/) — There are currently three ways to put an external MCP server in front of your Salesforce agents or Slackbot. One resolves external identity through Agentforce's co...\n\n[2] [Salesforce MCPサーバーを徹底比較 公式・OSS・マネージド ...](https://jp.cdata.com/blog/salesforce-mcp-server-overview) — Agentforce と MCP:Agentforce は Salesforce 上で動く AI エージェントであり、MCP の枠組みで言えばクライアント側にあたります。\n\n[3] [組織管理・利用の新しいカタチ — Agentforce を使用した設定 / Platform\\- ...](https://www.youtube.com/watch?v=wDKWhv2imgE) — Agentforce を使って Salesforce 組織設定・管理を自然言語で行う方法\\* Platform\\-Hosted MCP Servers\n"
+}

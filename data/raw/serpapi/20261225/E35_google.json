@@ -1,0 +1,337 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ef400a7fbab75d82a19",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3_wgQ07c317ymDH-tD-Zv6cDNYA-wLe4loIb-EDyvdc/6b2e1ef400a7fbab75d82a19.json",
+    "markdown_endpoint": "https://serpapi.com/searches/3_wgQ07c317ymDH-tD-Zv6cDNYA-wLe4loIb-EDyvdc/6b2e1ef400a7fbab75d82a19.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/3_wgQ07c317ymDH-tD-Zv6cDNYA-wLe4loIb-EDyvdc/6b2e1ef400a7fbab75d82a19.json_with_pixel_position",
+    "created_at": "2026-12-25 07:44:52 UTC",
+    "processed_at": "2026-12-25 07:44:52 UTC",
+    "google_url": "https://www.google.com/search?q=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&oq=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/3_wgQ07c317ymDH-tD-Zv6cDNYA-wLe4loIb-EDyvdc/6b2e1ef400a7fbab75d82a19.html",
+    "total_time_taken": 11.62
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "商談メモが後から読まれない。読まれる商談メモの項目はどう決める？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "商談メモが後から読まれない。読まれる商談メモの項目はどう決める？",
+    "total_results": 122000,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "商談でメモを取るのは失礼ですか?",
+      "type": "ai_overview",
+      "page_token": "Ka-yAHicVZPJcqs4FIYX3a9CVukbxhhSleoSscADQxCSGDYuMRkb4SHGBry779JP1U_TJPdm0Ytf31-nzn-0kM7Pf_ju0Pz75x91150uL09Pfd__2B6PW17-yI_tE7uMh_ypOvJd9XfJP_LXt6M-d20oBpEuuTZXMwr7JG4kB5v7NAayH_OKQW0krTQUcwuTpn7OoJSkGJ0DDkY_IgNueRu1w9ptUZ9Tr86bFUOQixnpGicaxuyAdphYxCE19i1kklbz8zu95mQl5Qsah_vliCXzQrHbZXx1CuKa0rZY0nm9LhfUCxvpxppGCWSihDAfM0rfsrupopZWXpu6RA7Ggtfr1OZK1mor1z4pSVwzvF_2sQy1EidDxM0Rz7mWQtIlsvUWKCaM7KZz4bAK6Mln8cklYuojWncIL_sSbruAFIPXUDeT6qDglkbivHMiLWTESKhoVT6kDZZWUaik55IbjNjbzhMRCyWUuDaRk31qMjjcoubSJft8TEcJJxi9MRkNhcIXRZtPdwUqI5ab7oGGI2sg_OSmB3R2edF5sQX9ueV51Dql4mBhCd2ZrXE3GnrWUDHgK-KROqULMoRtvcD7muJDreAFP9O9tfNht0za-sgUINI531NCHW9e37Esju4dKGF8OkYQ-ZiuAkZTVBAelIugR013g3ValXMkJbi4Jk2gTO_5QSAPcnpyc8iRvb2I4R15aMFbZOVdFDycXwWoCYYm6M8C1AVgCvpMgIqgSwL4ZRQBSN9G_jKyYMifKd0SjOffFd38TsFvY332AFUwp_jsy7z9f7IkGMZvM8UV66H9_NtgqWr9KgARMBkwe5AAE6RbE6wnric6E52jCbZL2ANojpPELbxqaWQ_r68LVbUPqurXk3aqug615K9oojPVr5NuGgsH7TnUf_XZ6STn3Zjm-tPccmI1sZoYPHzt3eumaruXlhX8cTOdx5eyeNzsipevddxsBvXKZodsPpsvm_fl-zl1TstgIz1uhstH9QIW77NrpaLstofRwfg4sLxc1XJpOeYWXko_7AUFSDNDl3R1JiqqIf0Hsz9HNQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Ka-yAHicVZPJcqs4FIYX3a9CVukbxhhSleoSscADQxCSGDYuMRkb4SHGBry779JP1U_TJPdm0Ytf31-nzn-0kM7Pf_ju0Pz75x91150uL09Pfd__2B6PW17-yI_tE7uMh_ypOvJd9XfJP_LXt6M-d20oBpEuuTZXMwr7JG4kB5v7NAayH_OKQW0krTQUcwuTpn7OoJSkGJ0DDkY_IgNueRu1w9ptUZ9Tr86bFUOQixnpGicaxuyAdphYxCE19i1kklbz8zu95mQl5Qsah_vliCXzQrHbZXx1CuKa0rZY0nm9LhfUCxvpxppGCWSihDAfM0rfsrupopZWXpu6RA7Ggtfr1OZK1mor1z4pSVwzvF_2sQy1EidDxM0Rz7mWQtIlsvUWKCaM7KZz4bAK6Mln8cklYuojWncIL_sSbruAFIPXUDeT6qDglkbivHMiLWTESKhoVT6kDZZWUaik55IbjNjbzhMRCyWUuDaRk31qMjjcoubSJft8TEcJJxi9MRkNhcIXRZtPdwUqI5ab7oGGI2sg_OSmB3R2edF5sQX9ueV51Dql4mBhCd2ZrXE3GnrWUDHgK-KROqULMoRtvcD7muJDreAFP9O9tfNht0za-sgUINI531NCHW9e37Esju4dKGF8OkYQ-ZiuAkZTVBAelIugR013g3ValXMkJbi4Jk2gTO_5QSAPcnpyc8iRvb2I4R15aMFbZOVdFDycXwWoCYYm6M8C1AVgCvpMgIqgSwL4ZRQBSN9G_jKyYMifKd0SjOffFd38TsFvY332AFUwp_jsy7z9f7IkGMZvM8UV66H9_NtgqWr9KgARMBkwe5AAE6RbE6wnric6E52jCbZL2ANojpPELbxqaWQ_r68LVbUPqurXk3aqug615K9oojPVr5NuGgsH7TnUf_XZ6STn3Zjm-tPccmI1sZoYPHzt3eumaruXlhX8cTOdx5eyeNzsipevddxsBvXKZodsPpsvm_fl-zl1TstgIz1uhstH9QIW77NrpaLstofRwfg4sLxc1XJpOeYWXko_7AUFSDNDl3R1JiqqIf0Hsz9HNQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWYVYycHJSMVJUWm5SdmF6RmpZVmN0Vm5WcFFuaG9kMmgyT1RoMFQzRlNZWFYwWTNGZmNHdHJUbkZrY1RGdFRuQnNVbVZJWWxNdGN6bFNSR013VXpkdUxVcHljRWxhVldsS1pEUTFhVXhHZERCWGJIWlVjVE56Y21Kd1VSSVdYM2cwZFdFM2JtSkVOMFJKYTFCSlVIRmFUSEJKVVJvaVFVaE9NRVUzUm5sNldIVm9jM1EzUjJaSlRGRm9TR1pHUlcxbE5GUnhPRUZOZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiYy1QS2VqcTE3Y1hxZG9YSHpRc2ZOeTlTZU56WW9fQjBYdy1RN243YzFLbndZdFhheDQzN0ZCNDNnVVJXUFc1c1FSSjUzTlN0Z0s1NW5jTExCYTNQWjY4RE10Y0Q4Y3JIalcwS3p6YnVldHpVQ0ZRdHdGRXI5a0hFSGdBIiwicXVlc3Rpb24iOiLllYboq4fjgafjg6Hjg6LjgpLlj5bjgovjga7jga/lpLHnpLzjgafjgZnjgYs/IiwibGsiOiJHaFRsbFlib3E0Y2c0NE9oNDRPaUlPV2tzZWVrdkEiLCJicyI6ImMtUHk0Tko3T3JYdHhlcjJ4NDNMSHpjdmZOeTg2SEhUcEtmOTB4NDNkVDl1WFBlNGNmM1RKUnVmTDlrRGttMmMtYml4Mjk1SVRFb0Vva01Cb2w0Qm9vTExpa3NlYWhMRW1NWVZRTjFQOWs1RjBpb3VKWXFxRmFnSWlOY0xNQUlBIiwiaWQiOiJmY19feDR1YTduYkQ3RElrUElQcVpMcElRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWYVYycHJSMVJUWm5SdmF6RmpZVmN0Vm5WcFFuaG9kMmgyT1RoMFQzRlNZWFYwWTNGZmNHdHJUbkZrY1RGdFRuQnNVbVZJWWxNdGN6bFNSR013VXpkdUxVcHljRWxhVldsS1pEUTFhVXhHZERCWGJIWlVjVE56Y21Kd1VSSVdYM2cwZFdFM2JtSkVOMFJKYTFCSlVIRmFUSEJKVVJvaVFVaE9NRVUzUm5sNldIVm9jM1EzUjJaSlRGRm9TR1pHUlcxbE5GUnhPRUZOZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiYy1QS2VqcTE3Y1hxZG9YSHpRc2ZOeTlTZU56WW9fQjBYdy1RN243YzFLbndZdFhheDQzN0ZCNDNnVVJXUFc1c1FSSjUzTlN0Z0s1NW5jTExCYTNQWjY4RE10Y0Q4Y3JIalcwS3p6YnVldHpVQ0ZRdHdGRXI5a0hFSGdBIiwicXVlc3Rpb24iOiLllYboq4fjgafjg6Hjg6LjgpLlj5bjgovjga7jga%2FlpLHnpLzjgafjgZnjgYs%2FIiwibGsiOiJHaFRsbFlib3E0Y2c0NE9oNDRPaUlPV2tzZWVrdkEiLCJicyI6ImMtUHk0Tko3T3JYdHhlcjJ4NDNMSHpjdmZOeTg2SEhUcEtmOTB4NDNkVDl1WFBlNGNmM1RKUnVmTDlrRGttMmMtYml4Mjk1SVRFb0Vva01Cb2w0Qm9vTExpa3NlYWhMRW1NWVZRTjFQOWs1RjBpb3VKWXFxRmFnSWlOY0xNQUlBIiwiaWQiOiJmY19feDR1YTduYkQ3RElrUElQcVpMcElRXzEifQ%3D%3D"
+    },
+    {
+      "question": "商談メモとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "ZNqdDXicNZNLjqNIEIYXcxZqVd1F8rCNpdIITALGPAzOB2Zj8TDGhgS7jAvwru8yN5lbzGmGLlUv_vh-pRS_FKGMX__U56b6769_y6673pdvb33f_zy17ak-_sxa9pbcxyZ7K9r6XPx9rD-y99VV1V0T8khYANccpBRX_T4qVw7SLnGkCn5UFwmUR8zAkOsGwlU5SyHYxyi8BbU6-hQPiNWMsmHjsrDPiFdmlZ2EsOZT3FUOHca0Cc8IG9jBJfKNUMNM9rMneWTYBplFot1lPSLeMAlyu7S2r0FUPgnL11QvN0eLeLsKfCZVPQYCFncwG1NCVulTk0JGCo_FLjGUq8t4OWAxdilo3Lq8HOk1TgDmY-LJLj-ElMbVzjJE1OQjxZ3pEeVBauIfzXgb4Ir3nsT1KrByQfkMhbsQ026b8RBktPMzkI8ZIDeEMhEbysUVY4ZwXrkotGNs73b8deagss-aVvQE-0zNOtoLnueKoZno9oXivkOIaOgMLuiSS-gZDpmuRV41pV5OfU6vGD81PuYNPmCDsRfdjgDPwo0Gp4ULDs3GDHc3zNsguOSJ27QgrzwvhwOijTGjlkGnHdyDOl7FsDaRdQ1S3euDKKY7RJIjVsSjqTxdGK72FfECsdT9KBx8XbuFQItiVo6JQTQMbBtXsrx_TnMNaxqJJz6nUEyZDT0-tBOg2dgyEmRNDFuHmgbz6tDMDCiG7P5ye-egzCkyt5hxcMGpGreYc1DkFiKngj9G-DKAUxd_jMFBidP0343fL_NvoyjfZqFxovHCfv9XdS3JvR2oVNUSVevVvaqp8UlTNxM3E52JTquppzXsVaiNk_gTLOSYmrPNw5Ikv5x0liSznfQpOwKZ2EyKJzlbZcrwp4zjxGJiMTF4-bqb90PBuiVL8vr1MNV2ecxfD-d8-XVOh8MgPZJ5k-pzfV1t19tb7FzXwUF4PQz3j2KpWtv5o5h9ins1_PHxOds5_pzfPYUfKGlND576gBNVMFcWYCHNeVFShP8BqAk0WA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZNqdDXicNZNLjqNIEIYXcxZqVd1F8rCNpdIITALGPAzOB2Zj8TDGhgS7jAvwru8yN5lbzGmGLlUv_vh-pRS_FKGMX__U56b6769_y6673pdvb33f_zy17ak-_sxa9pbcxyZ7K9r6XPx9rD-y99VV1V0T8khYANccpBRX_T4qVw7SLnGkCn5UFwmUR8zAkOsGwlU5SyHYxyi8BbU6-hQPiNWMsmHjsrDPiFdmlZ2EsOZT3FUOHca0Cc8IG9jBJfKNUMNM9rMneWTYBplFot1lPSLeMAlyu7S2r0FUPgnL11QvN0eLeLsKfCZVPQYCFncwG1NCVulTk0JGCo_FLjGUq8t4OWAxdilo3Lq8HOk1TgDmY-LJLj-ElMbVzjJE1OQjxZ3pEeVBauIfzXgb4Ir3nsT1KrByQfkMhbsQ026b8RBktPMzkI8ZIDeEMhEbysUVY4ZwXrkotGNs73b8deagss-aVvQE-0zNOtoLnueKoZno9oXivkOIaOgMLuiSS-gZDpmuRV41pV5OfU6vGD81PuYNPmCDsRfdjgDPwo0Gp4ULDs3GDHc3zNsguOSJ27QgrzwvhwOijTGjlkGnHdyDOl7FsDaRdQ1S3euDKKY7RJIjVsSjqTxdGK72FfECsdT9KBx8XbuFQItiVo6JQTQMbBtXsrx_TnMNaxqJJz6nUEyZDT0-tBOg2dgyEmRNDFuHmgbz6tDMDCiG7P5ye-egzCkyt5hxcMGpGreYc1DkFiKngj9G-DKAUxd_jMFBidP0343fL_NvoyjfZqFxovHCfv9XdS3JvR2oVNUSVevVvaqp8UlTNxM3E52JTquppzXsVaiNk_gTLOSYmrPNw5Ikv5x0liSznfQpOwKZ2EyKJzlbZcrwp4zjxGJiMTF4-bqb90PBuiVL8vr1MNV2ecxfD-d8-XVOh8MgPZJ5k-pzfV1t19tb7FzXwUF4PQz3j2KpWtv5o5h9ins1_PHxOds5_pzfPYUfKGlND576gBNVMFcWYCHNeVFShP8BqAk0WA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWYVYycHJSMVJUWm5SdmF6RmpZVmN0Vm5WcFFuaG9kMmgyT1RoMFQzRlNZWFYwWTNGZmNHdHJUbkZrY1RGdFRuQnNVbVZJWWxNdGN6bFNSR013VXpkdUxVcHljRWxhVldsS1pEUTFhVXhHZERCWGJIWlVjVE56Y21Kd1VSSVdYM2cwZFdFM2JtSkVOMFJKYTFCSlVIRmFUSEJKVVJvaVFVaE9NRVUzUm5sNldIVm9jM1EzUjJaSlRGRm9TR1pHUlcxbE5GUnhPRUZOZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiYy1QS2VqcTE3Y1hxZG9YSHpRc2ZOeTlTZU56WW9fQjBYdy1RN243YzFLbndZdFhheDQzN0ZCNDNnVVJXUFc1c1FSSjUzTlN0Z0s1NW5jTExCYTNQWjY4RE10Y0Q4Y3JIalcwS3p6YnVldHpVQ0ZRdHdGRXI5a0hFSGdBIiwicXVlc3Rpb24iOiLllYboq4fjg6Hjg6Ljgajjga/kvZXjgafjgZnjgYs/IiwibGsiOiJHaFhsbFlib3E0Y2c0NE9oNDRPaUlPT0JxQ0RqZ2E4IiwiYnMiOiJjLVB5NE5KN09yWHR4ZXIyeDQzTEh6Y3ZmTnk4NkhIVHBLZjkweDQzZFQ5dVhQZTRjZjNUSlJ1Zkw5a0RrbTJjLWJpeDI5NUlURW9Fb2tNQm9sNEJvb0xMaWtzZWFoTEVtTVlWUU4xUDlrNUYwaW91SllxcUZhZ0lpTmNMTUFJQSIsImlkIjoiZmNfX3g0dWE3bmJEN0RJa1BJUHFaTHBJUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWYVYycHJSMVJUWm5SdmF6RmpZVmN0Vm5WcFFuaG9kMmgyT1RoMFQzRlNZWFYwWTNGZmNHdHJUbkZrY1RGdFRuQnNVbVZJWWxNdGN6bFNSR013VXpkdUxVcHljRWxhVldsS1pEUTFhVXhHZERCWGJIWlVjVE56Y21Kd1VSSVdYM2cwZFdFM2JtSkVOMFJKYTFCSlVIRmFUSEJKVVJvaVFVaE9NRVUzUm5sNldIVm9jM1EzUjJaSlRGRm9TR1pHUlcxbE5GUnhPRUZOZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiYy1QS2VqcTE3Y1hxZG9YSHpRc2ZOeTlTZU56WW9fQjBYdy1RN243YzFLbndZdFhheDQzN0ZCNDNnVVJXUFc1c1FSSjUzTlN0Z0s1NW5jTExCYTNQWjY4RE10Y0Q4Y3JIalcwS3p6YnVldHpVQ0ZRdHdGRXI5a0hFSGdBIiwicXVlc3Rpb24iOiLllYboq4fjg6Hjg6Ljgajjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJHaFhsbFlib3E0Y2c0NE9oNDRPaUlPT0JxQ0RqZ2E4IiwiYnMiOiJjLVB5NE5KN09yWHR4ZXIyeDQzTEh6Y3ZmTnk4NkhIVHBLZjkweDQzZFQ5dVhQZTRjZjNUSlJ1Zkw5a0RrbTJjLWJpeDI5NUlURW9Fb2tNQm9sNEJvb0xMaWtzZWFoTEVtTVlWUU4xUDlrNUYwaW91SllxcUZhZ0lpTmNMTUFJQSIsImlkIjoiZmNfX3g0dWE3bmJEN0RJa1BJUHFaTHBJUV8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "qamslnicjVJLctowGF70Ht1JqwA2fjOj6UjBBAMlGEoCbDzCNjbxQ_gNWfYsXfUwPUDP0QNUcWCmu2ah0Tff4__-0ej7j_iYRr8_zcOyPBWDXq9pmm7AWBD7XZclPVpcUrd3YHGRu-GXglW56yM3zFnid9keBjF6OcF3-uhdBRhylsJLjSToFkiA_hE5Z7miWrofakMrWliLbDc7WTZsxyPnkJSDhHrxnXP0BqQ_KS_encMJNvA9mCFgKsBQgK4CUweYAF0DpgR0CWDxBvotEIF-_2YmZgveGdKCPtCNNo4BHl4lbrtKNzNXrym5BcKb-p9Uv6348IaYxw2A-WQFmBowSMu8S6MbMG5r8IEqILwU37rEf0pHgNwDYwSTOGdIoOq3h7Spn1JSj0ZTtVw-rRLFZizefVVXSy1bLslJ7RjDrXCo8ExmWWM71rMlEG-1243n59hUXze14HjKxplnZ2XVbKvnPHuhe2mzkKMwmq1eH2I1aqw9zhd9Z7W37Utdkw4b7zaTWZNqrlxt05m-kRRXXb5us0QN6brW9WhXUylY9qMG46BTiY80aHcu0IFka1rmT5vchEnuonuM5QDPbfyMCcWkwbuA4Ckmy4zfM0zwnhFsj7fYHgb8MGxjWLjU8YsayQe5r1PZk3VNF3VXgklQXk5IlmGR5kiELi39gOUXVPiU_-aOKIiw9j3-cOF6ajYvilglw-OjusXndTMxbWu8iiePgW0rcmBzZ4nED1m73eNPN_d5m-fQ8lfU_fznL3ndAU8",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=qamslnicjVJLctowGF70Ht1JqwA2fjOj6UjBBAMlGEoCbDzCNjbxQ_gNWfYsXfUwPUDP0QNUcWCmu2ah0Tff4__-0ej7j_iYRr8_zcOyPBWDXq9pmm7AWBD7XZclPVpcUrd3YHGRu-GXglW56yM3zFnid9keBjF6OcF3-uhdBRhylsJLjSToFkiA_hE5Z7miWrofakMrWliLbDc7WTZsxyPnkJSDhHrxnXP0BqQ_KS_encMJNvA9mCFgKsBQgK4CUweYAF0DpgR0CWDxBvotEIF-_2YmZgveGdKCPtCNNo4BHl4lbrtKNzNXrym5BcKb-p9Uv6348IaYxw2A-WQFmBowSMu8S6MbMG5r8IEqILwU37rEf0pHgNwDYwSTOGdIoOq3h7Spn1JSj0ZTtVw-rRLFZizefVVXSy1bLslJ7RjDrXCo8ExmWWM71rMlEG-1243n59hUXze14HjKxplnZ2XVbKvnPHuhe2mzkKMwmq1eH2I1aqw9zhd9Z7W37Utdkw4b7zaTWZNqrlxt05m-kRRXXb5us0QN6brW9WhXUylY9qMG46BTiY80aHcu0IFka1rmT5vchEnuonuM5QDPbfyMCcWkwbuA4Ckmy4zfM0zwnhFsj7fYHgb8MGxjWLjU8YsayQe5r1PZk3VNF3VXgklQXk5IlmGR5kiELi39gOUXVPiU_-aOKIiw9j3-cOF6ajYvilglw-OjusXndTMxbWu8iiePgW0rcmBzZ4nED1m73eNPN_d5m-fQ8lfU_fznL3ndAU8"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "商談メモのテンプレート｜顧客との打ち合わせで使える5つの ...",
+      "link": "https://www.laxis.com/ja/blog/client-meeting-notes-template/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.laxis.com/ja/blog/client-meeting-notes-template/&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECCQQAQ&usg=AOvVaw06_eUTX_IRlGMmemeo2fLn",
+      "displayed_link": "https://www.laxis.com › ホーム › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA0lBMVEX____S4fCUttl3os96n817m8p2lce8x-Dv9PlHkclxpNHd5_L2-fzY3-1Rd7jo7fXg6_UDgcNqmsxPh8KrwN3C0OWYr9RtisHj6PLI3u8cfcD7_P1Jm9A8iMUcZbJIdbi51ep2sNmGr9YpcrkubLXM1ugvls-0zOQmeL0-e700dLloqNU-gsGkuNlgr9tBoNPR3OyKqdGKw-Scw-Ibi8kkjspgjsWw1OpRksnE4PHQ6vZFqtqNudxvvOKDwuScyeYWp9oEVquh0-y33vEkrd1MueMyCwO4AAABnElEQVR4Ab3Q1YLiMBgF4IOHTajgELpTmcWnitax93-lTXud6_nOTVx-_LpGs9VutzvdTg8ypP-HMjoYDKCokNB0yoaj8WQ6m88gwXSyWFI-Jd15dwCJVWNhYPxX4V_8CxKmxXTYzve_6WQqfeKar-hmu9vjW0SCWvTAl8f9uDfu_UDC1Q7EMo4O9thzWQk8vmK6cWz6gR9AIlyEi-hkbNmIjVRIrEXOfaNFLuoFElfBPPeXtEVbPiQ8rOGtzzccsYPEPYzDeL02FtHkZwOJhCXMXa9PWGILCc0lLlmvz5EZTZoAuJnath0IHdQyLdNyTxxg4MiAwjNpbd7rosISJCi99bXxh7aAxGxYadRsTh9kpqJS3J_3Z-kdoPMhRXYvrlpqtwPSVWeolVVKD9aG3nDPqg-dj86kSy5zVF5PkTJDKo4geLM3Su98HM07ahe1t8hT466F_gb3PH7GibtqNkZ8x1GJ8_j9erpJA_0IeLPP82qapt1UjypqH02L45ho6XkBxB-ITkOwhww1lud5KBSL-j1h3UnTjYpf8x9jPDcEAnOD8wAAAABJRU5ErkJggg.png",
+      "date": "2026/09/01",
+      "snippet": "商談メモのテンプレートに入れるべき項目は6つです。出席者とそれぞれが承認できる範囲、日付つきの決定事項、双方の約束、課題と予算についての顧客自身 ...",
+      "snippet_highlighted_words": [
+        "商談メモ",
+        "項目"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "商談メモのテンプレートに入れるべき項目は6つです。出席者とそれぞれが承認できる範囲、日付つきの決定事項、双方の約束、課題と予算についての顧客自身 ...",
+          "source_info_link": "https://www.laxis.com/ja/blog/client-meeting-notes-template/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA0lBMVEX____S4fCUttl3os96n817m8p2lce8x-Dv9PlHkclxpNHd5_L2-fzY3-1Rd7jo7fXg6_UDgcNqmsxPh8KrwN3C0OWYr9RtisHj6PLI3u8cfcD7_P1Jm9A8iMUcZbJIdbi51ep2sNmGr9YpcrkubLXM1ugvls-0zOQmeL0-e700dLloqNU-gsGkuNlgr9tBoNPR3OyKqdGKw-Scw-Ibi8kkjspgjsWw1OpRksnE4PHQ6vZFqtqNudxvvOKDwuScyeYWp9oEVquh0-y33vEkrd1MueMyCwO4AAABnElEQVR4Ab3Q1YLiMBgF4IOHTajgELpTmcWnitax93-lTXud6_nOTVx-_LpGs9VutzvdTg8ypP-HMjoYDKCokNB0yoaj8WQ6m88gwXSyWFI-Jd15dwCJVWNhYPxX4V_8CxKmxXTYzve_6WQqfeKar-hmu9vjW0SCWvTAl8f9uDfu_UDC1Q7EMo4O9thzWQk8vmK6cWz6gR9AIlyEi-hkbNmIjVRIrEXOfaNFLuoFElfBPPeXtEVbPiQ8rOGtzzccsYPEPYzDeL02FtHkZwOJhCXMXa9PWGILCc0lLlmvz5EZTZoAuJnath0IHdQyLdNyTxxg4MiAwjNpbd7rosISJCi99bXxh7aAxGxYadRsTh9kpqJS3J_3Z-kdoPMhRXYvrlpqtwPSVWeolVVKD9aG3nDPqg-dj86kSy5zVF5PkTJDKo4geLM3Su98HM07ahe1t8hT466F_gb3PH7GibtqNkZ8x1GJ8_j9erpJA_0IeLPP82qapt1UjypqH02L45ho6XkBxB-ITkOwhww1lud5KBSL-j1h3UnTjYpf8x9jPDcEAnOD8wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3d3dy5sYXhpcy5jb20vamEvYmxvZy9jbGllbnQtbWVldGluZy1ub3Rlcy10ZW1wbGF0ZS8SBBoCCAAamQcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9QYICBAAGAAgACoNCgbllYboq4cV3PmAQCopCgbjg6Hjg6IVsn-mQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFYN_bj8aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRXcDZ8_KiUKBuiqreOBvhVG9JU-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBXgnGo_GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBXQMto_GgbnhKHjgYQqJQoG6Kqt44G-FUb0lT4aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFZUkoz4aBuiqreOCgCoNCgbllYboq4cV3PmAQCopCgbjg6Hjg6IVsn-mQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFZMHOj8qCgoD44GvFQAAAAAqJAoG44Gp44GGFbxKwzwaDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVLNSYPhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjI8aHR0cHM6Ly93d3cubGF4aXMuY29tL2phL2Jsb2cvY2xpZW50LW1lZXRpbmctbm90ZXMtdGVtcGxhdGUvOl08Yj7llYboq4fjg6Hjg6I8L2I-44Gu44OG44Oz44OX44Os44O844OI772c6aGn5a6i44Go44Gu5omT44Gh5ZCI44KP44Gb44Gn5L2_44GI44KLNeOBpOOBriAuLi5C7QE8Yj7llYboq4fjg6Hjg6I8L2I-44Gu44OG44Oz44OX44Os44O844OI44Gr5YWl44KM44KL44G544GNPGI-6aCF55uuPC9iPuOBrzbjgaTjgafjgZnjgILlh7rluK3ogIXjgajjgZ3jgozjgZ7jgozjgYzmib_oqo3jgafjgY3jgovnr4Tlm7LjgIHml6Xku5jjgaTjgY3jga7msbrlrprkuovpoIXjgIHlj4zmlrnjga7ntITmnZ_jgIHoqrLpoYzjgajkuojnrpfjgavjgaTjgYTjgabjga7poaflrqLoh6rouqsmbmJzcDsuLi5KA-OBr0oD44GMSgPjga4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjxodHRwczovL3d3dy5sYXhpcy5jb20vamEvYmxvZy9jbGllbnQtbWVldGluZy1ub3Rlcy10ZW1wbGF0ZS8SBBoCCAAamQcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9QYICBAAGAAgACoNCgbllYboq4cV3PmAQCopCgbjg6Hjg6IVsn-mQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFYN_bj8aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRXcDZ8_KiUKBuiqreOBvhVG9JU-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBXgnGo_GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBXQMto_GgbnhKHjgYQqJQoG6Kqt44G-FUb0lT4aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFZUkoz4aBuiqreOCgCoNCgbllYboq4cV3PmAQCopCgbjg6Hjg6IVsn-mQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFZMHOj8qCgoD44GvFQAAAAAqJAoG44Gp44GGFbxKwzwaDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVLNSYPhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjI8aHR0cHM6Ly93d3cubGF4aXMuY29tL2phL2Jsb2cvY2xpZW50LW1lZXRpbmctbm90ZXMtdGVtcGxhdGUvOl08Yj7llYboq4fjg6Hjg6I8L2I-44Gu44OG44Oz44OX44Os44O844OI772c6aGn5a6i44Go44Gu5omT44Gh5ZCI44KP44Gb44Gn5L2_44GI44KLNeOBpOOBriAuLi5C7QE8Yj7llYboq4fjg6Hjg6I8L2I-44Gu44OG44Oz44OX44Os44O844OI44Gr5YWl44KM44KL44G544GNPGI-6aCF55uuPC9iPuOBrzbjgaTjgafjgZnjgILlh7rluK3ogIXjgajjgZ3jgozjgZ7jgozjgYzmib_oqo3jgafjgY3jgovnr4Tlm7LjgIHml6Xku5jjgaTjgY3jga7msbrlrprkuovpoIXjgIHlj4zmlrnjga7ntITmnZ_jgIHoqrLpoYzjgajkuojnrpfjgavjgaTjgYTjgabjga7poaflrqLoh6rouqsmbmJzcDsuLi5KA-OBr0oD44GMSgPjga4iAhABSABYAGgA",
+      "source": "Laxis"
+    },
+    {
+      "position": 2,
+      "title": "商談メモを後で見返して使えない共通点｜決裁者の発言を残す ...",
+      "link": "https://onlystory.co.jp/service/column/meeting-notes-decision-maker-quotes/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://onlystory.co.jp/service/column/meeting-notes-decision-maker-quotes/&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECCMQAQ&usg=AOvVaw2LPuEftow9Uq0LGjW3wR1-",
+      "displayed_link": "https://onlystory.co.jp › コラム › 営業 › SFA・ツール",
+      "favicon": "https://serpapi.com/searches/6b2e1ef400a7fbab75d82a19/images/Pcj-ddIJ4twm_K3D3cOZHxuZwQTKFupjokyC0o0ePdU.png",
+      "date": "2026/11/25",
+      "snippet": "商談メモは、決裁者の発言、決める人と決め方、次の一手の3つの書き方で残すと、後から見返して使えます。使えないメモの共通点、書く場所、SFAへの ...",
+      "snippet_highlighted_words": [
+        "商談メモ",
+        "決める",
+        "後から",
+        "ないメモ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "商談メモは、決裁者の発言、決める人と決め方、次の一手の3つの書き方で残すと、後から見返して使えます。使えないメモの共通点、書く場所、SFAへの ...",
+          "source_info_link": "https://onlystory.co.jp/service/column/meeting-notes-decision-maker-quotes/",
+          "icon": "https://serpapi.com/searches/6b2e1ef400a7fbab75d82a19/images/Pcj-ddIJ4twm_K3D3cOZH6yUJz0dr2vy39r3PNRgeWGvMfS2c7imAHI58o5Dkg2-.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CktodHRwczovL29ubHlzdG9yeS5jby5qcC9zZXJ2aWNlL2NvbHVtbi9tZWV0aW5nLW5vdGVzLWRlY2lzaW9uLW1ha2VyLXF1b3Rlcy8SBBoCCAAatgcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAkgcICBAAGAAgACoNCgbllYboq4cVP3SzQCopCgbjg6Hjg6IVIQKzQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFcGmk0AaBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRVtD_Y_KiUKBuiqreOBvhV4_qQ-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBUH1fg-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBVNbpdAGgbnhKHjgYQqJQoG6Kqt44G-FXj-pD0aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cVP3SzQCopCgbjg6Hjg6IVIQKzQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFR_Pkz8qCgoD44GvFQAAAAAqJAoG44Gp44GGFQAAAAAaDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVv2fbPxoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjJLaHR0cHM6Ly9vbmx5c3RvcnkuY28uanAvc2VydmljZS9jb2x1bW4vbWVldGluZy1ub3Rlcy1kZWNpc2lvbi1tYWtlci1xdW90ZXMvOmY8Yj7llYboq4fjg6Hjg6I8L2I-44KS5b6M44Gn6KaL6L-U44GX44Gm5L2_44GIPGI-44Gq44GEPC9iPuWFsemAmueCue-9nOaxuuijgeiAheOBrueZuuiogOOCkuaui-OBmSAuLi5C8gE8Yj7llYboq4fjg6Hjg6I8L2I-44Gv44CB5rG66KOB6ICF44Gu55m66KiA44CBPGI-5rG644KB44KLPC9iPuS6uuOBqOaxuuOCgeaWueOAgeasoeOBruS4gOaJi-OBrjPjgaTjga7mm7jjgY3mlrnjgafmrovjgZnjgajjgIE8Yj7lvozjgYvjgok8L2I-6KaL6L-U44GX44Gm5L2_44GI44G-44GZ44CC5L2_44GIPGI-44Gq44GE44Oh44OiPC9iPuOBruWFsemAmueCueOAgeabuOOBj-WgtOaJgOOAgVNGQeOBuOOBriZuYnNwOy4uLkoD44GuSgPjgYxKA-OBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CktodHRwczovL29ubHlzdG9yeS5jby5qcC9zZXJ2aWNlL2NvbHVtbi9tZWV0aW5nLW5vdGVzLWRlY2lzaW9uLW1ha2VyLXF1b3Rlcy8SBBoCCAAatgcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAkgcICBAAGAAgACoNCgbllYboq4cVP3SzQCopCgbjg6Hjg6IVIQKzQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFcGmk0AaBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRVtD_Y_KiUKBuiqreOBvhV4_qQ-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBUH1fg-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBVNbpdAGgbnhKHjgYQqJQoG6Kqt44G-FXj-pD0aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cVP3SzQCopCgbjg6Hjg6IVIQKzQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFR_Pkz8qCgoD44GvFQAAAAAqJAoG44Gp44GGFQAAAAAaDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVv2fbPxoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjJLaHR0cHM6Ly9vbmx5c3RvcnkuY28uanAvc2VydmljZS9jb2x1bW4vbWVldGluZy1ub3Rlcy1kZWNpc2lvbi1tYWtlci1xdW90ZXMvOmY8Yj7llYboq4fjg6Hjg6I8L2I-44KS5b6M44Gn6KaL6L-U44GX44Gm5L2_44GIPGI-44Gq44GEPC9iPuWFsemAmueCue-9nOaxuuijgeiAheOBrueZuuiogOOCkuaui-OBmSAuLi5C8gE8Yj7llYboq4fjg6Hjg6I8L2I-44Gv44CB5rG66KOB6ICF44Gu55m66KiA44CBPGI-5rG644KB44KLPC9iPuS6uuOBqOaxuuOCgeaWueOAgeasoeOBruS4gOaJi-OBrjPjgaTjga7mm7jjgY3mlrnjgafmrovjgZnjgajjgIE8Yj7lvozjgYvjgok8L2I-6KaL6L-U44GX44Gm5L2_44GI44G-44GZ44CC5L2_44GIPGI-44Gq44GE44Oh44OiPC9iPuOBruWFsemAmueCueOAgeabuOOBj-WgtOaJgOOAgVNGQeOBuOOBriZuYnNwOy4uLkoD44GuSgPjgYxKA-OBryICEAFIAFgAaAA",
+      "source": "ONLYSTORY"
+    },
+    {
+      "position": 3,
+      "title": "アポのメモは、商談で使う情報だけに絞って渡す",
+      "link": "https://note.com/logic_ai/n/n41d005d3150d",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/logic_ai/n/n41d005d3150d&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECCYQAQ&usg=AOvVaw1cw4Co8txUNWxRvE2rFBh3",
+      "displayed_link": "1 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "アポのメモは、商談で使う情報だけに絞って渡す · 最初は「詳しく書いて」と言っていた · 1つ目：誰と、いつ、何の話をする商談か · 2つ目：相手が言葉にした ...",
+      "snippet_highlighted_words": [
+        "メモ",
+        "商談",
+        "商談"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "アポのメモは、商談で使う情報だけに絞って渡す · 最初は「詳しく書いて」と言っていた · 1つ目：誰と、いつ、何の話をする商談か · 2つ目：相手が言葉にした ...",
+          "source_info_link": "https://note.com/logic_ai/n/n41d005d3150d",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CilodHRwczovL25vdGUuY29tL2xvZ2ljX2FpL24vbjQxZDAwNWQzMTUwZBIEGgIIABqdBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD5BggIEAAYACAAKg0KBuWVhuirhxV6_aJAKikKBuODoeODohWZM49AGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVM7cSPxoG44GC44GoGgblvozjgasqDQoG44GL44KJFVcQBEAqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFUH4Cj8aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFSCxH0AaBueEoeOBhColCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVemUsPxoG6Kqt44KAKg0KBuWVhuirhxV6_aJAKikKBuODoeODohWZM49AGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VGl4APyoKCgPjga8VAAAAACokCgbjganjgYYVcZx7PRoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixXsNn8-GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2MilodHRwczovL25vdGUuY29tL2xvZ2ljX2FpL24vbjQxZDAwNWQzMTUwZDpX44Ki44Od44GuPGI-44Oh44OiPC9iPuOBr-OAgTxiPuWVhuirhzwvYj7jgafkvb_jgYbmg4XloLHjgaDjgZHjgavntZ7jgaPjgabmuKHjgZkgLSBub3RlQooC44Ki44Od44GuPGI-44Oh44OiPC9iPuOBr-OAgTxiPuWVhuirhzwvYj7jgafkvb_jgYbmg4XloLHjgaDjgZHjgavntZ7jgaPjgabmuKHjgZkgJm1pZGRvdDsg5pyA5Yid44Gv44CM6Kmz44GX44GP5pu444GE44Gm44CN44Go6KiA44Gj44Gm44GE44GfICZtaWRkb3Q7IDHjgaTnm67vvJroqrDjgajjgIHjgYTjgaTjgIHkvZXjga7oqbHjgpLjgZnjgos8Yj7llYboq4c8L2I-44GLICZtaWRkb3Q7IDLjgaTnm67vvJrnm7jmiYvjgYzoqIDokYnjgavjgZfjgZ8mbmJzcDsuLi5KA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CilodHRwczovL25vdGUuY29tL2xvZ2ljX2FpL24vbjQxZDAwNWQzMTUwZBIEGgIIABqdBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD5BggIEAAYACAAKg0KBuWVhuirhxV6_aJAKikKBuODoeODohWZM49AGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVM7cSPxoG44GC44GoGgblvozjgasqDQoG44GL44KJFVcQBEAqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFUH4Cj8aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFSCxH0AaBueEoeOBhColCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVemUsPxoG6Kqt44KAKg0KBuWVhuirhxV6_aJAKikKBuODoeODohWZM49AGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VGl4APyoKCgPjga8VAAAAACokCgbjganjgYYVcZx7PRoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixXsNn8-GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2MilodHRwczovL25vdGUuY29tL2xvZ2ljX2FpL24vbjQxZDAwNWQzMTUwZDpX44Ki44Od44GuPGI-44Oh44OiPC9iPuOBr-OAgTxiPuWVhuirhzwvYj7jgafkvb_jgYbmg4XloLHjgaDjgZHjgavntZ7jgaPjgabmuKHjgZkgLSBub3RlQooC44Ki44Od44GuPGI-44Oh44OiPC9iPuOBr-OAgTxiPuWVhuirhzwvYj7jgafkvb_jgYbmg4XloLHjgaDjgZHjgavntZ7jgaPjgabmuKHjgZkgJm1pZGRvdDsg5pyA5Yid44Gv44CM6Kmz44GX44GP5pu444GE44Gm44CN44Go6KiA44Gj44Gm44GE44GfICZtaWRkb3Q7IDHjgaTnm67vvJroqrDjgajjgIHjgYTjgaTjgIHkvZXjga7oqbHjgpLjgZnjgos8Yj7llYboq4c8L2I-44GLICZtaWRkb3Q7IDLjgaTnm67vvJrnm7jmiYvjgYzoqIDokYnjgavjgZfjgZ8mbmJzcDsuLi5KA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "source": "note · CLYVARN/ざぅ"
+    },
+    {
+      "position": 4,
+      "title": "議事録の書き方は？商談メモを次の提案につなげる項目と型",
+      "link": "https://tomonari.jp/blog/sales-meeting-minutes",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://tomonari.jp/blog/sales-meeting-minutes&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECDgQAQ&usg=AOvVaw2B3POvjsskhAQjydh5jvbo",
+      "displayed_link": "https://tomonari.jp › コラム › 業務改善・AI活用",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____v8fO1vsmLmqzi5uoALV_O1NsAH1gAMmJPaofs7vEAJVsANmRle5QADFGTobF9jqPAyNETQ2wAL2CGlqkOQWvFzdUAHFdBX38APWgsUXYfSnHc4OUAPGj4-fq3wMsAOGWptMFieJJrgJijrrw4WXt1iJ78PPA0AAABHElEQVR4Ab3QRYKkMBQA0B_FQgVi1UgMmfvfcGQXpl3fKvoNfgJC8ARM_h1Txui_JwRDgVd1A9B2QnQIoKkrfr3syU0OhAzkRvrrJWA51kpLAKlVPUoMF4YpZbV0d6sUM3D1MCk7Cy3NYtX0ABer87YLkWkCwk5uhQLVidfENPGWN-9XoWlx2SUDgdSVo73wCEzqisu9VoFohom7T1yCqncobIPUYtxZE-nEDNng4tBKYG7FNop__V6dSSkxOe-FUumEq7Xxyvq29Vb5ZoVSWLpxFskh5CYxj90SisvIppMa7udZcEPPicXyp78fANBr3QPAcU8BSgj-GYZi8xYr3-nxy8QAGQAdeD1yMVzSDkjmiF2ONGRMc27h-_wB4EkUE6I9w7wAAAAASUVORK5CYII.png",
+      "date": "3 日前",
+      "snippet": "毎回同じ型で書いておくと、あとから「あの件はいつ決まったか」を探すときも、件名と日付で見つけやすくなります。項目が多すぎると感じたら、短い ...",
+      "snippet_highlighted_words": [
+        "あとから",
+        "項目"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "毎回同じ型で書いておくと、あとから「あの件はいつ決まったか」を探すときも、件名と日付で見つけやすくなります。項目が多すぎると感じたら、短い ...",
+          "source_info_link": "https://tomonari.jp/blog/sales-meeting-minutes",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____v8fO1vsmLmqzi5uoALV_O1NsAH1gAMmJPaofs7vEAJVsANmRle5QADFGTobF9jqPAyNETQ2wAL2CGlqkOQWvFzdUAHFdBX38APWgsUXYfSnHc4OUAPGj4-fq3wMsAOGWptMFieJJrgJijrrw4WXt1iJ78PPA0AAABHElEQVR4Ab3QRYKkMBQA0B_FQgVi1UgMmfvfcGQXpl3fKvoNfgJC8ARM_h1Txui_JwRDgVd1A9B2QnQIoKkrfr3syU0OhAzkRvrrJWA51kpLAKlVPUoMF4YpZbV0d6sUM3D1MCk7Cy3NYtX0ABer87YLkWkCwk5uhQLVidfENPGWN-9XoWlx2SUDgdSVo73wCEzqisu9VoFohom7T1yCqncobIPUYtxZE-nEDNng4tBKYG7FNop__V6dSSkxOe-FUumEq7Xxyvq29Vb5ZoVSWLpxFskh5CYxj90SisvIppMa7udZcEPPicXyp78fANBr3QPAcU8BSgj-GYZi8xYr3-nxy8QAGQAdeD1yMVzSDkjmiF2ONGRMc27h-_wB4EkUE6I9w7wAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3RvbW9uYXJpLmpwL2Jsb2cvc2FsZXMtbWVldGluZy1taW51dGVzEgQaAggAGogHEgAaACICCAEqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4gYICBAAGAAgACoNCgbllYboq4cVbph_QCopCgbjg6Hjg6IVfrlwQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFQAAAAAaBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRV0-KY_KiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBW9aEc-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBUjGtQ-GgbnhKHjgYQqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cVbph_QCopCgbjg6Hjg6IVfrlwQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFX6x1T8qCgoD44GvFQAAAAAqJAoG44Gp44GGFfuvwD4aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVjqkvPxoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjIuaHR0cHM6Ly90b21vbmFyaS5qcC9ibG9nL3NhbGVzLW1lZXRpbmctbWludXRlczpf6K2w5LqL6Yyy44Gu5pu444GN5pa544Gv77yfPGI-5ZWG6KuH44Oh44OiPC9iPuOCkuasoeOBruaPkOahiOOBq-OBpOOBquOBkuOCizxiPumgheebrjwvYj7jgajlnotC5gHmr47lm57lkIzjgZjlnovjgafmm7jjgYTjgabjgYrjgY_jgajjgIE8Yj7jgYLjgajjgYvjgok8L2I-44CM44GC44Gu5Lu244Gv44GE44Gk5rG644G-44Gj44Gf44GL44CN44KS5o6i44GZ44Go44GN44KC44CB5Lu25ZCN44Go5pel5LuY44Gn6KaL44Gk44GR44KE44GZ44GP44Gq44KK44G-44GZ44CCPGI-6aCF55uuPC9iPuOBjOWkmuOBmeOBjuOCi-OBqOaEn-OBmOOBn-OCieOAgeefreOBhCZuYnNwOy4uLkoD44GvSgPjgYxKA-OBriICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL3RvbW9uYXJpLmpwL2Jsb2cvc2FsZXMtbWVldGluZy1taW51dGVzEgQaAggAGogHEgAaACICCAEqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4gYICBAAGAAgACoNCgbllYboq4cVbph_QCopCgbjg6Hjg6IVfrlwQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFQAAAAAaBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRV0-KY_KiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBW9aEc-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBUjGtQ-GgbnhKHjgYQqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cVbph_QCopCgbjg6Hjg6IVfrlwQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFX6x1T8qCgoD44GvFQAAAAAqJAoG44Gp44GGFfuvwD4aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVjqkvPxoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjIuaHR0cHM6Ly90b21vbmFyaS5qcC9ibG9nL3NhbGVzLW1lZXRpbmctbWludXRlczpf6K2w5LqL6Yyy44Gu5pu444GN5pa544Gv77yfPGI-5ZWG6KuH44Oh44OiPC9iPuOCkuasoeOBruaPkOahiOOBq-OBpOOBquOBkuOCizxiPumgheebrjwvYj7jgajlnotC5gHmr47lm57lkIzjgZjlnovjgafmm7jjgYTjgabjgYrjgY_jgajjgIE8Yj7jgYLjgajjgYvjgok8L2I-44CM44GC44Gu5Lu244Gv44GE44Gk5rG644G-44Gj44Gf44GL44CN44KS5o6i44GZ44Go44GN44KC44CB5Lu25ZCN44Go5pel5LuY44Gn6KaL44Gk44GR44KE44GZ44GP44Gq44KK44G-44GZ44CCPGI-6aCF55uuPC9iPuOBjOWkmuOBmeOBjuOCi-OBqOaEn-OBmOOBn-OCieOAgeefreOBhCZuYnNwOy4uLkoD44GvSgPjgYxKA-OBriICEAFIAFgAaAA",
+      "source": "合同会社well co"
+    },
+    {
+      "position": 5,
+      "title": "商談記録（商談メモ）の書き方・残し方は？次の提案と受注に ...",
+      "link": "https://b-seeds.com/column/sales-call-notes-steps",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://b-seeds.com/column/sales-call-notes-steps&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECD0QAQ&usg=AOvVaw2oSWKQQjCPvrTMZ5kUS8YS",
+      "displayed_link": "https://b-seeds.com › コラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____e6vQAbriTu9vk7vYAeLwff78AdburyePs8_kTfL4afb4Acbm91On4-_0Ac7rS4vAmg8E1icNBjsaNt9pOlMgMer3I3OxbmsxmoM6yzeVvpdF_r9UAdruYvt0wh8MtCIZNAAAArklEQVR4Aa3RBRKEMAxA0SBNcXe9_ymx2kpgjD_KPOrwetaT2c6tuQy5d2N-ECJGMWkJhniUZpTlwWkhozZVCOOUldLUpBWY6gbP0lZ9R0Y7dpneat-YQ_XC0gFEIzN_jtLUv16E-lDTjGd8MatcOwhnFyp-2Vz9nyt3hLHp-0bCSxth4889N6hr-r_X46GyDv5qI2FBCURDelkBZAs_bE2AbmJhTpu4Yh_uc-G9djkzCYwCZIk_AAAAAElFTkSuQmCC.png",
+      "date": "2026/10/02",
+      "snippet": "記録がうまく残らない一番の原因は、「毎回ゼロから書こうとすること」です。あらかじめ項目を決めたテンプレートを用意しておけば、書く手間も抜け漏れも ...",
+      "snippet_highlighted_words": [
+        "ない",
+        "から",
+        "項目",
+        "決め"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "記録がうまく残らない一番の原因は、「毎回ゼロから書こうとすること」です。あらかじめ項目を決めたテンプレートを用意しておけば、書く手間も抜け漏れも ...",
+          "source_info_link": "https://b-seeds.com/column/sales-call-notes-steps",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____e6vQAbriTu9vk7vYAeLwff78AdburyePs8_kTfL4afb4Acbm91On4-_0Ac7rS4vAmg8E1icNBjsaNt9pOlMgMer3I3OxbmsxmoM6yzeVvpdF_r9UAdruYvt0wh8MtCIZNAAAArklEQVR4Aa3RBRKEMAxA0SBNcXe9_ymx2kpgjD_KPOrwetaT2c6tuQy5d2N-ECJGMWkJhniUZpTlwWkhozZVCOOUldLUpBWY6gbP0lZ9R0Y7dpneat-YQ_XC0gFEIzN_jtLUv16E-lDTjGd8MatcOwhnFyp-2Vz9nyt3hLHp-0bCSxth4889N6hr-r_X46GyDv5qI2FBCURDelkBZAs_bE2AbmJhTpu4Yh_uc-G9djkzCYwCZIk_AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL2Itc2VlZHMuY29tL2NvbHVtbi9zYWxlcy1jYWxsLW5vdGVzLXN0ZXBzEgQaAggAGqcHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIMHCAgQABgAIAAqDQoG5ZWG6KuHFcqAdkAqKQoG44Oh44OiFRbASUAaCeODjuODvOODiBoEbm90ZRoJ5omL5pu444GNKgoKA-OBjBUAAAAAKhoKA-W-jBVnvy8_GgbjgYLjgagaBuW-jOOBqyoNCgbjgYvjgokV7NNYPyolCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSofCgPjgowVqY_uPRoD44OsGgboqq3jgb8aBuiqreOCgSoVCgbjgarjgYQVyj8QPxoG54Sh44GEKiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKhUKBuOCjOOCixUqD0U-Ggboqq3jgoAqDQoG5ZWG6KuHFcqAdkAqKQoG44Oh44OiFRbASUAaCeODjuODvOODiBoEbm90ZRoJ5omL5pu444GNKgoKA-OBrhUAAAAAKg0KBumgheebrhXP54k_KgoKA-OBrxUAAAAAKiQKBuOBqeOBhhUAAAAAGg3jga4g5rG644KB5pa5Ggbms6Lli5UqOgoJ5rG644KB44KLFQAAAAAaCeOBjeOCgeOCixoN44GuIOaxuuOCgeaWuRoG5rG644KBGgbpgbjjgbYyMWh0dHBzOi8vYi1zZWVkcy5jb20vY29sdW1uL3NhbGVzLWNhbGwtbm90ZXMtc3RlcHM6ZjxiPuWVhuirhzwvYj7oqJjpjLLvvIg8Yj7llYboq4fjg6Hjg6I8L2I-77yJ44Gu5pu444GN5pa544O75q6L44GX5pa544Gv77yf5qyh44Gu5o-Q5qGI44Go5Y-X5rOo44GrIC4uLkL9AeiomOmMsuOBjOOBhuOBvuOBj-aui-OCiTxiPuOBquOBhDwvYj7kuIDnlarjga7ljp_lm6Djga_jgIHjgIzmr47lm57jgrzjg608Yj7jgYvjgok8L2I-5pu444GT44GG44Go44GZ44KL44GT44Go44CN44Gn44GZ44CC44GC44KJ44GL44GY44KBPGI-6aCF55uuPC9iPuOCkjxiPuaxuuOCgTwvYj7jgZ_jg4bjg7Pjg5fjg6zjg7zjg4jjgpLnlKjmhI_jgZfjgabjgYrjgZHjgbDjgIHmm7jjgY_miYvplpPjgoLmipzjgZHmvI_jgozjgoImbmJzcDsuLi5KA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL2Itc2VlZHMuY29tL2NvbHVtbi9zYWxlcy1jYWxsLW5vdGVzLXN0ZXBzEgQaAggAGqcHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIMHCAgQABgAIAAqDQoG5ZWG6KuHFcqAdkAqKQoG44Oh44OiFRbASUAaCeODjuODvOODiBoEbm90ZRoJ5omL5pu444GNKgoKA-OBjBUAAAAAKhoKA-W-jBVnvy8_GgbjgYLjgagaBuW-jOOBqyoNCgbjgYvjgokV7NNYPyolCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSofCgPjgowVqY_uPRoD44OsGgboqq3jgb8aBuiqreOCgSoVCgbjgarjgYQVyj8QPxoG54Sh44GEKiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKhUKBuOCjOOCixUqD0U-Ggboqq3jgoAqDQoG5ZWG6KuHFcqAdkAqKQoG44Oh44OiFRbASUAaCeODjuODvOODiBoEbm90ZRoJ5omL5pu444GNKgoKA-OBrhUAAAAAKg0KBumgheebrhXP54k_KgoKA-OBrxUAAAAAKiQKBuOBqeOBhhUAAAAAGg3jga4g5rG644KB5pa5Ggbms6Lli5UqOgoJ5rG644KB44KLFQAAAAAaCeOBjeOCgeOCixoN44GuIOaxuuOCgeaWuRoG5rG644KBGgbpgbjjgbYyMWh0dHBzOi8vYi1zZWVkcy5jb20vY29sdW1uL3NhbGVzLWNhbGwtbm90ZXMtc3RlcHM6ZjxiPuWVhuirhzwvYj7oqJjpjLLvvIg8Yj7llYboq4fjg6Hjg6I8L2I-77yJ44Gu5pu444GN5pa544O75q6L44GX5pa544Gv77yf5qyh44Gu5o-Q5qGI44Go5Y-X5rOo44GrIC4uLkL9AeiomOmMsuOBjOOBhuOBvuOBj-aui-OCiTxiPuOBquOBhDwvYj7kuIDnlarjga7ljp_lm6Djga_jgIHjgIzmr47lm57jgrzjg608Yj7jgYvjgok8L2I-5pu444GT44GG44Go44GZ44KL44GT44Go44CN44Gn44GZ44CC44GC44KJ44GL44GY44KBPGI-6aCF55uuPC9iPuOCkjxiPuaxuuOCgTwvYj7jgZ_jg4bjg7Pjg5fjg6zjg7zjg4jjgpLnlKjmhI_jgZfjgabjgYrjgZHjgbDjgIHmm7jjgY_miYvplpPjgoLmipzjgZHmvI_jgozjgoImbmJzcDsuLi5KA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "source": "代理店ドットコム"
+    },
+    {
+      "position": 6,
+      "title": "顧客の課題・予算・決定者・次の一手を抜き出して商談メモにし",
+      "link": "https://debono.co.jp/media/ai-usecase/meet-sales-call-summary/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://debono.co.jp/media/ai-usecase/meet-sales-call-summary/&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECDwQAQ&usg=AOvVaw2huLBsZT1nzw8B1qWj9hb8",
+      "displayed_link": "https://debono.co.jp › AIユースケース › ChatGPT",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX____L1ubBzuHZ4e26yd4ARZkAU58AT52SqcwASZsATp0gXqQXWqIAUZ4OV6EoY6ft8fc-b6z19_v4-_13lcBtjr18mcOqu9bn7PS0xNtjh7mHocehtdI0aqrT3OoAPJaYrs_j5-wAK3AARog1e1XQAAAAsElEQVR4AdXOxQHDQAwEwDXJOdKZmd1_jWGmdzI_sfCnHPfMwws_oLOQNnjiCUlKaZLSMNkIz1zi2E1SLwu1SvFM5OcTkgtclBXqsiwbi7OWZYKTLuhdQcSmxFkUknv5RW4iJjJmwIWiDg8q8aUI3d3WGhcXfjuga1jhrGCZXhtHYidgxQ2OasktrnI7pXFvmft6BgqpLV7ss7TUh54Er5xYrEbLDO9FXq8cfNThd-0A6aAJWbmMzj4AAAAASUVORK5CYII.png",
+      "date": "2026/10/15",
+      "snippet": "顧客管理の表の列ごとに、書く内容・書かない内容・良い例と悪い例を書きます。特に予算・決定者・導入時期は、「顧客が言ったものだけ」と明記します。",
+      "snippet_highlighted_words": [
+        "ない"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "顧客管理の表の列ごとに、書く内容・書かない内容・良い例と悪い例を書きます。特に予算・決定者・導入時期は、「顧客が言ったものだけ」と明記します。",
+          "source_info_link": "https://debono.co.jp/media/ai-usecase/meet-sales-call-summary/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX____L1ubBzuHZ4e26yd4ARZkAU58AT52SqcwASZsATp0gXqQXWqIAUZ4OV6EoY6ft8fc-b6z19_v4-_13lcBtjr18mcOqu9bn7PS0xNtjh7mHocehtdI0aqrT3OoAPJaYrs_j5-wAK3AARog1e1XQAAAAsElEQVR4AdXOxQHDQAwEwDXJOdKZmd1_jWGmdzI_sfCnHPfMwws_oLOQNnjiCUlKaZLSMNkIz1zi2E1SLwu1SvFM5OcTkgtclBXqsiwbi7OWZYKTLuhdQcSmxFkUknv5RW4iJjJmwIWiDg8q8aUI3d3WGhcXfjuga1jhrGCZXhtHYidgxQ2OasktrnI7pXFvmft6BgqpLV7ss7TUh54Er5xYrEbLDO9FXq8cfNThd-0A6aAJWbmMzj4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj5odHRwczovL2RlYm9uby5jby5qcC9tZWRpYS9haS11c2VjYXNlL21lZXQtc2FsZXMtY2FsbC1zdW1tYXJ5LxIEGgIIABqLBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDnBggIEAAYACAAKg0KBuWVhuirhxVIjbZAKikKBuODoeODohU-d2ZAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVCYjoPxoG44GC44GoGgblvozjgasqDQoG44GL44KJFVTgk0AqJQoG6Kqt44G-FTyrzTwaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFW4DDj4aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFVlDkj8aBueEoeOBhColCgboqq3jgb4VPKvNPBoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVOvW5PRoG6Kqt44KAKg0KBuWVhuirhxVIjbZAKikKBuODoeODohU-d2ZAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VMbiUPyoKCgPjga8VAAAAACokCgbjganjgYYVl1bQPhoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixX3yn8_GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2Mj5odHRwczovL2RlYm9uby5jby5qcC9tZWRpYS9haS11c2VjYXNlL21lZXQtc2FsZXMtY2FsbC1zdW1tYXJ5Lzpe6aGn5a6i44Gu6Kqy6aGM44O75LqI566X44O75rG65a6a6ICF44O75qyh44Gu5LiA5omL44KS5oqc44GN5Ye644GX44GmPGI-5ZWG6KuH44Oh44OiPC9iPuOBq-OBl0LcAemhp-WuoueuoeeQhuOBruihqOOBruWIl-OBlOOBqOOBq-OAgeabuOOBj-WGheWuueODu-abuOOBizxiPuOBquOBhDwvYj7lhoXlrrnjg7voia_jgYTkvovjgajmgqrjgYTkvovjgpLmm7jjgY3jgb7jgZnjgILnibnjgavkuojnrpfjg7vmsbrlrprogIXjg7vlsI7lhaXmmYLmnJ_jga_jgIHjgIzpoaflrqLjgYzoqIDjgaPjgZ_jgoLjga7jgaDjgZHjgI3jgajmmI7oqJjjgZfjgb7jgZnjgIJKA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj5odHRwczovL2RlYm9uby5jby5qcC9tZWRpYS9haS11c2VjYXNlL21lZXQtc2FsZXMtY2FsbC1zdW1tYXJ5LxIEGgIIABqLBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDnBggIEAAYACAAKg0KBuWVhuirhxVIjbZAKikKBuODoeODohU-d2ZAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVCYjoPxoG44GC44GoGgblvozjgasqDQoG44GL44KJFVTgk0AqJQoG6Kqt44G-FTyrzTwaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFW4DDj4aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFVlDkj8aBueEoeOBhColCgboqq3jgb4VPKvNPBoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVOvW5PRoG6Kqt44KAKg0KBuWVhuirhxVIjbZAKikKBuODoeODohU-d2ZAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VMbiUPyoKCgPjga8VAAAAACokCgbjganjgYYVl1bQPhoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixX3yn8_GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2Mj5odHRwczovL2RlYm9uby5jby5qcC9tZWRpYS9haS11c2VjYXNlL21lZXQtc2FsZXMtY2FsbC1zdW1tYXJ5Lzpe6aGn5a6i44Gu6Kqy6aGM44O75LqI566X44O75rG65a6a6ICF44O75qyh44Gu5LiA5omL44KS5oqc44GN5Ye644GX44GmPGI-5ZWG6KuH44Oh44OiPC9iPuOBq-OBl0LcAemhp-WuoueuoeeQhuOBruihqOOBruWIl-OBlOOBqOOBq-OAgeabuOOBj-WGheWuueODu-abuOOBizxiPuOBquOBhDwvYj7lhoXlrrnjg7voia_jgYTkvovjgajmgqrjgYTkvovjgpLmm7jjgY3jgb7jgZnjgILnibnjgavkuojnrpfjg7vmsbrlrprogIXjg7vlsI7lhaXmmYLmnJ_jga_jgIHjgIzpoaflrqLjgYzoqIDjgaPjgZ_jgoLjga7jgaDjgZHjgI3jgajmmI7oqJjjgZfjgb7jgZnjgIJKA-OBrkoD44GMSgPjga8iAhABSABYAGgA",
+      "source": "株式会社デボノ"
+    },
+    {
+      "position": 7,
+      "title": "2 回目の打ち合わせの前に 1 枚にまとめる準備メモの項目",
+      "link": "https://www.dot-think.co.jp/column/next-meeting-prep-memo",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.dot-think.co.jp/column/next-meeting-prep-memo&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECD8QAQ&usg=AOvVaw1OeCEQcmA9K6hXLBPVTD5b",
+      "displayed_link": "https://www.dot-think.co.jp › コラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEUup-Akpd8Vot5EruLU6vfN5vZ1v-hNseP___-Sy-whpN_r9fvi8fr6_f6BxOkPod4Am9wAn97c7vmFxuq83vOaz-2v2PH_o90qAAAAdUlEQVR4AdXSORKEMAwFUX15GWEMYjbuf9RRTYJc2DHFSzttuhbYQ9tCTIeYm4qHeFNpYpirWUSqmVeQBzVbFdnUgM7U4pO8m0UUDCOvE2EQ9SUiAd2ILCZpP77FRO5GwmIxYxDDJ2Wmv_LddyYP7orC1i70A-_EBt2Av-E5AAAAAElFTkSuQmCC.png",
+      "date": "2026/08/02",
+      "snippet": "2 回目の打ち合わせの前には、準備のメモを 1 枚作ります。欄は 8 つで、決めたいこと、出そうな心配への答え、お願いする宿題などを書きます。",
+      "snippet_highlighted_words": [
+        "メモ",
+        "決め"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "2 回目の打ち合わせの前には、準備のメモを 1 枚作ります。欄は 8 つで、決めたいこと、出そうな心配への答え、お願いする宿題などを書きます。",
+          "source_info_link": "https://www.dot-think.co.jp/column/next-meeting-prep-memo",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEUup-Akpd8Vot5EruLU6vfN5vZ1v-hNseP___-Sy-whpN_r9fvi8fr6_f6BxOkPod4Am9wAn97c7vmFxuq83vOaz-2v2PH_o90qAAAAdUlEQVR4AdXSORKEMAwFUX15GWEMYjbuf9RRTYJc2DHFSzttuhbYQ9tCTIeYm4qHeFNpYpirWUSqmVeQBzVbFdnUgM7U4pO8m0UUDCOvE2EQ9SUiAd2ILCZpP77FRO5GwmIxYxDDJ2Wmv_LddyYP7orC1i70A-_EBt2Av-E5AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3d3dy5kb3QtdGhpbmsuY28uanAvY29sdW1uL25leHQtbWVldGluZy1wcmVwLW1lbW8SBBoCCAAa8wYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzwYICBAAGAAgACoNCgbllYboq4cVG9n-PyopCgbjg6Hjg6IVYGdlQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFYFJrD4aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRUwfU0_KiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBUr9nM-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBUBdp8-GgbnhKHjgYQqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFa1DFz4aBuiqreOCgCoNCgbllYboq4cVG9n-PyopCgbjg6Hjg6IV69RsQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFX68KEAqCgoD44GvFQAAAAAqJAoG44Gp44GGFWYtjz0aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVM2TlPhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjI5aHR0cHM6Ly93d3cuZG90LXRoaW5rLmNvLmpwL2NvbHVtbi9uZXh0LW1lZXRpbmctcHJlcC1tZW1vOlQyIOWbnuebruOBruaJk-OBoeWQiOOCj-OBm-OBruWJjeOBqyAxIOaemuOBq-OBvuOBqOOCgeOCi-a6luWCmTxiPuODoeODouOBrumgheebrjwvYj5C0wEyIOWbnuebruOBruaJk-OBoeWQiOOCj-OBm-OBruWJjeOBq-OBr-OAgea6luWCmeOBrjxiPuODoeODojwvYj7jgpIgMSDmnprkvZzjgorjgb7jgZnjgILmrITjga8gOCDjgaTjgafjgIE8Yj7msbrjgoE8L2I-44Gf44GE44GT44Go44CB5Ye644Gd44GG44Gq5b-D6YWN44G444Gu562U44GI44CB44GK6aGY44GE44GZ44KL5a6_6aGM44Gq44Gp44KS5pu444GN44G-44GZ44CCSgPjga9KA-OBjEoD44GuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL3d3dy5kb3QtdGhpbmsuY28uanAvY29sdW1uL25leHQtbWVldGluZy1wcmVwLW1lbW8SBBoCCAAa8wYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzwYICBAAGAAgACoNCgbllYboq4cVG9n-PyopCgbjg6Hjg6IVYGdlQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFYFJrD4aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRUwfU0_KiUKBuiqreOBvhUAAAAAGgboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBUr9nM-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBUBdp8-GgbnhKHjgYQqJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFa1DFz4aBuiqreOCgCoNCgbllYboq4cVG9n-PyopCgbjg6Hjg6IV69RsQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFX68KEAqCgoD44GvFQAAAAAqJAoG44Gp44GGFWYtjz0aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVM2TlPhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjI5aHR0cHM6Ly93d3cuZG90LXRoaW5rLmNvLmpwL2NvbHVtbi9uZXh0LW1lZXRpbmctcHJlcC1tZW1vOlQyIOWbnuebruOBruaJk-OBoeWQiOOCj-OBm-OBruWJjeOBqyAxIOaemuOBq-OBvuOBqOOCgeOCi-a6luWCmTxiPuODoeODouOBrumgheebrjwvYj5C0wEyIOWbnuebruOBruaJk-OBoeWQiOOCj-OBm-OBruWJjeOBq-OBr-OAgea6luWCmeOBrjxiPuODoeODojwvYj7jgpIgMSDmnprkvZzjgorjgb7jgZnjgILmrITjga8gOCDjgaTjgafjgIE8Yj7msbrjgoE8L2I-44Gf44GE44GT44Go44CB5Ye644Gd44GG44Gq5b-D6YWN44G444Gu562U44GI44CB44GK6aGY44GE44GZ44KL5a6_6aGM44Gq44Gp44KS5pu444GN44G-44GZ44CCSgPjga9KA-OBjEoD44GuIgIQAUgAWABoAA",
+      "source": "ドットシンク株式会社"
+    },
+    {
+      "position": 8,
+      "title": "会議メモの取り方とコツ｜5つの方法と ...",
+      "link": "https://jp.klang.ai/guides/memo-taking/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://jp.klang.ai/guides/memo-taking/&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECDQQAQ&usg=AOvVaw1D6R-lxqTGSrBXjAFRXXeG",
+      "displayed_link": "https://jp.klang.ai › ガイド一覧",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXx7ub38-X49eWcnPAAAPtDSfju6-ajo_AfKfohK_oADvuzs-4FGPuvr-4YJPpbYPa3tu11ePQTIPtNUvc2PfmIivIyOfltcPXJx-v9-uStre6qqu_d2-jp5ufj4OhXW_eFob_IAAAAqElEQVR4AcXSVRbCMBBA0Uzcqbvsf5ecaXAIv31QvfWWnBbQFCE0BS_G-JGQUqQ59VTKtcGsc_aY0Zy-oDnyIfiE_g_Gyw90LqEt4AtjWUacVjUlH4iKpn0jyQsKqxN6761tgbwmi06j9S64AUaADIZpnudJZg6LWUEzF4RxmrmVDPqw8DzO46XKI12rmPD7lQWArbFRa8Svl41bTrvnDL4_k8cC2jldAQNADNH0Pc8kAAAAAElFTkSuQmCC.png",
+      "date": "2026/10/11",
+      "snippet": "メモの取り方の基本：全部は書かない · 01. 書く目的を先に決める. 議事録を作るのか、自分のタスクを拾うのか、上司に報告するのか。 · 02. 単語・矢印・ ...",
+      "snippet_highlighted_words": [
+        "メモ",
+        "ない",
+        "決める"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "メモの取り方の基本：全部は書かない · 01. 書く目的を先に決める. 議事録を作るのか、自分のタスクを拾うのか、上司に報告するのか。 · 02. 単語・矢印・ ...",
+          "source_info_link": "https://jp.klang.ai/guides/memo-taking/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXx7ub38-X49eWcnPAAAPtDSfju6-ajo_AfKfohK_oADvuzs-4FGPuvr-4YJPpbYPa3tu11ePQTIPtNUvc2PfmIivIyOfltcPXJx-v9-uStre6qqu_d2-jp5ufj4OhXW_eFob_IAAAAqElEQVR4AcXSVRbCMBBA0Uzcqbvsf5ecaXAIv31QvfWWnBbQFCE0BS_G-JGQUqQ59VTKtcGsc_aY0Zy-oDnyIfiE_g_Gyw90LqEt4AtjWUacVjUlH4iKpn0jyQsKqxN6761tgbwmi06j9S64AUaADIZpnudJZg6LWUEzF4RxmrmVDPqw8DzO46XKI12rmPD7lQWArbFRa8Svl41bTrvnDL4_k8cC2jldAQNADNH0Pc8kAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2pwLmtsYW5nLmFpL2d1aWRlcy9tZW1vLXRha2luZy8SBBoCCAAamAcSABoAIgAqADIGCAMSAmpwOgBCBAgBEAhKAFoAcgB6AIJA9AYICBAAGAAgACoNCgbllYboq4cV85JrPiopCgbjg6Hjg6IVDlPZQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFaA9oD8aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRWoP_k_KiUKBuiqreOBvhW0Upk-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBVJpr0-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBW51RtAGgbnhKHjgYQqJQoG6Kqt44G-FbRSmT0aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cV85JrPiopCgbjg6Hjg6IV9svWQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFQjdAD4qCgoD44GvFQAAAAAqJAoG44Gp44GGFQ4AJz4aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVhgT4PhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjInaHR0cHM6Ly9qcC5rbGFuZy5haS9ndWlkZXMvbWVtby10YWtpbmcvOmLkvJrorbA8Yj7jg6Hjg6I8L2I-44Gu5Y-W44KK5pa544Go44Kz44OE772cNeOBpOOBruaWueazleOBqOS8muitsDxiPuODoeODojwvYj7jgrfjg7zjg4ggLSBLbGFuZy5haUL8ATxiPuODoeODojwvYj7jga7lj5bjgormlrnjga7ln7rmnKzvvJrlhajpg6jjga_mm7jjgYs8Yj7jgarjgYQ8L2I-ICZtaWRkb3Q7IDAxLiDmm7jjgY_nm67nmoTjgpLlhYjjgas8Yj7msbrjgoHjgos8L2I-LiDorbDkuovpjLLjgpLkvZzjgovjga7jgYvjgIHoh6rliIbjga7jgr_jgrnjgq_jgpLmi77jgYbjga7jgYvjgIHkuIrlj7jjgavloLHlkYrjgZnjgovjga7jgYvjgIIgJm1pZGRvdDsgMDIuIOWNmOiqnuODu-efouWNsOODuyZuYnNwOy4uLkoD44GuSgPjgYxKA-OBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CidodHRwczovL2pwLmtsYW5nLmFpL2d1aWRlcy9tZW1vLXRha2luZy8SBBoCCAAamAcSABoAIgAqADIGCAMSAmpwOgBCBAgBEAhKAFoAcgB6AIJA9AYICBAAGAAgACoNCgbllYboq4cV85JrPiopCgbjg6Hjg6IVDlPZQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GMFQAAAAAqGgoD5b6MFaA9oD8aBuOBguOBqBoG5b6M44GrKg0KBuOBi-OCiRWoP_k_KiUKBuiqreOBvhW0Upk-Ggboqq3jgb8aBuiqreOCgBoG6Kqt44KBKh8KA-OCjBVJpr0-GgPjg6waBuiqreOBvxoG6Kqt44KBKhUKBuOBquOBhBW51RtAGgbnhKHjgYQqJQoG6Kqt44G-FbRSmT0aBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqFQoG44KM44KLFQAAAAAaBuiqreOCgCoNCgbllYboq4cV85JrPiopCgbjg6Hjg6IV9svWQBoJ44OO44O844OIGgRub3RlGgnmiYvmm7jjgY0qCgoD44GuFQAAAAAqDQoG6aCF55uuFQjdAD4qCgoD44GvFQAAAAAqJAoG44Gp44GGFQ4AJz4aDeOBriDmsbrjgoHmlrkaBuazouWLlSo6CgnmsbrjgoHjgosVhgT4PhoJ44GN44KB44KLGg3jga4g5rG644KB5pa5GgbmsbrjgoEaBumBuOOBtjInaHR0cHM6Ly9qcC5rbGFuZy5haS9ndWlkZXMvbWVtby10YWtpbmcvOmLkvJrorbA8Yj7jg6Hjg6I8L2I-44Gu5Y-W44KK5pa544Go44Kz44OE772cNeOBpOOBruaWueazleOBqOS8muitsDxiPuODoeODojwvYj7jgrfjg7zjg4ggLSBLbGFuZy5haUL8ATxiPuODoeODojwvYj7jga7lj5bjgormlrnjga7ln7rmnKzvvJrlhajpg6jjga_mm7jjgYs8Yj7jgarjgYQ8L2I-ICZtaWRkb3Q7IDAxLiDmm7jjgY_nm67nmoTjgpLlhYjjgas8Yj7msbrjgoHjgos8L2I-LiDorbDkuovpjLLjgpLkvZzjgovjga7jgYvjgIHoh6rliIbjga7jgr_jgrnjgq_jgpLmi77jgYbjga7jgYvjgIHkuIrlj7jjgavloLHlkYrjgZnjgovjga7jgYvjgIIgJm1pZGRvdDsgMDIuIOWNmOiqnuODu-efouWNsOODuyZuYnNwOy4uLkoD44GuSgPjgYxKA-OBryICEAFIAFgAaAA",
+      "source": "Klang.ai"
+    },
+    {
+      "position": 9,
+      "title": "コクヨ社員が解説！目的別ビジネスメモ術！｜マガジン",
+      "link": "https://www.kokuyo.com/magazine/stationery/use-business-memo-methods/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.kokuyo.com/magazine/stationery/use-business-memo-methods/&sa=U&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQFnoECDcQAQ&usg=AOvVaw3V_8Sgba5Xq2JWRm9TmDJw",
+      "displayed_link": "https://www.kokuyo.com › use-business-memo-methods",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAoElEQVR4AcXRIQjDMBRF0es9TM37ejE1N6isCkTNzNt5T0VtzGS8q68Xc_VEVRf-CO0IY6-1vSaBQ5KQYDsdibVv4jLrG-8evwi0lpsA3ht4BTrTGICLaRwB0gaegWgan4A3jQNwmiV2Bvk2EsMd8iCxYikpzLXATSPBaiAqzGsSwKxwWt_PC-wtVwHDH66fOJaNy2e770nB-eZVUHQYfgDKt3p19XlzZQAAAABJRU5ErkJggg.png",
+      "date": "2025/10/02",
+      "snippet": "まず、第一にメモは箇条書きで書くと良いでしょう。すべてをメモしようとするのではなく、大切な部分を抜き出します。メモがシンプルになり後から見ても ...",
+      "snippet_highlighted_words": [
+        "メモ",
+        "メモ",
+        "メモ",
+        "後から"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "まず、第一にメモは箇条書きで書くと良いでしょう。すべてをメモしようとするのではなく、大切な部分を抜き出します。メモがシンプルになり後から見ても ...",
+          "source_info_link": "https://www.kokuyo.com/magazine/stationery/use-business-memo-methods/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAoElEQVR4AcXRIQjDMBRF0es9TM37ejE1N6isCkTNzNt5T0VtzGS8q68Xc_VEVRf-CO0IY6-1vSaBQ5KQYDsdibVv4jLrG-8evwi0lpsA3ht4BTrTGICLaRwB0gaegWgan4A3jQNwmiV2Bvk2EsMd8iCxYikpzLXATSPBaiAqzGsSwKxwWt_PC-wtVwHDH66fOJaNy2e770nB-eZVUHQYfgDKt3p19XlzZQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL3d3dy5rb2t1eW8uY29tL21hZ2F6aW5lL3N0YXRpb25lcnkvdXNlLWJ1c2luZXNzLW1lbW8tbWV0aG9kcy8SBBoCCAAapgcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCABwgIEAAYACAAKg0KBuWVhuirhxUmZFI-KikKBuODoeODohV2_6NAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVN5LnPhoG44GC44GoGgblvozjgasqDQoG44GL44KJFWYm5T8qJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFSVkUj0aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFVNzQD8aBueEoeOBhColCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVAAAAABoG6Kqt44KAKg0KBuWVhuirhxUmZFI-KikKBuODoeODohV2_6NAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VAAAAACoKCgPjga8VAAAAACokCgbjganjgYYVAAAAABoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixUe9B49GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2MkVodHRwczovL3d3dy5rb2t1eW8uY29tL21hZ2F6aW5lL3N0YXRpb25lcnkvdXNlLWJ1c2luZXNzLW1lbW8tbWV0aG9kcy86UuOCs-OCr-ODqOekvuWToeOBjOino-iqrO-8geebrueahOWIpeODk-OCuOODjeOCuTxiPuODoeODojwvYj7ooZPvvIHvvZzjg57jgqzjgrjjg7NC-gHjgb7jgZrjgIHnrKzkuIDjgas8Yj7jg6Hjg6I8L2I-44Gv566H5p2h5pu444GN44Gn5pu444GP44Go6Imv44GE44Gn44GX44KH44GG44CC44GZ44G544Gm44KSPGI-44Oh44OiPC9iPuOBl-OCiOOBhuOBqOOBmeOCi-OBruOBp-OBr-OBquOBj-OAgeWkp-WIh-OBqumDqOWIhuOCkuaKnOOBjeWHuuOBl-OBvuOBmeOAgjxiPuODoeODojwvYj7jgYzjgrfjg7Pjg5fjg6vjgavjgarjgoo8Yj7lvozjgYvjgok8L2I-6KaL44Gm44KCJm5ic3A7Li4uSgPjga5KA-OBjEoD44GvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL3d3dy5rb2t1eW8uY29tL21hZ2F6aW5lL3N0YXRpb25lcnkvdXNlLWJ1c2luZXNzLW1lbW8tbWV0aG9kcy8SBBoCCAAapgcSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCABwgIEAAYACAAKg0KBuWVhuirhxUmZFI-KikKBuODoeODohV2_6NAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjgYwVAAAAACoaCgPlvowVN5LnPhoG44GC44GoGgblvozjgasqDQoG44GL44KJFWYm5T8qJQoG6Kqt44G-FQAAAAAaBuiqreOBvxoG6Kqt44KAGgboqq3jgoEqHwoD44KMFSVkUj0aA-ODrBoG6Kqt44G_Ggboqq3jgoEqFQoG44Gq44GEFVNzQD8aBueEoeOBhColCgboqq3jgb4VAAAAABoG6Kqt44G_Ggboqq3jgoAaBuiqreOCgSoVCgbjgozjgosVAAAAABoG6Kqt44KAKg0KBuWVhuirhxUmZFI-KikKBuODoeODohV2_6NAGgnjg47jg7zjg4gaBG5vdGUaCeaJi-abuOOBjSoKCgPjga4VAAAAACoNCgbpoIXnm64VAAAAACoKCgPjga8VAAAAACokCgbjganjgYYVAAAAABoN44GuIOaxuuOCgeaWuRoG5rOi5YuVKjoKCeaxuuOCgeOCixUe9B49GgnjgY3jgoHjgosaDeOBriDmsbrjgoHmlrkaBuaxuuOCgRoG6YG444G2MkVodHRwczovL3d3dy5rb2t1eW8uY29tL21hZ2F6aW5lL3N0YXRpb25lcnkvdXNlLWJ1c2luZXNzLW1lbW8tbWV0aG9kcy86UuOCs-OCr-ODqOekvuWToeOBjOino-iqrO-8geebrueahOWIpeODk-OCuOODjeOCuTxiPuODoeODojwvYj7ooZPvvIHvvZzjg57jgqzjgrjjg7NC-gHjgb7jgZrjgIHnrKzkuIDjgas8Yj7jg6Hjg6I8L2I-44Gv566H5p2h5pu444GN44Gn5pu444GP44Go6Imv44GE44Gn44GX44KH44GG44CC44GZ44G544Gm44KSPGI-44Oh44OiPC9iPuOBl-OCiOOBhuOBqOOBmeOCi-OBruOBp-OBr-OBquOBj-OAgeWkp-WIh-OBqumDqOWIhuOCkuaKnOOBjeWHuuOBl-OBvuOBmeOAgjxiPuODoeODojwvYj7jgYzjgrfjg7Pjg5fjg6vjgavjgarjgoo8Yj7lvozjgYvjgok8L2I-6KaL44Gm44KCJm5ic3A7Li4uSgPjga5KA-OBjEoD44GvIgIQAUgAWABoAA",
+      "source": "コクヨ"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&sca_esv=4f428a4d487818c3&gl=jp&hl=ja&sxsrf=AKL5yDgoHw3xDHRJJ0Bxv0xPhBLMyddzFg:1798184703262&ei=_x4ua7nbD7DIkPIPqZLpIQ&start=10&sa=N&sstk=AYl2yk8jzGE6zkcKYH9M5tmuvzbn30XV5DETG7Llu27nmTxCg-SoXYa_DSVZIrlL0Oz29b3KxA6rNZLQ-S7dB1XaqQNlewHq-hv0lQ&ved=2ahUKEwj51umDiO6YAxUwJEQIHSlJOgQQ8NMDegQILBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%8C%E5%BE%8C%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E8%AA%AD%E3%81%BE%E3%82%8C%E3%82%8B%E5%95%86%E8%AB%87%E3%83%A1%E3%83%A2%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%81%A9%E3%81%86%E6%B1%BA%E3%82%81%E3%82%8B%EF%BC%9F&start=10"
+  }
+}

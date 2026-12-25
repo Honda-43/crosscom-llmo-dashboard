@@ -1,0 +1,232 @@
+{
+  "search_metadata": {
+    "id": "6b2e19514e12bdb29ef8e228",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/HPjcuuVg526Oq5jxsklhjkXZjH1y5b_2TRuXxDBW90A/6b2e19514e12bdb29ef8e228.json",
+    "markdown_endpoint": "https://serpapi.com/searches/HPjcuuVg526Oq5jxsklhjkXZjH1y5b_2TRuXxDBW90A/6b2e19514e12bdb29ef8e228.md",
+    "created_at": "2026-12-25 07:20:49 UTC",
+    "processed_at": "2026-12-25 07:20:49 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AB%E7%8F%BE%E5%A0%B4%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%81%AA%E3%81%84%E3%80%82%E5%AE%9A%E7%9D%80%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE3%E3%83%B6%E6%9C%88%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/HPjcuuVg526Oq5jxsklhjkXZjH1y5b_2TRuXxDBW90A/6b2e19514e12bdb29ef8e228.html",
+    "prettify_html_file": "https://serpapi.com/searches/HPjcuuVg526Oq5jxsklhjkXZjH1y5b_2TRuXxDBW90A/6b2e19514e12bdb29ef8e228.prettify",
+    "total_time_taken": 2.89
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceを設定したのに現場で使われない。定着させるための3ヶ月のロードマップは？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceを現場に定着させる3ヶ月のロードマップは、 [ハイライトの開始] 「1ヶ月目：摩擦の特定と小さな成功体験」「2ヶ月目：業務フローへの組み込みと出力の安定化」「3ヶ月目：指標化と横展開（CoE化）」の順で進めるのが現実的 [ハイライトの終了] です。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「1ヶ月目：摩擦の特定と小さな成功体験」「2ヶ月目：業務フローへの組み込みと出力の安定化」「3ヶ月目：指標化と横展開（CoE化）」の順で進めるのが現実的 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "設定済みなのに使われない原因は、技術不足よりも「どこで頼めばいいか分からない」「出力が揺れて手直しが面倒」「既存の画面・手順から離れるのが億劫」といった現場コストにあります。まずは機能を増やすより、1〜2個の定型タスクを確実に楽にするところから立て直しましょう。",
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3ヶ月定着ロードマップ"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "期間",
+          "主な目的",
+          "具体的なアクション",
+          "完了の目安（KPI例）"
+        ],
+        [
+          "1ヶ月目棚卸し・再設計",
+          "使われない理由の潰し込みと「最初の1勝」",
+          "・利用ログと現場ヒアリングで離脱ポイントを特定・トピック/アクションを「高頻度×低リスク」に絞る・3〜5名の現場チャンピオンを選定し、15分ハンズオン",
+          "・対象ユースケースを1〜2件に確定・チャンピオンの週次利用が定着"
+        ],
+        [
+          "2ヶ月目業務統合・安定化",
+          "「わざわざ使う」から「勝手に使う」へ",
+          "・普段開く画面や業務手順の直前に導線を寄せる・AIに任せる範囲と固定する業務ルールを分離し、プロンプト/フローを調整・失敗例・手戻り理由を週次で回収して改修",
+          "・出力の手直し率が低下・対象チーム内の利用率・実行件数が上昇"
+        ],
+        [
+          "3ヶ月目測定・横展開",
+          "成果の可視化と自走体制づくり",
+          "・削減時間や対応スピードなど定量指標をレポート化・成功したプロンプト/手順を社内テンプレ化・別チームへの横展開基準と推進体制（CoE等）を整理",
+          "・経営/現場双方で効果を確認・次期拡大ユースケースが合意済み"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "期間"
+          },
+          {
+            "snippet": "主な目的"
+          },
+          {
+            "snippet": "具体的なアクション"
+          },
+          {
+            "snippet": "完了の目安（KPI例）"
+          }
+        ],
+        [
+          {
+            "snippet": "1ヶ月目棚卸し・再設計"
+          },
+          {
+            "snippet": "使われない理由の潰し込みと「最初の1勝」"
+          },
+          {
+            "snippet": "・利用ログと現場ヒアリングで離脱ポイントを特定・トピック/アクションを「高頻度×低リスク」に絞る・3〜5名の現場チャンピオンを選定し、15分ハンズオン"
+          },
+          {
+            "snippet": "・対象ユースケースを1〜2件に確定・チャンピオンの週次利用が定着"
+          }
+        ],
+        [
+          {
+            "snippet": "2ヶ月目業務統合・安定化"
+          },
+          {
+            "snippet": "「わざわざ使う」から「勝手に使う」へ"
+          },
+          {
+            "snippet": "・普段開く画面や業務手順の直前に導線を寄せる・AIに任せる範囲と固定する業務ルールを分離し、プロンプト/フローを調整・失敗例・手戻り理由を週次で回収して改修"
+          },
+          {
+            "snippet": "・出力の手直し率が低下・対象チーム内の利用率・実行件数が上昇"
+          }
+        ],
+        [
+          {
+            "snippet": "3ヶ月目測定・横展開"
+          },
+          {
+            "snippet": "成果の可視化と自走体制づくり"
+          },
+          {
+            "snippet": "・削減時間や対応スピードなど定量指標をレポート化・成功したプロンプト/手順を社内テンプレ化・別チームへの横展開基準と推進体制（CoE等）を整理"
+          },
+          {
+            "snippet": "・経営/現場双方で効果を確認・次期拡大ユースケースが合意済み"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "期間": "1ヶ月目棚卸し・再設計",
+          "主な目的": "使われない理由の潰し込みと「最初の1勝」",
+          "具体的なアクション": "・利用ログと現場ヒアリングで離脱ポイントを特定・トピック/アクションを「高頻度×低リスク」に絞る・3〜5名の現場チャンピオンを選定し、15分ハンズオン",
+          "完了の目安_kpi例": "・対象ユースケースを1〜2件に確定・チャンピオンの週次利用が定着"
+        },
+        {
+          "期間": "2ヶ月目業務統合・安定化",
+          "主な目的": "「わざわざ使う」から「勝手に使う」へ",
+          "具体的なアクション": "・普段開く画面や業務手順の直前に導線を寄せる・AIに任せる範囲と固定する業務ルールを分離し、プロンプト/フローを調整・失敗例・手戻り理由を週次で回収して改修",
+          "完了の目安_kpi例": "・出力の手直し率が低下・対象チーム内の利用率・実行件数が上昇"
+        },
+        {
+          "期間": "3ヶ月目測定・横展開",
+          "主な目的": "成果の可視化と自走体制づくり",
+          "具体的なアクション": "・削減時間や対応スピードなど定量指標をレポート化・成功したプロンプト/手順を社内テンプレ化・別チームへの横展開基準と推進体制（CoE等）を整理",
+          "完了の目安_kpi例": "・経営/現場双方で効果を確認・次期拡大ユースケースが合意済み"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "定着を阻む3つの落とし穴と対策"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "何でもできる設定にして迷子になる：初期は「問い合わせ要約」「下書き作成」など入口を狭くし、トピックとアクションの対応関係を現場の言葉に合わせます。"
+        },
+        {
+          "snippet": "出力の揺れで信頼を失う：全部を自由記述に任せず、根拠データやフローで固定すべき項目を分けて検証します。"
+        },
+        {
+          "snippet": "教育が「機能説明」で終わる：操作方法ではなく「この画面でこう聞くと、さっきの作業が2分減る」というビフォーアフターで共有します。",
+          "reference_indexes": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "参考として、自社の現在地や推進体制の考え方を整理する際は Salesforce サクセスナビ：AIエージェント活用を広げるロードマップを描こう も役立ちます。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "今の状況に合わせて1ヶ月目の具体タスクを詰めるため、以下を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象部門と主な業務（例：インサイドセールス、カスタマーサポート）"
+        },
+        {
+          "snippet": "設定済みのユースケース（例：ケース要約、商談後メモ、回答ドラフト）"
+        },
+        {
+          "snippet": "使われない最大の理由（例：精度不安、権限/導線の問題、忙しくて試せない）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Salesforce MVP 鈴木貞弘の「Agentforce 匠指南」シリーズ 第 ...",
+      "link": "https://www.ntt-tx.co.jp/column/takumi_s_blog/251106/",
+      "snippet": "いきなり作業を始める前に、実装プロセス全体を俯瞰しましょう。Agentforceの構築は、以下のシンプルなステップで進めることができます。 Agentforceを有効化し、必要な権限を付与します。",
+      "source": "NTTテクノクロス株式会社",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.ntt-tx.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgBzKsUVRDOLaW7kgF_--L0D7FwhPnKSA29P97h8GW2cZ4jHwEjufWaY_7SyxkaWwqKiux1zpUJHXY-8xaSGBGfizY2PRtB2RT9N-"
+    },
+    {
+      "index": 1,
+      "title": "AIエージェント活用を広げるロードマップを描こう",
+      "link": "https://successjp.salesforce.com/article/NAI-001233",
+      "snippet": "ROI測定の仕組みを整備 …",
+      "source": "Salesforce サクセスナビ",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLsRwws1KT-RatQ2eI09qyvDixbsvMgMVR4IcbFfrLKpJ3zhSawSU_0fuRQnsiBLHCY_jkLUYuwXl1o2uD5_XV5YaNv-ptiuxBJpfN"
+    },
+    {
+      "index": 2,
+      "title": "【2026年8月時点】Agentforceのモデル選択と推論制御",
+      "link": "https://cross-com.jp/agentforce-reasoning-control/",
+      "snippet": "Agentforceの出力制御とは、どこまでをAIの判断に任せ、どこからを業務側で固定するのかを決める設計のことです。",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLSsVsx2BUcZTsmrXagGXcJ5AGzwtuqdJML0vgRSUon1-zcW7HR6fv_ePFGtqurIE_POkSFtGGyWEt6IV2lKh2JhoD"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceを現場に定着させる3ヶ月のロードマップは、 \\[ハイライトの開始\\] 「1ヶ月目：摩擦の特定と小さな成功体験」「2ヶ月目：業務フローへの組み込みと出力の安定化」「3ヶ月目：指標化と横展開（CoE化）」の順で進めるのが現実的 \\[ハイライトの終了\\] です。 [0] [1] [2]\n\n設定済みなのに使われない原因は、技術不足よりも「どこで頼めばいいか分からない」「出力が揺れて手直しが面倒」「既存の画面・手順から離れるのが億劫」といった現場コストにあります。まずは機能を増やすより、1〜2個の定型タスクを確実に楽にするところから立て直しましょう。 [0] [1] [2]\n\n### 3ヶ月定着ロードマップ\n\n| 期間 | 主な目的 | 具体的なアクション | 完了の目安（KPI例） |\n| --- | --- | --- | --- |\n| 1ヶ月目棚卸し・再設計 | 使われない理由の潰し込みと「最初の1勝」 | ・利用ログと現場ヒアリングで離脱ポイントを特定・トピック/アクションを「高頻度×低リスク」に絞る・3〜5名の現場チャンピオンを選定し、15分ハンズオン | ・対象ユースケースを1〜2件に確定・チャンピオンの週次利用が定着 |\n| 2ヶ月目業務統合・安定化 | 「わざわざ使う」から「勝手に使う」へ | ・普段開く画面や業務手順の直前に導線を寄せる・AIに任せる範囲と固定する業務ルールを分離し、プロンプト/フローを調整・失敗例・手戻り理由を週次で回収して改修 | ・出力の手直し率が低下・対象チーム内の利用率・実行件数が上昇 |\n| 3ヶ月目測定・横展開 | 成果の可視化と自走体制づくり | ・削減時間や対応スピードなど定量指標をレポート化・成功したプロンプト/手順を社内テンプレ化・別チームへの横展開基準と推進体制（CoE等）を整理 | ・経営/現場双方で効果を確認・次期拡大ユースケースが合意済み |\n\n### 定着を阻む3つの落とし穴と対策\n\n- 何でもできる設定にして迷子になる：初期は「問い合わせ要約」「下書き作成」など入口を狭くし、トピックとアクションの対応関係を現場の言葉に合わせます。\n- 出力の揺れで信頼を失う：全部を自由記述に任せず、根拠データやフローで固定すべき項目を分けて検証します。\n- 教育が「機能説明」で終わる：操作方法ではなく「この画面でこう聞くと、さっきの作業が2分減る」というビフォーアフターで共有します。 [0] [2]\n\n参考として、自社の現在地や推進体制の考え方を整理する際は Salesforce サクセスナビ：AIエージェント活用を広げるロードマップを描こう も役立ちます。 [1]\n\n今の状況に合わせて1ヶ月目の具体タスクを詰めるため、以下を教えてください。\n\n- 対象部門と主な業務（例：インサイドセールス、カスタマーサポート）\n- 設定済みのユースケース（例：ケース要約、商談後メモ、回答ドラフト）\n- 使われない最大の理由（例：精度不安、権限/導線の問題、忙しくて試せない）\n\n\n### References\n\n[0] [Salesforce MVP 鈴木貞弘の「Agentforce 匠指南」シリーズ 第 ...](https://www.ntt-tx.co.jp/column/takumi_s_blog/251106/) — いきなり作業を始める前に、実装プロセス全体を俯瞰しましょう。Agentforceの構築は、以下のシンプルなステップで進めることができます。 Agentforceを有効化し、必要な権限を付与します。\n\n[1] [AIエージェント活用を広げるロードマップを描こう](https://successjp.salesforce.com/article/NAI-001233) — ROI測定の仕組みを整備 …\n\n[2] [【2026年8月時点】Agentforceのモデル選択と推論制御](https://cross-com.jp/agentforce-reasoning-control/) — Agentforceの出力制御とは、どこまでをAIの判断に任せ、どこからを業務側で固定するのかを決める設計のことです。\n"
+}

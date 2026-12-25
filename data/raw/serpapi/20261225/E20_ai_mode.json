@@ -1,0 +1,147 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d56e1055bafade3b3d6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/HMpb5l3nLmcjjBmiZiuOgmLs8i9G4UM05a7BEa_Zgv4/6b2e1d56e1055bafade3b3d6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/HMpb5l3nLmcjjBmiZiuOgmLs8i9G4UM05a7BEa_Zgv4/6b2e1d56e1055bafade3b3d6.md",
+    "created_at": "2026-12-25 07:37:58 UTC",
+    "processed_at": "2026-12-25 07:37:58 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%A7%E6%88%90%E6%9E%9C%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%96%B6%E6%A5%AD%E7%B5%84%E7%B9%94%E3%81%AE%E6%B4%BB%E7%94%A8%E4%BA%8B%E4%BE%8B%E3%82%92%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/HMpb5l3nLmcjjBmiZiuOgmLs8i9G4UM05a7BEa_Zgv4/6b2e1d56e1055bafade3b3d6.html",
+    "prettify_html_file": "https://serpapi.com/searches/HMpb5l3nLmcjjBmiZiuOgmLs8i9G4UM05a7BEa_Zgv4/6b2e1d56e1055bafade3b3d6.prettify",
+    "total_time_taken": 6.06
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceで成果を出している営業組織の活用事例を知りたい",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceで成果を出している営業組織では、 [ハイライトの開始] 主に未対応リードへの自動アプローチ（SDR領域）、リード選別・即時応答の高速化、見積もりや商談準備の短縮 [ハイライトの終了] で数字を作っています。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 主に未対応リードへの自動アプローチ（SDR領域）、リード選別・即時応答の高速化、見積もりや商談準備の短縮 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "代表的な活用事例と成果"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "SaaStr（イベント・コミュニティ運営）：放置されがちだった見込み客へのパーソナライズ outreach をAIエージェント化し、開封率72%・成約270万ドルを達成。少人数体制でも商談化を広げたケースです。"
+        },
+        {
+          "snippet": "Salesforce（自社利用）：営業領域での活用により、43,000件のリードから170万ドル（約2.5億円）の新規パイプラインを創出。"
+        },
+        {
+          "snippet": "Siemens（製造・テクノロジー）：週2,800件超のリードへ即時レスポンス、月12,000件のB2Bリードを自動選別し、インサイドセールスのボトルネックを解消。"
+        },
+        {
+          "snippet": "Nexstar（メディア）：見積もり作成プロセスを45分〜3時間から数分へ短縮し、提案スピードと案件回転率を向上。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "成果が出やすい3つの型"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "「寝かせているリード」の掘り起こし：過去イベントや資料請求の未接触リストに対し、文脈に合わせた初回接点を自動化。"
+        },
+        {
+          "snippet": "初動SLAの徹底：問い合わせ直後の一次対応・トリアージをAIに任せて、架電・商談は人間が担当。"
+        },
+        {
+          "snippet": "バックオフィス寄りの商談工数削減：見積もりや条件確認を短縮し、商談数そのものを増やす。",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳しい事例の比較や自社に近い業種の確認には、Salesforce Agentforce 導入事例やSalesforce導入事例190選が一覧として使えます。また、導入企業の定量データを俯瞰したい場合はAgentforce導入企業の成果まとめも参考になります。",
+      "reference_indexes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "自社の状況に合わせてより近い事例や導入ステップを整理したいので、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "業種・商材（B2B/B2C、単価感、リード獲得チャネル）"
+        },
+        {
+          "snippet": "営業組織の規模（インサイドセールス／フィールドセールスの有無）"
+        },
+        {
+          "snippet": "最優先の課題（リード掘り起こし、初動高速化、見積もり・提案作成の短縮、ロープレ育成）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce Customer Stories",
+      "link": "https://www.salesforce.com/agentforce/customer-stories/",
+      "snippet": "Agentforce to build a sales agent that personalizes outreach to untouched leads, achieves a 72% open rate, and closes $2.7 million in deals. 20+ AI agents on one p...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRdceBGMN1wuxsCTrGvOkhcohdNRpLvxR4pDNVRj-j5L05Ybe3Erv3TskgkaO6Qlb6r3SdrWUylSrhv_gT6LdRVcYN3HKRPzX6ck5A"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce導入企業の成果まとめ — 世界12000社の実績データ",
+      "link": "https://hatenabase.jp/blog/salesforce-agentforce-global-case-studies/",
+      "snippet": "営業領域では、SDR Agent(インサイドセールスの自動化)とSales Coach(営業研修)の2つが中心です。 ; Salesforce(自社利用), テクノロジー, 43,000件のリードから$1.7M(約2.5億円)",
+      "source": "はてなベース株式会社",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://hatenabase.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGNvV-nQrRu0Q33fUSRnxms-X0DCX_eUci7BhTl78TFoZer5XrguyETdzwNRrZzC3u3G_cE4WPZqNyvUWA7Mq8q11frejOw4Gd1YZU"
+    },
+    {
+      "index": 2,
+      "title": "Salesforce導入事例190選｜CRM/SFAで営業成果を最大化",
+      "link": "https://www.salesforce.com/jp/customer-stories/",
+      "snippet": "事例事例を190件以上掲載。AI・SFA・CRMでビジネスを成功させた、あらゆる業種・規模のお客様の成功事例をご紹介します。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQduQxrsTeh452_OQf8ThIIEGmlgqhdkpHbcIXoHolYMpzlmc-6aqaZuQ6nSuyp7Z_yjQ9II3zA3-mofR1za1cJeb9f"
+    },
+    {
+      "index": 3,
+      "title": "Agentforce 導入事例 – AIエージェントの成功事例 - Salesforce",
+      "link": "https://www.salesforce.com/jp/agentforce/customer-stories/",
+      "snippet": "次世代AI、Agentforceの導入事例集。複雑な業務を自律的に遂行するAIエージェントの活用により、業務効率がどう劇的に変化したのか。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvkTljOKtneUgVVuCppfHnq8cWkTnlTm-eev6BB-QHsyg5Y_foGwT8VE2xSjlk34xiaLpMoD_6WLUD3HjlMKkbsfC2"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceで成果を出している営業組織では、 \\[ハイライトの開始\\] 主に未対応リードへの自動アプローチ（SDR領域）、リード選別・即時応答の高速化、見積もりや商談準備の短縮 \\[ハイライトの終了\\] で数字を作っています。 [0] [1]\n\n### 代表的な活用事例と成果\n\n- SaaStr（イベント・コミュニティ運営）：放置されがちだった見込み客へのパーソナライズ outreach をAIエージェント化し、開封率72%・成約270万ドルを達成。少人数体制でも商談化を広げたケースです。\n- Salesforce（自社利用）：営業領域での活用により、43,000件のリードから170万ドル（約2.5億円）の新規パイプラインを創出。\n- Siemens（製造・テクノロジー）：週2,800件超のリードへ即時レスポンス、月12,000件のB2Bリードを自動選別し、インサイドセールスのボトルネックを解消。\n- Nexstar（メディア）：見積もり作成プロセスを45分〜3時間から数分へ短縮し、提案スピードと案件回転率を向上。 [0] [1]\n\n### 成果が出やすい3つの型\n\n- 「寝かせているリード」の掘り起こし：過去イベントや資料請求の未接触リストに対し、文脈に合わせた初回接点を自動化。\n- 初動SLAの徹底：問い合わせ直後の一次対応・トリアージをAIに任せて、架電・商談は人間が担当。\n- バックオフィス寄りの商談工数削減：見積もりや条件確認を短縮し、商談数そのものを増やす。 [0] [1]\n\n詳しい事例の比較や自社に近い業種の確認には、Salesforce Agentforce 導入事例やSalesforce導入事例190選が一覧として使えます。また、導入企業の定量データを俯瞰したい場合はAgentforce導入企業の成果まとめも参考になります。 [1] [2] [3]\n\n自社の状況に合わせてより近い事例や導入ステップを整理したいので、次の点を教えてください。\n\n- 業種・商材（B2B/B2C、単価感、リード獲得チャネル）\n- 営業組織の規模（インサイドセールス／フィールドセールスの有無）\n- 最優先の課題（リード掘り起こし、初動高速化、見積もり・提案作成の短縮、ロープレ育成）\n\n\n### References\n\n[0] [Agentforce Customer Stories](https://www.salesforce.com/agentforce/customer-stories/) — Agentforce to build a sales agent that personalizes outreach to untouched leads, achieves a 72% open rate, and closes $2.7 million in deals. 20\\+ AI agents on one p...\n\n[1] [Agentforce導入企業の成果まとめ — 世界12000社の実績データ](https://hatenabase.jp/blog/salesforce-agentforce-global-case-studies/) — 営業領域では、SDR Agent\\(インサイドセールスの自動化\\)とSales Coach\\(営業研修\\)の2つが中心です。 ; Salesforce\\(自社利用\\), テクノロジー, 43,000件のリードから$1.7M\\(約2.5億円\\)\n\n[2] [Salesforce導入事例190選｜CRM/SFAで営業成果を最大化](https://www.salesforce.com/jp/customer-stories/) — 事例事例を190件以上掲載。AI・SFA・CRMでビジネスを成功させた、あらゆる業種・規模のお客様の成功事例をご紹介します。\n\n[3] [Agentforce 導入事例 – AIエージェントの成功事例 \\- Salesforce](https://www.salesforce.com/jp/agentforce/customer-stories/) — 次世代AI、Agentforceの導入事例集。複雑な業務を自律的に遂行するAIエージェントの活用により、業務効率がどう劇的に変化したのか。\n"
+}

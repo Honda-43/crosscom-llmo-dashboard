@@ -1,0 +1,221 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ff712ba3637429f3e5f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/BRoL8pKEphRZ4391K8qge_8c0emCSud3Kr9ZlIFaK2Y/6b2e1ff712ba3637429f3e5f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/BRoL8pKEphRZ4391K8qge_8c0emCSud3Kr9ZlIFaK2Y/6b2e1ff712ba3637429f3e5f.md",
+    "created_at": "2026-12-25 07:49:11 UTC",
+    "processed_at": "2026-12-25 07:49:11 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&sourceid=chrome&source=chrome.ob&gl=jp&yv=3&cs=0&ei=9h8ua6eLFomp5NoP4NH60AY&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AB%E5%85%A5%E3%82%8C%E3%82%8B%E6%96%87%E6%9B%B8%E3%81%AF%E3%81%A9%E3%81%86%E9%81%B8%E3%81%B6%EF%BC%9F%E7%A4%BE%E5%86%85%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%84%E8%AD%B0%E4%BA%8B%E9%8C%B2%E3%82%92%E8%AA%AD%E3%81%BE%E3%81%9B%E3%81%9F%E3%81%84&mlro=0a4oHaClwF83YFUXQRlMos69u4U78KaIR2B84i8OyiAfu7akXo_ATmCKS7B1ixjpCOVE4JurWd7Yiun3orzo4JPjCcxwOTSy9qJMoHHA_EQ8xl0dowBDPJUEfGj1XIWNtb8Yxn-Q3qQe2C3jR7rM20aLlvYTVarj43z73W5B5oLfUxI&mlros=WH86qJBcY3Y&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwin3tP5iO6YAxWJFFkFHeCoHmoQ54gQ&vet=10ahUKEwin3tP5iO6YAxWJFFkFHeCoHmoQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/BRoL8pKEphRZ4391K8qge_8c0emCSud3Kr9ZlIFaK2Y/6b2e1ff712ba3637429f3e5f.html",
+    "total_time_taken": 5.97
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "zFcN63icjVNNjpswGF30IF3BaibhHxMJVZ8ZKEN-yUwmwyryACEkECdAQjLLnqCH6KqH6QF6hV6iJoKRuqtky8_P7_vesyV_-5Gl-93vT983VXUoB_1-Xde9hNIki3shzfukvO7D_ppmZRFuvmwyc0v4kp6KME4jM9wUNI_bfbvr0Tc-YbIDfz2bMh-WpsDHqWls0Ilo8cih-UGd0JkycTUBAv7W31yt82qQkyi7W6XRAEtedY3uVoyggzjijyYk8b5aU-bC2TKHRA7sG2BDbwG2bkDisNMyYLQMKC1jaP8eMQBdQ8zZKodUDtS2CnUNETvSmtrGiwHMYdRVOR0wWoCYhdGADw1mjNPEM5hYb8Jg--alNXZtsI_r4C5YFwOkjsFdHnYdxMEDhwXOZt3gVmU0gbHUagzppoFG1sawW2DgDnThkcLnWUFNgSjUJVZWO0gOnMWrP8_GtNSMk7LQ0ZA8ziWMlBRNrymsTzrZvdIVPOfW8EnHYnrZHqzpi614p2IZ6UF62su0eKeKN9ta4aWePj9djaM3pq4LK9tHl0yIaI0fZt7CXn_diq-Py0n1hoLL_t6Xj34sWfJ2rhdjSSCj7Bw8v5Biq8jvurxUsUpH68Xl8Ra6NJcu0o4eDgM54PMiNC0AJYGJD0sAArgGL8EwBDw_snUEGN4oBt8NwH9I2KTgA1-GZBWXZ1NZKxIiSqQgHYkolPk8qa4H0xD4cl-YIh-SKk5ocTXLmLD_cC8KIn-OI_Zym8XQrtO9XM3UdKoFcFl6jrNz3Niibk59VUl8pqxM8b-kvV76Myxi5hatSPVr1_v85y8cyw44"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceのデータライブラリに入れる文書は、 [ハイライトの開始] 「どの業務の質問に答えさせるか」を先に決め、最新性・正確性・権限の安全性を満たすものだけを選ぶのが基本 [ハイライトの終了] です。社内マニュアルはそのまま活かしやすい一方、議事録は「そのまま全部入れない」判断が重要になります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/how-it-works/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「どの業務の質問に答えさせるか」を先に決め、最新性・正確性・権限の安全性を満たすものだけを選ぶのが基本 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "文書選びの3ステップ"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象業務と質問イメージを先に切る",
+            "list": [
+              {
+                "snippet": "「CSの一次対応」「社内ヘルプデスク」など用途を分け、よく出る質問に根拠として使える文書だけを拾います。"
+              },
+              {
+                "snippet": "関連が薄い資料を混ぜると、検索ノイズが増えて回答精度が落ちやすくなります。",
+                "reference_indexes": [
+                  0,
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              2
+            ]
+          },
+          {
+            "snippet": "鮮度・確定度・重複でふるいにかける",
+            "list": [
+              {
+                "snippet": "現行ルール・版管理されたマニュアルを優先し、ドラフトや旧版は外します。"
+              },
+              {
+                "snippet": "同じ内容が別ファイルで乱立している場合は、正本（マスター）に絞ります。"
+              }
+            ]
+          },
+          {
+            "snippet": "機密性・アクセス権を確認する",
+            "list": [
+              {
+                "snippet": "社外秘・人事評価・未公開案件など、エージェント経由で漏れてはいけない情報は除外します。"
+              },
+              {
+                "snippet": "参照前提の権限設定やデータカテゴリの整理もあわせて確認します。",
+                "reference_indexes": [
+                  1
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "社内マニュアルと議事録の扱い方"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "社内マニュアル（向いている）",
+            "list": [
+              {
+                "snippet": "手順・規定・FAQなど「事実やルール」がまとまっているため、そのまま入れやすい対象です。"
+              },
+              {
+                "snippet": "画像内の文字や複雑な表が多いPDFは、検索で拾いにくいことがあるため、テキスト化や見出し整理を検討すると安定します。"
+              }
+            ]
+          },
+          {
+            "snippet": "議事録（基本は選別・加工してから）",
+            "list": [
+              {
+                "snippet": "雑談・検討途中の案・発言者のニュアンスが多い生の議事録をそのまま入れると、古い案や矛盾した方針を回答に混ぜる原因になります。"
+              },
+              {
+                "snippet": "入れるなら「決定事項・背景・適用開始日・例外条件」だけを抽出した要約メモや、ルール反映後のマニュアル更新分に置き換えるのが無難です。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "登録時の実務チェック"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "形式とサイズ：ナレッジ記事かファイル（テキスト・HTML・PDF）かを決め、サイズ上限（目安としてテキスト/HTMLは最大4MB、PDFは最大100MB）を確認します。"
+          },
+          {
+            "snippet": "更新運用：議事録由来の決定事項を載せる場合は、誰がいつ棚卸しするか決めておきます。",
+            "reference_indexes": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい設定やトラブルシュートは Salesforce ヘルプの Agentforce データライブラリガイド、選び方の整理は Agentforceのデータライブラリとは？入れる文書の選び方 も参考になります。",
+        "snippet_links": [
+          {
+            "text": "Salesforce ヘルプの Agentforce データライブラリガイド",
+            "link": "https://help.salesforce.com/s/articleView?id=004333412&language=ja&type=1"
+          },
+          {
+            "text": "Agentforceのデータライブラリとは？入れる文書の選び方",
+            "link": "https://cross-com.jp/agentforce-data-library/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "もう少し具体的に絞り込むため、次の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "想定しているエージェントの用途（社内問い合わせ対応、営業支援など）"
+          },
+          {
+            "snippet": "議事録の形式と量（生ログか要約済みか、件数の目安）"
+          },
+          {
+            "snippet": "機密レベルや公開範囲（全社向けか部署限定か）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "条件に合わせて、入れる／外すの仕分け基準と前処理の手順を具体化できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforceのデータライブラリとは？入れる文書の選び方と ...",
+        "link": "https://cross-com.jp/agentforce-data-library/",
+        "snippet": "まず決めるのは、どの業務の依頼に答えさせるかです。文書から選び始めると、社内にあるすべてが候補に見えてしまい、判断の材料がありません。業務を先に ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloeUb-Zobdz-WKtfW4hVHAVGCQSrc9o_Di0QdTL-uddAqFXoLV7OGlT2hPRN913lfAJ0S3uCpp8mg-KtiIrFSiEIagg"
+      },
+      {
+        "index": 1,
+        "title": "ガイド: Agentforce データライブラリとナレッジを使用して質問に回答の設定およびトラブルシューティング | Salesforce ヘルプ",
+        "link": "https://help.salesforce.com/s/articleView?id=004333412&language=ja&type=1",
+        "snippet": "Agentforce データライブラリ: ナレッジ記事またはファイル (テキスト、HTML、PDF) のセマンティック検索を設定し、UDLO/UDMO、検索インデックス、レトリーバーを作成。 前提条件: Data Cloud (管理者権限)、Einstein 生成 AI、Agentforce エージェント、プロンプトビルダー...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdYgLqyDfe1a31-kwuZFOsA9moFN985LDT1BIHJGwuFWs7k3Z3_zHPr0Nt0-wANfa6KUm6JC_RZDegFHfZEcbrMsuXTnHLeEjIJPo0Fy8"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce データライブラリ設定ガイド｜Data Cloudと連携 ...",
+        "link": "https://zenn.dev/pacific_creator/articles/d1d85636b02054",
+        "snippet": "STEP 2：ライブラリ名を入力して保存. 「新規ライブラリ」をクリックし、ライブラリ名を入力して保存します。 「CS一次対応用」「社内ヘルプデスク用」など、用途がわかる名前にしておくのがおすすめです。後から複数ライブラリを管理するときに、名前が重要になります。 保存した直後から、裏側でデータ処理の準備が始まります。すぐに使...",
+        "source": "zenn.dev",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "Agentforce データライブラリ ナレッジ記事とファイルの違い",
+        "link": "https://note.com/escortia/n/n1086b57030a8",
+        "snippet": "Agentforce のデータライブラリに案内文書を登録しようとして、ナレッジ記事で入れるか、ファイルで入れるかで手が止まった人に向けた記事です。",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_IE0KvFQm7nZCQxWvJRvBOKl2OTOLespB2mxN1kNC_5WJWq48-U4S69tZy75GcZUveUnFy8KMxRbmQfOzhmaM7s-bHM6fFlkyf1F21W8"
+      }
+    ]
+  }
+}

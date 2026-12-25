@@ -1,0 +1,273 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bc2758ad459b4622c7b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ivDUHKqEblzjRiDJOq5i5pf20dDblnz1z4Ai6eVFWYQ/6b2e1bc2758ad459b4622c7b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ivDUHKqEblzjRiDJOq5i5pf20dDblnz1z4Ai6eVFWYQ/6b2e1bc2758ad459b4622c7b.md",
+    "created_at": "2026-12-25 07:31:14 UTC",
+    "processed_at": "2026-12-25 07:31:14 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E5%B0%8E%E5%85%A5%E3%81%AEROI%E3%82%92%E7%A8%9F%E8%AD%B0%E3%81%A7%E7%A4%BA%E3%81%99%E3%81%AB%E3%81%AF%EF%BC%9F%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%86%85%E8%A8%B3%E3%81%A8%E5%8A%B9%E6%9E%9C%E3%81%AE%E6%B8%AC%E3%82%8A%E6%96%B9&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/ivDUHKqEblzjRiDJOq5i5pf20dDblnz1z4Ai6eVFWYQ/6b2e1bc2758ad459b4622c7b.html",
+    "prettify_html_file": "https://serpapi.com/searches/ivDUHKqEblzjRiDJOq5i5pf20dDblnz1z4Ai6eVFWYQ/6b2e1bc2758ad459b4622c7b.prettify",
+    "total_time_taken": 4.95
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce導入のROIを稟議で示すには？総コストの内訳と効果の測り方",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceの稟議を通すには、 [ハイライトの開始] 「総コスト（TCO）を費目別に分解」「効果を業務時間だけでなく事業成果（売上・解約抑止・単価）まで拡張」「段階（PoC→本番）で回収期限を切る」の3点をセットで示すのが近道 [ハイライトの終了] です。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「総コスト（TCO）を費目別に分解」「効果を業務時間だけでなく事業成果（売上・解約抑止・単価）まで拡張」「段階（PoC→本番）で回収期限を切る」の3点をセットで示すのが近道 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "基本のROI算式は次のように置くと、財務・経営層の突っ込みに耐えやすくなります。"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "$\\text{ROI\\ (\\%)}=\\frac{\\text{累積効果額}-\\text{総コスト（TCO）}}{\\text{総コスト（TCO）}}\\times 100$",
+      "snippet_latex": [
+        "\\text{ROI\\ (\\%)}=\\frac{\\text{累積効果額}-\\text{総コスト（TCO）}}{\\text{総コスト（TCO）}}\\times 100"
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. 総コスト（TCO）の内訳：ライセンス以外を漏らさない"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce Agentforce Pricing のような公式価格表だけでは、実運用コストの全体像が見えにくくなります。稟議書には最低でも以下の5項目を載せます。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "利用料・従量課金：Flex Credits（用途横断で柔軟・詳細管理向け）やConversation課金（外部顧客向けエージェントの定額系モデル）、ユーザー向けアドオン等の契約条件"
+        },
+        {
+          "snippet": "前提基盤・周辺コスト：既存CRMライセンス、Data Cloud等のデータ基盤利用料、外部API・LLM連携の追加枠"
+        },
+        {
+          "snippet": "初期構築・連携費：内製工数またはパートナー費（プロンプト/アクション設計、権限設定、CRMデータ整備、テスト）"
+        },
+        {
+          "snippet": "運用・保守・改善費：ログ監視、ハルシネーション/誤案内対応、ナレッジ更新、クレジット消費のチューニング"
+        },
+        {
+          "snippet": "教育・チェンジマネジメント費：現場説明会、エスカレーション手順書作成、導入初期の生産性低下バッファ",
+          "reference_indexes": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 効果の測り方：3レイヤーで積み上げる"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "「〇〇時間削減」だけだと「人件費が浮くわけではない」と却下されがちです。コスト削減・キャパシティ解放・売上寄与に分けて、ベースライン（導入前3ヶ月平均など）との差分を定義します。",
+      "reference_indexes": [
+        0,
+        2
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "レイヤー",
+          "主なKPI",
+          "金額換算の考え方"
+        ],
+        [
+          "業務効率化",
+          "自己解決率（Deflection）、AHT短縮、一次対応工数",
+          "削減時間 × 時間単価（※実際に別業務へ振り向けられる割合を掛ける）"
+        ],
+        [
+          "品質・リスク低減",
+          "誤案内率、エスカレーション精度、SLA遵守率",
+          "手戻り・補償・監査対応コストの減少分"
+        ],
+        [
+          "売上・リテンション",
+          "商談化率、応答速度による離脱減、アップセル率",
+          "増分粗利（売上ではなく限界利益/粗利で置くのが安全）"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "レイヤー"
+          },
+          {
+            "snippet": "主なKPI"
+          },
+          {
+            "snippet": "金額換算の考え方"
+          }
+        ],
+        [
+          {
+            "snippet": "業務効率化"
+          },
+          {
+            "snippet": "自己解決率（Deflection）、AHT短縮、一次対応工数"
+          },
+          {
+            "snippet": "削減時間 × 時間単価（※実際に別業務へ振り向けられる割合を掛ける）"
+          }
+        ],
+        [
+          {
+            "snippet": "品質・リスク低減"
+          },
+          {
+            "snippet": "誤案内率、エスカレーション精度、SLA遵守率"
+          },
+          {
+            "snippet": "手戻り・補償・監査対応コストの減少分"
+          }
+        ],
+        [
+          {
+            "snippet": "売上・リテンション"
+          },
+          {
+            "snippet": "商談化率、応答速度による離脱減、アップセル率"
+          },
+          {
+            "snippet": "増分粗利（売上ではなく限界利益/粗利で置くのが安全）"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "レイヤー": "業務効率化",
+          "主なkpi": "自己解決率（Deflection）、AHT短縮、一次対応工数",
+          "金額換算の考え方": "削減時間 × 時間単価（※実際に別業務へ振り向けられる割合を掛ける）"
+        },
+        {
+          "レイヤー": "品質・リスク低減",
+          "主なkpi": "誤案内率、エスカレーション精度、SLA遵守率",
+          "金額換算の考え方": "手戻り・補償・監査対応コストの減少分"
+        },
+        {
+          "レイヤー": "売上・リテンション",
+          "主なkpi": "商談化率、応答速度による離脱減、アップセル率",
+          "金額換算の考え方": "増分粗利（売上ではなく限界利益/粗利で置くのが安全）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 稟議で通りやすい構成（3ステップ）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "計測基盤の先行承認：エージェント本番化より前に、対象業務の工数・解決率・誤答率をログで取れる状態を作る（ここを飛ばすと事後検証ができない）。"
+        },
+        {
+          "snippet": "ユースケースを1〜2本に絞る：FAQ一次対応や社内問い合わせなど「入出力が明確で、誤答時のダメージを制御しやすい領域」で回収ラインを引く。"
+        },
+        {
+          "snippet": "ガードレールと撤退基準を明記：月次クレジット上限、有人引き継ぎ（ハンドオフ）条件、目標未達時の停止・見直し基準を添える。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "4. そのまま使える稟議サマリー骨子"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象業務と件数：月間〇〇件（うち自動解決目標〇〇%）"
+        },
+        {
+          "snippet": "投資回収期間（Payback）：初期＋初年度TCOを回収する月数（例：14ヶ月）"
+        },
+        {
+          "snippet": "保守的ケース（下振れ）：自動解決率が想定の7割でも赤字にならないか"
+        },
+        {
+          "snippet": "リスク対策：データマスキング、権限継承、有人エスカレーション"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "社内稟議の精度を上げるために、以下を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "想定ユースケース（カスタマーサポート、インサイドセールス、社内ヘルプデスクなど）"
+        },
+        {
+          "snippet": "対象ボリューム（月間問い合わせ数や利用ユーザー数の目安）"
+        },
+        {
+          "snippet": "課金・契約の前提（Flex Credits中心か、既存Salesforce基盤の拡張か）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "これらに合わせて、ROI試算の前提表と稟議書向けの説明文ドラフトを作成できます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果の測り方",
+      "link": "https://cross-com.jp/agentforce-roi/",
+      "snippet": "Agentforceの費用対効果とは、総コストに対して、定義した効果がどれだけ得られたかを示す指標のことです。",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8VjjY1E4UFBSHHH71Sg4ocfeCaLt7djnNAVYSO_33Urv7-IYpMGlDWg7Z4LNRd8Pk7FeDYweurmNve_NvQ-t-tcBa"
+    },
+    {
+      "index": 1,
+      "title": "Salesforce Agentforce Pricing",
+      "link": "https://www.salesforce.com/agentforce/pricing/",
+      "snippet": "Flex Credits offer the most flexibility and scalability. Conversations offer flat-pricing, while Flex Credits align cost to value.",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKEiBKXXZoALvatOAxm4IruF0vgMMSKiPzVzBNSnHemaDBkqezpo1cWpqJkFjaUY8waRde7_sht5-tItibyHEy7WHTI9ceP7iGl6IP"
+    },
+    {
+      "index": 2,
+      "title": "CRMの費用対効果は？ROIの計算方法と規模別シミュレーションを ...",
+      "link": "https://www.salesforce.com/jp/small-business/jp-crm-roi/",
+      "snippet": "CRMの費用対効果は導入コストに見合うのか、売上アップ・業務効率化の2軸から解説。ROIの計算方法や導入費用の内訳に加え、企業規模別のROI",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ36lyC2PAa36bUYAawNkmrrLPKY91xlcA-hrYPADj9fg-EuatmmVllR9Jfwe-EF2-asIdbji7n-oJyNyNkvZqxclsqYiV53FyRZdgk"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceの稟議を通すには、 \\[ハイライトの開始\\] 「総コスト（TCO）を費目別に分解」「効果を業務時間だけでなく事業成果（売上・解約抑止・単価）まで拡張」「段階（PoC→本番）で回収期限を切る」の3点をセットで示すのが近道 \\[ハイライトの終了\\] です。 [0]\n\n基本のROI算式は次のように置くと、財務・経営層の突っ込みに耐えやすくなります。\n\n$\\text{ROI\\ \\(\\%\\)}=\\frac{\\text{累積効果額}\\-\\text{総コスト（TCO）}}{\\text{総コスト（TCO）}}\\times 100$\n\n### 1. 総コスト（TCO）の内訳：ライセンス以外を漏らさない\n\nSalesforce Agentforce Pricing のような公式価格表だけでは、実運用コストの全体像が見えにくくなります。稟議書には最低でも以下の5項目を載せます。 [0] [1]\n\n- 利用料・従量課金：Flex Credits（用途横断で柔軟・詳細管理向け）やConversation課金（外部顧客向けエージェントの定額系モデル）、ユーザー向けアドオン等の契約条件\n- 前提基盤・周辺コスト：既存CRMライセンス、Data Cloud等のデータ基盤利用料、外部API・LLM連携の追加枠\n- 初期構築・連携費：内製工数またはパートナー費（プロンプト/アクション設計、権限設定、CRMデータ整備、テスト）\n- 運用・保守・改善費：ログ監視、ハルシネーション/誤案内対応、ナレッジ更新、クレジット消費のチューニング\n- 教育・チェンジマネジメント費：現場説明会、エスカレーション手順書作成、導入初期の生産性低下バッファ [1]\n\n### 2. 効果の測り方：3レイヤーで積み上げる\n\n「〇〇時間削減」だけだと「人件費が浮くわけではない」と却下されがちです。コスト削減・キャパシティ解放・売上寄与に分けて、ベースライン（導入前3ヶ月平均など）との差分を定義します。 [0] [2]\n\n| レイヤー | 主なKPI | 金額換算の考え方 |\n| --- | --- | --- |\n| 業務効率化 | 自己解決率（Deflection）、AHT短縮、一次対応工数 | 削減時間 × 時間単価（※実際に別業務へ振り向けられる割合を掛ける） |\n| 品質・リスク低減 | 誤案内率、エスカレーション精度、SLA遵守率 | 手戻り・補償・監査対応コストの減少分 |\n| 売上・リテンション | 商談化率、応答速度による離脱減、アップセル率 | 増分粗利（売上ではなく限界利益/粗利で置くのが安全） |\n\n### 3. 稟議で通りやすい構成（3ステップ）\n\n- 計測基盤の先行承認：エージェント本番化より前に、対象業務の工数・解決率・誤答率をログで取れる状態を作る（ここを飛ばすと事後検証ができない）。\n- ユースケースを1〜2本に絞る：FAQ一次対応や社内問い合わせなど「入出力が明確で、誤答時のダメージを制御しやすい領域」で回収ラインを引く。\n- ガードレールと撤退基準を明記：月次クレジット上限、有人引き継ぎ（ハンドオフ）条件、目標未達時の停止・見直し基準を添える。 [0]\n\n### 4. そのまま使える稟議サマリー骨子\n\n- 対象業務と件数：月間〇〇件（うち自動解決目標〇〇%）\n- 投資回収期間（Payback）：初期＋初年度TCOを回収する月数（例：14ヶ月）\n- 保守的ケース（下振れ）：自動解決率が想定の7割でも赤字にならないか\n- リスク対策：データマスキング、権限継承、有人エスカレーション\n\n社内稟議の精度を上げるために、以下を教えてください。\n\n- 想定ユースケース（カスタマーサポート、インサイドセールス、社内ヘルプデスクなど）\n- 対象ボリューム（月間問い合わせ数や利用ユーザー数の目安）\n- 課金・契約の前提（Flex Credits中心か、既存Salesforce基盤の拡張か）\n\nこれらに合わせて、ROI試算の前提表と稟議書向けの説明文ドラフトを作成できます。\n\n\n### References\n\n[0] [Agentforce ROIの示し方｜総コストの内訳と稟議で通す効果の測り方](https://cross-com.jp/agentforce-roi/) — Agentforceの費用対効果とは、総コストに対して、定義した効果がどれだけ得られたかを示す指標のことです。\n\n[1] [Salesforce Agentforce Pricing](https://www.salesforce.com/agentforce/pricing/) — Flex Credits offer the most flexibility and scalability. Conversations offer flat\\-pricing, while Flex Credits align cost to value.\n\n[2] [CRMの費用対効果は？ROIの計算方法と規模別シミュレーションを ...](https://www.salesforce.com/jp/small-business/jp-crm-roi/) — CRMの費用対効果は導入コストに見合うのか、売上アップ・業務効率化の2軸から解説。ROIの計算方法や導入費用の内訳に加え、企業規模別のROI\n"
+}

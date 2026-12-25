@@ -1,0 +1,248 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f5d8b61d6aabbffc49e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/LaCuqqp2s6xW3Ol9GRUv5vTop5Ewzw5oxZ3sGJea2kk/6b2e1f5d8b61d6aabbffc49e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/LaCuqqp2s6xW3Ol9GRUv5vTop5Ewzw5oxZ3sGJea2kk/6b2e1f5d8b61d6aabbffc49e.md",
+    "created_at": "2026-12-25 07:46:37 UTC",
+    "processed_at": "2026-12-25 07:46:37 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=%E5%A4%B1%E6%B3%A8%E5%88%86%E6%9E%90%E3%82%92%E3%81%97%E3%81%A6%E3%82%82%E6%AC%A1%E3%81%AE%E5%8F%97%E6%B3%A8%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E3%80%82%E5%95%86%E8%AB%87%E3%81%AE%E9%80%94%E4%B8%AD%E3%81%A7%E8%A8%98%E9%8C%B2%E3%82%92%E6%AE%8B%E3%81%99%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/LaCuqqp2s6xW3Ol9GRUv5vTop5Ewzw5oxZ3sGJea2kk/6b2e1f5d8b61d6aabbffc49e.html",
+    "prettify_html_file": "https://serpapi.com/searches/LaCuqqp2s6xW3Ol9GRUv5vTop5Ewzw5oxZ3sGJea2kk/6b2e1f5d8b61d6aabbffc49e.prettify",
+    "total_time_taken": 3.49
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "失注分析をしても次の受注につながらない。商談の途中で記録を残す方法を教えて",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "失注分析が次の受注につながらない一番の理由は、 [ハイライトの開始] 「失注してから記憶で理由を埋める」 [ハイライトの終了] ことにある。終わったあとの「価格で負けた」「タイミングが合わなかった」はバイアスがかかりやすく、打ち手に落ちにくい。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「失注してから記憶で理由を埋める」 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "対策はシンプルで、商談の途中で「事実・温度感・摩擦」を短く残す仕組みにすること。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "商談の途中で記録を残す実践法"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "記録を「3行メモ」に固定する（商談中に5秒〜10秒）\n長文の議事録は後回しになる。画面の横や手元に、毎回同じ3行だけ置く。",
+          "list": [
+            {
+              "snippet": "事実（Fact）：相手が口にした条件・制約・競合名（例：「予算上限は月10万」「他社A案も比較中」）"
+            },
+            {
+              "snippet": "摩擦（Friction）：引っかかった点・質問が止まった箇所（例：「セキュリティ表で止まった」）"
+            },
+            {
+              "snippet": "次の一手（Next）：誰が・いつ・何を動かすか（例：「火曜までに部長へ共有してもらう」）"
+            }
+          ]
+        },
+        {
+          "snippet": "フェーズごとの「チェック項目」だけ打つ\n商談の終盤に全部まとめようとせず、話題が切り替わった瞬間にチェックを入れる。",
+          "list": [
+            {
+              "snippet": "課題・要件：緊急度／代替手段の有無"
+            },
+            {
+              "snippet": "意思決定：決裁者の関与度／社内説明の材料が足りているか"
+            },
+            {
+              "snippet": "比較・価格：見積もり提示後の反応／値引き以外の論点",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        },
+        {
+          "snippet": "「相手の言葉」と「行動ログ」をセットで残す\n主観のタグ付け（例：「社内事情」）だけでなく、裏付けを添える。",
+          "list": [
+            {
+              "snippet": "資料の共有方法や閲覧状況（誰まで届いたか・どこで止まったか）"
+            },
+            {
+              "snippet": "商談録画・文字起こしの「異議が出たタイムスタンプ」",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        },
+        {
+          "snippet": "AI・録音は「下書き」に使い、人間は「違和感」だけ直す\n要約は自動生成に任せ、営業が足すのは「空気感のズレ」「本音っぽかった一言」「次回確認すべき宿題」だけに絞る。",
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "失注処理のときに「途中ログの最終行」をコピーする\n失注登録のたびにゼロから書かせない。商談中に溜めた3行メモの推移（初回→提案→クロージング）をそのまま残すと、「どこで熱が冷めたか」がそのまま分析データになる。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "次の受注につなげるための最小テンプレート"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "項目",
+          "残す内容（例）"
+        ],
+        [
+          "停滞フェーズ",
+          "提案後〜社内稟議前"
+        ],
+        [
+          "直前の摩擦",
+          "導入工数の見積もりに不安あり"
+        ],
+        [
+          "決裁者の接点",
+          "未接触（資料の転送有無も不明）"
+        ],
+        [
+          "次回商談での確認",
+          "「社内説明で一番突っ込まれそうな論点は？」"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "項目"
+          },
+          {
+            "snippet": "残す内容（例）"
+          }
+        ],
+        [
+          {
+            "snippet": "停滞フェーズ"
+          },
+          {
+            "snippet": "提案後〜社内稟議前"
+          }
+        ],
+        [
+          {
+            "snippet": "直前の摩擦"
+          },
+          {
+            "snippet": "導入工数の見積もりに不安あり"
+          }
+        ],
+        [
+          {
+            "snippet": "決裁者の接点"
+          },
+          {
+            "snippet": "未接触（資料の転送有無も不明）"
+          }
+        ],
+        [
+          {
+            "snippet": "次回商談での確認"
+          },
+          {
+            "snippet": "「社内説明で一番突っ込まれそうな論点は？」"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "項目": "停滞フェーズ",
+          "残す内容_例": "提案後〜社内稟議前"
+        },
+        {
+          "項目": "直前の摩擦",
+          "残す内容_例": "導入工数の見積もりに不安あり"
+        },
+        {
+          "項目": "決裁者の接点",
+          "残す内容_例": "未接触（資料の転送有無も不明）"
+        },
+        {
+          "項目": "次回商談での確認",
+          "残す内容_例": "「社内説明で一番突っ込まれそうな論点は？」"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "まずは次の1商談だけ、この3行メモ＋摩擦のタイムスタンプを試してみるのが一番効く。"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "今の運用に合わせて具体化するために、よければ教えてください:"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "使っている 商談ツールやCRM/SFA（例: Zoom/Teams、Salesforce、HubSpot、スプレッドシート）"
+        },
+        {
+          "snippet": "商談の 主な形態（オンライン／訪問、インサイドセールス／フィールド）"
+        },
+        {
+          "snippet": "失注が一番多い タイミング（初回、提案後、見積もり・稟議フェーズ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "記録項目の削減案や、そのまま貼れる入力テンプレに落とし込めます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "失注分析とは？失注の意味・原因5分類と「価格で負けた」で ...",
+      "link": "https://www.coleta.jp/digitalsalesnavi/lost-deal-analysis",
+      "snippet": "なお、失注分析は失注だけを見ても片手落ちです。 を営業個人の反省ではなく組織の資産にすること。 、失注を未然に防げます。",
+      "source": "コレタ for Sales",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.coleta.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdxXJe_12Oc0nmIREc0t96alJDlCqI4QKKzfwJDw3dxN1VkHddgE6QX0PYv2sbctQnXd-IzOxL0SJcst-FGScvNmM7MzzhzxSRsuaL"
+    },
+    {
+      "index": 1,
+      "title": "失注分析が次の受注につながらないのはなぜ？商談の途中で ...",
+      "link": "https://cross-com.jp/agentforce-lost-deal-analysis/",
+      "snippet": "失注分析が次の受注につながらない理由を、記録の設計から整理します。分類を作る前に決める4つの前提、AIエージェントに記録を残させる設計、打ち手",
+      "source": "cross-com.jp",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "失注分析が次の受注につながらない一番の理由は、 \\[ハイライトの開始\\] 「失注してから記憶で理由を埋める」 \\[ハイライトの終了\\] ことにある。終わったあとの「価格で負けた」「タイミングが合わなかった」はバイアスがかかりやすく、打ち手に落ちにくい。 [0]\n\n対策はシンプルで、商談の途中で「事実・温度感・摩擦」を短く残す仕組みにすること。 [0] [1]\n\n### 商談の途中で記録を残す実践法\n\n- 記録を「3行メモ」に固定する（商談中に5秒〜10秒）\n長文の議事録は後回しになる。画面の横や手元に、毎回同じ3行だけ置く。\n  - 事実（Fact）：相手が口にした条件・制約・競合名（例：「予算上限は月10万」「他社A案も比較中」）\n  - 摩擦（Friction）：引っかかった点・質問が止まった箇所（例：「セキュリティ表で止まった」）\n  - 次の一手（Next）：誰が・いつ・何を動かすか（例：「火曜までに部長へ共有してもらう」）\n- フェーズごとの「チェック項目」だけ打つ\n商談の終盤に全部まとめようとせず、話題が切り替わった瞬間にチェックを入れる。 [0]\n  - 課題・要件：緊急度／代替手段の有無\n  - 意思決定：決裁者の関与度／社内説明の材料が足りているか\n  - 比較・価格：見積もり提示後の反応／値引き以外の論点 [0]\n- 「相手の言葉」と「行動ログ」をセットで残す\n主観のタグ付け（例：「社内事情」）だけでなく、裏付けを添える。 [0]\n  - 資料の共有方法や閲覧状況（誰まで届いたか・どこで止まったか）\n  - 商談録画・文字起こしの「異議が出たタイムスタンプ」 [0]\n- AI・録音は「下書き」に使い、人間は「違和感」だけ直す\n要約は自動生成に任せ、営業が足すのは「空気感のズレ」「本音っぽかった一言」「次回確認すべき宿題」だけに絞る。 [1]\n- 失注処理のときに「途中ログの最終行」をコピーする\n失注登録のたびにゼロから書かせない。商談中に溜めた3行メモの推移（初回→提案→クロージング）をそのまま残すと、「どこで熱が冷めたか」がそのまま分析データになる。 [0]\n\n### 次の受注につなげるための最小テンプレート\n\n| 項目 | 残す内容（例） |\n| --- | --- |\n| 停滞フェーズ | 提案後〜社内稟議前 |\n| 直前の摩擦 | 導入工数の見積もりに不安あり |\n| 決裁者の接点 | 未接触（資料の転送有無も不明） |\n| 次回商談での確認 | 「社内説明で一番突っ込まれそうな論点は？」 |\n\nまずは次の1商談だけ、この3行メモ＋摩擦のタイムスタンプを試してみるのが一番効く。\n\n今の運用に合わせて具体化するために、よければ教えてください:\n\n- 使っている 商談ツールやCRM/SFA（例: Zoom/Teams、Salesforce、HubSpot、スプレッドシート）\n- 商談の 主な形態（オンライン／訪問、インサイドセールス／フィールド）\n- 失注が一番多い タイミング（初回、提案後、見積もり・稟議フェーズ）\n\n記録項目の削減案や、そのまま貼れる入力テンプレに落とし込めます。\n\n\n### References\n\n[0] [失注分析とは？失注の意味・原因5分類と「価格で負けた」で ...](https://www.coleta.jp/digitalsalesnavi/lost-deal-analysis) — なお、失注分析は失注だけを見ても片手落ちです。 を営業個人の反省ではなく組織の資産にすること。 、失注を未然に防げます。\n\n[1] [失注分析が次の受注につながらないのはなぜ？商談の途中で ...](https://cross-com.jp/agentforce-lost-deal-analysis/) — 失注分析が次の受注につながらない理由を、記録の設計から整理します。分類を作る前に決める4つの前提、AIエージェントに記録を残させる設計、打ち手\n"
+}

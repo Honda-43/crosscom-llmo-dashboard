@@ -1,0 +1,185 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f984674de09b01f6c40",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_a_pWPg2Qwxqe0aKDDlSuybRhanbwk86pzFerB69EMo/6b2e1f984674de09b01f6c40.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_a_pWPg2Qwxqe0aKDDlSuybRhanbwk86pzFerB69EMo/6b2e1f984674de09b01f6c40.md",
+    "created_at": "2026-12-25 07:47:36 UTC",
+    "processed_at": "2026-12-25 07:47:36 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&source=chrome.ob&gl=jp&sourceid=chrome&yv=3&cs=0&ei=lx8ua4uDFqCVwbkPpI_MsQg&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&mlro=0a6EVnQRFNonBOGVPecWlK9FRCZXa8YQW670Jowe7TOivN3gRgcoMzmERI3m_hQnPJ_8wZOhWKsmK8phZ_5RbgfJgqEM-YLiZz6VmBs6gCAkh3MYGE8mlPxYKMJmy7nhuNU_gRTYJ8AhicEmVWrf_g0Ye9RCv2fhmwR_ZLUcCfmW5Ao&mlros=aXItzAziCj8&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ54gQ&vet=10ahUKEwjLqq3MiO6YAxWgSjABHaQHM4YQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/_a_pWPg2Qwxqe0aKDDlSuybRhanbwk86pzFerB69EMo/6b2e1f984674de09b01f6c40.html",
+    "total_time_taken": 6.46
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "xmcg8HicjVPLkppAFF3kQ7JqVjO-QGys6krdRpwZ35AZHdxQCNigtK2AMrqcVXb5iazyMfmAfE2QaGYWSVUWXVzOPfecc7uqX7_F0Wb988PXMMu2abtazfO8woRgcVDxBK-66XHjVZciThMv_BTGZOVKqdgnXkC8MBE8qIiFxAp4e4Ej_9KQjgciS15KalIQkfgF711l3-nu9Gm-WE-2D84wNZlU6hNnybM2d_34xon8Nm30sqN_4xSAaAe-tCPIaCJNRVRFhoqgiaCDDAVRHWmADHz-pTVkyAjXEdbPHK1ZIiVTa11aYJRkKMdLhHZLHYwwXBCtcSUXU1qp0zrrnL2aV4tuWdQQbvwzxtmrcFfOsd8E_xqsUZq2EDQQhUtC3Hk39du0cyFjei3wtfXHgl630N6R1fLqtHNB5bctoNiiW4bvSjxOBKm5qjHdmFZ3JDZ0fDedBN4s7mtdS58_u9g2Z2qr1hN50HocR4eRzCzmieGJG9aDzJ3Q3Ex6Ds7n43DWT3kfb8O507QWbNljO2N4aw-i-UmdcpqqTId1KA_tOwPzePJi94c9fmxtwv3oyWHWo93DEEaewaezZOmwmh1oln5oLEOeW8588OTpSz5rgihDp8R9fshOcIr0FZZ44hEdQGEwMmEG4ALNocco9IFau-I7AAoLQcG8t8HssOIIMEFKPdcJ0gNRlkoDu4qv4BauY0-WOMuOW6IoUrpJSF3y3CxgIjmSNHCL53Bbr9WlQ-AXNxc-9Y18Ndjt5GE0Vm14mbHPK6D3rnk_VGyzqTCzYGak_l_USiX67iVB4eY7bvZjXfn45RfU1g9J"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "営業会議での数字の読み上げをなくすには、「会議前日までにダッシュボードやチャットで数値を共有し、事前確認を必須ルール化する仕組み」を作るのが最も効果的です。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "私であれば、まずは新しいツールを導入する前に、今使っているチャットツール（SlackやTeamsなど）とスプレッドシート（またはSFA/CRM）を連携させる方法から始めます。初期コストや学習コストがかからず、明日からすぐに試せるためです。"
+      },
+      {
+        "type": "heading",
+        "snippet": "1. ツール別の具体的な共有方法"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在の業務環境に合わせて、最も定着しやすい方法を選んでみてください。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "導入のしやすさ",
+            "方法",
+            "具体的なやり方"
+          ],
+          [
+            "最も手軽",
+            "チャットでの定時自動通知",
+            "会議前日の夕方などに、スプレッドシートやSFAの数字をチャットに自動投稿する仕組みを作る。"
+          ],
+          [
+            "視覚的にわかりやすい",
+            "BIツール・ダッシュボード化",
+            "Looker StudioやTableauなどで、予実管理・商談状況をリアルタイムで見られる画面を1つ作る。"
+          ],
+          [
+            "情報の一元化に最適",
+            "会議アジェンダへの埋め込み",
+            "NotionやGoogleドキュメントの議事録に、最新の数値表やグラフを埋め込んでおく。"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "導入のしやすさ"
+            },
+            {
+              "snippet": "方法"
+            },
+            {
+              "snippet": "具体的なやり方"
+            }
+          ],
+          [
+            {
+              "snippet": "最も手軽"
+            },
+            {
+              "snippet": "チャットでの定時自動通知"
+            },
+            {
+              "snippet": "会議前日の夕方などに、スプレッドシートやSFAの数字をチャットに自動投稿する仕組みを作る。"
+            }
+          ],
+          [
+            {
+              "snippet": "視覚的にわかりやすい"
+            },
+            {
+              "snippet": "BIツール・ダッシュボード化"
+            },
+            {
+              "snippet": "Looker StudioやTableauなどで、予実管理・商談状況をリアルタイムで見られる画面を1つ作る。"
+            }
+          ],
+          [
+            {
+              "snippet": "情報の一元化に最適"
+            },
+            {
+              "snippet": "会議アジェンダへの埋め込み"
+            },
+            {
+              "snippet": "NotionやGoogleドキュメントの議事録に、最新の数値表やグラフを埋め込んでおく。"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "導入のしやすさ": "最も手軽",
+            "方法": "チャットでの定時自動通知",
+            "具体的なやり方": "会議前日の夕方などに、スプレッドシートやSFAの数字をチャットに自動投稿する仕組みを作る。"
+          },
+          {
+            "導入のしやすさ": "視覚的にわかりやすい",
+            "方法": "BIツール・ダッシュボード化",
+            "具体的なやり方": "Looker StudioやTableauなどで、予実管理・商談状況をリアルタイムで見られる画面を1つ作る。"
+          },
+          {
+            "導入のしやすさ": "情報の一元化に最適",
+            "方法": "会議アジェンダへの埋め込み",
+            "具体的なやり方": "NotionやGoogleドキュメントの議事録に、最新の数値表やグラフを埋め込んでおく。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 「確認してこない」を防ぐ運用ルール"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "仕組みを作っても、メンバーが見てこなければ結局会議で読み上げることになります。以下のルールをセットで導入してください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「事前確認完了」のリアクションを必須にする\n共有されたメッセージに、会議の1時間前までにスタンプ（👍など）を押すルールにします。誰が確認済みか一目でわかります。"
+          },
+          {
+            "snippet": "会議の冒頭5分を「黙読タイム」にする\nどうしても事前確認が定着しない場合は、会議の最初の5分間を全員で資料を読む時間にあてます。口頭で読み上げるより圧倒的に早く終わります。"
+          },
+          {
+            "snippet": "質問は事前にコメント欄へ書かせる\n「〇〇の数字が落ちている理由は？」といった事実確認の質問は、会議前にドキュメントやチャット上で済ませておきます。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 会議のアジェンダ（議題）の切り替え"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "数字の共有を会議の外に出したら、会議の場では「ネクストアクションの議論」だけを行います。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "共有しないこと（事前確認）： 今月の売上実績、達成率、商談数、受注予定リスト"
+          },
+          {
+            "snippet": "会議で話すこと： 目標未達の原因と対策、ボトルネックになっている案件へのフォロー方法、他メンバーの成功事例の横展開"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずは次回の会議から「数字の読み上げは廃止し、前日17時までにチャットに貼る表を各自確認してくること」と宣言してスタートするのがおすすめです。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より具体的な構築手順やテンプレートをご案内できますので、よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "現在お使いのチャットツールや顧客管理ツール（Slack、Teams、Salesforce、kintone、Excelなど）"
+          },
+          {
+            "snippet": "営業チームの人数規模"
+          }
+        ]
+      }
+    ]
+  }
+}

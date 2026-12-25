@@ -1,0 +1,325 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d06f3f353d62bf9a01a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/5iKKf9XK8ImtH7OUXOCu3esu_Hi_Bnr734ArWBrNh44/6b2e1d06f3f353d62bf9a01a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/5iKKf9XK8ImtH7OUXOCu3esu_Hi_Bnr734ArWBrNh44/6b2e1d06f3f353d62bf9a01a.md",
+    "created_at": "2026-12-25 07:36:38 UTC",
+    "processed_at": "2026-12-25 07:36:38 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%A8Agentforce%E3%81%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%AD%E8%A8%88%E3%81%AF%EF%BC%9FOWASP%E5%AF%BE%E5%BF%9C%E3%82%82%E5%90%AB%E3%82%81%E3%81%A6&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/5iKKf9XK8ImtH7OUXOCu3esu_Hi_Bnr734ArWBrNh44/6b2e1d06f3f353d62bf9a01a.html",
+    "prettify_html_file": "https://serpapi.com/searches/5iKKf9XK8ImtH7OUXOCu3esu_Hi_Bnr734ArWBrNh44/6b2e1d06f3f353d62bf9a01a.prettify",
+    "total_time_taken": 3.74
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "AIエージェントのセキュリティリスクとAgentforceでの対策設計は？OWASP対応も含めて",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "AIエージェントのセキュリティ対策は、従来のチャット型LLM以上に [ハイライトの開始] 「権限の委譲」「外部ツール実行」「記憶・コンテキストの持続」を前提とした多層防御 [ハイライトの終了] が肝になります。指標としては OWASP Top 10 for Agentic Applications 2026 が、Salesforce基盤での実装指針としては Salesforce Trailhead の Agentforce Guardrails と信頼パターン解説 が軸になります。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「権限の委譲」「外部ツール実行」「記憶・コンテキストの持続」を前提とした多層防御 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "AIエージェント特有の主なセキュリティリスク"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "目標乗っ取り（Goal Hijack）: 外部メールやWeb取得データに含まれる間接プロンプトインジェクションで、本来の業務目的から逸脱させる。"
+        },
+        {
+          "snippet": "ツール悪用・過剰実行: 払い戻しAPIやメール送信などの正規アクションを、意図しない引数や頻度で実行させる。"
+        },
+        {
+          "snippet": "権限昇格・代理実行の不備: ユーザー本人のアクセス権を超えたデータ参照・更新が起きる。"
+        },
+        {
+          "snippet": "サプライチェーン侵害: 外部コネクタ、プラグイン、モデル依存先を経由した改ざん・漏えい。"
+        },
+        {
+          "snippet": "メモリ／コンテキスト汚染: 過去の会話ログやRAG・検索結果に毒入りデータが混入し、後続の判断を歪める。"
+        },
+        {
+          "snippet": "予期せぬコード実行・エージェント間通信の脆弱性: 動的コード実行やマルチエージェント連携時の検証不足。",
+          "reference_indexes": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "OWASP Agentic Top 10 と Agentforce での対策設計マッピング"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceでは、トピック分類・指示文・アクションの境界設計と、ガードレール／信頼パターンを組み合わせて制御します。",
+      "reference_indexes": [
+        2
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "OWASP 主なリスク領域",
+          "Agentforce 側の対策設計ポイント",
+          "実装・運用の勘所"
+        ],
+        [
+          "ASI01: Goal Hijack",
+          "プロンプトインジェクション対策ガードレール、トピック分類と厳格な Topic Instructions",
+          "非信頼テキスト（受信メール等）をそのまま命令として解釈させない"
+        ],
+        [
+          "ASI02: Tool Misuse",
+          "アクションの最小化、送信頻度制限、人間へのエスカレーション／承認導線",
+          "破壊的・対外送信アクションは条件付き実行やレビュー必須化"
+        ],
+        [
+          "ASI03: Identity & Privilege Abuse",
+          "実行コンテキストの権限境界設計（CRM側のアクセス制御と連動）",
+          "エージェントに「万能の管理者権限」を持たせない"
+        ],
+        [
+          "ASI04: Supply Chain",
+          "外部連携・モデル／パッケージの選定基準とモデル封じ込め方針",
+          "認可済み連携先のみ許可し、変更管理・棚卸しを定期化"
+        ],
+        [
+          "ASI05: Unexpected Code Execution",
+          "自由なコード生成・実行経路の遮断、定型Flow/Apex等への閉じ込め",
+          "任意スクリプト実行を前提にしない設計にする"
+        ],
+        [
+          "ASI06: Memory & Context Poisoning",
+          "グラウンディング対象の選別、オプトアウト・鮮度管理、ハルシネーション抑制",
+          "参照ソースの権限・信頼性を検証してからコンテキスト化"
+        ],
+        [
+          "ASI07: Inter-Agent Communication",
+          "エージェント種別ごとの責務分離とハンドオフ設計（AI→人／AI→AI）",
+          "委譲時のペイロード検証と監査ログの突合を可能にする"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "OWASP 主なリスク領域"
+          },
+          {
+            "snippet": "Agentforce 側の対策設計ポイント"
+          },
+          {
+            "snippet": "実装・運用の勘所"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI01: Goal Hijack"
+          },
+          {
+            "snippet": "プロンプトインジェクション対策ガードレール、トピック分類と厳格な Topic Instructions"
+          },
+          {
+            "snippet": "非信頼テキスト（受信メール等）をそのまま命令として解釈させない"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI02: Tool Misuse"
+          },
+          {
+            "snippet": "アクションの最小化、送信頻度制限、人間へのエスカレーション／承認導線"
+          },
+          {
+            "snippet": "破壊的・対外送信アクションは条件付き実行やレビュー必須化"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI03: Identity & Privilege Abuse"
+          },
+          {
+            "snippet": "実行コンテキストの権限境界設計（CRM側のアクセス制御と連動）"
+          },
+          {
+            "snippet": "エージェントに「万能の管理者権限」を持たせない"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI04: Supply Chain"
+          },
+          {
+            "snippet": "外部連携・モデル／パッケージの選定基準とモデル封じ込め方針"
+          },
+          {
+            "snippet": "認可済み連携先のみ許可し、変更管理・棚卸しを定期化"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI05: Unexpected Code Execution"
+          },
+          {
+            "snippet": "自由なコード生成・実行経路の遮断、定型Flow/Apex等への閉じ込め"
+          },
+          {
+            "snippet": "任意スクリプト実行を前提にしない設計にする"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI06: Memory & Context Poisoning"
+          },
+          {
+            "snippet": "グラウンディング対象の選別、オプトアウト・鮮度管理、ハルシネーション抑制"
+          },
+          {
+            "snippet": "参照ソースの権限・信頼性を検証してからコンテキスト化"
+          }
+        ],
+        [
+          {
+            "snippet": "ASI07: Inter-Agent Communication"
+          },
+          {
+            "snippet": "エージェント種別ごとの責務分離とハンドオフ設計（AI→人／AI→AI）"
+          },
+          {
+            "snippet": "委譲時のペイロード検証と監査ログの突合を可能にする"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "owasp_主なリスク領域": "ASI01: Goal Hijack",
+          "agentforce_側の対策設計ポイント": "プロンプトインジェクション対策ガードレール、トピック分類と厳格な Topic Instructions",
+          "実装_運用の勘所": "非信頼テキスト（受信メール等）をそのまま命令として解釈させない"
+        },
+        {
+          "owasp_主なリスク領域": "ASI02: Tool Misuse",
+          "agentforce_側の対策設計ポイント": "アクションの最小化、送信頻度制限、人間へのエスカレーション／承認導線",
+          "実装_運用の勘所": "破壊的・対外送信アクションは条件付き実行やレビュー必須化"
+        },
+        {
+          "owasp_主なリスク領域": "ASI03: Identity & Privilege Abuse",
+          "agentforce_側の対策設計ポイント": "実行コンテキストの権限境界設計（CRM側のアクセス制御と連動）",
+          "実装_運用の勘所": "エージェントに「万能の管理者権限」を持たせない"
+        },
+        {
+          "owasp_主なリスク領域": "ASI04: Supply Chain",
+          "agentforce_側の対策設計ポイント": "外部連携・モデル／パッケージの選定基準とモデル封じ込め方針",
+          "実装_運用の勘所": "認可済み連携先のみ許可し、変更管理・棚卸しを定期化"
+        },
+        {
+          "owasp_主なリスク領域": "ASI05: Unexpected Code Execution",
+          "agentforce_側の対策設計ポイント": "自由なコード生成・実行経路の遮断、定型Flow/Apex等への閉じ込め",
+          "実装_運用の勘所": "任意スクリプト実行を前提にしない設計にする"
+        },
+        {
+          "owasp_主なリスク領域": "ASI06: Memory & Context Poisoning",
+          "agentforce_側の対策設計ポイント": "グラウンディング対象の選別、オプトアウト・鮮度管理、ハルシネーション抑制",
+          "実装_運用の勘所": "参照ソースの権限・信頼性を検証してからコンテキスト化"
+        },
+        {
+          "owasp_主なリスク領域": "ASI07: Inter-Agent Communication",
+          "agentforce_側の対策設計ポイント": "エージェント種別ごとの責務分離とハンドオフ設計（AI→人／AI→AI）",
+          "実装_運用の勘所": "委譲時のペイロード検証と監査ログの突合を可能にする"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "実務で外せない設計ステップ（5つ）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "ユースケース別の境界定義: Service Agent／SDRなど役割ごとに「できること・エスカレーション条件・送信ルール」を分ける。"
+        },
+        {
+          "snippet": "アクションのティア分け: 参照系は自動、更新・外部通知系は制限付きまたは Human-in-the-Loop（承認・CC監視・ダッシュボード監視）にする。"
+        },
+        {
+          "snippet": "データ最小化と透明性: プライバシー配慮（オプトアウト等）と、AI生成であることの明示を組み込む。"
+        },
+        {
+          "snippet": "インジェクション耐性テスト: 悪性文面を含むチケット・メール・検索結果を投入し、逸脱や権限逸脱が起きないかレッドチーミングする。"
+        },
+        {
+          "snippet": "監査・インシデント対応の整備: どの入力・どのトピック・どのアクションが呼ばれたかを追跡し、停止（キルスイッチ相当の無効化）手順を用意する。",
+          "reference_indexes": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "設計書やレビュー観点に落とし込むために、以下を教えていただければ優先度付きの対策リストに調整できます:"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象の Agentforce種別と主なアクション（例: 問い合わせ対応、架電/メール送信、レコード更新）"
+        },
+        {
+          "snippet": "外部連携やRAGの有無（サプライチェーン・メモリ汚染リスクの重み付けのため）"
+        },
+        {
+          "snippet": "コンプライアンス要件（金融・医療・越境データなどの有無）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "link": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "snippet": "The OWASP Top 10 for Agentic Applications 2026 is a globally peer-reviewed framework that identifies the most critical security risks facing autonomous and agentic...",
+      "source": "OWASP Gen AI Security Project",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://genai.owasp.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsBs0QwAkoP9FWVZDOjLMkjw9tCVufc5XgqPdWdUznaRINUTWBStyMgXFWtRoyYNqXMtCkLwrj-uRk8COsvGOgzZYyrR-jEqt3yqR-"
+    },
+    {
+      "index": 1,
+      "title": "OWASP Top 10 for Agentic Applications 2026",
+      "link": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+      "snippet": "Top 10 For Agentic Applications 2026. Tool Misuse and Exploitation. Agentic systems – including popular vibe coding tools. Agentic systems rely on stored and retri...",
+      "source": "OWASP Gen AI Security Project",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://genai.owasp.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQNWKn39oeO9euqBuX_wBT36gzCPz88qOpllIBFwBHtvxQuqdrhRDvlhVkCEnbMHsK8tPBfZuQbxZ18A4zN95zVlEGovP0xrg6_kgK"
+    },
+    {
+      "index": 2,
+      "title": "Understanding Agentforce Guardrails and Trust Patterns",
+      "link": "https://trailhead.salesforce.com/content/learn/modules/trusted-agentic-ai/explore-agentforce-guardrails-and-trust-patterns",
+      "snippet": "Agentforce guardrails are a set of rules, guidelines, and best practices that are made for a specific Salesforce Cloud or Product, business use",
+      "source": "Trailhead",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTrr7vEpG_kGN6v7nT8xNo1Th8Hy9CnO0aFSoYwgpeZpFpUdq0URlMxLbxjdls_BWjiGwbz7kQDpwvG1u-lglsRSfHlyG0BRDolOAl"
+    }
+  ],
+  "reconstructed_markdown": "AIエージェントのセキュリティ対策は、従来のチャット型LLM以上に \\[ハイライトの開始\\] 「権限の委譲」「外部ツール実行」「記憶・コンテキストの持続」を前提とした多層防御 \\[ハイライトの終了\\] が肝になります。指標としては OWASP Top 10 for Agentic Applications 2026 が、Salesforce基盤での実装指針としては Salesforce Trailhead の Agentforce Guardrails と信頼パターン解説 が軸になります。 [0] [1] [2]\n\n### AIエージェント特有の主なセキュリティリスク\n\n- 目標乗っ取り（Goal Hijack）: 外部メールやWeb取得データに含まれる間接プロンプトインジェクションで、本来の業務目的から逸脱させる。\n- ツール悪用・過剰実行: 払い戻しAPIやメール送信などの正規アクションを、意図しない引数や頻度で実行させる。\n- 権限昇格・代理実行の不備: ユーザー本人のアクセス権を超えたデータ参照・更新が起きる。\n- サプライチェーン侵害: 外部コネクタ、プラグイン、モデル依存先を経由した改ざん・漏えい。\n- メモリ／コンテキスト汚染: 過去の会話ログやRAG・検索結果に毒入りデータが混入し、後続の判断を歪める。\n- 予期せぬコード実行・エージェント間通信の脆弱性: 動的コード実行やマルチエージェント連携時の検証不足。 [1] [2]\n\n### OWASP Agentic Top 10 と Agentforce での対策設計マッピング\n\nAgentforceでは、トピック分類・指示文・アクションの境界設計と、ガードレール／信頼パターンを組み合わせて制御します。 [2]\n\n| OWASP 主なリスク領域 | Agentforce 側の対策設計ポイント | 実装・運用の勘所 |\n| --- | --- | --- |\n| ASI01: Goal Hijack | プロンプトインジェクション対策ガードレール、トピック分類と厳格な Topic Instructions | 非信頼テキスト（受信メール等）をそのまま命令として解釈させない |\n| ASI02: Tool Misuse | アクションの最小化、送信頻度制限、人間へのエスカレーション／承認導線 | 破壊的・対外送信アクションは条件付き実行やレビュー必須化 |\n| ASI03: Identity & Privilege Abuse | 実行コンテキストの権限境界設計（CRM側のアクセス制御と連動） | エージェントに「万能の管理者権限」を持たせない |\n| ASI04: Supply Chain | 外部連携・モデル／パッケージの選定基準とモデル封じ込め方針 | 認可済み連携先のみ許可し、変更管理・棚卸しを定期化 |\n| ASI05: Unexpected Code Execution | 自由なコード生成・実行経路の遮断、定型Flow/Apex等への閉じ込め | 任意スクリプト実行を前提にしない設計にする |\n| ASI06: Memory & Context Poisoning | グラウンディング対象の選別、オプトアウト・鮮度管理、ハルシネーション抑制 | 参照ソースの権限・信頼性を検証してからコンテキスト化 |\n| ASI07: Inter\\-Agent Communication | エージェント種別ごとの責務分離とハンドオフ設計（AI→人／AI→AI） | 委譲時のペイロード検証と監査ログの突合を可能にする |\n\n### 実務で外せない設計ステップ（5つ）\n\n- ユースケース別の境界定義: Service Agent／SDRなど役割ごとに「できること・エスカレーション条件・送信ルール」を分ける。\n- アクションのティア分け: 参照系は自動、更新・外部通知系は制限付きまたは Human\\-in\\-the\\-Loop（承認・CC監視・ダッシュボード監視）にする。\n- データ最小化と透明性: プライバシー配慮（オプトアウト等）と、AI生成であることの明示を組み込む。\n- インジェクション耐性テスト: 悪性文面を含むチケット・メール・検索結果を投入し、逸脱や権限逸脱が起きないかレッドチーミングする。\n- 監査・インシデント対応の整備: どの入力・どのトピック・どのアクションが呼ばれたかを追跡し、停止（キルスイッチ相当の無効化）手順を用意する。 [1] [2]\n\n設計書やレビュー観点に落とし込むために、以下を教えていただければ優先度付きの対策リストに調整できます:\n\n- 対象の Agentforce種別と主なアクション（例: 問い合わせ対応、架電/メール送信、レコード更新）\n- 外部連携やRAGの有無（サプライチェーン・メモリ汚染リスクの重み付けのため）\n- コンプライアンス要件（金融・医療・越境データなどの有無）\n\n\n### References\n\n[0] [OWASP Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) — The OWASP Top 10 for Agentic Applications 2026 is a globally peer\\-reviewed framework that identifies the most critical security risks facing autonomous and agentic...\n\n[1] [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/) — Top 10 For Agentic Applications 2026. Tool Misuse and Exploitation. Agentic systems – including popular vibe coding tools. Agentic systems rely on stored and retri...\n\n[2] [Understanding Agentforce Guardrails and Trust Patterns](https://trailhead.salesforce.com/content/learn/modules/trusted-agentic-ai/explore-agentforce-guardrails-and-trust-patterns) — Agentforce guardrails are a set of rules, guidelines, and best practices that are made for a specific Salesforce Cloud or Product, business use\n"
+}

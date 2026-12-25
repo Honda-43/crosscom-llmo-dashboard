@@ -1,0 +1,246 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ead9b2151dff6249c9c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-TMGKLwr9hURaTXqkq7R99fNNamLFAmwL7T_RIfUgzY/6b2e1ead9b2151dff6249c9c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-TMGKLwr9hURaTXqkq7R99fNNamLFAmwL7T_RIfUgzY/6b2e1ead9b2151dff6249c9c.md",
+    "created_at": "2026-12-25 07:43:41 UTC",
+    "processed_at": "2026-12-25 07:43:41 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&gl=jp&hl=ja&yv=3&cs=0&ei=rB4ua_v-K5_Y5NoP7I3MyQo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Tableau+AI%E3%81%A8Pulse%E3%81%A7%E4%BD%95%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%EF%BC%9F%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%82%92%E8%AA%B0%E3%82%82%E8%A6%8B%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C%E3%81%AF%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B%EF%BC%9F&mlro=0a48CLif4Yak9qNI5BXaWxS-Wd8GVArO-lB5rwsyerV-roUJk4TYajWDPNu-qD3ZGya2lBD1_edHU3nFdVPYAh8nYjDLrOZwdbRJK0x9bHJ9sRlFbIrX0V2x7Lz7Zn3WPWfeFCSJzoQ1fXBc1gNoI6ZLDRxDvRM9weRMu5CuibxBIIY&mlros=UAMLJatv-W4&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwj7hLzch-6YAxUfLFkFHewGM6kQ54gQ&vet=10ahUKEwj7hLzch-6YAxUfLFkFHewGM6kQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/-TMGKLwr9hURaTXqkq7R99fNNamLFAmwL7T_RIfUgzY/6b2e1ead9b2151dff6249c9c.html",
+    "total_time_taken": 13.16
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "Ekn0dXicjZLLkppAFIYXeY_sujcZFAQErOpKdYuMF3TEGXVwQ7XQ4gXssUGRWeZNUpVVHiYPkKcJ4yWbbFLVl__8dS5fdfW3H8lmv_v9yV7n-VvWqteLoqjFnMcJq4U8rdOs3If1FU8yEa6_ZvwoQraJULgWPGXwGt-iGl_COEHbN7iuTgrLE1JhmCEZsg0SRDvS4CQN9MDXR3xs9NRh6XF46Y-CVZq3UholD8EmapFGPy-jh6AyeItF8IBe6DJh9PgF90BHBaYCsDk-Jhm7RwboaIDYwNJvjtkGHR1gDZjWxWkA07kLAjoOIG1gXZ1qyXeh3nKIcXOwfhNW-ybIXfztbDVAxwQYAyLfR1yd5mXWlRDfwbQPsIrzg8cC-Ip6zXEuVQbAFUYTEAWQe5Vl_QsP00RwJFPNbLublebTnXUY9XTySufnZ2kemY8zLJ6khOiiyEomZpLg0_5Oe_Hpdm6PR0fpYKuLx5I2EmIrAYu6U3XvRLOxj9fm3t_arnhaFNFy0h_IZ2vZ7VvZJHGWPfEqzxpnw303Fnt1Pp6vmNN-7r9zT1m9klCJR7zXXLj25GyfJkOrYJPhUW8fN8sz6fX8C3SGpnjo9ml-kuYaTEWI2hhrMR55eI4xxaTA_ZjgASaTQ3W7mOAlJ9jr-tiz42pz7GGYhTRg2QlpK61hUi3STMNUzFCFaZyXb8iSYbYXSIEhzVnMRYkyRqs_LCmyAk8sql5uPR10iq2xdt8ru-nj83TlOjuny4rHYXPn6VrsVZk5Uv4rtVbb_AwFq6ZFAc1_7Wqfv_8BSmn_eA"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Tableau AIとTableau Pulseで一番変わるのは、「見に行くBI」から「気づきが届き、会話で深掘りするBI」へのシフトです。ただし、 [ハイライトの開始] 「ダッシュボードを誰も見ない問題」は完全には解決しません [ハイライトの終了] 。定常KPIの監視は減らせても、業務フローや指標定義が整っていないと、結局「通知も読まれない」「AIの答えを信用できない」という別の形に置き換わりやすいからです。",
+        "snippet_links": [
+          {
+            "text": "Tableau AI",
+            "link": "https://www.tableau.com/products/artificial-intelligence"
+          },
+          {
+            "text": "Tableau Pulse",
+            "link": "https://www.tableau.com/products/tableau-pulse"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「ダッシュボードを誰も見ない問題」は完全には解決しません [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "何が変わるのか（Tableau AI / Pulseの役割）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Tableau Pulse（プッシュ型の指標監視）\n指標レイヤーをもとに傾向や異常値、要因を自動検出し、Slack・Teams・メール・モバイルへ要約を届けます。毎日いくつものダッシュボードを開いて回る負担を下げられます。詳細は Tableau Pulse公式ページ で確認できます。",
+            "snippet_links": [
+              {
+                "text": "Tableau Pulse公式ページ",
+                "link": "https://www.tableau.com/ja-jp/products/tableau-pulse"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "snippet": "Tableau AI / Agent（対話型の探索・要約）\nダッシュボード上の概要やVizごとのインサイト要約、自然言語でのQ&Aに対応し、複数メトリクスをまたいだ「なぜ？」の深掘りを助けます。",
+            "reference_indexes": [
+              0,
+              5
+            ]
+          },
+          {
+            "snippet": "指標定義の再利用性\n「誰が計算しても同じ数字になる」メトリクスレイヤーを軸にできるため、チャネルごとの食い違いを減らしやすくなります。",
+            "reference_indexes": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "「誰も見ない問題」はどこまで解決する？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "解決しやすいケース",
+            "list": [
+              {
+                "snippet": "経営層やマネージャーが「今月の数字が動いたかだけ」を知りたい定常チェック"
+              },
+              {
+                "snippet": "グラフの読み方やフィルター操作に迷って離脱していた層（要約やQ&Aで代替できるため）",
+                "reference_indexes": [
+                  0,
+                  2,
+                  5,
+                  7
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              2,
+              5,
+              7
+            ]
+          },
+          {
+            "snippet": "解決しにくいケース",
+            "list": [
+              {
+                "snippet": "そもそもアクションにつながらない指標：通知が増えても、担当者の業務や評価と結びついていなければミュートされます。"
+              },
+              {
+                "snippet": "作成意図や前提が欠けた資産：誰が何のために作ったか分からないまま残ったダッシュボードは、AIを載せても使われ続けにくいのが実情です。"
+              },
+              {
+                "snippet": "権限・フィルターや環境要件の壁：対象プランや権限設定、ビューの制約（クロスレベル比較や一部フィルター非対応など）があると、現場の期待通りに動かないことがあります。",
+                "reference_indexes": [
+                  1,
+                  2,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1,
+              2,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "現実的な落としどころ"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "全部をPulseやAIに置き換えるより、「日々の変化はPulseで通知 → 異変があればダッシュボードやTableau Agentで深掘り → 作りっぱなしの画面は棚卸し」という役割分担にするのが一番効きます。",
+        "reference_indexes": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "今の状況に合わせて具体的な導入ステップや棚卸しの基準を整理できます。よろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "社内の利用プランと環境（Tableau Cloud / Server、SlackやTeamsの有無）"
+          },
+          {
+            "snippet": "閲覧数が落ちているダッシュボードの主な用途（定常KPI報告、現場の業務オペレーションなど）"
+          },
+          {
+            "snippet": "指標定義の整備状況（部門ごとの計算ルール統一の有無）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Tableau Pulse | Tableau | Tableau",
+        "link": "https://www.tableau.com/ja-jp/products/tableau-pulse",
+        "snippet": "Tableau Pulse: AIによるメトリクス視覚化、傾向・促進要因の自動検出、毎日のインサイトサマリー要約、メトリクスレイヤーとヘッドレス分析による一貫性・信頼性確保、データセキュリティ・プライバシー・コンプライアンス維持。 機能・連携: Tableau Agentによる会話型分析（複数メトリクスへの質問で「なぜ」を特...",
+        "source": "Tableau",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.tableau.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwef1Ad8JLNjuaFYyiOBP3DUGZI0OcKkgeCpDmjMRdSQYkUaQrf_CozFRMjoy2lICYbyJSbcAhOM0drJtxKbl6pHBfMNVYBaAKdsHDQwA"
+      },
+      {
+        "index": 1,
+        "title": "【2026年8月時点】Tableau AIとは？Pulseで変わるKPI監視と ...",
+        "link": "https://cross-com.jp/tableau-ai/",
+        "snippet": "作成の意図が引き継がれないまま残ったダッシュボードは、誰にも判断できないものになります。説明が付いているかどうかは、そのまま資産の寿命を左右 ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJ411t9i11i7bGNrDYHQ-pHFl7JqQl5nQMY_kL4u3XDdCxJMq40IRwHR43_aZiuXWda-U-L5psuyu8Ac-ehGCQvFVEqY2i2X_yKxJFVSI"
+      },
+      {
+        "index": 2,
+        "title": "Power BI CopilotとTableau PulseとClaudeでダッシュボード ...",
+        "link": "https://note.com/ken_hakodate/n/naaa88042c6cb",
+        "snippet": "### 「内蔵AI、正直どうなんですか？」から始まった 田村くんのこの一言に、90日分の実感で答えていくのが本記事です。 次のパートではまず土台として、3つのツールの性格を、カタログスペックではなく「毎朝触っている人間の言葉」で整理します。 私が実際に測った所要時間の数字も、包み隠さず載せますね。 ## 第2部: 毎朝触って...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1A7_7XYv2a-gzQCbdAL7EwoFpC_ZzaEjFXYMgSkn3mlNBdiErAAotbP2mX2XckGTYLLCp_MSsgJaYAQK0ABB4hLDVlQGOeAMHdvkNCH4"
+      },
+      {
+        "index": 3,
+        "title": "《Tableau（タブロー）最新動向》AIエージェント時代に ...",
+        "link": "https://datascience.cocoo.co.jp/tips/media/tableau-ai-agent-trends",
+        "snippet": "Tableau Pulseのポイントは、データをただ表示するだけではなくユーザーにとって重要な気づきを届けることです。 これにより、BI活用は次のように変わって ...",
+        "source": "コクー株式会社",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://datascience.cocoo.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyFQ_5NrzE5MfnCoyp-5nlHMnKmT0nZWcveiXMzwv544hd-GJpctak7mSYmF6LtxUcjkzTqjS-AGTIHEk85_ZyxMof8WgVfpqBiamUS9A"
+      },
+      {
+        "index": 4,
+        "title": "Tableau Pulse AI分析ツール | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/analytics/tableau/pulse/",
+        "snippet": "## Tableau Pulseでできること * パーソナライズされたインサイトを働く場所に直接通知 モバイル 外出先でも手軽に指標をチェック。TableauMobileからTableau Pulseにアクセスし、パーソナライズされたデータインサイトを確認して、トレンド、異常値、指標の注目すべき変化を把握することができます。",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQIC-ROogKnAuHWuUH3iQwtOW26z3rzdlik6-Mu3AivIzAIaEvXwPrCKr0Z0A5wgh08ce8hwWDTr9Zrb7DZ8Caj7b_LjC6413ChrsO7QA"
+      },
+      {
+        "index": 5,
+        "title": "Tableau Agent を使用してダッシュボードを探索する - Tableau",
+        "link": "https://help.tableau.com/current/pro/desktop/ja-jp/dashboard-narratives.htm",
+        "snippet": "ダッシュボードの Tableau Agent: 概要、Vizごとのインサイト、自然言語Q&Aを提供（ダッシュボード構築は不可）。 要件・設定: Tableau Cloud（Cloud+、+、トライアル）またはServer（2026.3以降ベータ、Server+）で有効化、AIアクセスとフルデータクエリ権限が必要。作成者は機能...",
+        "source": "Tableau",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://help.tableau.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnO7jlB-Vo5ft-XEKkKv1DjYy9nW5B5xDc3eF-ennFYA7Z6eAuA2wJ69w2wvOromJYADydi0TiSdA5Kk7MxFCcq7x22BfBH4ibhNgU2ZA"
+      },
+      {
+        "index": 6,
+        "title": "Tableau Pulse についての考え - Reddit",
+        "link": "https://www.reddit.com/r/tableau/comments/1hak3dx/thoughts_on_tableau_pulse/?tl=ja",
+        "snippet": "Pulseはいいね。毎日/毎週の仕事でアクセスする必要があるダッシュボードが6つくらいあるんだけど、Pulseのおかげで全部シンプルになるんだ。あの ...",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5OOSMBzPZdSLKkW1sN_cBSI3dPFbPV2tRUqKSeyNUTsRsKUm9jVI7CRS5vrUa2LlXEzX-t0odqaUcQNhmOLb3nlEcw"
+      },
+      {
+        "index": 7,
+        "title": "Tableau Pulse がすべての人を支援するための、質問機能における NLP に対する取り組み",
+        "link": "https://www.tableau.com/ja-jp/blog/how-tableau-pulse-approaches-nlp-with-qa",
+        "snippet": "Tableau Pulse: 能動的なビジネス質問機能エンジンで、指標を第一級要素とし、決定論的計算と自然言語でインサイトを提供。 質問機能: ガイド付きの質問（最大3つの推奨質問をランク表示、テキスト説明とビジュアライゼーション付き）と[質問する]（自由入力の自然言語クエリを高速推論の埋め込みモデルでセマンティック類似度ラ...",
+        "source": "Tableau",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.tableau.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJssP5eRXJ2n8CMAEgMjzUCdQ6Wf0zryDzz-APwsc-kL-dEhDEthkX-K0Mjd83m0bee5bSn2fceHoVva6meeehed1afGRNZ_qXvfDcC7Y"
+      }
+    ]
+  }
+}

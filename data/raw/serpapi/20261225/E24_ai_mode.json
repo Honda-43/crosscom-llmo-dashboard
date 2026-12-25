@@ -1,0 +1,220 @@
+{
+  "search_metadata": {
+    "id": "6b2e1dc3b2707d6fd9e91db6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/BXJQEKOMpINVRqaoDH22ajon4ZtkA4ncKiEX9T4PV_Y/6b2e1dc3b2707d6fd9e91db6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/BXJQEKOMpINVRqaoDH22ajon4ZtkA4ncKiEX9T4PV_Y/6b2e1dc3b2707d6fd9e91db6.md",
+    "created_at": "2026-12-25 07:39:47 UTC",
+    "processed_at": "2026-12-25 07:39:47 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Salesforce+AI%E3%81%AEEinstein%E3%83%BBAgentforce%E3%83%BBData+360%E3%81%AF%E3%81%A9%E3%81%86%E9%96%A2%E4%BF%82%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%EF%BC%9F%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/BXJQEKOMpINVRqaoDH22ajon4ZtkA4ncKiEX9T4PV_Y/6b2e1dc3b2707d6fd9e91db6.html",
+    "prettify_html_file": "https://serpapi.com/searches/BXJQEKOMpINVRqaoDH22ajon4ZtkA4ncKiEX9T4PV_Y/6b2e1dc3b2707d6fd9e91db6.prettify",
+    "total_time_taken": 5.42
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Salesforce AIのEinstein・Agentforce・Data 360はどう関係している？使い分けは？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Salesforce AIにおけるData 360・Einstein・Agentforceは、 [ハイライトの開始] 「データ基盤（土台）」「予測・生成AIの知能（エンジン）」「自律的に動くAIエージェント（実行役）」という役割分担でつながっています [ハイライトの終了] 。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「データ基盤（土台）」「予測・生成AIの知能（エンジン）」「自律的に動くAIエージェント（実行役）」という役割分担でつながっています [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "一言でいうと、Data 360で顧客や業務データを集めて文脈を作り、Einsteinで予測・パーソナライズ・補助を行い、その土台と知能を使ってAgentforceが業務フローの中で自律的にタスクを進める関係です。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3つの関係性（レイヤー構造）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Data 360（旧・位置づけとしてのData Cloud領域を含むデータ基盤）\nCRMデータだけでなく、外部システムやデータレイク・ウェアハウス、非構造化データ（メール、チケット、ファイルなど）をリアルタイムに統合・検索（RAGやハイブリッド検索）できるようにする基盤です。ここが整っていないと、AIの回答や提案の精度が落ちやすくなります。"
+        },
+        {
+          "snippet": "Einstein（予測AI・生成AI・パーソナライゼーションの頭脳）\nスコアリングや予測、レコメンド・パーソナライズなど、分析や文脈生成を支えるAI機能群です。Agentforceの裏側でも、データに基づく推論や提案の材料として機能します。"
+        },
+        {
+          "snippet": "Agentforce（自律型AIエージェントの実行レイヤー）\nガードレールや業務ルールの範囲内で、問い合わせ対応やレコード更新、次のアクション実行などを自律的にこなすエージェント層です。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "使い分けの目安"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "要素",
+          "主な役割",
+          "向いている用途・シーン",
+          "導入・運用のポイント"
+        ],
+        [
+          "Data 360",
+          "データの統合・文脈化・検索基盤",
+          "複数システムや非構造化データを束ねたリアルタイム参照・セグメント化",
+          "権限管理・ゼロコピー連携などガバナンス設計が先決"
+        ],
+        [
+          "Einstein",
+          "予測・分析・レコメンド・補助",
+          "案件確度の予測、パーソナライズ配信、画面内の下書き・要約補助",
+          "まずは既存CRMの定型業務を軽くしたいときに選びやすい"
+        ],
+        [
+          "Agentforce",
+          "対話〜業務アクションの自律実行",
+          "一次サポートの自己解決、条件に応じた手続き・ワークフロー完遂",
+          "失敗時のエスカレーション基準とナレッジ整備が必須"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "要素"
+          },
+          {
+            "snippet": "主な役割"
+          },
+          {
+            "snippet": "向いている用途・シーン"
+          },
+          {
+            "snippet": "導入・運用のポイント"
+          }
+        ],
+        [
+          {
+            "snippet": "Data 360"
+          },
+          {
+            "snippet": "データの統合・文脈化・検索基盤"
+          },
+          {
+            "snippet": "複数システムや非構造化データを束ねたリアルタイム参照・セグメント化"
+          },
+          {
+            "snippet": "権限管理・ゼロコピー連携などガバナンス設計が先決"
+          }
+        ],
+        [
+          {
+            "snippet": "Einstein"
+          },
+          {
+            "snippet": "予測・分析・レコメンド・補助"
+          },
+          {
+            "snippet": "案件確度の予測、パーソナライズ配信、画面内の下書き・要約補助"
+          },
+          {
+            "snippet": "まずは既存CRMの定型業務を軽くしたいときに選びやすい"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce"
+          },
+          {
+            "snippet": "対話〜業務アクションの自律実行"
+          },
+          {
+            "snippet": "一次サポートの自己解決、条件に応じた手続き・ワークフロー完遂"
+          },
+          {
+            "snippet": "失敗時のエスカレーション基準とナレッジ整備が必須"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "要素": "Data 360",
+          "主な役割": "データの統合・文脈化・検索基盤",
+          "向いている用途_シーン": "複数システムや非構造化データを束ねたリアルタイム参照・セグメント化",
+          "導入_運用のポイント": "権限管理・ゼロコピー連携などガバナンス設計が先決"
+        },
+        {
+          "要素": "Einstein",
+          "主な役割": "予測・分析・レコメンド・補助",
+          "向いている用途_シーン": "案件確度の予測、パーソナライズ配信、画面内の下書き・要約補助",
+          "導入_運用のポイント": "まずは既存CRMの定型業務を軽くしたいときに選びやすい"
+        },
+        {
+          "要素": "Agentforce",
+          "主な役割": "対話〜業務アクションの自律実行",
+          "向いている用途_シーン": "一次サポートの自己解決、条件に応じた手続き・ワークフロー完遂",
+          "導入_運用のポイント": "失敗時のエスカレーション基準とナレッジ整備が必須"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "実務での進め方のイメージ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "「まずは小さく試す」場合：既存のSalesforceデータ上でEinstein系の予測・補助を使い、手応えを見てから対象を広げます。"
+        },
+        {
+          "snippet": "「社外データやドキュメントも踏まえて答えさせたい・動かしたい」場合：Data 360で参照元（ナレッジ・履歴）を整備したうえで、Agentforceに任せる範囲を段階的に切り出します。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な検討状況に合わせて整理し直せます。差し支えない範囲で教えてください:"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象となる業務領域（営業、カスタマーサポート、マーケティングなど）"
+        },
+        {
+          "snippet": "現在のデータ環境（Salesforce完結か、外部DBやファイル共有が混在しているか）"
+        },
+        {
+          "snippet": "期待するゴールの粒感（提案・下書き止まりか、起票や更新まで自動化したいか）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforceの原動力：Data CloudがCustomer 360と次世代AIを変革 - Salesforce",
+      "link": "https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/",
+      "snippet": "Data CloudはAgentforceの中核であり、構造化データ・非構造化データを統合して文脈や顧客プロファイルを提供し、RAGやハイブリッド検索、ノーコード検索",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJH4hOqPz31EgEGWPOeNVZKFDaUClSuX97k75BaQhjNbojIx7M7ecGsWdh7RXkG4zTIwZQudyelykiINP9vU5aAsFKS5UwBtDOAIgh"
+    }
+  ],
+  "reconstructed_markdown": "Salesforce AIにおけるData 360・Einstein・Agentforceは、 \\[ハイライトの開始\\] 「データ基盤（土台）」「予測・生成AIの知能（エンジン）」「自律的に動くAIエージェント（実行役）」という役割分担でつながっています \\[ハイライトの終了\\] 。 [0]\n\n一言でいうと、Data 360で顧客や業務データを集めて文脈を作り、Einsteinで予測・パーソナライズ・補助を行い、その土台と知能を使ってAgentforceが業務フローの中で自律的にタスクを進める関係です。 [0]\n\n### 3つの関係性（レイヤー構造）\n\n- Data 360（旧・位置づけとしてのData Cloud領域を含むデータ基盤）\nCRMデータだけでなく、外部システムやデータレイク・ウェアハウス、非構造化データ（メール、チケット、ファイルなど）をリアルタイムに統合・検索（RAGやハイブリッド検索）できるようにする基盤です。ここが整っていないと、AIの回答や提案の精度が落ちやすくなります。\n- Einstein（予測AI・生成AI・パーソナライゼーションの頭脳）\nスコアリングや予測、レコメンド・パーソナライズなど、分析や文脈生成を支えるAI機能群です。Agentforceの裏側でも、データに基づく推論や提案の材料として機能します。\n- Agentforce（自律型AIエージェントの実行レイヤー）\nガードレールや業務ルールの範囲内で、問い合わせ対応やレコード更新、次のアクション実行などを自律的にこなすエージェント層です。 [0]\n\n### 使い分けの目安\n\n| 要素 | 主な役割 | 向いている用途・シーン | 導入・運用のポイント |\n| --- | --- | --- | --- |\n| Data 360 | データの統合・文脈化・検索基盤 | 複数システムや非構造化データを束ねたリアルタイム参照・セグメント化 | 権限管理・ゼロコピー連携などガバナンス設計が先決 |\n| Einstein | 予測・分析・レコメンド・補助 | 案件確度の予測、パーソナライズ配信、画面内の下書き・要約補助 | まずは既存CRMの定型業務を軽くしたいときに選びやすい |\n| Agentforce | 対話〜業務アクションの自律実行 | 一次サポートの自己解決、条件に応じた手続き・ワークフロー完遂 | 失敗時のエスカレーション基準とナレッジ整備が必須 |\n\n### 実務での進め方のイメージ\n\n- 「まずは小さく試す」場合：既存のSalesforceデータ上でEinstein系の予測・補助を使い、手応えを見てから対象を広げます。\n- 「社外データやドキュメントも踏まえて答えさせたい・動かしたい」場合：Data 360で参照元（ナレッジ・履歴）を整備したうえで、Agentforceに任せる範囲を段階的に切り出します。 [0]\n\n具体的な検討状況に合わせて整理し直せます。差し支えない範囲で教えてください:\n\n- 対象となる業務領域（営業、カスタマーサポート、マーケティングなど）\n- 現在のデータ環境（Salesforce完結か、外部DBやファイル共有が混在しているか）\n- 期待するゴールの粒感（提案・下書き止まりか、起票や更新まで自動化したいか）\n\n\n### References\n\n[0] [Agentforceの原動力：Data CloudがCustomer 360と次世代AIを変革 \\- Salesforce](https://www.salesforce.com/jp/news/stories/the-force-behind-agentforce/) — Data CloudはAgentforceの中核であり、構造化データ・非構造化データを統合して文脈や顧客プロファイルを提供し、RAGやハイブリッド検索、ノーコード検索\n"
+}

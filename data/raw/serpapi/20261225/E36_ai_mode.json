@@ -1,0 +1,162 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f18ea58e890a54ed636",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/jYeqsciO9Eiirh6AdpulOXlgX7ffZvQ2FO8UbuTskBE/6b2e1f18ea58e890a54ed636.json",
+    "markdown_endpoint": "https://serpapi.com/searches/jYeqsciO9Eiirh6AdpulOXlgX7ffZvQ2FO8UbuTskBE/6b2e1f18ea58e890a54ed636.md",
+    "created_at": "2026-12-25 07:45:28 UTC",
+    "processed_at": "2026-12-25 07:45:28 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+Voice%E3%81%A7%E9%9B%BB%E8%A9%B1%E6%A5%AD%E5%8B%99%E3%81%AE%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E5%AF%BE%E5%BF%9C%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB%E3%81%A8%E8%B2%BB%E7%94%A8%E3%82%82%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/jYeqsciO9Eiirh6AdpulOXlgX7ffZvQ2FO8UbuTskBE/6b2e1f18ea58e890a54ed636.html",
+    "prettify_html_file": "https://serpapi.com/searches/jYeqsciO9Eiirh6AdpulOXlgX7ffZvQ2FO8UbuTskBE/6b2e1f18ea58e890a54ed636.prettify",
+    "total_time_taken": 2.69
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce Voiceで電話業務のどこまでを任せられる？対応チャネルと費用も知りたい",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce Voiceは、従来のIVR（音声自動応答）のような固定メニューではなく、 [ハイライトの開始] CRMデータを参照しながら一次受付〜定型処理の完結〜有人エスカレーションまで [ハイライトの終了] をAI音声エージェントとして担えます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] CRMデータを参照しながら一次受付〜定型処理の完結〜有人エスカレーションまで [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "電話業務で任せられる範囲"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "一次ヒアリング・意図把握：番号を押させる代わりに、自然言語で用件を聞き取り。"
+        },
+        {
+          "snippet": "照会・定型手続きの実行：CRMデータとひもづいた案内や、注文状況の確認・代替手配などのアクション実行（24時間365日対応）。"
+        },
+        {
+          "snippet": "有人引き継ぎ：複雑な案件や感情的なクレームなどは、会話履歴を添えてオペレーターへ転送。"
+        },
+        {
+          "snippet": "周辺業務への応用：カスタマーサポートだけでなく、営業や社内問い合わせ、採用スクリーニング・面接などの音声フローにも展開可能。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "対応チャネル"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "電話"
+        },
+        {
+          "snippet": "Web / モバイルアプリ"
+        },
+        {
+          "snippet": "メッセージング（Webチャット、WhatsAppなど）"
+        },
+        {
+          "snippet": "従業員向けアプリ",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "同じAgentforce Builder上で設計・管理できるため、チャットや音声で体験を揃えやすい構成です。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "費用の目安"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "公開されているSalesforce Agentforceの価格では、従量課金（Flexクレジット／会話単位）やアドオン・ライセンス体系が案内されており、音声まわりは次のような位置づけです。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Flexクレジット：60,000円（$500）/ 100,000クレジット（目安としてアクション20、Voiceアクション30を消費）"
+        },
+        {
+          "snippet": "会話単位：240円（$2）/ 会話1件"
+        },
+        {
+          "snippet": "その他：ユーザーライセンスやアドオン、事前コミット/PayGoなどの契約形態があり、正確な見積もりは電話回線連携（CTI/テレフォニー）や想定呼量によって変わります。",
+          "reference_indexes": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳細はAgentforce Voice公式ページもあわせて確認してみてください。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "現在の運用に近い形にすり合わせるため、次の点を教えていただけますか？"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "月間の受電・架電件数と平均通話時間（クレジット消費量の概算に活用）"
+        },
+        {
+          "snippet": "既存の電話基盤（Service Cloud Voiceや外部PBX/CTIの有無）"
+        },
+        {
+          "snippet": "自動化したい代表例（照会のみか、予約・変更・決済などの更新系を含むか）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce Voice：あらゆるチャネルに対応するAI音声 ...",
+      "link": "https://www.salesforce.com/jp/agentforce/voice/",
+      "snippet": "慣れたAgentforce Builderから直接、新しいAIエージェントを作成したり、既存のAIエージェントで音声機能を有効にしたりできます。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9vDaYLzynmtliNC_9SASItk7gvKLyuXcJ07NBumRzUpDiHRJDfj1MHLo_rWk-D4CtxmBC33wID4rchXRKKs4SXJArTlhCqOAFtMuT"
+    },
+    {
+      "index": 1,
+      "title": "Salesforce Agentforceの価格 | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/pricing/",
+      "snippet": "Agentforce価格: Salesforce Foundation. Flexクレジット (60,000円/$500 per 100,000クレジット; 会話 (240円/$2/件); アドオン ($150/user/月); ユーザーライセンス (600円/$",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKEiBKXXZoALvatOAxm4IruF0vgMMSKiPzVzBNSnHemaDBkqezpo1cWpqJkFjaUY8waRde7_sht5-tItibyHEy7WHTI9ceP7iGl6IP"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce Voiceは、従来のIVR（音声自動応答）のような固定メニューではなく、 \\[ハイライトの開始\\] CRMデータを参照しながら一次受付〜定型処理の完結〜有人エスカレーションまで \\[ハイライトの終了\\] をAI音声エージェントとして担えます。 [0]\n\n### 電話業務で任せられる範囲\n\n- 一次ヒアリング・意図把握：番号を押させる代わりに、自然言語で用件を聞き取り。\n- 照会・定型手続きの実行：CRMデータとひもづいた案内や、注文状況の確認・代替手配などのアクション実行（24時間365日対応）。\n- 有人引き継ぎ：複雑な案件や感情的なクレームなどは、会話履歴を添えてオペレーターへ転送。\n- 周辺業務への応用：カスタマーサポートだけでなく、営業や社内問い合わせ、採用スクリーニング・面接などの音声フローにも展開可能。 [0]\n\n### 対応チャネル\n\n- 電話\n- Web / モバイルアプリ\n- メッセージング（Webチャット、WhatsAppなど）\n- 従業員向けアプリ [0]\n\n同じAgentforce Builder上で設計・管理できるため、チャットや音声で体験を揃えやすい構成です。 [0]\n\n### 費用の目安\n\n公開されているSalesforce Agentforceの価格では、従量課金（Flexクレジット／会話単位）やアドオン・ライセンス体系が案内されており、音声まわりは次のような位置づけです。 [1]\n\n- Flexクレジット：60,000円（$500）/ 100,000クレジット（目安としてアクション20、Voiceアクション30を消費）\n- 会話単位：240円（$2）/ 会話1件\n- その他：ユーザーライセンスやアドオン、事前コミット/PayGoなどの契約形態があり、正確な見積もりは電話回線連携（CTI/テレフォニー）や想定呼量によって変わります。 [1]\n\n詳細はAgentforce Voice公式ページもあわせて確認してみてください。 [0]\n\n現在の運用に近い形にすり合わせるため、次の点を教えていただけますか？\n\n- 月間の受電・架電件数と平均通話時間（クレジット消費量の概算に活用）\n- 既存の電話基盤（Service Cloud Voiceや外部PBX/CTIの有無）\n- 自動化したい代表例（照会のみか、予約・変更・決済などの更新系を含むか）\n\n\n### References\n\n[0] [Agentforce Voice：あらゆるチャネルに対応するAI音声 ...](https://www.salesforce.com/jp/agentforce/voice/) — 慣れたAgentforce Builderから直接、新しいAIエージェントを作成したり、既存のAIエージェントで音声機能を有効にしたりできます。\n\n[1] [Salesforce Agentforceの価格 \\| セールスフォース・ジャパン](https://www.salesforce.com/jp/agentforce/pricing/) — Agentforce価格: Salesforce Foundation. Flexクレジット \\(60,000円/$500 per 100,000クレジット; 会話 \\(240円/$2/件\\); アドオン \\($150/user/月\\); ユーザーライセンス \\(600円/$\n"
+}

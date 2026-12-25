@@ -1,0 +1,362 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e5d9bc9c94b790d205b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/p217-evN_2ds1_e_mxkmNTqJA3LZgFAaPRgRLnYa5yw/6b2e1e5d9bc9c94b790d205b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/p217-evN_2ds1_e_mxkmNTqJA3LZgFAaPRgRLnYa5yw/6b2e1e5d9bc9c94b790d205b.md",
+    "created_at": "2026-12-25 07:42:21 UTC",
+    "processed_at": "2026-12-25 07:42:21 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&gl=jp&hl=ja&source=chrome.ob&yv=3&cs=0&ei=XB4ua6WvEM-rw8cPjpnEyA4&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AFAI%E3%81%A8AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%81%95%E3%81%84%E3%81%AF%EF%BC%9F%E5%96%B6%E6%A5%AD%E3%82%84CRM%E3%81%A7%E4%BD%95%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%EF%BC%9F&mlro=0a5rAiFfACwLLas9AoYgAe9qlLw5pvp_avK4kW0uD4jurhLYLhUHAGRHDdBVyTjy3suBz38iVmNYzLwKmuDuoe6ahsz_C1Pk4tXJ03GhMoWhMq_V_ouFPRMvj7ZjqXlK2xxrQoUewr_EKafabDRhppLqix4ii3kRzrDpGYBPrcneLWw&mlros=jbZfaDaFo30&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwilzY22h-6YAxXP1fACHY4MEekQ54gQ&vet=10ahUKEwilzY22h-6YAxXP1fACHY4MEekQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/p217-evN_2ds1_e_mxkmNTqJA3LZgFAaPRgRLnYa5yw/6b2e1e5d9bc9c94b790d205b.html",
+    "total_time_taken": 5.14
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "vKj66niclZLNjpswFIUXfY_u8KqTQHAyEMmq7ACTTsgoRJ1JmA1ywOEnEBPzF7Lss3TVh-kD9GnKpGHUZbuwfXTO9XevLH_7nsbHw68PT1FZ5sV0OGyaZhByHqZs4PNsSIv26A_3PC2EH30ueCV8FgfIjwTPGAhTlOQg6nYK_mS3ZMB3oK2RCvwCyYDFaEtgRSeb2lzeiUbzV0l-NFsMwZWPvH1WTjMapJ-8OJiS0WPZBp-8zuBTFoATkkxV0kYS1q5Clcjs5hCtj-77SL0JbdJH747aOxb-cpVKh7zJ_6VrPcCUTP1N6OObo8E-siTTeqPpnRhL-kQi3UwTCY8lbNzIGpytl3191wVKxPgLNXu7iKGk6X291QvyDgdZKjiS6Vjg2NrjWWPbtNAxd0PM9FNqN-O8zj1aL-BhI1cGTCoR2a4dPc_xw3puBOSl_Zq0alGRi6rFL9mTe7GbRVYZFWcTGhUXb6asDrDcPsrqQ7Tkm2h58l48Xlmr9bJO7l-T0zZdjM5n4fBn1gjPXNA93RnrKM_tU3yGcawe1hdh5A8uWQn_yOxNcx26QMnudU8NanFVBpnw0QxjGOInB28wppg0-DEkeIHJ-tSdNiZ4xwl25i52jLBbHDsYFD71WFEjuIcjjcIAaveaovkqyMKyzZEug-IokAJ8WrKQixYVjHa_-U6RFVCzoHu56HlhNnF6cUej6G7i4vN2pXQPOXfh0mQHZwxDp6sskfJPpYNB_MMXrOsWeLT8eRh8dH4DPPAC1A"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "[ハイライトの開始] エージェンティックAIは複数のAIエージェントやツールを協調させ、大きな目的の達成に向けて「計画→実行→評価→修正」を回す上位の仕組み・アーキテクチャを指し、AIエージェントはその中で特定タスクを担う個別の実行ユニットを指します。営業やCRMでは、単なる「記録・集計の箱」から、顧客文脈をもとに調査・優先度付け・提案・履歴還流まで自律的に進める「実務を動かす基盤」へ [ハイライトの終了] と変わります。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] エージェンティックAIは複数のAIエージェントやツールを協調させ、大きな目的の達成に向けて「計画→実行→評価→修正」を回す上位の仕組み・アーキテクチャを指し、AIエージェントはその中で特定タスクを担う個別の実行ユニットを指します。営業やCRMでは、単なる「記録・集計の箱」から、顧客文脈をもとに調査・優先度付け・提案・履歴還流まで自律的に進める「実務を動かす基盤」へ [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "エージェンティックAIとAIエージェントの違い"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現場では重なって使われますが、スコープと統制の単位で整理すると分かりやすいです。",
+        "reference_indexes": [
+          4
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "比較項目",
+            "AIエージェント",
+            "エージェンティックAI"
+          ],
+          [
+            "位置づけ",
+            "特定タスクをこなす個別の自律ユニット・部品",
+            "複数エージェントや外部ツールを束ねて全体最適を図る仕組み"
+          ],
+          [
+            "指示の粒度",
+            "具体的なタスク指示・限定された目標",
+            "抽象的・包括的なゴール指定"
+          ],
+          [
+            "状態・連携",
+            "単一領域・セッション単位の判断が中心",
+            "ワークフロー横断の永続的な状態管理、委任・エスカレーション"
+          ],
+          [
+            "具体例",
+            "1件の問い合わせ仕分け、メール要約、日程調整",
+            "リサーチ〜起草〜承認フロー〜CRM更新まで一気通貫で回す構成"
+          ],
+          [
+            "ガバナンス",
+            "ユニットごとの権限・スコープ管理",
+            "実行チェーン全体の影響範囲（権限・監査ログ・承認ゲート）管理"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "比較項目"
+            },
+            {
+              "snippet": "AIエージェント"
+            },
+            {
+              "snippet": "エージェンティックAI"
+            }
+          ],
+          [
+            {
+              "snippet": "位置づけ"
+            },
+            {
+              "snippet": "特定タスクをこなす個別の自律ユニット・部品"
+            },
+            {
+              "snippet": "複数エージェントや外部ツールを束ねて全体最適を図る仕組み"
+            }
+          ],
+          [
+            {
+              "snippet": "指示の粒度"
+            },
+            {
+              "snippet": "具体的なタスク指示・限定された目標"
+            },
+            {
+              "snippet": "抽象的・包括的なゴール指定"
+            }
+          ],
+          [
+            {
+              "snippet": "状態・連携"
+            },
+            {
+              "snippet": "単一領域・セッション単位の判断が中心"
+            },
+            {
+              "snippet": "ワークフロー横断の永続的な状態管理、委任・エスカレーション"
+            }
+          ],
+          [
+            {
+              "snippet": "具体例"
+            },
+            {
+              "snippet": "1件の問い合わせ仕分け、メール要約、日程調整"
+            },
+            {
+              "snippet": "リサーチ〜起草〜承認フロー〜CRM更新まで一気通貫で回す構成"
+            }
+          ],
+          [
+            {
+              "snippet": "ガバナンス"
+            },
+            {
+              "snippet": "ユニットごとの権限・スコープ管理"
+            },
+            {
+              "snippet": "実行チェーン全体の影響範囲（権限・監査ログ・承認ゲート）管理"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "比較項目": "位置づけ",
+            "aiエージェント": "特定タスクをこなす個別の自律ユニット・部品",
+            "エージェンティックai": "複数エージェントや外部ツールを束ねて全体最適を図る仕組み"
+          },
+          {
+            "比較項目": "指示の粒度",
+            "aiエージェント": "具体的なタスク指示・限定された目標",
+            "エージェンティックai": "抽象的・包括的なゴール指定"
+          },
+          {
+            "比較項目": "状態・連携",
+            "aiエージェント": "単一領域・セッション単位の判断が中心",
+            "エージェンティックai": "ワークフロー横断の永続的な状態管理、委任・エスカレーション"
+          },
+          {
+            "比較項目": "具体例",
+            "aiエージェント": "1件の問い合わせ仕分け、メール要約、日程調整",
+            "エージェンティックai": "リサーチ〜起草〜承認フロー〜CRM更新まで一気通貫で回す構成"
+          },
+          {
+            "比較項目": "ガバナンス",
+            "aiエージェント": "ユニットごとの権限・スコープ管理",
+            "エージェンティックai": "実行チェーン全体の影響範囲（権限・監査ログ・承認ゲート）管理"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "どちらかを捨てるというより、実際のシステムではエージェンティックAIの枠組みの中でAIエージェントが分担して動きます。",
+        "reference_indexes": [
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "営業・CRMで何が変わるか"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「入力するCRM」から「業務の副産物で育つCRM」へ\n従来は人間が手作業で入力・集計・レポート作成をするのが中心でしたが、問い合わせ対応や見積依頼、レビューの記録を活動履歴・商談・見積データとしてCRM（SOR：正となるデータ保管先）へ還流できるようになります。データが厚くなるほど参照精度が上がり、任せられる範囲が広がります。",
+            "reference_indexes": [
+              0,
+              2
+            ]
+          },
+          {
+            "snippet": "「勘と経験のリスト出し」から「文脈ベースのプロアクティブな動き」へ\n外部のニュースや行動データと、CRM内の過去商談・相談履歴を突き合わせて「今アプローチすべき相手」を絞り込み、文面案の作成までつなげやすくなります。",
+            "reference_indexes": [
+              2,
+              5
+            ]
+          },
+          {
+            "snippet": "「分断された自動化」から「プロセス全体の完遂」へ\nチャットボットや単発の文案生成にとどまらず、リード対応・見積作成・社内承認・フォローの段取りを跨いで進め、人間は要所の判断や交渉・関係構築に集中しやすくなります。",
+            "reference_indexes": [
+              1,
+              3,
+              6
+            ]
+          },
+          {
+            "snippet": "運用・設計の論点が「プロンプト」から「権限と監査」へ\n誤送信や誤更新の影響が連鎖しうるため、ツール接続の権限設計、承認チェックポイント、意思決定ログの整備が導入成否を分けます。",
+            "reference_indexes": [
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "関連リソース"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "概念や仕組みを整理したい場合は CROSS事業開発研究所のエージェンティックAIガイド や ガートナーのAIエージェント解説 が参考になります。",
+            "snippet_links": [
+              {
+                "text": "CROSS事業開発研究所のエージェンティックAIガイド",
+                "link": "https://cross-com.jp/agentic-ai-guide/"
+              },
+              {
+                "text": "ガートナーのAIエージェント解説",
+                "link": "https://www.gartner.co.jp/ja/articles/ai-agents"
+              }
+            ]
+          },
+          {
+            "snippet": "CRMへのデータ還流や既存システムとの共存イメージは HiwayのAgentic CRM解説 で具体的に追えます。",
+            "snippet_links": [
+              {
+                "text": "HiwayのAgentic CRM解説",
+                "link": "https://product.hiway.app/blog/agentic-crm/"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在の状況に合わせて具体化するために、よろしければ教えてください："
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用中の CRM／SFA基盤（例：Salesforce、HubSpot、社内DBなど）"
+          },
+          {
+            "snippet": "まず自動化したい 業務レンジ（例：架電・メール前段、見積・提案作成、CS引き継ぎ）"
+          },
+          {
+            "snippet": "社内での 承認・監査要件 の厳しさ"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "これらを伺えれば、どこまでをAIに任せてどこに人のチェックを置くかという導入ステップ案に落とし込めます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentic CRMとは？AI営業エージェントの基本 | ブログ | Hiway",
+        "link": "https://product.hiway.app/blog/agentic-crm/",
+        "snippet": "### AIネイティブCRMとは、どこが重なってどこが違うのか * Salesforceなどへ、データをどう還流させるか Agentic CRMは、今あるCRMを捨てて入れ替えるものとは限りません。多くの企業にとって、SalesforceなどはすでにSOR（System of Record：正となる業務データの保管先）として...",
+        "source": "product.hiway.app",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://product.hiway.app&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkjHsrLepPDyfYZW2aAu1JwiLsl8PkhUO1tXJMEY6HYPoO3DBSakOvxiP3ZJK72mR8MYFyKNt8QwQjNd72St5H_C4nthl6oHjdR1sZzBc"
+      },
+      {
+        "index": 1,
+        "title": "エージェンティックAIとは？AIエージェントとの違いや仕組み ...",
+        "link": "https://channel.io/jp/blog/articles/what-is-agentic-ai-7ad1e705",
+        "snippet": "## エージェンティックAIとAIエージェントの違いは？自律性を徹底比較 * 比較表で見るエージェンティックAIの特徴 エージェンティックAIと、AIエージェントの違いを以下の表にまとめました。 比較項目 AIエージェント エージェンティックAI 指示の形式 特定タスクに対する目標設定 抽象的・包括的な目標設定 役割 特定領...",
+        "source": "Channel.io",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://channel.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 2,
+        "title": "CRM×AIで何が変わる？従来型CRMとの違い、機能、導入成功 ...",
+        "link": "https://tobem.jp/pardot_blog/knowhow/utilization-crm-agentforce-20251001",
+        "snippet": "## 背景・概要（なぜ今「CRM×AI」が重要なのか） 近年、BtoBにおける買収プロセスや顧客の接点は多角化し、CRM（顧客管理システム）内に蓄積されるデータの量は膨大になっています。 しかし、膨大なデータを保有していても、それを現場の担当者が手作業で分析し、アクションに移すには限界があります。 さらに、多くのBtoB企業...",
+        "source": "toBeマーケティング株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tobem.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf_WEXtpwL3tJl9wzBp0keyGionRj3Z8mPkRnNX1rbN0mt1QnM0UYLder1uy1iyxMt5GmhHyaVG_pxHy5q6CxaicS2w52GLNxjp4Ua4VU"
+      },
+      {
+        "index": 3,
+        "title": "エージェンティックAIとは？カスタマーサポートでの活用と ...",
+        "link": "https://tayori.com/blog/agentic-ai-cs/",
+        "snippet": "#### エージェンティックAIの定義（自律性・推論プロセス・複数エージェントの協調） エージェンティックAIとは、人間からの曖昧な指示に対しても自ら目標を噛み砕き、達成までの手順を計画（プロセスの策定）し、外部ツールやAPIと連携しながら自律的に業務を遂行するシステム構造全般を指します。 従来のAIとの決定的な違いは、「推...",
+        "source": "Tayori（タヨリ）",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tayori.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHu9sfIb0TOeUpRPwxysJ2dVcE8ZQQW66ikCyrP-baeCW2avOoAPq6vm88duK0gdSx3wxVe-nG4ZuS967-7HioV26moQ"
+      },
+      {
+        "index": 4,
+        "title": "AIエージェントとエージェンティックAI：主な違いを解説",
+        "link": "https://www.truefoundry.com/ja/blog/ai-agents-vs-agentic-ai",
+        "snippet": "## AIエージェントとエージェンティックAI：主な違い | ディメンション | AI Agent | Agentic AI | | --- | --- | --- | | スコープ | 特定のタスクまたは単一の役割 | システム全体にわたるマルチステップの広範な目標 | | 構造 | 単一の自律ユニット | 自律エージェン...",
+        "source": "TrueFoundry",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.truefoundry.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgo84dC3OVgdDdmCqGzIHU6dD7T6zgcBfMZFIQ6TorKYnwDuxDqSexmu1bwVYNxkP-plIzk6P_SFVj3_cpMt__J3yTR8WJ-yChqADzO48"
+      },
+      {
+        "index": 5,
+        "title": "AIエージェントとは？営業・マーケ・CSの部門別活用法を具体例付き ...",
+        "link": "https://www.youtube.com/watch?v=AgN5fIVgXCk",
+        "snippet": "# AIエージェントとは？営業・マーケ・CSの部門別活用法を ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcSFwlI52TAFDSvpWqtUZBGckIGkiImDCNNgGk7zzu5BZIAmD2cd5HnOAKx2I32x8WDN5oeLIx-NyvkXbxe5RT7c_jGWWzNhw_0dN5Wc8"
+      },
+      {
+        "index": 6,
+        "title": "エージェント型 AI と生成 AI：その違いと連携の仕組み",
+        "link": "https://www.sap.com/japan/resources/agentic-ai-vs-generative-ai-what-s-the-difference-and-how-they-work-together",
+        "snippet": "### フィードバックと自己修正 システムを「エージェント型」にするのは、基盤となるモデルの違いではなく、そのモデルを中心に構築されたアーキテクチャです。 すなわち、モデルが目標に向けて継続的に行動できるようにする、メモリーレイヤ、ツール統合、目標状態、フィードバックループです。 拡大 ## 生成 AI とエージェンティック...",
+        "source": "SAP",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.sap.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy0SNAyQeQ3_1c2XSDKw7rCxoxBUh9cFrp5PLkeQhKgPhcUKouwAZ8EytQ7PE44r3otgAzXmVznio_JkM7lyl6IDPSdZ8_dSkthYuNKVQ"
+      },
+      {
+        "index": 7,
+        "title": "エージェンティックAIとは？AIエージェントとの違いと仕組み ...",
+        "link": "https://cross-com.jp/agentic-ai-guide/",
+        "snippet": "エージェンティックAIとは、目的を与えると手順を自分で決めて実行するAIのことです。AIエージェント（AI agent）との違い、agentic AIという表記が ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP8tMlHsZVK8A8CluwpJwoorNSr6Dq1caCfk80jbPe4B0IjD0KoiCSGoJFozxCmE5FS6oyT9RTHWsEB7lAQLvA3a8bOg"
+      },
+      {
+        "index": 8,
+        "title": "AIエージェントとは？生成AIとの違い、活用例をわかりやすく ...",
+        "link": "https://www.gartner.co.jp/ja/articles/ai-agents",
+        "snippet": "###### 営業・マーケ自動化： AIエージェントは、複雑な業務の自動化と全社的な運用効率の向上を実現する手段になります。 学習／適応／自律性によって従来の自動化よりも、顕著な事業価値の創出を可能にします。 技術の進化が加速する現在、これらの特徴の理解は、効果的な導入の前提条件となります。 以下に主な特徴を説明します。 #",
+        "source": "Gartner Japan",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.gartner.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAd0MrzUU0x7rvOY5q2Nf9-mlCm3M3dQEz6ZVUg0miew5m2kp22sj8oql2DWUjqQM-mxOeBg9QR_WJNYI5Rt5Z9Ocaqcv5aaUpwIIv39c"
+      }
+    ]
+  }
+}

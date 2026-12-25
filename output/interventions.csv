@@ -99,3 +99,4 @@ date,intervention_id,description,scope,executor,touches_pool46,note
 2026-12-23,I-85,OGP画像を/about/と同じロゴ画像に変更,page 5801・5706,seo-agent（0a593b24）,no,16:52
 2026-12-23,I-86,アイキャッチ（構造化データの主画像）をロゴ画像に変更,page 5706,seo-agent（0a593b24）,no,16:53。本文には表示されない
 2026-12-23,I-87,サイトマップから会員関連の6ページを除外し、newsを追加,Google XML Sitemapsの設定,本田（管理画面）,no,16:53に反映を確認。newsのサイトマップは0件のまま
+2026-12-25,I-88,SerpApi による Google の AI Mode・AI Overview の取得を開始（実験の46本の質問文・無料プラン）,measurement,dashboard,no,src/collect_serpapi.py・data/raw/serpapi。既存の Gemini の観測（llm_experiment）とは別の層で、質問・モデル・回数は不変

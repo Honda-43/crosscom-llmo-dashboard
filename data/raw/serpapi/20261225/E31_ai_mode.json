@@ -1,0 +1,160 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e7bb2707d2d0ffc3de7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1wMT0HZPzHizBGdif806fnI3YNEIXnKY8jPEacpJRg0/6b2e1e7bb2707d2d0ffc3de7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/1wMT0HZPzHizBGdif806fnI3YNEIXnKY8jPEacpJRg0/6b2e1e7bb2707d2d0ffc3de7.md",
+    "created_at": "2026-12-25 07:42:51 UTC",
+    "processed_at": "2026-12-25 07:42:51 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+Employee+Agent%E3%81%A8%E3%81%AF%EF%BC%9F%E7%A4%BE%E5%86%85%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/1wMT0HZPzHizBGdif806fnI3YNEIXnKY8jPEacpJRg0/6b2e1e7bb2707d2d0ffc3de7.html",
+    "prettify_html_file": "https://serpapi.com/searches/1wMT0HZPzHizBGdif806fnI3YNEIXnKY8jPEacpJRg0/6b2e1e7bb2707d2d0ffc3de7.prettify",
+    "total_time_taken": 5.89
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce Employee Agentとは？社内問い合わせのどこまでを任せられる？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce Employee Agentは、 [ハイライトの開始] Salesforce上で社内問い合わせの対応や業務申請フローなどを自動化できる [ハイライトの終了] 、従業員向けのAIエージェントです。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Salesforce上で社内問い合わせの対応や業務申請フローなどを自動化できる [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "社内問い合わせについては、規程・ナレッジに基づく定型質問への即時回答、業務申請やCRMデータの参照・更新などのアクション実行、対応が難しいケースの担当部門への自動エスカレーションまでを任せられます。",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforce Employee Agentの概要"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "役割：社内の疑問解決や業務サポートを行うAIエージェント"
+        },
+        {
+          "snippet": "利用チャネル：Salesforce画面のほか、Slack（@-メンションや分割ビューなど）やモバイルからも利用可能"
+        },
+        {
+          "snippet": "構築・運用：Agent Builderなどを活用し、ノーコードでの設定やスモールスタートが可能",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳細はセールスフォース・ジャパンのAgentforce for Employeesやサクセスナビのガイドで確認できます。",
+      "reference_indexes": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "社内問い合わせで任せられる範囲"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "よくある質問への即時回答：社内ルール、手続き方法、ナレッジベースをもとに質問へ自動で回答"
+        },
+        {
+          "snippet": "業務アクション・データ操作：業務申請フローの案内・実行や、CRMデータ（顧客情報・商談情報など）の参照・更新"
+        },
+        {
+          "snippet": "担当部門への引き継ぎ：AIだけでは解決できない問い合わせや個別判断が必要なケースを、適切な部門・担当者へ自動エスカレーション",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "人が対応すべき領域の目安"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "最終的な承認判断や例外対応が必要なケース"
+        },
+        {
+          "snippet": "感情面への配慮や高度な交渉・調整が求められる相談"
+        },
+        {
+          "snippet": "社内規程やナレッジが未整備で、判断基準が曖昧な問い合わせ"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "社内問い合わせの自動化を進めるにあたって、以下を教えていただければ、任せられる範囲の切り分けや導入ステップを具体化できます。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象にしたい問い合わせ領域（人事・総務、情シス、営業事務など）"
+        },
+        {
+          "snippet": "普段使っているチャットツールやシステム（Slack、Salesforceの活用状況など）"
+        },
+        {
+          "snippet": "現在の課題（問い合わせ件数が多い、対応が属人化しているなど）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce Employee Agentとは？社内のよくある問い合わせを ...",
+      "link": "https://www.strh.co.jp/knowledge/agentforce-employee-agent",
+      "snippet": "Agentforce Employee AgentはSalesforce上で社内問い合わせ対応や業務申請フローを自動化できる、従業員向けのAIエージェントです。定型的な質問への即時回答や適切な部門への自動エスカレーション機能により、対応部門と利用者双方の負担を大幅に軽減します。 加えてSlackやモバイルからのアクセス性やナ...",
+      "source": "Strh株式会社",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.strh.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2pBIDEZoPBt7lo6cNQFcuD6yNnxXiJZIP0E8XXrFF_FIoLv4GMMFtD4MtCqGxAkA9TZC95VviDL5EtW5LqtUw0BwtzkD3OzI_KD-"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Employee Agent を触ってみよう - サクセスナビ",
+      "link": "https://successjp.salesforce.com/article/NAI-001202",
+      "snippet": "本記事は、Agentforce Employee Agent に関心がある管理者・推進者の方を対象に、設定から動作確認までの基本的な流れを体感いただくためのガイドです。 この記事では、Salesforce の標準サブエージェント（General CRM）を活用し、CRM データ（顧客情報や商談情報）を参照・更新できる Emp...",
+      "source": "Salesforce サクセスナビ",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcjJOTek3AJZGh9L5XGAtGMmbs82N7dQC8UimZFq1lIdL4Pg0QE1bGmpMCCbQkNW6gKwZDZ3uDL0Pte2wtv_Ij0ng917Y5wmGAaAYY"
+    },
+    {
+      "index": 2,
+      "title": "Agentforce for Employees | セールスフォース・ジャパン - Salesforce",
+      "link": "https://www.salesforce.com/jp/agentforce/agentforce-for-employees/",
+      "snippet": "AIエージェントはチームの一員として機能します。 AgentforceをSlackチャンネルに組み込むには、@-メンションと分割ビューを使用します。AIエージェントはチームと協力して作業しながら、コンテキストを提供して、アクションを実行し、会話を進めるサポートをします。 エージェントが顧客向けのSMSメッセージとエージェント...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe4vghnvVkkdXMc65zPd9SousmsAnxm_ToLdeh5xktieC0bE4CNtRz8D-mFVRywOva60YniUWZz2KaFiZ9bPKR2Ug5PlRXflw4IPxk"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce Employee Agentは、 \\[ハイライトの開始\\] Salesforce上で社内問い合わせの対応や業務申請フローなどを自動化できる \\[ハイライトの終了\\] 、従業員向けのAIエージェントです。 [0]\n\n社内問い合わせについては、規程・ナレッジに基づく定型質問への即時回答、業務申請やCRMデータの参照・更新などのアクション実行、対応が難しいケースの担当部門への自動エスカレーションまでを任せられます。 [0] [1]\n\n### Agentforce Employee Agentの概要\n\n- 役割：社内の疑問解決や業務サポートを行うAIエージェント\n- 利用チャネル：Salesforce画面のほか、Slack（@\\-メンションや分割ビューなど）やモバイルからも利用可能\n- 構築・運用：Agent Builderなどを活用し、ノーコードでの設定やスモールスタートが可能 [0] [1] [2]\n\n詳細はセールスフォース・ジャパンのAgentforce for Employeesやサクセスナビのガイドで確認できます。 [1] [2]\n\n### 社内問い合わせで任せられる範囲\n\n- よくある質問への即時回答：社内ルール、手続き方法、ナレッジベースをもとに質問へ自動で回答\n- 業務アクション・データ操作：業務申請フローの案内・実行や、CRMデータ（顧客情報・商談情報など）の参照・更新\n- 担当部門への引き継ぎ：AIだけでは解決できない問い合わせや個別判断が必要なケースを、適切な部門・担当者へ自動エスカレーション [0] [1]\n\n### 人が対応すべき領域の目安\n\n- 最終的な承認判断や例外対応が必要なケース\n- 感情面への配慮や高度な交渉・調整が求められる相談\n- 社内規程やナレッジが未整備で、判断基準が曖昧な問い合わせ\n\n社内問い合わせの自動化を進めるにあたって、以下を教えていただければ、任せられる範囲の切り分けや導入ステップを具体化できます。\n\n- 対象にしたい問い合わせ領域（人事・総務、情シス、営業事務など）\n- 普段使っているチャットツールやシステム（Slack、Salesforceの活用状況など）\n- 現在の課題（問い合わせ件数が多い、対応が属人化しているなど）\n\n\n### References\n\n[0] [Agentforce Employee Agentとは？社内のよくある問い合わせを ...](https://www.strh.co.jp/knowledge/agentforce-employee-agent) — Agentforce Employee AgentはSalesforce上で社内問い合わせ対応や業務申請フローを自動化できる、従業員向けのAIエージェントです。定型的な質問への即時回答や適切な部門への自動エスカレーション機能により、対応部門と利用者双方の負担を大幅に軽減します。 加えてSlackやモバイルからのアクセス性やナ...\n\n[1] [Agentforce Employee Agent を触ってみよう \\- サクセスナビ](https://successjp.salesforce.com/article/NAI-001202) — 本記事は、Agentforce Employee Agent に関心がある管理者・推進者の方を対象に、設定から動作確認までの基本的な流れを体感いただくためのガイドです。 この記事では、Salesforce の標準サブエージェント（General CRM）を活用し、CRM データ（顧客情報や商談情報）を参照・更新できる Emp...\n\n[2] [Agentforce for Employees \\| セールスフォース・ジャパン \\- Salesforce](https://www.salesforce.com/jp/agentforce/agentforce-for-employees/) — AIエージェントはチームの一員として機能します。 AgentforceをSlackチャンネルに組み込むには、@\\-メンションと分割ビューを使用します。AIエージェントはチームと協力して作業しながら、コンテキストを提供して、アクションを実行し、会話を進めるサポートをします。 エージェントが顧客向けのSMSメッセージとエージェント...\n"
+}

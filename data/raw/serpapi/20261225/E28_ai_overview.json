@@ -1,0 +1,158 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e4698cf65ed0cc1aed9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xXd5NLjFF2e3HpLrsZiQ-zvTabQ7huzTaTJPGiM3G5I/6b2e1e4698cf65ed0cc1aed9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/xXd5NLjFF2e3HpLrsZiQ-zvTabQ7huzTaTJPGiM3G5I/6b2e1e4698cf65ed0cc1aed9.md",
+    "created_at": "2026-12-25 07:41:58 UTC",
+    "processed_at": "2026-12-25 07:41:58 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&gl=jp&source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=RR4ua7WELsr8ptQPo4Lt2Qs&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=RevOps%E3%81%A8%E3%81%AF%EF%BC%9FThe+Model%E3%81%A7%E9%83%A8%E9%96%80%E3%81%94%E3%81%A8%E3%81%AE%E6%95%B0%E5%AD%97%E3%81%8C%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C%E3%82%92%E3%81%A9%E3%81%86%E8%A7%A3%E6%B6%88%E3%81%99%E3%82%8B%EF%BC%9F&mlro=0a5XUKvmTI3s3iF8a5V7GeB3WjQ5TOAe8bRQ3_Ms_zVh5gh8GDjDgT173TsjfQh9occggLC0wjMgJAtf_8VF30u8uJfVVS7jqRcAk92q2sGvTo8smKTtF9GWwXI0lP99Y64OquR0oC4ZqN5OGjL8HwrHYBHJB3V-EnJ3cPZq3VLelQ&mlros=NJKRVmsHluc&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwj1uq-rh-6YAxVKvokEHSNBO7sQ54gQ&vet=10ahUKEwj1uq-rh-6YAxVKvokEHSNBO7sQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/xXd5NLjFF2e3HpLrsZiQ-zvTabQ7huzTaTJPGiM3G5I/6b2e1e4698cf65ed0cc1aed9.html",
+    "total_time_taken": 5.96
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "KnllrnicjZLPkpowHMcPfY_ewnSmq4KAJM5kOomirrq6sC6ue2HYEEEWjBCU2mOfpac-TB-gT1PWlV566SHJb77fz-9PMvn-I93tX39_-BSX5UH2O52qqtqREFHK20xknUCe96yzFaksWPwlTnESKFG9HxQpjgXjmMWFyHhbvFyFXXiVlPMJ6wqTWFX4DruucQystT2XBTyUzr0w5mXXkcqlPva3WdnPgjC98Xdhn3an5Tm88WtB9Hmo5Njlp-VBAlsHUAMENsEI2CNABwCNVjH_fCdCnjaWBWwEoH6BEUA9ANWrhYx_6tjA7gFkAlozJiBDgKyrBQdvClIBfIe7AI6aLNIwxoUxLxYC5D3rAqNuA6MG7gEbvo1H9LemtNdUrgdDTQv6915KlhYCq4H59Dg7ZatbXeq7EQxMzxpzqq8Tx1wtCYcvrqP7d9L_5sVmFMPxMBlGK83SVzLZOjESjEXRfKBWyV00JeXWh95IV4_wON163oOV5C4jr6ibd-X4tBJQZrNVOULjdfV0q6b3CG16xjI_uqoYGM_5wlyOkzmcVMVkQydTqnstez_V2f1zrntznjqXmSVeTGeul8lJemRKVjA8IMSIyMIha0IDQivyHFEyI9TN63NOKHkRlDiTDXGGUb0EcYgiWeBzecLG1ujCwAgNaEENMl3JovJ8wEhV5L7AmsKCkkeiOGPJg_qftjRVU048rB8ufpzZVaId81YRt3ob8tWbncSrPXlY0KUlHdOInJossfZfaLu9-8kKXncL_aD89dr-2P8Do5L4iA"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "RevOps（レベニューオペレーションズ）とは、マーケティング・インサイドセールス・フィールドセールス・カスタマーサクセスなど、収益に関わる部門のプロセス・データ・ツール・指標を部門横断でそろえ、ひとつの流れとして運用する仕組み（または役割・組織）です。The Modelを置き換えるものではなく、 [ハイライトの開始] 分業の「つなぎ目」で起きる数字のズレや分断を埋める補完的なアプローチ [ハイライトの終了] として使われます。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 分業の「つなぎ目」で起きる数字のズレや分断を埋める補完的なアプローチ [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "なぜThe Modelで部門ごとの数字が合わなくなるのか"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "The Modelは各部門が専門業務に集中できる反面、部門ごとのKPIやツールが最適化されると「つなぎ目」で齟齬が起きやすくなります。",
+        "reference_indexes": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "定義の不一致：同じ「商談化」「商談化率」でも、部門や担当者によってカウント条件やCRM登録タイミングが違う。"
+          },
+          {
+            "snippet": "KPIの衝突（分業の罠）：マーケがリード数、営業が受注件数だけを追うと、引き継ぎの質や解約リスクが抜け落ち、全体効率とレポートが噛み合わなくなる。"
+          },
+          {
+            "snippet": "ツールの分断：MA・CRM・CSツールが連携しておらず、引き継ぎ時に情報欠損や二重計上が起きる。",
+            "reference_indexes": [
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "RevOpsで数字のズレを解消する進め方"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "引き継ぎ点の棚卸しとステージ定義の統一：リード獲得〜契約継続までの段階と、次部門へ渡す条件（合意基準）を明文化する。"
+          },
+          {
+            "snippet": "データ項目・計算式の共通化：指標の名前だけでなく、集計対象・除外条件・IDの持ち方（重複や欠損の解消）を1つにそろえる。"
+          },
+          {
+            "snippet": "共通の収益KPIの設計：部門別の数字に加えて、パイプライン転換率、CAC、LTV、予測と実績の乖離など「流れ全体」の指標を置く。"
+          },
+          {
+            "snippet": "ツール連携と記録の自動化：定義が決まってからCRM/MA/CSをつなぎ、会議やメールの記録・反映はAIや自動化で省力化しつつ、定義や最終確認は人が担う。"
+          },
+          {
+            "snippet": "部門横断のガバナンス（責任者の合意）：専任部署がなくても、各部門長の合意のもとでルール変更や数字の定義を管理する枠組みを作る。",
+            "reference_indexes": [
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より詳しい組織設計のパターンは RevOpsとは？The Modelの分断を解消する組織設計と導入のガイド（CROSS COMMERCE） も参考になります。",
+        "snippet_links": [
+          {
+            "text": "RevOpsとは？The Modelの分断を解消する組織設計と導入のガイド（CROSS COMMERCE）",
+            "link": "https://cross-com.jp/revops-guide/"
+          }
+        ],
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の状況に合わせて整理するために、現在の営業・マーケの人数規模や一番ズレている指標（例：リード数と商談数、商談化率、受注予測）を教えていただけますか？優先して着手すべき定義のすり合わせポイントとCRM設計の順を具体化できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "RevOpsとは？The Modelの分断を解消する組織設計と導入の ...",
+        "link": "https://cross-com.jp/revops-guide/",
+        "snippet": "RevOpsとは、マーケティング・営業・カスタマーサクセスの連携を強化し、収益を統合的に管理する仕組みのことです。 · RevOpsはThe Modelを置き換えるもの ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUtT8z3_co74YjuMVmZlLeE60lcmRxf5mpX0O2E-e7cpDKoz2GI7yGdBF8HpN2st6JtTTyviIFIF5DQXfAJUeCFT_GyQ"
+      },
+      {
+        "index": 1,
+        "title": "RevOps（レベニューオペレーション）とは？役割と始め方",
+        "link": "https://frictio.ai/blog/revops",
+        "snippet": "# RevOps（レベニューオペレーション）とは？役割と始め方 * RevOps（レベニューオペレーション）とは：収益に関わる部門を1つの流れで運用する機能 * RevOpsが必要になる理由：部門ごとの最適化が、引き継ぎで顧客情報を失わせる * RevOpsの役割：プロセス、データ、ツール、指標の4つを部門の外から整える",
+        "source": "Frictio",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://frictio.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTItIBsh1Og60oFlxzssJpx5bLonyfcqtk6GdpD3AXVWHf7jLCEPq4f3fDkhJWVS3LaXWnIuUYzC6jK4TIDw7UxGYLlg_n8sM5AQBZlgnA"
+      },
+      {
+        "index": 2,
+        "title": "RevOps（レベニューオペレーションズ）とは｜統合が止まる ...",
+        "link": "https://www.diverops.com/guide/the-full-picture-of-revops",
+        "snippet": "RevOps は、営業・マーケティング・カスタマーサクセスを収益という一つの流れとして設計し、部門をまたいでデータと指標を共通にする進め方です。読み方はレブオプス、 ...",
+        "source": "www.diverops.com",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.diverops.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU4lZ_qcHkb5RObhQ1FqcMh4Gy8elfsapLpL3KQ9F93bXKtYOuHf7K-jG-V7QmfHn8MjnNpQuGd-j_XYoHjgExYcmf1fAjrpCKRag6JYk"
+      },
+      {
+        "index": 3,
+        "title": "RevOps（レベニューオペレーションズ）とは？営業・マーケ ...",
+        "link": "https://semuis.jp/revenue-operations/",
+        "snippet": "RevOpsはこれを否定するものではなく、分業体制の「つなぎ目」で起こる問題を解決する補完的な仕組みと捉えるのが正確です。 分業体制でよく起こるのは、部門ごとのKPI最適化が全体最適と衝突する現象です。たとえばマーケティングがリード件数をKPIにすると質の低いリードが増え、インサイドセールスの工数が浪費されます。営業が受注件...",
+        "source": "semuis.jp",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://semuis.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "RevOpsとは。売上目標から必要な商談数を逆算する仕組み",
+        "link": "https://weavex.co.jp/insights/revops-toha",
+        "snippet": "## RevOpsとSalesOps・営業企画・GTMエンジニアの違い | 役割 | 受け持つ範囲 | 主に決めること | | --- | --- | --- | | マーケティングオペレーション | マーケティング部門の中 | MAツールの運用、リードの獲得経路の計測、リードの点数づけ | | SalesOps（セールスオ...",
+        "source": "WeaveX株式会社",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://weavex.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA6znoglSLFEF1PlS_6I3XcuZF046166vuhaOUJPvPC9dIIKgaGZcqauikKwnrIyI8z0cn1TuFOcpBttLK6heh9nkWZPTQ1bmt6G8divM"
+      }
+    ]
+  }
+}

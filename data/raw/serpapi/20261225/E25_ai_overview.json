@@ -1,0 +1,409 @@
+{
+  "search_metadata": {
+    "id": "6b2e1df72cbc873cfbe13899",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6vZw-J-ksIFSOCfa6CpdXiBfgLhI6Z62rDnWWZ2w8rI/6b2e1df72cbc873cfbe13899.json",
+    "markdown_endpoint": "https://serpapi.com/searches/6vZw-J-ksIFSOCfa6CpdXiBfgLhI6Z62rDnWWZ2w8rI/6b2e1df72cbc873cfbe13899.md",
+    "created_at": "2026-12-25 07:40:39 UTC",
+    "processed_at": "2026-12-25 07:40:39 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&sourceid=chrome&gl=jp&yv=3&cs=0&ei=9h0ua6ywNK2bwbkPmcSNwQo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+for+Marketing%E3%81%A7%E4%BD%95%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E5%96%B6%E6%A5%AD%E3%81%B8%E3%81%AE%E5%BC%95%E3%81%8D%E6%B8%A1%E3%81%97%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&mlro=0a4XlrToYo7ScDw6E-sWcZ2zhPi9lYMHvTfdO5XREmLJHRf42w60BjBUrO81ntKsxyJ6HpB7rw4nepbm8N74d_TUWXGZFQiqL3qZJIZ2UhwBgrN-842EcdRtufFe4KthtccCX4iMMGttsqCAK5C2VGixLwcHdDZ45SD3h_YdmwtYCg&mlros=L5q5tG680hk&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwisg-CFh-6YAxWtTTABHRliI6gQ54gQ&vet=10ahUKEwisg-CFh-6YAxWtTTABHRliI6gQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/6vZw-J-ksIFSOCfa6CpdXiBfgLhI6Z62rDnWWZ2w8rI/6b2e1df72cbc873cfbe13899.html",
+    "total_time_taken": 13.19
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "T87OjnicjZLLjtowFIYXfY4ubVWa4ZLghATJquwQYLjNhIFy2aDgBCdDgiHxkGGWfZau-jB9gD5Cn6KGIatuKvny6z-fzzm2_P1HEu93vz99iaQ85K1arSiKKheCJ2GVibTm5-c9q21Fkmcs-pqL14yFmEWZSMOq2MAowS8-_LDj4BaAXLkHeD7hBmQ5rsMwxnZUf_XNczEe6Jtis3tK2fO48AS85sfrbSpbqR8k9-s4aFG9L8_B_VoZohUG8IgJD_dyK1SRO7XejfxsF8p4z4HbAJYGSBO4CNA2sI2rowNbvzr0Mj4Ym95Cll0KpxQq1AHUAXYHuAawTUBN4JqAGIC0b8epVdZyL8wFNm6O1b7ACiBaWatZwp1S2CWsMivSuma-CqvMbNv_9gPTJBO47qNFkk3FUjSfWbsw3Uo-Zyv9PXqK7WQ56p2m2-DRWEzcdNjvTbZIL8w6faGz7NHS9nKQv537Zu9Am1mB9uFhk1rjJgrW09l80V11vPg4bBxX_YeVPosKyrNxxUK6y4KJfN12QjSQkWTMWaB4NOpKmR8dMjAc_Vs3fhsWrBe0V8h4bjei9TJIC7l0-LXnHA-NoyG7plWPdjDNGHYIQZyMPTInxCe0IH1OyYDQyVHtQ0LJRlDi9ZbEa3M1BfEIzJm_DvMTRupOlo8CZDUtzWINmHJ5PmCEYL7PsAaZL0MusjPOQ1_904pW1-ApDNTDRbOBW8Q5rzidqGIuydtcTqeE9iZJ_GByz0DcU6TE2n-h1Wr8k2WhqhasfflrV_385y9Fi_zN"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce for Marketing（現在のMarketing Cloud Next等の自律型マーケティング領域）では、キャンペーンの企画・制作からセグメント抽出、配信フローの構築、効果分析・広告最適化までの一連のマーケ業務を自律的に任せられます。",
+        "snippet_links": [
+          {
+            "text": "Agentforce for Marketing",
+            "link": "https://www.salesforce.com/jp/marketing/agentic-marketing/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "また、営業への引き渡し（ハンドオフ）は、「明確なトリガー条件の定義」「会話・行動履歴の自動要約」「理由に基づくルーティング（またはAgentforce SDRとの連携）」を組み合わせて設計するのが基本です。",
+        "reference_indexes": [
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. Agentforce for Marketingに任せられること"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "単なる文章作成の補助ではなく、Salesforce内のデータ（Data 360 / Data Cloud）やFlowと連携して「実行」まで担えるのが特徴です。",
+        "reference_indexes": [
+          2,
+          5
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "キャンペーン企画・ブリーフ作成. 自然言語で目標や条件を指示するだけで、目的・ターゲット・オファー・スケジュールをまとめたキャンペーン計画書（ブリーフ）を自動作成します。"
+          },
+          {
+            "snippet": "セグメント抽出. 購買履歴やWebの閲覧行動、CRMデータをもとに、AIがターゲット層を特定し配信リストを構築します。"
+          },
+          {
+            "snippet": "コンテンツ制作とジャーニー構築. ブランドガイドラインに沿ったメール・SMS・LPの初稿作成から、Salesforce Flowを使った配信シナリオの組み立てまでを一貫して行います。"
+          },
+          {
+            "snippet": "分析と広告・施策の最適化. 配信後のKPIを継続的に監視し、パフォーマンスの低い広告の自動一時停止や、次にとるべき改善アクションの提案・実行を行います。",
+            "reference_indexes": [
+              0,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※最終的な配信承認や、ブランド毀損リスクのあるクリエイティブの判断、例外的なクレーム対応などは人間が担う（ガードレールを設ける）運用が推奨されます。",
+        "reference_indexes": [
+          5,
+          11
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 営業への引き渡し（ハンドオフ）の設計方法"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "マーケティングで温めたリードを営業（インサイドセールス／フィールドセールス）へスムーズに渡すには、「引き渡す基準」と「渡す情報の質」をシステム側（Flowやアクション）で定義します。",
+        "reference_indexes": [
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "① 引き渡しトリガー（MQL基準）の明確化"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "AIやシステムが迷わずエスカレーションできるよう、明確な条件を設定します。",
+        "reference_indexes": [
+          4,
+          11
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "明示的なアクション. 価格表のダウンロード、デモ申込、チャットやメールでの「営業と話したい」という要望。"
+          },
+          {
+            "snippet": "行動スコアの到達. 特定ページ（料金・導入事例など）の複数回閲覧や、メール反応の積み上げ。",
+            "reference_indexes": [
+              4,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "② 引き渡し前の「自動要約」の組み込み"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "営業担当者がゼロから履歴を追い直す手間をなくすため、ルーティングの直前にエージェントアクションを挟みます。",
+        "reference_indexes": [
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "要約の自動生成. 顧客がどのキャンペーンに反応し、Webやチャットで何を質問・懸念していたかを数行で要約し、リードや商談のレコードに書き込みます。"
+          },
+          {
+            "snippet": "閲覧権限の制御. 要約データには、引き継ぎ先の営業担当者が閲覧権限を持つ情報のみを出力するようガードレールを設定します。",
+            "reference_indexes": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "③ 理由に応じたルーティングとフォールバック設計"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "一律で同じ営業キューに投げるのではなく、文脈に合わせて振り分けます。",
+        "reference_indexes": [
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "条件別ルーティング. 商材・企業規模・引き渡しの理由（例：新規導入相談か、既存契約のアップセルか）に応じて、オムニチャネルフロー等で適切な担当者・チームへ割り当てます。"
+          },
+          {
+            "snippet": "不在時のフォールバック. リアルタイムのチャット対応などで担当者が不在・対応中の場合に備え、自動での日程調整リンクの提示や、折り返しタスクの自動作成を必ず組み込みます。",
+            "reference_indexes": [
+              4,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "④ 間に「Agentforce SDR」を挟む構成（BtoBで有効）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "マーケからいきなり人間の営業に渡すとリソースがパンクする場合、間に営業向けAIエージェントであるAgentforce SDRを配置する設計も有効です。",
+        "snippet_links": [
+          {
+            "text": "Agentforce SDR",
+            "link": "https://tobem.jp/pardot_blog/agentforce-sdr-salesforce-ai"
+          }
+        ],
+        "reference_indexes": [
+          3,
+          13
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "担当フェーズ",
+            "役割分担の例"
+          ],
+          [
+            "Agentforce for Marketing",
+            "認知拡大、セグメント配信、興味喚起（リード獲得・育成）"
+          ],
+          [
+            "Agentforce SDR",
+            "獲得リードへの初回メール送信、24時間体制の質疑応答、商談の日程調整"
+          ],
+          [
+            "人間の営業担当者",
+            "日程が確定した商談への参加、個別提案、クロージング"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "担当フェーズ"
+            },
+            {
+              "snippet": "役割分担の例"
+            }
+          ],
+          [
+            {
+              "snippet": "Agentforce for Marketing"
+            },
+            {
+              "snippet": "認知拡大、セグメント配信、興味喚起（リード獲得・育成）"
+            }
+          ],
+          [
+            {
+              "snippet": "Agentforce SDR"
+            },
+            {
+              "snippet": "獲得リードへの初回メール送信、24時間体制の質疑応答、商談の日程調整"
+            }
+          ],
+          [
+            {
+              "snippet": "人間の営業担当者"
+            },
+            {
+              "snippet": "日程が確定した商談への参加、個別提案、クロージング"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "担当フェーズ": "Agentforce for Marketing",
+            "役割分担の例": "認知拡大、セグメント配信、興味喚起（リード獲得・育成）"
+          },
+          {
+            "担当フェーズ": "Agentforce SDR",
+            "役割分担の例": "獲得リードへの初回メール送信、24時間体制の質疑応答、商談の日程調整"
+          },
+          {
+            "担当フェーズ": "人間の営業担当者",
+            "役割分担の例": "日程が確定した商談への参加、個別提案、クロージング"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の運用に合わせて具体的な設計案を詰めることもできます。もしよろしければ、以下の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "ビジネスモデル（BtoBのリード獲得・商談化、またはBtoCのEC・店舗誘導など）"
+          },
+          {
+            "snippet": "現在の課題（キャンペーン制作の工数削減を優先したい、またはリードの取りこぼしを防ぎたい等）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Marketing Cloud Next - マーケティング - Salesforce",
+        "link": "https://www.salesforce.com/jp/marketing/agentic-marketing/",
+        "snippet": "Marketing Cloud向けAgentforceとは何ですか？ Agentforceは、マーケティング担当者と顧客を支援するための専門的なタスクを実行するように設計された人工知能（AI）アプリケーションの一種です。Marketing Cloud向けAgentforceは、マーケティングキャンペーンの計画や作成などの主要...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X7Cy44DP1frtON24SXnytVumH905OIm6EyVGW_gzmj2FU4YXEGI7DOCdjbHYSReIb_zJCwtHqtUcnRhiCtn6FYjH21G034AR0AK1ewPYOji7LmeaPs2L6W-vgqS2RWdiN9pUlDfeyP5S"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce for Marketingでできることを確認しよう。 - Salesforce",
+        "link": "https://www.salesforce.com/jp/marketing/demos/agentforce-marketing-playlist/",
+        "snippet": "マーケティング全体で自律的に行動する、事前構築済みのAI搭載機能をご紹介します。 このデモのプレイリストでは、Agentforceを活用して以下を実現する方法をご紹介します。 エンドツーエンドのキャンペーンを構築し、実行する; Webサイト上で訪問者 · 事前構築済みのAI搭載機能をご紹介します。 このデモのプレイリストでは...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmf0GsN-j_-4h6urQFYNUdxpPbwJLsHyaQ2ClgN1PERHqBWhVoYfnhsbdo4l9sJ7YZeDHSbM0KyRyVvhr4s3ck5E-AAPafaWZbiqwZshEa1OiJCLRT0UVAuWDok2_wd8ikVP7b0Ko8ZcTQ"
+      },
+      {
+        "index": 2,
+        "title": "Salesforce、マーケティング部門向けAIエージェント「Agentforce ...",
+        "link": "https://cloud.watch.impress.co.jp/docs/news/1672597.html",
+        "snippet": "さらに、事前に作成されたAIエージェントスキルのライブラリにより、キャンペーン作成からパーソナライズ、広告最適化、ロイヤルティプログラム管理までを自動化して、マーケティング担当者の時間を節約し、生産性を向上させるために必要なすべてのプロセスをサポートする。 Agentforce for Marketingで利用可能な機能のう...",
+        "source": "クラウド Watch",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://cloud.watch.impress.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVi9c2ttf_Cw2WZBlkyJC1VSoXPN-HJWWCEDKqmRYvWbr7O0snJyaptwtK6dmMJQvkJFUkCTeCkn8TXPYsqkTrMHkisFiYH7UL7HM-DNqTFlFqkSNRsjqpJgDI9hv2Lqmzuy6jmPvmy1Qj"
+      },
+      {
+        "index": 3,
+        "title": "Agentforce SDRとは？SalesforceのAI営業エージェントの機能 ...",
+        "link": "https://tobem.jp/pardot_blog/agentforce-sdr-salesforce-ai",
+        "snippet": "# ３．業務設計が重要 AIは既存の営業プロセスを前提に動作するため、業務フローが曖昧な状態では適切に機能しません。 たとえば、商談化の基準や営業への引き渡し条件が不明確だと、リードの取りこぼしや非効率な対応が発生します。 導入前にリード対応から商談化までの流れを整理し、AIが判断しやすい状態にしておくことが重要です。 Ag...",
+        "source": "toBeマーケティング株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://tobem.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4WgpV8Cf3_gH1xOMCvAgad7dEREJvON9MnHND31g1sHymsTzDZoIGbgLBKrlVtPG9YgfUIZsDglmWEz_Zzuk3AvxVYfxdMehu1Tom2ntjnuOpcbeYXynQfljcQhO70JuSIIQV6BNO4AuCnbvSZrTgICG61g"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce のハンドオフ:最初からやり直さずに数秒で手に入れられるよう ...",
+        "link": "https://jp.linkedin.com/pulse/agentforce-handoff-how-i-design-so-person-picks-up-seconds-george-l-vt8wc?tl=ja",
+        "snippet": "Agentforce のハンドオフ:最初からやり直さずに数秒で手に入れられるように設計する方法. このブログについて報告する; メニューを閉じる · 私が使っているハンドオフフローパターン. 1. いつ引き渡すか決め、それを書き留めます。 私は3つのトリガーを使っています:顧客が人を · 2. ルーティング前にハンドオフの概...",
+        "source": "LinkedIn",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://jp.linkedin.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYpxhp0ebuaaZ4PyXKaaR0IjddkIZfghUXMvFdAgdV7j_KW2NIo5QcFC1XW2lJP2LwOF43u0xxdidHlgFU82IixBQS3wvmm8JLGuXA1Ekght0xJEJp-YrlXSNEx1EoInm9bW5iZoB7kSEc"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce Campaign Agent: What It Actually Does (Deep Dive)",
+        "link": "https://www.linkedin.com/pulse/agentforce-campaign-agent-what-actually-does-deep-dive-elearningit-usiwf",
+        "snippet": "# Training and Placement * Last post covered the big picture of Marketing Cloud Next. This one goes one level deeper — into the feature everyone's talking about: t...",
+        "source": "LinkedIn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.linkedin.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTyjlgE07k6bCAJ0pT3qLbA5ORSOBP6tsui4s0b_DTdTZohb37pml02oHvDhRpYFE45Iw4dF1g_osXltvJiOpOOx8aDlpM5Jr-L1vklRFJJE-kreyhADAPsZnSBYprZUR1VJWehV9w816b49kUDQLTaOo2Qg"
+      },
+      {
+        "index": 6,
+        "title": "Marketing Cloud（旧Agentforce Marketing）とは - サンブリッジ",
+        "link": "https://www.sunbridge.com/service/marketing-cloud/",
+        "snippet": "01一人ひとりに合う内容を、自動で届ける. 自動 新商品の案内 クーポン 使い方のコツ. 会員の属性や購入・閲覧の履歴をもとにお客様を分け、届ける内容とタイミングを人ごとに変えます。配信リストを手作業で作る必要もありません。 BEFORE. 購入や会員登録の後は、担当者任せ. 購入 忙しくて後回し…",
+        "source": "株式会社サンブリッジ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.sunbridge.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsZtrqIehcQiXCHavC90rVhedk5VGB5vRaNh5m5youhzwO1_MXUUV3pGSpT9rAS6C5YwsQkzAQqowD03wJTRO6PpRcbJCTOZBEGr00Ex3xVbKLubd-1nKU_cTRTPKW9ulMfaoSuBRGqHYBkcbf-8mmytpC5A"
+      },
+      {
+        "index": 7,
+        "title": "Agentforce Marketing 導入事例 複雑かつ大量のセグメント配信が ...",
+        "link": "https://boxil.jp/mag/a11093/",
+        "snippet": "導入前の課題：10人がかりの手動抽出により、配信ミスが発生しやすい状況. ―――Agentforce Marketingを導入される前は、導入前は、どのような手法で顧客にアプローチしていましたか。 以前は、すべてのお客様に同一内容を配信する一斉配信がメインでした。 · 閲覧行動データに基づいた、精度の高いパーソナライズ. ―",
+        "source": "BOXIL",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://boxil.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-9d9OpPr2FzRvDzJAxhor3dkbk6BlxhSc0N92uL5Um-P5fIwHhKURYGjK-lMQ6kJFURJb_A4GtnqR8-GLtmyBw0gUZuHdid0z86lJ8xU79OmstU-49GbEYEsUJUfMGqMy5q2cAqRGKAP6QYMKYWK7apnSCA"
+      },
+      {
+        "index": 8,
+        "title": "Agentic Marketing: Campaign Creation",
+        "link": "https://www.youtube.com/watch?t=1&v=g97jZvJtX_8",
+        "snippet": "Agentic Marketing: Campaign Creation with Agent Force marketers save time by using a trusted digital workforce to build end-to-end campaigns all with simple natura...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEX_______3-_v_m8_v4-__8_fz___uM0voAs_kAr_4Atf54yPr5_ffd7vmi1f2W1f233_kAsv4As_sAsfoAsP5oxf4Aq_wAsP3B4vpLvvwAs_7K5_vE4_-24f_V7PwAtf2Izf5Huf04vP2u3vtfxP2Y0f6Fyfxdvf2z2v6o3Puc1vomufoAp_9gw_mGy_Xv9_3zHpuzAAABl0lEQVR4AdWS12LrIAxAETa6QBpjgYMcZe_V8f9_d0n3fG8PG7QAqV8FqJ_RoHRV1Y8TeJL9IG7Q_LPO-cENwrAJbY1otDJvAlhbijbF1FWjzI64B0SANwEckxRIkovRR_F5Uk1nk_pVYJ5JPhCJnWMOCMaoQtPFTwKLKELWjVGjKiyFiES8J6FFqeTdInqWhVvikwVJ1scUi6ZPC1mlaKPYtLDElX6MgWktC7scRU4rboKVIrzqrNhug0rjcEHbfhSmu33fh9mh2rXH0-l4DsfGc1AK1UUozZb9pJlNz4d-24b1cSPt7Xy3Z9mBgj7HeLfZb2b7Q9vcH_dhPQ1LG2ajdiBdDwp3QiKcHHeeOeV-TExdqdElyzUoCCxvcHybR8knNAonTt5YRP8qQu4eDSrAlVuIlSeYLF2VOec8nqAGrQxWl5wWr2rXc8vbh2GNYFRBmxtzHqcLPQlc-Kq8rXU5MFoVAHRp2GexEkXctprNhgqe9t9yzuC9I-t9ogdAVF8AY6BduZwGNaii-UNKl7x9cqj-Gv8Bpjcp8_EPKpUAAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpIoZ88JVQSDIr4Mr097YwUfWlpddwBfv7OZ_VTlaY0AL6lVvBQRdYdupeyIdlSPaAwIiqK0OUR_83V_TPsRweTFDcpQO8qBjfTMd9w_WAsMwkhFLXJLaJWHraPoEXODYNShZVPQ5BzL91GIVWXqAPCVb9nA"
+      },
+      {
+        "index": 9,
+        "title": "Agentforce for Marketing」を日本市場で提供開始：commercezine",
+        "link": "https://markezine.jp/commercezine/news/detail/16513?mode=print",
+        "snippet": "パフォーマンスの低い広告を自動的に特定して一時停止し、最適化の提案を行う。また、自動作成された目標にもとづいて指標を調整することで、マーケティング担当者がより効果的にペイドメディアを最適化できるよう支援する。「Marketing Intelligence」ユーザーが利用できる。 なお、今後は次の機能も日本での提供を開始する予...",
+        "source": "MarkeZine（マーケジン）",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://markezine.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 10,
+        "title": "Agentic Marketing Platform: Marketing Cloud Next.",
+        "link": "https://www.salesforce.com/marketing/agentic-marketing/",
+        "snippet": "# Campaigns that evolve Static campaigns can't keep up with real-time customer behavior. AI agents use customer and cross-channel signals to adapt journeys and gui...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3X7Cy44DP1frtON24SXnytVumH905OIm6EyVGW_gzmj2FU4YXEGI7DOCdjbHYSReIb_zJCwtHqtUcnRhiCtn6FYjH21G034AR0AK1ewPYOji7LmeaPs2L6W-vgqS2RWdiN9pUlDfeyP5S"
+      },
+      {
+        "index": 11,
+        "title": "Agentforceとは？仕組み・機能・料金・導入事例をわかり ...",
+        "link": "https://unisrv.jp/knowledge/article/agentforce.php",
+        "snippet": "#### 課金の考え方 * 始める業務の設計からAIエージェントの構築まで 最初に、お客様が使っているSalesforceの環境と、問い合わせや営業の業務の流れを把握し、AIエージェントにどの業務から任せるかを一緒に決めます。問い合わせの種類と件数、手順が文書になっているかを洗い出し、効果を確かめやすい業務から始めます。対象...",
+        "source": "ユニファイド・サービス株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAKoZX6kTFvqKv4bMfComvn-nQtWsBWXuL16OCi2sg9huRy3MQ5EOr9c3T_n9zqi3G_mPuijAXHNrcawKtckFK8nQI-2NoSJrKKz_3OVC3Z0juedeINRDAGZVoEkqE15pq4A9ol-BUywWKUawjroTa6xrRMQ"
+      },
+      {
+        "index": 12,
+        "title": "Scale Your Sales Funnel with Agentforce SDR - Salesforce Help",
+        "link": "https://help.salesforce.com/s/articleView?id=release-notes.rn_sales_agents_sdr_ga.htm&language=en_US&release=252&type=5",
+        "snippet": "Agentforce SDR (Sales Development Rep) helps sales teams expand their top-of-funnel efforts with an AI agent, qualifying more leads and giving sales reps more time...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 13,
+        "title": "AIがSDRをどう変えるのか？Salesforce Agentforce SDRをゼロから ...",
+        "link": "https://note.com/glue_bizdev/n/ne8f16f5ea185",
+        "snippet": "それが SDR（反響型インサイドセールス） です。 マーケティングが獲得したリードに最初にアプローチし、興味を高め、商談につながる状態まで育てていく。商談のスタート地点をつくる専門職として、多くの企業で欠かせない存在になっています。 SDRの主な仕事は、次のような流れです。 マーケティングから渡されたリードの確認. 初回アウ...",
+        "source": "note",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAdVBMVEX___9rZGPFxMOoo6IVAAALAAAAAAA2JyTMysdzbGvIx8ZbU05fVVX18_KNh4jJx8a4tLM5LSvQzc28uriZk5PT0tB2cXAdAwBCNjRnX16RjIqFf32gnZqdmJcZAADo5ubZ19YpFhStqahLPz59d3YsHRhTSUgIfT63AAAAk0lEQVR4Ae3KQ4IDAQAAwR7btuf_P1xvnGOcOhe38SaInCHJiqrpGCanWbYDoovhcZIf8ONssP3_EEYxJCnEmRyzkesgSpKEEfouhAVlBWnNP0ECP65VJw39EkJDVxtJqnL-JSoA7V8QhU6NPC_s2YjVqOsi1TG8fsDJDdwUxoStPs2nOaHpqZc1ssHNWsPh7Zo-AXqeCAPdaAF-AAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk4p_dCVuEUOrNBC4725LyaZlKZzybjkrS9yH3YcOtGQcw8GLJcvrLOg1fSwYLMIZsvBc2T7tc_w6TghIGjxlICU-2gKHEZlCzHH6EL0MtCO-81zcTRDHDWYcTm1t6sE8PxBtTV9acI-aIIFzyVdE-L5xmGQ"
+      }
+    ]
+  }
+}

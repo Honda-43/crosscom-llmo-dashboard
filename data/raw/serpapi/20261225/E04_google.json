@@ -1,0 +1,304 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bac4a99b737b817df5c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tZccl-XvLeEmJDue1Hljbh2RmV_-ip5YNpWIcReFnE4/6b2e1bac4a99b737b817df5c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tZccl-XvLeEmJDue1Hljbh2RmV_-ip5YNpWIcReFnE4/6b2e1bac4a99b737b817df5c.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tZccl-XvLeEmJDue1Hljbh2RmV_-ip5YNpWIcReFnE4/6b2e1bac4a99b737b817df5c.json_with_pixel_position",
+    "created_at": "2026-12-25 07:30:52 UTC",
+    "processed_at": "2026-12-25 07:30:52 UTC",
+    "google_url": "https://www.google.com/search?q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&oq=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tZccl-XvLeEmJDue1Hljbh2RmV_-ip5YNpWIcReFnE4/6b2e1bac4a99b737b817df5c.html",
+    "total_time_taken": 12.76
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Agentforce Observabilityとは？定着と精度を測る指標はどう設計する？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Agentforce Observabilityとは？定着と精度を測る指標はどう設計する？",
+    "total_results": 871,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "X_JAT3icjVLRkpowFH1o_6LP4aWrAqIGZzKdBFGrVsXZXZd9YYBAQMEoiVB87Lf0qdNv6Qf0a4q77sw-9iHJuSfnnnsmkx8_s_Sw__vhYyLlUQw7naqq2oxzlkXtkOcdX9SHsBPzTBRh8iXJ0M5XWLMfFcHPRRilFIVJwfPoVt-qNg-UukRdJRRIVaIUnYk4-2Ye2Mf6si-d9SVqJRxXyos_8uJcDnOfZndeSodEn8ma3nkNwYcRVU4Is-ggY974f14FIipKP0izVNbA7gKoAQzfwBjYY0AsYDagB7ANTAzsATBHAKrvxANAdEDsq4ZggPsvVzowdWD3AYEAWzcGkisDLQAHV9D0mua7Wa_gjYGND7xq8OgG4FuwW9er4S2hkmcFR6o_qEXQhZPV-f6c3HfdY1KP3c1lw2ZJWc4GznaqLTdyQfWALqPNLjll1WNw6u_nrYXceWxqxl1_Ntd9aj7oh_pJTVd5-pzAiacRs3_clJhopDeaOMaTOj-UYmWspU7Zkx6rqajpvbtqjeaBNdpOXXuc9a2ts1zMd_FZVJNFzVtriyV0QPWpXMJwyV4yC6Q7j1uZUS_zGqYIkYWxwfDSwVtMfEwq_MwInmOyOTXnAhMccIKdqYudEWsWxw5WROh7kSiRERs69A1qwAHUYNhVcibrIzJVRRwKpCmhLyPGixqJyG_-YEtTNaWMaPNwycPcrnbPWmt9SVZ9F3_fhrnrfJ2GWtf65jg9gzmNUiLtv6TtdvorLKJmGvV8-Wff_vT7H4j79lY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=X_JAT3icjVLRkpowFH1o_6LP4aWrAqIGZzKdBFGrVsXZXZd9YYBAQMEoiVB87Lf0qdNv6Qf0a4q77sw-9iHJuSfnnnsmkx8_s_Sw__vhYyLlUQw7naqq2oxzlkXtkOcdX9SHsBPzTBRh8iXJ0M5XWLMfFcHPRRilFIVJwfPoVt-qNg-UukRdJRRIVaIUnYk4-2Ye2Mf6si-d9SVqJRxXyos_8uJcDnOfZndeSodEn8ma3nkNwYcRVU4Is-ggY974f14FIipKP0izVNbA7gKoAQzfwBjYY0AsYDagB7ANTAzsATBHAKrvxANAdEDsq4ZggPsvVzowdWD3AYEAWzcGkisDLQAHV9D0mua7Wa_gjYGND7xq8OgG4FuwW9er4S2hkmcFR6o_qEXQhZPV-f6c3HfdY1KP3c1lw2ZJWc4GznaqLTdyQfWALqPNLjll1WNw6u_nrYXceWxqxl1_Ntd9aj7oh_pJTVd5-pzAiacRs3_clJhopDeaOMaTOj-UYmWspU7Zkx6rqajpvbtqjeaBNdpOXXuc9a2ts1zMd_FZVJNFzVtriyV0QPWpXMJwyV4yC6Q7j1uZUS_zGqYIkYWxwfDSwVtMfEwq_MwInmOyOTXnAhMccIKdqYudEWsWxw5WROh7kSiRERs69A1qwAHUYNhVcibrIzJVRRwKpCmhLyPGixqJyG_-YEtTNaWMaPNwycPcrnbPWmt9SVZ9F3_fhrnrfJ2GWtf65jg9gzmNUiLtv6TtdvorLKJmGvV8-Wff_vT7H4j79lY"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "【2026年8月時点】Agentforce Observabilityとは？定着と精度 ...",
+      "link": "https://cross-com.jp/agentforce-observability/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/agentforce-observability/&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECCAQAQ&usg=AOvVaw3wIcp3Gu9QzUOulk-NPVx2",
+      "displayed_link": "https://cross-com.jp › agentforce-observability",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/07/24",
+      "snippet": "Agentforce Observabilityは、エージェントのセッションを記録して定着と精度を数値で確認する仕組みです。処理件数だけでは効果を語れない理由、 ...",
+      "snippet_highlighted_words": [
+        "Agentforce Observability",
+        "定着と精度",
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Observabilityは、エージェントのセッションを記録して定着と精度を数値で確認する\n仕組みです。処理件数だけでは効果を語れない理由、 ...",
+          "source_info_link": "https://cross-com.jp/agentforce-observability/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLW9ic2VydmFiaWxpdHkvEgQaAggAGu8FEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMsFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRU_IsdAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FUejoEAqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFRmtmkAqCgoD44GoFQAAAAAqFwoG57K-5bqmFfZ4lUAaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixWfITFAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFd2aj0AqCgoD44GvFQAAAAAqHwoG44Gp44GGFaDWpD8aA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFfYaMUAaDOODh-OCtuOCpOODsyoNCgbjgZnjgosVmx3hPzIuaHR0cHM6Ly9jcm9zcy1jb20uanAvYWdlbnRmb3JjZS1vYnNlcnZhYmlsaXR5LzpS44CQMjAyNuW5tDjmnIjmmYLngrnjgJE8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHnjgajjga_vvJ_lrprnnYDjgajnsr7luqY8L2I-IC4uLkLeATxiPkFnZW50Zm9yY2UgT2JzZXJ2YWJpbGl0eTwvYj7jga_jgIHjgqjjg7zjgrjjgqfjg7Pjg4jjga7jgrvjg4Pjgrfjg6fjg7PjgpLoqJjpjLLjgZfjgaY8Yj7lrprnnYDjgajnsr7luqY8L2I-44KS5pWw5YCk44Gn56K66KqNPGI-44GZ44KLPC9iPuS7lee1hOOBv-OBp-OBmeOAguWHpueQhuS7tuaVsOOBoOOBkeOBp-OBr-WKueaenOOCkuiqnuOCjOOBquOBhOeQhueUseOAgSZuYnNwOy4uLkoD44KSSgPjgahKA-OBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLW9ic2VydmFiaWxpdHkvEgQaAggAGu8FEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMsFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRU_IsdAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FUejoEAqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFRmtmkAqCgoD44GoFQAAAAAqFwoG57K-5bqmFfZ4lUAaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixWfITFAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFd2aj0AqCgoD44GvFQAAAAAqHwoG44Gp44GGFaDWpD8aA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFfYaMUAaDOODh-OCtuOCpOODsyoNCgbjgZnjgosVmx3hPzIuaHR0cHM6Ly9jcm9zcy1jb20uanAvYWdlbnRmb3JjZS1vYnNlcnZhYmlsaXR5LzpS44CQMjAyNuW5tDjmnIjmmYLngrnjgJE8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHnjgajjga_vvJ_lrprnnYDjgajnsr7luqY8L2I-IC4uLkLeATxiPkFnZW50Zm9yY2UgT2JzZXJ2YWJpbGl0eTwvYj7jga_jgIHjgqjjg7zjgrjjgqfjg7Pjg4jjga7jgrvjg4Pjgrfjg6fjg7PjgpLoqJjpjLLjgZfjgaY8Yj7lrprnnYDjgajnsr7luqY8L2I-44KS5pWw5YCk44Gn56K66KqNPGI-44GZ44KLPC9iPuS7lee1hOOBv-OBp-OBmeOAguWHpueQhuS7tuaVsOOBoOOBkeOBp-OBr-WKueaenOOCkuiqnuOCjOOBquOBhOeQhueUseOAgSZuYnNwOy4uLkoD44KSSgPjgahKA-OBryICEAFIAFgAaAA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 2,
+      "title": "Agentforce Observability完全ガイド｜エージェント品質を改善 ...",
+      "link": "https://zenn.dev/pacific_creator/articles/5813ac7a23732a",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://zenn.dev/pacific_creator/articles/5813ac7a23732a&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECCYQAQ&usg=AOvVaw0Vhgwpmu09rRpBs64rm4Z0",
+      "displayed_link": "https://zenn.dev › pacific_creator › articles",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX___-Wyv9Cqf9JrP8vpP_y-P_f7v8foP8-qP-Bwf9WsP82pv_2-v-z2P_W6f-Kxf-m0v8pov-93f9fs_92vP_o8v_M5P96vv_G4f8Snv9ot__t9v-gz__l8f-Uyf_b7P8FaHJIAAAAwklEQVR4Ac1SRRaEMAwdqBd3h_vfcl5SHLInG-Rr5ffJ8XzGGBckLpXWmhvawAZACEk84oBHJB4CHlg6wECAkiQeQ8MgoQ2YhgY0nkKDLCdxgQEFbVBiw4rE6wwKeLSBhglcWGOMador7mFD97PkQRB01-2osGHvwtRLWIENhyNMX_EcG45HmKqvhAA0Pr5OGFZe8QQD6uNGZOEB3kSvNwJFSuCNyPBGvF2j9LTf0wHuInbagvnWEPaNL2tYECD3S_MHmqgJrQ_ETWcAAAAASUVORK5CYII.png",
+      "date": "2026/06/23",
+      "snippet": "Agentforce Observability は、Agentforce Studioに組み込まれた可視化・監視・最適化のための製品群です。エージェントのパフォーマンスをリアルタイムに ...",
+      "snippet_highlighted_words": [
+        "Agentforce Observability",
+        "Agentforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Observability は、Agentforce Studioに組み込まれた可視化・監視・最適化のための製品群です。エージェントのパフォーマンスをリアルタイムに ...",
+          "source_info_link": "https://zenn.dev/pacific_creator/articles/5813ac7a23732a",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX___-Wyv9Cqf9JrP8vpP_y-P_f7v8foP8-qP-Bwf9WsP82pv_2-v-z2P_W6f-Kxf-m0v8pov-93f9fs_92vP_o8v_M5P96vv_G4f8Snv9ot__t9v-gz__l8f-Uyf_b7P8FaHJIAAAAwklEQVR4Ac1SRRaEMAwdqBd3h_vfcl5SHLInG-Rr5ffJ8XzGGBckLpXWmhvawAZACEk84oBHJB4CHlg6wECAkiQeQ8MgoQ2YhgY0nkKDLCdxgQEFbVBiw4rE6wwKeLSBhglcWGOMador7mFD97PkQRB01-2osGHvwtRLWIENhyNMX_EcG45HmKqvhAA0Pr5OGFZe8QQD6uNGZOEB3kSvNwJFSuCNyPBGvF2j9LTf0wHuInbagvnWEPaNL2tYECD3S_MHmqgJrQ_ETWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3plbm4uZGV2L3BhY2lmaWNfY3JlYXRvci9hcnRpY2xlcy81ODEzYWM3YTIzNzMyYRIEGgIIABr5BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVBQgIEAAYACAAKjkKCmFnZW50Zm9yY2UVQaaMQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRV4x3dAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phUAAAAAGghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRU2SZg-KgoKA-OBrxUAAAAAKh8KBuOBqeOBhhUGfwY9GgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBUGf4Y9Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFfSqd0AyOGh0dHBzOi8vemVubi5kZXYvcGFjaWZpY19jcmVhdG9yL2FydGljbGVzLzU4MTNhYzdhMjM3MzJhOlY8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHk8L2I-5a6M5YWo44Ks44Kk44OJ772c44Ko44O844K444Kn44Oz44OI5ZOB6LOq44KS5pS55ZaEIC4uLkLaATxiPkFnZW50Zm9yY2UgT2JzZXJ2YWJpbGl0eTwvYj4g44Gv44CBPGI-QWdlbnRmb3JjZTwvYj4gU3R1ZGlv44Gr57WE44G_6L6844G-44KM44Gf5Y-v6KaW5YyW44O755uj6KaW44O75pyA6YGp5YyW44Gu44Gf44KB44Gu6KO95ZOB576k44Gn44GZ44CC44Ko44O844K444Kn44Oz44OI44Gu44OR44OV44Kp44O844Oe44Oz44K544KS44Oq44Ki44Or44K_44Kk44Og44GrJm5ic3A7Li4uSgPjga9KA-OBqEoD44KSIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3plbm4uZGV2L3BhY2lmaWNfY3JlYXRvci9hcnRpY2xlcy81ODEzYWM3YTIzNzMyYRIEGgIIABr5BRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVBQgIEAAYACAAKjkKCmFnZW50Zm9yY2UVQaaMQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRV4x3dAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phUAAAAAGghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRU2SZg-KgoKA-OBrxUAAAAAKh8KBuOBqeOBhhUGfwY9GgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBUGf4Y9Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFfSqd0AyOGh0dHBzOi8vemVubi5kZXYvcGFjaWZpY19jcmVhdG9yL2FydGljbGVzLzU4MTNhYzdhMjM3MzJhOlY8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHk8L2I-5a6M5YWo44Ks44Kk44OJ772c44Ko44O844K444Kn44Oz44OI5ZOB6LOq44KS5pS55ZaEIC4uLkLaATxiPkFnZW50Zm9yY2UgT2JzZXJ2YWJpbGl0eTwvYj4g44Gv44CBPGI-QWdlbnRmb3JjZTwvYj4gU3R1ZGlv44Gr57WE44G_6L6844G-44KM44Gf5Y-v6KaW5YyW44O755uj6KaW44O75pyA6YGp5YyW44Gu44Gf44KB44Gu6KO95ZOB576k44Gn44GZ44CC44Ko44O844K444Kn44Oz44OI44Gu44OR44OV44Kp44O844Oe44Oz44K544KS44Oq44Ki44Or44K_44Kk44Og44GrJm5ic3A7Li4uSgPjga9KA-OBqEoD44KSIgIQAUgAWABoAA",
+      "source": "Zenn"
+    },
+    {
+      "position": 3,
+      "title": "Agentforceオブザーバビリティ | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/observability/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.salesforce.com/jp/agentforce/observability/&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECCQQAQ&usg=AOvVaw0UKQ3b_qCoQWOqJBnxqIhU",
+      "displayed_link": "https://www.salesforce.com › agentforce › observability",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "snippet": "Agentforceオブザーバビリティは、AIエージェントに対する単一のミッションコントロールです。AIエージェントのパフォーマンスをほぼリアルタイムでモニタリング、分析、 ...",
+      "snippet_highlighted_words": [
+        "Agentforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce\nオブザーバビリティは、AIエージェントに対する単一のミッションコントロールです。AIエージェントのパフォーマンスをほぼリアルタイムでモニタリング、分析、 ...",
+          "source_info_link": "https://www.salesforce.com/jp/agentforce/observability/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9hZ2VudGZvcmNlL29ic2VydmFiaWxpdHkvEgQaAggAGpYGEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8AUICBAAGAAgACo5CgphZ2VudGZvcmNlFSpTTUAaBWFnZW50GgthZ2VudCBmb3JjZRoS44Ko44O844K444Kn44Oz44OIKhQKDW9ic2VydmFiaWxpdHkVED8VPyoKCgPjgagVAAAAACoKCgPjga8VAAAAACoNCgblrprnnYAVsBhcPSoKCgPjgagVAAAAACoXCgbnsr7luqYVl74TPRoIYWNjdXJhY3kqCgoD44KSFQAAAAAqPAoG5ris44KLFQAAAAAaCeOBr-OBi-OCixoG5ris5a6aGgboqIjmuKwaEuODouODi-OCv-ODquODs-OCsCoNCgbmjIfmqJkVAAAAACoKCgPjga8VAAAAACofCgbjganjgYYVvPR-PRoD5YuVGgbms6Lli5UaA-mBkyobCgboqK3oqIgVAAAAABoM44OH44K244Kk44OzKg0KBuOBmeOCixUynQ4_MjdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9hZ2VudGZvcmNlL29ic2VydmFiaWxpdHkvOlY8Yj5BZ2VudGZvcmNlPC9iPuOCquODluOCtuODvOODkOODk-ODquODhuOCoyB8IOOCu-ODvOODq-OCueODleOCqeODvOOCueODu-OCuOODo-ODkeODs0L2ATxiPkFnZW50Zm9yY2U8L2I-44Kq44OW44K244O844OQ44OT44Oq44OG44Kj44Gv44CBQUnjgqjjg7zjgrjjgqfjg7Pjg4jjgavlr77jgZnjgovljZjkuIDjga7jg5_jg4Pjgrfjg6fjg7PjgrPjg7Pjg4jjg63jg7zjg6vjgafjgZnjgIJBSeOCqOODvOOCuOOCp-ODs-ODiOOBruODkeODleOCqeODvOODnuODs-OCueOCkuOBu-OBvOODquOCouODq-OCv-OCpOODoOOBp-ODouODi-OCv-ODquODs-OCsOOAgeWIhuaekOOAgSZuYnNwOy4uLkoD44GvSgPjgahKA-OCkiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9hZ2VudGZvcmNlL29ic2VydmFiaWxpdHkvEgQaAggAGpYGEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8AUICBAAGAAgACo5CgphZ2VudGZvcmNlFSpTTUAaBWFnZW50GgthZ2VudCBmb3JjZRoS44Ko44O844K444Kn44Oz44OIKhQKDW9ic2VydmFiaWxpdHkVED8VPyoKCgPjgagVAAAAACoKCgPjga8VAAAAACoNCgblrprnnYAVsBhcPSoKCgPjgagVAAAAACoXCgbnsr7luqYVl74TPRoIYWNjdXJhY3kqCgoD44KSFQAAAAAqPAoG5ris44KLFQAAAAAaCeOBr-OBi-OCixoG5ris5a6aGgboqIjmuKwaEuODouODi-OCv-ODquODs-OCsCoNCgbmjIfmqJkVAAAAACoKCgPjga8VAAAAACofCgbjganjgYYVvPR-PRoD5YuVGgbms6Lli5UaA-mBkyobCgboqK3oqIgVAAAAABoM44OH44K244Kk44OzKg0KBuOBmeOCixUynQ4_MjdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9hZ2VudGZvcmNlL29ic2VydmFiaWxpdHkvOlY8Yj5BZ2VudGZvcmNlPC9iPuOCquODluOCtuODvOODkOODk-ODquODhuOCoyB8IOOCu-ODvOODq-OCueODleOCqeODvOOCueODu-OCuOODo-ODkeODs0L2ATxiPkFnZW50Zm9yY2U8L2I-44Kq44OW44K244O844OQ44OT44Oq44OG44Kj44Gv44CBQUnjgqjjg7zjgrjjgqfjg7Pjg4jjgavlr77jgZnjgovljZjkuIDjga7jg5_jg4Pjgrfjg6fjg7PjgrPjg7Pjg4jjg63jg7zjg6vjgafjgZnjgIJBSeOCqOODvOOCuOOCp-ODs-ODiOOBruODkeODleOCqeODvOODnuODs-OCueOCkuOBu-OBvOODquOCouODq-OCv-OCpOODoOOBp-ODouODi-OCv-ODquODs-OCsOOAgeWIhuaekOOAgSZuYnNwOy4uLkoD44GvSgPjgahKA-OCkiICEAFIAFgAaAA",
+      "source": "Salesforce"
+    },
+    {
+      "position": 4,
+      "title": "Agentforce Observability設定手順と拡張イベントログの使い方",
+      "link": "https://qiita.com/ubakichi_sr_mc_ai_06/items/a84bfa32260345cb3f29",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://qiita.com/ubakichi_sr_mc_ai_06/items/a84bfa32260345cb3f29&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECCIQAQ&usg=AOvVaw0RBgrwVU9EGCIZ1nl7BmGy",
+      "displayed_link": "https://qiita.com › 運用",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX____8_vri89rV78r-__2246RtzDpBwABFwQBHwgBLwwBVxQByzUNfyCBOwwCe24PS7cfn9uDH6bmA0VnC6LKz4p54z02t4JeR13HQ7cT2-_Kh3IiZ2XyJ1GXa8NBkySnp9uPx-u2N1WuD0l295aul3YyYizlEAAABOUlEQVR4Ab3SV5aDMBBE0SJK3QXtnLOB_W9x4Iw4ltOvr01-ZPBrSZplaYIv8qJ0XsS7ssjxQSHKQKXAq7wSRqTKX7bXxp6JFzWpalqdI1YZjaaT6SydL5aYGK1CZCVcb8otkM53ewAHI2UV3Z2nHQGktRdxpxwbIemTxwGUJHB2HOgFuAzT8RBhEWCgx_NsaC8I9o7UzawQjuZYGOn2ITgL6a-3rTHwKeZCyjkEuyHA9WAMHHDzpOyi4BKucSAnAC4Ksv8Ad2c9dcN2CClZCG6OVPSmk-Y0aW_oJY50NwQ16ceF6LQ1Rp0-nkqwdCYd4gdhORDrJosb4kPYGg_XPV5cjHZJEbTR9xLszUh_6ZbzZdeI0qx9LWolaSo6pNT6hlcHZwzMHfDB7UAvquJ5uOGL62653F3xY3_W-hbRhoxP_wAAAABJRU5ErkJggg.png",
+      "date": "2026/07/25",
+      "snippet": "Agentforce Observabilityは、Agent OptimizationとAgent Analyticsという2つの役割で構成されています。Agent Optimizationは、未解決のやり取りや ...",
+      "snippet_highlighted_words": [
+        "Agentforce Observability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce Observabilityは、Agent OptimizationとAgent Analyticsという2つの役割で構成されています。Agent Optimizationは、未解決のやり取りや ...",
+          "source_info_link": "https://qiita.com/ubakichi_sr_mc_ai_06/items/a84bfa32260345cb3f29",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX____8_vri89rV78r-__2246RtzDpBwABFwQBHwgBLwwBVxQByzUNfyCBOwwCe24PS7cfn9uDH6bmA0VnC6LKz4p54z02t4JeR13HQ7cT2-_Kh3IiZ2XyJ1GXa8NBkySnp9uPx-u2N1WuD0l295aul3YyYizlEAAABOUlEQVR4Ab3SV5aDMBBE0SJK3QXtnLOB_W9x4Iw4ltOvr01-ZPBrSZplaYIv8qJ0XsS7ssjxQSHKQKXAq7wSRqTKX7bXxp6JFzWpalqdI1YZjaaT6SydL5aYGK1CZCVcb8otkM53ewAHI2UV3Z2nHQGktRdxpxwbIemTxwGUJHB2HOgFuAzT8RBhEWCgx_NsaC8I9o7UzawQjuZYGOn2ITgL6a-3rTHwKeZCyjkEuyHA9WAMHHDzpOyi4BKucSAnAC4Ksv8Ad2c9dcN2CClZCG6OVPSmk-Y0aW_oJY50NwQ16ceF6LQ1Rp0-nkqwdCYd4gdhORDrJosb4kPYGg_XPV5cjHZJEbTR9xLszUh_6ZbzZdeI0qx9LWolaSo6pNT6hlcHZwzMHfDB7UAvquJ5uOGL62653F3xY3_W-hbRhoxP_wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkFodHRwczovL3FpaXRhLmNvbS91YmFraWNoaV9zcl9tY19haV8wNi9pdGVtcy9hODRiZmEzMjI2MDM0NWNiM2YyORIEGgIIABrdBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC5BQgIEAAYACAAKjkKCmFnZW50Zm9yY2UVlGSbQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRWPEnlAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phVE-tA9GghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRWgRIo-KgoKA-OBrxUAAAAAKh8KBuOBqeOBhhUAAAAAGgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBWjceY-Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFUCeLkAyQWh0dHBzOi8vcWlpdGEuY29tL3ViYWtpY2hpX3NyX21jX2FpXzA2L2l0ZW1zL2E4NGJmYTMyMjYwMzQ1Y2IzZjI5OlI8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHk8L2I-6Kit5a6a5omL6aCG44Go5ouh5by144Kk44OZ44Oz44OI44Ot44Kw44Gu5L2_44GE5pa5QrkBPGI-QWdlbnRmb3JjZSBPYnNlcnZhYmlsaXR5PC9iPuOBr-OAgUFnZW50IE9wdGltaXphdGlvbuOBqEFnZW50IEFuYWx5dGljc-OBqOOBhOOBhjLjgaTjga7lvbnlibLjgafmp4vmiJDjgZXjgozjgabjgYTjgb7jgZnjgIJBZ2VudCBPcHRpbWl6YXRpb27jga_jgIHmnKrop6Pmsbrjga7jgoTjgorlj5bjgorjgoQmbmJzcDsuLi5KA-OBr0oD44GoSgPjgpIiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkFodHRwczovL3FpaXRhLmNvbS91YmFraWNoaV9zcl9tY19haV8wNi9pdGVtcy9hODRiZmEzMjI2MDM0NWNiM2YyORIEGgIIABrdBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC5BQgIEAAYACAAKjkKCmFnZW50Zm9yY2UVlGSbQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRWPEnlAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phVE-tA9GghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRWgRIo-KgoKA-OBrxUAAAAAKh8KBuOBqeOBhhUAAAAAGgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBWjceY-Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFUCeLkAyQWh0dHBzOi8vcWlpdGEuY29tL3ViYWtpY2hpX3NyX21jX2FpXzA2L2l0ZW1zL2E4NGJmYTMyMjYwMzQ1Y2IzZjI5OlI8Yj5BZ2VudGZvcmNlIE9ic2VydmFiaWxpdHk8L2I-6Kit5a6a5omL6aCG44Go5ouh5by144Kk44OZ44Oz44OI44Ot44Kw44Gu5L2_44GE5pa5QrkBPGI-QWdlbnRmb3JjZSBPYnNlcnZhYmlsaXR5PC9iPuOBr-OAgUFnZW50IE9wdGltaXphdGlvbuOBqEFnZW50IEFuYWx5dGljc-OBqOOBhOOBhjLjgaTjga7lvbnlibLjgafmp4vmiJDjgZXjgozjgabjgYTjgb7jgZnjgIJBZ2VudCBPcHRpbWl6YXRpb27jga_jgIHmnKrop6Pmsbrjga7jgoTjgorlj5bjgorjgoQmbmJzcDsuLi5KA-OBr0oD44GoSgPjgpIiAhABSABYAGgA",
+      "source": "Qiita"
+    },
+    {
+      "position": 5,
+      "title": "【第505回】 Agentforce ： 2026 年 4 月 新機能リリース ハイライト",
+      "link": "https://note.com/nobuyukiwatanabe/n/nca23df78dd07",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://note.com/nobuyukiwatanabe/n/nca23df78dd07&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECCUQAQ&usg=AOvVaw2BUMv1KrpZ424kauS4N8w7",
+      "displayed_link": "20 件以上の高評価",
+      "date": "7 か月前",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+      "snippet": "さらに、エージェントの品質やリスクを評価するための 新しい指標（メトリクス）が追加されています。 ... Observability の拡張で挙動の可視化と改善精度が ...",
+      "snippet_highlighted_words": [
+        "する",
+        "指標",
+        "Observability",
+        "精度"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "さらに、エージェントの品質やリスクを評価するための 新しい指標（メトリクス）が追加されています。 ... Observability の拡張で挙動の可視化と改善精度が ...",
+          "source_info_link": "https://note.com/nobuyukiwatanabe/n/nca23df78dd07",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL25vdGUuY29tL25vYnV5dWtpd2F0YW5hYmUvbi9uY2EyM2RmNzhkZDA3EgQaAggAGo0GEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRWkE1hAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FTEihj8qCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFVl50z4aCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixUAAAAAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFcdnKz4qCgoD44GvFQAAAAAqHwoG44Gp44GGFQAAAAAaA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFTPNwj4aDOODh-OCtuOCpOODsyoNCgbjgZnjgosVjAuCPzIxaHR0cHM6Ly9ub3RlLmNvbS9ub2J1eXVraXdhdGFuYWJlL24vbmNhMjNkZjc4ZGQwNzpV44CQ56ysNTA15Zue44CRIDxiPkFnZW50Zm9yY2U8L2I-IO-8miAyMDI2IOW5tCA0IOaciCDmlrDmqZ_og73jg6rjg6rjg7zjgrkg44OP44KkIC4uLkL2AeOBleOCieOBq-OAgeOCqOODvOOCuOOCp-ODs-ODiOOBruWTgeizquOChOODquOCueOCr-OCkuipleS-oTxiPuOBmeOCizwvYj7jgZ_jgoHjga4g5paw44GX44GEPGI-5oyH5qiZPC9iPu-8iOODoeODiOODquOCr-OCue-8ieOBjOi_veWKoOOBleOCjOOBpuOBhOOBvuOBmeOAgiAuLi4gPGI-T2JzZXJ2YWJpbGl0eTwvYj4g44Gu5ouh5by144Gn5oyZ5YuV44Gu5Y-v6KaW5YyW44Go5pS55ZaEPGI-57K-5bqmPC9iPuOBjCZuYnNwOy4uLkoD44KSSgPjgahKA-OBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL25vdGUuY29tL25vYnV5dWtpd2F0YW5hYmUvbi9uY2EyM2RmNzhkZDA3EgQaAggAGo0GEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRWkE1hAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FTEihj8qCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFVl50z4aCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixUAAAAAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFcdnKz4qCgoD44GvFQAAAAAqHwoG44Gp44GGFQAAAAAaA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFTPNwj4aDOODh-OCtuOCpOODsyoNCgbjgZnjgosVjAuCPzIxaHR0cHM6Ly9ub3RlLmNvbS9ub2J1eXVraXdhdGFuYWJlL24vbmNhMjNkZjc4ZGQwNzpV44CQ56ysNTA15Zue44CRIDxiPkFnZW50Zm9yY2U8L2I-IO-8miAyMDI2IOW5tCA0IOaciCDmlrDmqZ_og73jg6rjg6rjg7zjgrkg44OP44KkIC4uLkL2AeOBleOCieOBq-OAgeOCqOODvOOCuOOCp-ODs-ODiOOBruWTgeizquOChOODquOCueOCr-OCkuipleS-oTxiPuOBmeOCizwvYj7jgZ_jgoHjga4g5paw44GX44GEPGI-5oyH5qiZPC9iPu-8iOODoeODiOODquOCr-OCue-8ieOBjOi_veWKoOOBleOCjOOBpuOBhOOBvuOBmeOAgiAuLi4gPGI-T2JzZXJ2YWJpbGl0eTwvYj4g44Gu5ouh5by144Gn5oyZ5YuV44Gu5Y-v6KaW5YyW44Go5pS55ZaEPGI-57K-5bqmPC9iPuOBjCZuYnNwOy4uLkoD44KSSgPjgahKA-OBryICEAFIAFgAaAA",
+      "source": "note · Nobuyuki Watanabe"
+    },
+    {
+      "position": 6,
+      "title": "Salesforce MVP 鈴木貞弘の「Agentforce 匠指南」シリーズ 第 ...",
+      "link": "https://www.ntt-tx.co.jp/column/takumi_s_blog/251030/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.ntt-tx.co.jp/column/takumi_s_blog/251030/&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECDYQAQ&usg=AOvVaw1CfjUJdiNZivZLC5jamuLR",
+      "displayed_link": "https://www.ntt-tx.co.jp › column › takumi_s_blog",
+      "favicon": "https://serpapi.com/searches/6b2e1bac4a99b737b817df5c/images/7-XL5IqvZjGApS3V_wWE8pZOYrYBPIYj0xABgjiF7Lc.png",
+      "date": "2025/10/30",
+      "snippet": "本記事では、長年のSalesforceエコシステムでの経験と、最新のAI技術への取り組みを通じ、新しいブログシリーズ「Agentforce 匠指南」を始めます。",
+      "snippet_highlighted_words": [
+        "Agentforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "本記事では、長年のSalesforceエコシステムでの経験と、最新のAI技術への取り組みを通じ、新しいブログシリーズ「Agentforce 匠指南」を始めます。",
+          "source_info_link": "https://www.ntt-tx.co.jp/column/takumi_s_blog/251030/",
+          "icon": "https://serpapi.com/searches/6b2e1bac4a99b737b817df5c/images/7-XL5IqvZjGApS3V_wWE8huHsLtP7ftiF6eM8xIxPIMf0FZ5_RIlEq_LdpyyT86h.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5udHQtdHguY28uanAvY29sdW1uL3Rha3VtaV9zX2Jsb2cvMjUxMDMwLxIEGgIIABriBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC-BQgIEAAYACAAKjkKCmFnZW50Zm9yY2UV_mldQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRUAAAAAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phUbQbM9GghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRUAAAAAKgoKA-OBrxUAAAAAKh8KBuOBqeOBhhWJnpU-GgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBUbzGc_Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFewJ7j8yNWh0dHBzOi8vd3d3Lm50dC10eC5jby5qcC9jb2x1bW4vdGFrdW1pX3NfYmxvZy8yNTEwMzAvOlNTYWxlc2ZvcmNlIE1WUCDpiLTmnKjosp7lvJjjga7jgIw8Yj5BZ2VudGZvcmNlPC9iPiDljKDmjIfljZfjgI3jgrfjg6rjg7zjgrog56ysIC4uLkLJAeacrOiomOS6i-OBp-OBr-OAgemVt-W5tOOBrlNhbGVzZm9yY2XjgqjjgrPjgrfjgrnjg4bjg6Djgafjga7ntYzpqJPjgajjgIHmnIDmlrDjga5BSeaKgOihk-OBuOOBruWPluOCiue1hOOBv-OCkumAmuOBmOOAgeaWsOOBl-OBhOODluODreOCsOOCt-ODquODvOOCuuOAjDxiPkFnZW50Zm9yY2U8L2I-IOWMoOaMh-WNl-OAjeOCkuWni-OCgeOBvuOBmeOAgkoD44GvSgPjgahKA-OCkiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3d3dy5udHQtdHguY28uanAvY29sdW1uL3Rha3VtaV9zX2Jsb2cvMjUxMDMwLxIEGgIIABriBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC-BQgIEAAYACAAKjkKCmFnZW50Zm9yY2UV_mldQBoFYWdlbnQaC2FnZW50IGZvcmNlGhLjgqjjg7zjgrjjgqfjg7Pjg4gqFAoNb2JzZXJ2YWJpbGl0eRUAAAAAKgoKA-OBqBUAAAAAKgoKA-OBrxUAAAAAKg0KBuWumuedgBUAAAAAKgoKA-OBqBUAAAAAKhcKBueyvuW6phUbQbM9GghhY2N1cmFjeSoKCgPjgpIVAAAAACo8CgbmuKzjgosVAAAAABoJ44Gv44GL44KLGgbmuKzlrpoaBuioiOa4rBoS44Oi44OL44K_44Oq44Oz44KwKg0KBuaMh-aomRUAAAAAKgoKA-OBrxUAAAAAKh8KBuOBqeOBhhWJnpU-GgPli5UaBuazouWLlRoD6YGTKhsKBuioreioiBUbzGc_Ggzjg4fjgrbjgqTjg7MqDQoG44GZ44KLFewJ7j8yNWh0dHBzOi8vd3d3Lm50dC10eC5jby5qcC9jb2x1bW4vdGFrdW1pX3NfYmxvZy8yNTEwMzAvOlNTYWxlc2ZvcmNlIE1WUCDpiLTmnKjosp7lvJjjga7jgIw8Yj5BZ2VudGZvcmNlPC9iPiDljKDmjIfljZfjgI3jgrfjg6rjg7zjgrog56ysIC4uLkLJAeacrOiomOS6i-OBp-OBr-OAgemVt-W5tOOBrlNhbGVzZm9yY2XjgqjjgrPjgrfjgrnjg4bjg6Djgafjga7ntYzpqJPjgajjgIHmnIDmlrDjga5BSeaKgOihk-OBuOOBruWPluOCiue1hOOBv-OCkumAmuOBmOOAgeaWsOOBl-OBhOODluODreOCsOOCt-ODquODvOOCuuOAjDxiPkFnZW50Zm9yY2U8L2I-IOWMoOaMh-WNl-OAjeOCkuWni-OCgeOBvuOBmeOAgkoD44GvSgPjgahKA-OCkiICEAFIAFgAaAA",
+      "source": "NTTテクノクロス株式会社"
+    },
+    {
+      "position": 7,
+      "title": "エージェントのオブザーバビリティ | Google Cloud Observability",
+      "link": "https://docs.cloud.google.com/stackdriver/docs/observability/agent-observability?hl=ja",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://docs.cloud.google.com/stackdriver/docs/observability/agent-observability%3Fhl%3Dja&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECDoQAQ&usg=AOvVaw0zTHU5KyRD3fWvNA8KLDfR",
+      "displayed_link": "https://docs.cloud.google.com › agent-observability",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABpklEQVR4AWJwLwCUVw8LtUUBGMevNby2h5fZtu2eI7smGeMzyy-Q7XqExrlR9mp_cbX7jjIG_4ON9dvefhfa9QCnXc2foLMDOZA-5WY1qnwLOUzDPEM3wBCsQgL0VXEqkO2RvrCOgeDpMRSQNSOc8xYnjQKVFRt17QEOHcJvNeaSt7iTU95iKwUJZr8zsK3FkcYd7EcW0969UC-PaZgnYVILznpBrDwb9U_MF3zdWNa8FQi_N7ofWOs6N9gjAg5zUNpaABudd4613voQzSt5aEOBEPQFBZWBfioJA0vXAmZydOkrA4UxcXDBFABLBoFpjMHYxYOwJxxEC1UyKEgaae89dGBsT0sYugPi6tOFqdCPFOFoFbtNMFC8GiS3gNFhcALGMxB5nBdID-li67O-MwCHCWhKL5qt1js76LfqKEezusAvLFyRvAVT9tRB8lWaLmP49qwPEL9rw4RZbeixTOvdhGvOGgYxpswDECl7NEmx04PS60oCRfedx0ApxkEjMRmUUrASFXAKcKHE4Dc-Lhhl8ESz2qAMFs4JbyGRvQc5eIbdXnAbNGUsQJt7QJ8AAAAASUVORK5CYII.png",
+      "snippet": "AI エージェントは非決定的で複雑なため、パフォーマンス、安全性、信頼性を理解、デバッグ、評価、改善するには、オブザーバビリティが不可欠です。 エージェントの ...",
+      "snippet_highlighted_words": [
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI エージェントは非決定的で複雑なため、パフォーマンス、安全性、信頼性を理解、デバッグ、評価、改善するには、オブザーバビリティが不可欠です。 エージェントの ...",
+          "source_info_link": "https://docs.cloud.google.com/stackdriver/docs/observability/agent-observability?hl=ja",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABpklEQVR4AWJwLwCUVw8LtUUBGMevNby2h5fZtu2eI7smGeMzyy-Q7XqExrlR9mp_cbX7jjIG_4ON9dvefhfa9QCnXc2foLMDOZA-5WY1qnwLOUzDPEM3wBCsQgL0VXEqkO2RvrCOgeDpMRSQNSOc8xYnjQKVFRt17QEOHcJvNeaSt7iTU95iKwUJZr8zsK3FkcYd7EcW0969UC-PaZgnYVILznpBrDwb9U_MF3zdWNa8FQi_N7ofWOs6N9gjAg5zUNpaABudd4613voQzSt5aEOBEPQFBZWBfioJA0vXAmZydOkrA4UxcXDBFABLBoFpjMHYxYOwJxxEC1UyKEgaae89dGBsT0sYugPi6tOFqdCPFOFoFbtNMFC8GiS3gNFhcALGMxB5nBdID-li67O-MwCHCWhKL5qt1js76LfqKEezusAvLFyRvAVT9tRB8lWaLmP49qwPEL9rw4RZbeixTOvdhGvOGgYxpswDECl7NEmx04PS60oCRfedx0ApxkEjMRmUUrASFXAKcKHE4Dc-Lhhl8ESz2qAMFs4JbyGRvQc5eIbdXnAbNGUsQJt7QJ8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClZodHRwczovL2RvY3MuY2xvdWQuZ29vZ2xlLmNvbS9zdGFja2RyaXZlci9kb2NzL29ic2VydmFiaWxpdHkvYWdlbnQtb2JzZXJ2YWJpbGl0eT9obD1qYRIEGgIIABqOBhICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOgFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5Fbu9FUAqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFQAAAAAaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixUAAAAAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFYsQyj4qCgoD44GvFQAAAAAqHwoG44Gp44GGFQAAAAAaA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFQAAAAAaDOODh-OCtuOCpOODsyoNCgbjgZnjgosVyWKsPzJWaHR0cHM6Ly9kb2NzLmNsb3VkLmdvb2dsZS5jb20vc3RhY2tkcml2ZXIvZG9jcy9vYnNlcnZhYmlsaXR5L2FnZW50LW9ic2VydmFiaWxpdHk_aGw9amE6MOOCqOODvOOCuOOCp-ODs-ODiOOBruOCquODluOCtuODvOODkOODk-ODquODhuOCo0L1AUFJIOOCqOODvOOCuOOCp-ODs-ODiOOBr-mdnuaxuuWumueahOOBp-ikh-mbkeOBquOBn-OCgeOAgeODkeODleOCqeODvOODnuODs-OCueOAgeWuieWFqOaAp-OAgeS_oemgvOaAp-OCkueQhuino-OAgeODh-ODkOODg-OCsOOAgeipleS-oeOAgeaUueWWhDxiPuOBmeOCizwvYj7jgavjga_jgIHjgqrjg5bjgrbjg7zjg5Djg5Pjg6rjg4bjgqPjgYzkuI3lj6_mrKDjgafjgZnjgIIg44Ko44O844K444Kn44Oz44OI44GuJm5ic3A7Li4uSgPjgpJKA-OBqEoD44GvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClZodHRwczovL2RvY3MuY2xvdWQuZ29vZ2xlLmNvbS9zdGFja2RyaXZlci9kb2NzL29ic2VydmFiaWxpdHkvYWdlbnQtb2JzZXJ2YWJpbGl0eT9obD1qYRIEGgIIABqOBhICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOgFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5Fbu9FUAqCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFQAAAAAaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixUAAAAAGgnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFYsQyj4qCgoD44GvFQAAAAAqHwoG44Gp44GGFQAAAAAaA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFQAAAAAaDOODh-OCtuOCpOODsyoNCgbjgZnjgosVyWKsPzJWaHR0cHM6Ly9kb2NzLmNsb3VkLmdvb2dsZS5jb20vc3RhY2tkcml2ZXIvZG9jcy9vYnNlcnZhYmlsaXR5L2FnZW50LW9ic2VydmFiaWxpdHk_aGw9amE6MOOCqOODvOOCuOOCp-ODs-ODiOOBruOCquODluOCtuODvOODkOODk-ODquODhuOCo0L1AUFJIOOCqOODvOOCuOOCp-ODs-ODiOOBr-mdnuaxuuWumueahOOBp-ikh-mbkeOBquOBn-OCgeOAgeODkeODleOCqeODvOODnuODs-OCueOAgeWuieWFqOaAp-OAgeS_oemgvOaAp-OCkueQhuino-OAgeODh-ODkOODg-OCsOOAgeipleS-oeOAgeaUueWWhDxiPuOBmeOCizwvYj7jgavjga_jgIHjgqrjg5bjgrbjg7zjg5Djg5Pjg6rjg4bjgqPjgYzkuI3lj6_mrKDjgafjgZnjgIIg44Ko44O844K444Kn44Oz44OI44GuJm5ic3A7Li4uSgPjgpJKA-OBqEoD44GvIgIQAUgAWABoAA",
+      "source": "Google Cloud Documentation"
+    },
+    {
+      "position": 8,
+      "title": "AIオブザーバビリティ：本番環境AIにおける信頼と制御",
+      "link": "https://www.snowflake.com/ja/artificial-intelligence/observability/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.snowflake.com/ja/artificial-intelligence/observability/&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECDUQAQ&usg=AOvVaw0WuSXlGfUAAQUYlPBZDNBa",
+      "displayed_link": "https://www.snowflake.com › observability",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX___-x3_Xu-P2N0vEAruY8uul7zO8bs-crtuiCz_DI6fj4_f4Aq-UAsOZnxu31-_5Zwezi8_ug2fPY7_rC5vdOvus853rZAAAAp0lEQVR4AbSSBQJFERRER47mhf0v9Xd3ag5u4v9FSECK20xpAxitbkJLBzjaK-BNOMJg_CmLibmULSwlM8VTKjJJt4Ek84VW0ec9zP70XW22AkPTDVgNA1Btq_s_NfOIFcY0YYUwZur9z7FkZjcDIaUAzC4zl-PXUye1mJIQaVr9wz4Bj-Hjbx8r9NiUEyfwlhP27uPRfY8d_yhkD4L9IE3eT7DlqAkAQ5cKP7QpAw4AAAAASUVORK5CYII.png",
+      "snippet": "AIオブザーバビリティ（AI可観測性）とは、LLMやAIエージェントの挙動を追跡・評価し、出力品質やコスト、安全性を可視化する仕組みです。本ガイドでは、監視との ...",
+      "snippet_highlighted_words": [
+        "する"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIオブザーバビリティ（AI可観測性）とは、LLMやAIエージェントの挙動を追跡・評価し、出力品質やコスト、安全性を可視化する\n仕組みです。本ガイドでは、監視との ...",
+          "source_info_link": "https://www.snowflake.com/ja/artificial-intelligence/observability/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX___-x3_Xu-P2N0vEAruY8uul7zO8bs-crtuiCz_DI6fj4_f4Aq-UAsOZnxu31-_5Zwezi8_ug2fPY7_rC5vdOvus853rZAAAAp0lEQVR4AbSSBQJFERRER47mhf0v9Xd3ag5u4v9FSECK20xpAxitbkJLBzjaK-BNOMJg_CmLibmULSwlM8VTKjJJt4Ek84VW0ec9zP70XW22AkPTDVgNA1Btq_s_NfOIFcY0YYUwZur9z7FkZjcDIaUAzC4zl-PXUye1mJIQaVr9wz4Bj-Hjbx8r9NiUEyfwlhP27uPRfY8d_yhkD4L9IE3eT7DlqAkAQ5cKP7QpAw4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL3d3dy5zbm93Zmxha2UuY29tL2phL2FydGlmaWNpYWwtaW50ZWxsaWdlbmNlL29ic2VydmFiaWxpdHkvEgQaAggAGosGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOcFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FQ2sBj8qCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFYLzHDwaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixULQ3A9Ggnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFVurST4qCgoD44GvFQAAAAAqHwoG44Gp44GGFbulgD4aA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFVurST4aDOODh-OCtuOCpOODsyoNCgbjgZnjgosVWIyqPzJDaHR0cHM6Ly93d3cuc25vd2ZsYWtlLmNvbS9qYS9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9vYnNlcnZhYmlsaXR5LzpJQUnjgqrjg5bjgrbjg7zjg5Djg5Pjg6rjg4bjgqPvvJrmnKznlarnkrDlooNBSeOBq-OBiuOBkeOCi-S_oemgvOOBqOWItuW-oULuAUFJ44Kq44OW44K244O844OQ44OT44Oq44OG44Kj77yIQUnlj6_oprPmuKzmgKfvvInjgajjga_jgIFMTE3jgoRBSeOCqOODvOOCuOOCp-ODs-ODiOOBruaMmeWLleOCkui_vei3oeODu-ipleS-oeOBl-OAgeWHuuWKm-WTgeizquOChOOCs-OCueODiOOAgeWuieWFqOaAp-OCkuWPr-imluWMljxiPuOBmeOCizwvYj7ku5XntYTjgb_jgafjgZnjgILmnKzjgqzjgqTjg4njgafjga_jgIHnm6Poppbjgajjga4mbmJzcDsuLi5KA-OBr0oD44GoSgPjgpIiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkNodHRwczovL3d3dy5zbm93Zmxha2UuY29tL2phL2FydGlmaWNpYWwtaW50ZWxsaWdlbmNlL29ic2VydmFiaWxpdHkvEgQaAggAGosGEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOcFCAgQABgAIAAqOQoKYWdlbnRmb3JjZRUAAAAAGgVhZ2VudBoLYWdlbnQgZm9yY2UaEuOCqOODvOOCuOOCp-ODs-ODiCoUCg1vYnNlcnZhYmlsaXR5FQ2sBj8qCgoD44GoFQAAAAAqCgoD44GvFQAAAAAqDQoG5a6a552AFQAAAAAqCgoD44GoFQAAAAAqFwoG57K-5bqmFYLzHDwaCGFjY3VyYWN5KgoKA-OCkhUAAAAAKjwKBua4rOOCixULQ3A9Ggnjga_jgYvjgosaBua4rOWumhoG6KiI5risGhLjg6Ljg4vjgr_jg6rjg7PjgrAqDQoG5oyH5qiZFVurST4qCgoD44GvFQAAAAAqHwoG44Gp44GGFbulgD4aA-WLlRoG5rOi5YuVGgPpgZMqGwoG6Kit6KiIFVurST4aDOODh-OCtuOCpOODsyoNCgbjgZnjgosVWIyqPzJDaHR0cHM6Ly93d3cuc25vd2ZsYWtlLmNvbS9qYS9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9vYnNlcnZhYmlsaXR5LzpJQUnjgqrjg5bjgrbjg7zjg5Djg5Pjg6rjg4bjgqPvvJrmnKznlarnkrDlooNBSeOBq-OBiuOBkeOCi-S_oemgvOOBqOWItuW-oULuAUFJ44Kq44OW44K244O844OQ44OT44Oq44OG44Kj77yIQUnlj6_oprPmuKzmgKfvvInjgajjga_jgIFMTE3jgoRBSeOCqOODvOOCuOOCp-ODs-ODiOOBruaMmeWLleOCkui_vei3oeODu-ipleS-oeOBl-OAgeWHuuWKm-WTgeizquOChOOCs-OCueODiOOAgeWuieWFqOaAp-OCkuWPr-imluWMljxiPuOBmeOCizwvYj7ku5XntYTjgb_jgafjgZnjgILmnKzjgqzjgqTjg4njgafjga_jgIHnm6Poppbjgajjga4mbmJzcDsuLi5KA-OBr0oD44GoSgPjgpIiAhABSABYAGgA",
+      "source": "Snowflake"
+    },
+    {
+      "position": 9,
+      "title": "エージェント型オブザーバビリティが作業方法と重要な指標に ...",
+      "link": "https://www.splunk.com/ja_jp/blog/cto-stack/how-agentic-ai-is-transforming-observability.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.splunk.com/ja_jp/blog/cto-stack/how-agentic-ai-is-transforming-observability.html&sa=U&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQFnoECDQQAQ&usg=AOvVaw2_D32m7WROIa3AEVkEKchU",
+      "displayed_link": "https://www.splunk.com › ja_jp › blog › cto-stack › ho...",
+      "favicon": "https://serpapi.com/searches/6b2e1bac4a99b737b817df5c/images/7-XL5IqvZjGApS3V_wWE8n2ZnzZQ4jJFW-sWdD2sX_w.png",
+      "date": "2026/04/13",
+      "snippet": "テレメトリをビジネス成果に結び付けるための実践的な手順と、オブザーバビリティの新たな波の意義が稼働率にとどまらない理由をご紹介します。",
+      "about_this_result": {
+        "source": {
+          "description": "テレメトリをビジネス成果に結び付けるための実践的な手順と、オブザーバビリティの新たな波の意義が稼働率にとどまらない理由をご紹介します。",
+          "source_info_link": "https://www.splunk.com/ja_jp/blog/cto-stack/how-agentic-ai-is-transforming-observability.html",
+          "icon": "https://serpapi.com/searches/6b2e1bac4a99b737b817df5c/images/7-XL5IqvZjGApS3V_wWE8mbgEjFKRC8NOduToamRFvgED0sHEWA4dguEZZeMKoV1.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cl1odHRwczovL3d3dy5zcGx1bmsuY29tL2phX2pwL2Jsb2cvY3RvLXN0YWNrL2hvdy1hZ2VudGljLWFpLWlzLXRyYW5zZm9ybWluZy1vYnNlcnZhYmlsaXR5Lmh0bWwSBBoCCAAalgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8gUICBAAGAAgACo5CgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GgthZ2VudCBmb3JjZRoS44Ko44O844K444Kn44Oz44OIKhQKDW9ic2VydmFiaWxpdHkVHeoFPyoKCgPjgagVAAAAACoKCgPjga8VAAAAACoNCgblrprnnYAVAAAAACoKCgPjgagVAAAAACoXCgbnsr7luqYVAAAAABoIYWNjdXJhY3kqCgoD44KSFQAAAAAqPAoG5ris44KLFQAAAAAaCeOBr-OBi-OCixoG5ris5a6aGgboqIjmuKwaEuODouODi-OCv-ODquODs-OCsCoNCgbmjIfmqJkVTwoVQCoKCgPjga8VAAAAACofCgbjganjgYYVfdcRPhoD5YuVGgbms6Lli5UaA-mBkyobCgboqK3oqIgVIDDIPRoM44OH44K244Kk44OzKg0KBuOBmeOCixXEwQVAMl1odHRwczovL3d3dy5zcGx1bmsuY29tL2phX2pwL2Jsb2cvY3RvLXN0YWNrL2hvdy1hZ2VudGljLWFpLWlzLXRyYW5zZm9ybWluZy1vYnNlcnZhYmlsaXR5Lmh0bWw6X-OCqOODvOOCuOOCp-ODs-ODiOWei-OCquODluOCtuODvOODkOODk-ODquODhuOCo-OBjOS9nOalreaWueazleOBqOmHjeimgeOBqjxiPuaMh-aomTwvYj7jgasgLi4uQskB44OG44Os44Oh44OI44Oq44KS44OT44K444ON44K55oiQ5p6c44Gr57WQ44Gz5LuY44GR44KL44Gf44KB44Gu5a6f6Le155qE44Gq5omL6aCG44Go44CB44Kq44OW44K244O844OQ44OT44Oq44OG44Kj44Gu5paw44Gf44Gq5rOi44Gu5oSP576p44GM56i85YON546H44Gr44Go44Gp44G-44KJ44Gq44GE55CG55Sx44KS44GU57S55LuL44GX44G-44GZ44CCSgPjgpJKA-OBqEoD44GvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cl1odHRwczovL3d3dy5zcGx1bmsuY29tL2phX2pwL2Jsb2cvY3RvLXN0YWNrL2hvdy1hZ2VudGljLWFpLWlzLXRyYW5zZm9ybWluZy1vYnNlcnZhYmlsaXR5Lmh0bWwSBBoCCAAalgYSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8gUICBAAGAAgACo5CgphZ2VudGZvcmNlFQAAAAAaBWFnZW50GgthZ2VudCBmb3JjZRoS44Ko44O844K444Kn44Oz44OIKhQKDW9ic2VydmFiaWxpdHkVHeoFPyoKCgPjgagVAAAAACoKCgPjga8VAAAAACoNCgblrprnnYAVAAAAACoKCgPjgagVAAAAACoXCgbnsr7luqYVAAAAABoIYWNjdXJhY3kqCgoD44KSFQAAAAAqPAoG5ris44KLFQAAAAAaCeOBr-OBi-OCixoG5ris5a6aGgboqIjmuKwaEuODouODi-OCv-ODquODs-OCsCoNCgbmjIfmqJkVTwoVQCoKCgPjga8VAAAAACofCgbjganjgYYVfdcRPhoD5YuVGgbms6Lli5UaA-mBkyobCgboqK3oqIgVIDDIPRoM44OH44K244Kk44OzKg0KBuOBmeOCixXEwQVAMl1odHRwczovL3d3dy5zcGx1bmsuY29tL2phX2pwL2Jsb2cvY3RvLXN0YWNrL2hvdy1hZ2VudGljLWFpLWlzLXRyYW5zZm9ybWluZy1vYnNlcnZhYmlsaXR5Lmh0bWw6X-OCqOODvOOCuOOCp-ODs-ODiOWei-OCquODluOCtuODvOODkOODk-ODquODhuOCo-OBjOS9nOalreaWueazleOBqOmHjeimgeOBqjxiPuaMh-aomTwvYj7jgasgLi4uQskB44OG44Os44Oh44OI44Oq44KS44OT44K444ON44K55oiQ5p6c44Gr57WQ44Gz5LuY44GR44KL44Gf44KB44Gu5a6f6Le155qE44Gq5omL6aCG44Go44CB44Kq44OW44K244O844OQ44OT44Oq44OG44Kj44Gu5paw44Gf44Gq5rOi44Gu5oSP576p44GM56i85YON546H44Gr44Go44Gp44G-44KJ44Gq44GE55CG55Sx44KS44GU57S55LuL44GX44G-44GZ44CCSgPjgpJKA-OBqEoD44GvIgIQAUgAWABoAA",
+      "source": "Splunk"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDip7ZuMzH51p7xfk67NlPBpYx1Wdw:1798183864306&ei=uBsua9mbEpyzkvQPze-hoAw&start=10&sa=N&sstk=AYl2yk91abwW_HeId41SBS7lMzdxqPniGCfcYS06qd4CGpXs50a1zWRFiNwpvkqZFcR-9QoWk9nvJcQOD8dmJOdp9oOPWmQ8P04ZGw&ved=2ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQ8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&start=10"
+  }
+}

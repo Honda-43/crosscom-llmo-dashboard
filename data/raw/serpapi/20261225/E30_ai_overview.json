@@ -1,0 +1,258 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e7521fa2cf78c6355c5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/yTOp4EgYMezP_83OoNB4ybimS7lfAlbxVwIzvN-J-F8/6b2e1e7521fa2cf78c6355c5.json",
+    "markdown_endpoint": "https://serpapi.com/searches/yTOp4EgYMezP_83OoNB4ybimS7lfAlbxVwIzvN-J-F8/6b2e1e7521fa2cf78c6355c5.md",
+    "created_at": "2026-12-25 07:42:45 UTC",
+    "processed_at": "2026-12-25 07:42:45 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&sourceid=chrome&gl=jp&yv=3&cs=0&ei=dR4ua93jApOvqtsPx5yhsAo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&mlro=0a7c8jg3QJ8QvzMNeQmlJDoWQCVluPha5CFulTTdlJmIiHHdtXY6grM3NmWZGlfiZZR21S9S8VlRz_ogANXY9MhIoh8HMFtulfeZKYoxgosYJkro-0GT4-dSVJ6e2DUtESaoeBVR3mZVFzOEVWlF5Wm_4npW1NSeCwtw3InR1bC1z0Q&mlros=VcRzM48AWoY&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQ54gQ&vet=10ahUKEwid8vXBh-6YAxWTl2oFHUdOCKYQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/yTOp4EgYMezP_83OoNB4ybimS7lfAlbxVwIzvN-J-F8/6b2e1e7521fa2cf78c6355c5.html",
+    "total_time_taken": 5.43
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "tim-r3icjVLLctowFF30P7qTNgngF0RmRtORjF0egcRAcMyGcWxhO5ERsQQOLPstXfVj-gH9mpoQOll25t7RmXPPPfdKox8_eb55-fNFy5Taym6rVVVVMxUi5awZi6IVycMmbq0Fl2WcfZNiV8YMx1kpCtYUTzDj-DmCZzpPPgowrdktPOyxCWOJNchynEytXWSbz2R7t39V8v6tfcgkEfDdH6_WheoWUcKvV3nSpcZQHZLrVU2ILkvgK3bzjVQs31zNy51UV7fRgZXANQHSAUEX4AHXA9QBtkcGF44C1wKUnuLM2GdgAFSDm1MTsoDbPvHU-GRZd5FTnBnkALcDkA1oPQQBQgDqXQztD0Av4FRqA6IBWjvbwO4BYnza8Qz-iTsnMULv4Gyof9rw40Kw4KXAWnQTo-fU9IfI3x_HE-YXfNgTge8s-O4-i9qOt-PzecKHxSDv9xP1GHbScmxOimD5na_z5XJq6DN7hhZ8elyJlEweQ3ucDUSG-mNP7fiaLUeheEuFDIcvpWho3-dWI5kthh1m9B6UO4sEo4upWSwX3vHOXQTcawfFytpsA30yY06lKnOwmepPjn7U_PelJV7E0-PYQiQQISzKGDuEWPVonwSERoRWZJlSMiJ0-lqft4SSJ0GJ3w-J30vrFMQnUMbRisk9ttaWgSIrsdAN0lFswiJVhy22NSg3JdZhHCmWivKAJYvq_9rQNR3uWVK_XPYwcqs8QftHmjU6IXkL5twQXv8huXNGod-2Ur9WKqz_l7TZzH_FJaunJatI_X5pfs3_AoKn_rw"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Einstein Trust Layerは、Salesforceの生成AI（EinsteinやAgentforce、TableauのAIなど）を利用する際、顧客データの保護・安全対策・監査ログをまとめて担うセキュリティ／ガバナンス基盤です。AIに任せる範囲と人が承認すべき場面は、原則として [ハイライトの開始] 「実行結果を取り消せるか（可逆性）」「外部・顧客への影響度」「機密性・例外処理の有無」 [ハイライトの終了] で切り分けます。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「実行結果を取り消せるか（可逆性）」「外部・顧客への影響度」「機密性・例外処理の有無」 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Einstein Trust Layerで押さえておくべき仕組みと注意点"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "主な保護機能: 権限に沿ったデータ参照（グラウンディング）、プロンプトの安全化・システムポリシー、有害性スコアリング、監査証跡（Data Cloud / Data 360への記録）を備えます。",
+            "reference_indexes": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "snippet": "外部LLMの扱い: 連携先とのゼロデータ保持（ZDR）契約などを通じて、外部モデル側にデータを残さない・学習に使わせない設計を前提とします。",
+            "reference_indexes": [
+              4,
+              5
+            ]
+          },
+          {
+            "snippet": "マスキングの落とし穴: データマスキングは万能ではなく、機能や呼び出し方によっては無効になるケースがあります（例：エージェント／Agentforceのアクション経由ではマスキングが無効になる仕様の記載あり）。導入前に自社の構成で何がどこに送られ・残るかを確認しておくのが無難です。",
+            "reference_indexes": [
+              1,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "AIに任せる範囲 vs 人が承認すべき場面"
+      },
+      {
+        "type": "heading",
+        "snippet": "AI（エージェント・生成AI）に任せてよい範囲"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "下書き・たたき台作成: メール案、返信文のドラフト、商談メモやケースの要約。"
+          },
+          {
+            "snippet": "社内向けの整理・分類・検索: 問い合わせの一次分類、類似案件の抽出、定型レポートのたたき台。"
+          },
+          {
+            "snippet": "可逆的な操作: 送信前の下書き保存、社内タグ付け、検証用の出力生成など、後から簡単に差し戻せる処理。",
+            "reference_indexes": [
+              0,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "人が承認（HITL）を挟むべき場面"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "不可逆・対外的なアクション: 顧客へのメール送信、返金・請求・契約条件の変更、SNSや公開チャネルへの投稿、レコードの削除。"
+          },
+          {
+            "snippet": "高リスク・例外対応: クレーム・法務・コンプライアンス抵触の可能性がある案件、権限境界やマスキング対象外データが絡む処理。"
+          },
+          {
+            "snippet": "数値・根拠の確定が必要な判断: 見積もり確定、分析結果の意思決定（LLMのハルシネーションや計算誤差を人が検証する前提）。",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "実務で迷わないための運用ルール案"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「提案まで自動／確定は人」を基本線にする: 最初は自動送信や自動更新をオフにし、監査ログとフィードバックを見ながら段階的に委任範囲を広げます。"
+          },
+          {
+            "snippet": "金額・宛先・テンプレ逸脱でゲートを作る: 定型かつ閾値以下なら自動、条件から外れたら承認待ちに回します。"
+          },
+          {
+            "snippet": "Trust Layerの設定とセットで棚卸しする: 「マスキングが効く前提で運用していないか」を機能単位で確認し、NG項目はプロンプトや権限設計側でも塞ぎます。",
+            "reference_indexes": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい制限や環境差分の確認には Einstein Trust Layer の制限 | Salesforce ヘルプ が役立ちます。運用設計の整理には Einstein Trust Layerとは？AIに一任する範囲と人が承認する ... も参考になります。",
+        "snippet_links": [
+          {
+            "text": "Einstein Trust Layer の制限 | Salesforce ヘルプ",
+            "link": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_limits.htm&language=ja&type=5"
+          },
+          {
+            "text": "Einstein Trust Layerとは？AIに一任する範囲と人が承認する ...",
+            "link": "https://cross-com.jp/einstein-trust-layer/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の運用ルールに落とし込むため、次の点を教えてもらえますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象機能（Agentforce、Sales/Serviceの生成AI、Tableau AIなど）"
+          },
+          {
+            "snippet": "想定業務とチャネル（社内要約、顧客メール、CRM更新など）"
+          },
+          {
+            "snippet": "特に懸念しているリスク（個人情報漏洩、誤送信、コンプライアンスなど）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "条件に合わせて、自動実行／承認必須の線引き表と確認すべき設定チェックリストを作成します。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Einstein Trust Layerとは？AIに一任する範囲と人が承認する ...",
+        "link": "https://cross-com.jp/einstein-trust-layer/",
+        "snippet": "AIエージェントに一任してよい業務かどうかは、実行の結果を取り消せるかどうかで判定します。 人の承認を挟むべき場面はAIエージェントの実行結果が ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfEnR0rHMoQvo6vB0OXwcema-9RG9SO8W5D0a9jI9rbWx7SUjBJ46rxhj3-w-aCRFEvqKU4R5YxoxeooIf9V0PKJSR2A"
+      },
+      {
+        "index": 1,
+        "title": "Einstein Trust Layer の制限 | Salesforce ヘルプ",
+        "link": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_limits.htm&language=ja&type=5",
+        "snippet": "# Einstein Trust Layer の制限 | Salesforce ヘルプ Einstein Trust Layer の制限 | Salesforce ヘルプ Slack製品の問い合わせ先はSalesforce Helpへ統合・変更されます 続きを読む ##### この文章は Salesforce 機械翻訳システ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRURIbtf86QN0GndyG8fCM-loIPeCT7-gU6Y6qtIrOXTJO6ESfQ-PiMqVn25hroJbalxK34l7bQzl54se78EZD6GTTv_0frTFl8JaMAVyk"
+      },
+      {
+        "index": 2,
+        "title": "Tableau の AI と Einstein Trust Layer",
+        "link": "https://help.tableau.com/current/tableau/ja-jp/tableau_gai_einstein_trust_layer.htm",
+        "snippet": "# Tableau の AI と Einstein Trust Layer # Tableau の AI は Einstein Trust Layer 上に構築されており、そのセキュリティ、ガバナンス、信頼機能のすべてを継承します。 | | 迅速な防御 システム ポリシーは、ハルシネーションを制限し、LLM から意図しないま...",
+        "source": "Tableau",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://help.tableau.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Xim8gna3rrTuLhQoWgRM8Doq5EK4sxgo6gIgRFo0Da-6seycBh0yYAMzP-Kb9r3TbhKoVmo-xoJRMcyKVnx-wzUY0sd7E2GyP6Jw00E"
+      },
+      {
+        "index": 3,
+        "title": "Einstein Trust Layerとは？Salesforce生成AIで顧客データを ...",
+        "link": "https://www.strh.co.jp/knowledge/einstein-trust-layer",
+        "snippet": "Einstein Trust Layerの役割はSalesforceで生成AIを利用する一連の流れにデータ保護と安全対策、運用統制を組み込むことです。Salesforce内の情報を参照 ...",
+        "source": "Strh株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.strh.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Agentforceのデータはどう守られる？Einstein Trust Layerの ...",
+        "link": "https://note.com/bsai_bizpla/n/nede79da2b0a1",
+        "snippet": "# Agentforceのデータはどう守られる？Einstein Trust Layerの仕組みを整理 * 外部のAIモデルには、データを残させません Agentforceの答えをつくるAIモデルには、Salesforce社の外の会社のモデルも使われています。Salesforce社はこうした提供元とゼロデータ保持の契約を結ん...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-Ynp3yUYZxLuLZrXydKqFtrZdnQjDJ046lQ2YwXYUj8iDOk5RTgLuSnMLOOKhrSAn3_P5UdL7UTqMzNXa5ntmnfvuQ"
+      },
+      {
+        "index": 5,
+        "title": "What is the Einstein Trust Layer? | Salesforce Hulk",
+        "link": "https://www.youtube.com/watch?v=E7GdAMs-Ga4",
+        "snippet": "What is the Einstein Trust Layer? | Salesforce Hulk what is the point of using AI agents. if you do not trust them with your data that's what Salesforce thought wh...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWHHl_jfV94kL5lFrA-CEL_QRWFy4TYM9E4SUUj1Z2n2Uvh5iYxnfYa0U2m_pJq5VxQJBKEv-zf6yGvTf-Jt9VR-ZqsGLFapbRW2AMOF8"
+      },
+      {
+        "index": 6,
+        "title": "Einstein Trust Layer: How It works and Why It Matters",
+        "link": "https://www.youtube.com/watch?v=XXc6sMqgrNM",
+        "snippet": "Einstein Trust Layer: How It works and Why It Matters einstein trust layer how it works and why it matters trusting generative AI with your company's secrets. and ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-rYnyS6F2qd25SicEHnxJ-rarWtmiAmZoAeVv8swlRWzsYlvgi4VldNFqFnV6Rfv7L-Ymt428e0LxB2MpSEfkBrBcFG0hqw9KZstPXlk"
+      },
+      {
+        "index": 7,
+        "title": "7. What is Einstein Trust Layer ? The Architecture of ...",
+        "link": "https://www.youtube.com/watch?t=332&v=eBhhrQxCiuU",
+        "snippet": "In this video, we explore the Einstein Trust Layer — the trusted AI foundation in Salesforce's Agentforce platform that ensures privacy, ...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/searches/6b2e1e7521fa2cf78c6355c5/images/zU5ZiZ1KdRB1Wq3nyNrtAcD0E3GqVBIdp73WYnKQcwsRUOxnFAYpfBbaYFndGTjd.jpg",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_vGALciPBsI4so8WhdM9hjbbm0z4vIK7nzKLe_afxwb8MAbpkzuiOk8QN8r1gmWlURTdKqgC2Ibdp96HXR7eL1UoORn_zRAaHeSkVkvU"
+      }
+    ]
+  }
+}

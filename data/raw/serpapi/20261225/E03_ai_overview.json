@@ -1,0 +1,241 @@
+{
+  "search_metadata": {
+    "id": "6b2e1b99a97f525851858bc3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xqF63nFEjRx_7xTz-Aqq2v406w96Y15ybnl-MiTqx2o/6b2e1b99a97f525851858bc3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/xqF63nFEjRx_7xTz-Aqq2v406w96Y15ybnl-MiTqx2o/6b2e1b99a97f525851858bc3.md",
+    "created_at": "2026-12-25 07:30:33 UTC",
+    "processed_at": "2026-12-25 07:30:33 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&source=chrome.ob&hl=ja&sourceid=chrome&yv=3&cs=0&ei=mBsua_HGG-2zmtkP4JiL0AI&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentic+CRM%E3%81%A7%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3%E7%AE%A1%E7%90%86%E3%81%AEKPI%E3%82%92%E8%87%AA%E5%BE%8B%E7%9A%84%E3%81%AB%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%99%E3%82%8B%E8%A8%AD%E8%A8%88%E3%81%AF%E3%81%A9%E3%81%86%E4%BD%9C%E3%82%8B%EF%BC%9F&mlro=0a5MENtqJ5lniSu1VTObTQnlw3QFAOjVGkUVzTj-gJbPxUU5LFL2lV_80-a8aMX30kYJL4vs-zcm4YIhMc7TK5Gv52UCTLwh_7cn6ZNipBCabKIdGrkb5Fv4MLVLt1UXwGIpy8f9q9J09SVUEoXcyX_REM5GkUnxuALQpiHcjiuMtZnz&mlros=drPJJuYaE1E&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjx8svkhO6YAxXtmSYFHWDMAioQ54gQ&vet=10ahUKEwjx8svkhO6YAxXtmSYFHWDMAioQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/xqF63nFEjRx_7xTz-Aqq2v406w96Y15ybnl-MiTqx2o/6b2e1b99a97f525851858bc3.html",
+    "total_time_taken": 11.27
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "877lw3icjVLPjppAHD70MXoeLl0VENbBZNL8RsEVYVd21dW9EBwQUP4ooKjHnvogPfVh-gB9mrIWkk1PTWYyX74_8_0ymW8_ojDZ_f60CIpin_c7nbIs236a-pHXZmnccfJLwjqbNMozFnz1I7Ldc3l6zJhHWJClsddO11xQ0U5Nh24tcJcT6XIsJzznhSSm-dGxH0ajlniNi91U0kODhzF3u5_Ym7jox44b3dmh26eiXlzcO7si0r7ncgcCvpcUIfsyeDaR2kVYQNC7gS5ShBsQEUgN00ig_CvRLlJ7CFQEwjtQeITvmwvVyXRc-xURqRjhyglIlRFVEaY3PyAsNX7atIg1wLSOU62R4EPvX4mv40oz23sKI6jWsAYYNxVaA5QavE8rITpEyuBDXEN0gBSNi6MsJbwjm-pjcdDlKAlfjsJi9rSeWUlUdi0NnraL0W6-uM62LV9fT8_zuWxohhgtbMy3HOyYyy6_W-mGdMpbVxZLq3Fgst5sIo9OsjgfzIwysHssuX97DPd04KwnY3eU7daydpJMY2EUwnxZjsb7C94oB0XnlZfFXE2X7LK0n1VTrqqT8xEMax8-sG14NIu35HqbOiduNtX148pRBZWLM0YGAJIPjxa8AjhAS9B9ChOgz4fqNIDCOqVgPazAGvrVTsECLmeO7eUnIm0kETuSK-EeFjDrcrFfXPZE4bk8yYjAMafw_DS7kNxzql_dEniBO3lu9XTBfKKW2zPOT7vg6X4F52URv6y0h9ehCWFqyZJvVc6CCP9lbbfDnyzzqjbXdopfu_bn738AHE4EMw"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentic CRMでパイプライン管理のKPIを自律的にモニタリングするには、 [ハイライトの開始] 「KPI・閾値の定義」→「データ基盤とフェーズ移行条件の固定」→「マルチエージェントによる検知・原因分析・アクション実行」→「ヒューマンインザループ（承認・監査）」の4層で設計するのが基本 [ハイライトの終了] です。単なるダッシュボードや定時通知ではなく、逸脱時にエージェントが文脈を読み取り、次の打ち手まで提案・起票するところまで組み込みます。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「KPI・閾値の定義」→「データ基盤とフェーズ移行条件の固定」→「マルチエージェントによる検知・原因分析・アクション実行」→「ヒューマンインザループ（承認・監査）」の4層で設計するのが基本 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. KPI・閾値レイヤー（判断の物差しを固定）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "まずはエージェントが誤作動しないよう、計算式と異常判定の基準をCRM側に明文化します。",
+        "reference_indexes": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "主力KPIの例: 転換率、滞留日数（在籍日数）、パイプライン速度、受注率、パイプラインカバレッジ、平均案件単価、リードタイム"
+          },
+          {
+            "snippet": "閾値設計: 固定値だけでなく「前月比◯pt低下」「フェーズ平均の◯倍超」など相対閾値を併用し、季節性や大型案件の偏りを吸収します。"
+          },
+          {
+            "snippet": "フェーズ定義: 各ステージの入場・通過条件を数値／必須項目化し、入力の解釈ブレを防ぎます。",
+            "reference_indexes": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. データ＆イベント収集レイヤー（鮮度と根拠の担保）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "KPIの元ネタが人力入力だけだと形骸化するため、活動ログを統合します。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象データ: 商談ステージ履歴、商談金額・クローズ予定日、メール／会議文字起こし、チャット、見積・契約ステータス。"
+          },
+          {
+            "snippet": "イベント化: 日次バッチだけでなく、ステージ変更・停滞日数到達・金額変更をトリガーにイベント発火。"
+          },
+          {
+            "snippet": "データ品質ゲート: 欠損・重複・クローズ日後ろ倒し連発を「観測不能フラグ」として分離し、KPI悪化と混同しないようにします。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. エージェント設計レイヤー（役割分担とループ）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "1つの巨大プロンプトに任せず、責務を分けます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "監視エージェント（Watcher）: 定期／イベント駆動でKPIと閾値を照合し、異常案件・異常フェーズを抽出。",
+            "reference_indexes": [
+              0,
+              2
+            ]
+          },
+          {
+            "snippet": "診断エージェント（Analyst）: 滞留や転換率低下の要因を分解（例：競合言及増、決裁者未接触、見積後の沈黙、担当者負荷集中）。",
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "実行／提案エージェント（Actioner）: 原因に応じた次善策を生成。",
+            "list": [
+              {
+                "snippet": "低リスク（自動実行可）: 証跡付きのCRMメモ下書き、不足項目の補完案、リマインド作成。"
+              },
+              {
+                "snippet": "高リスク（承認待ち）: ステージ降格、クローズ日変更、顧客向けフォロー文面送信、値引き・リソース再配分。"
+              }
+            ]
+          },
+          {
+            "snippet": "学習／キャリブレーション: 誤検知率や承認率をもとに、閾値やプロンプトの重みを四半期単位で見直します。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. ガバナンス・運用レイヤー（暴走と属人化の防止）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Human-in-the-Loop（HITL）: 金額・確度・顧客接点に関わる更新は必ずマネージャー／担当者のワンクリック承認を通す。"
+          },
+          {
+            "snippet": "根拠提示（Explainability）: アラートに「どのKPIが・どの閾値を・どの根拠ログ（商談IDや発話抜粋）で超えたか」を添付。"
+          },
+          {
+            "snippet": "通知ルーティング: 重大度と担当範囲で出し分け（Slack/Teamsの集約ダイジェスト vs 緊急エスカレーション）、アラート疲れを防ぐ。"
+          },
+          {
+            "snippet": "ロールバック／監査ログ: エージェントの書き換え履歴と実行結果を保持し、KPIレポートの再現性を担保。",
+            "reference_indexes": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "導入の進め方（スモールスタート）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "最初は2指標に絞る: 抜け漏れを見る「転換率」と詰まりを見る「滞留日数」から開始。"
+          },
+          {
+            "snippet": "シャドーモード運用: 最初はCRMの自動更新をオフにし、アラートと提案の妥当性（適合率）を検証。"
+          },
+          {
+            "snippet": "対象セグメント限定: 特定事業部やSMB/エンタープライズの一方から本番適用し、KPI定義と閾値をすり合わせる。",
+            "reference_indexes": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "参考として、パイプライン管理のKPI定義と集計例（ユニサーブ）やパイプライン管理の7ステップと運用設計（Salesforce）も前提整理に役立ちます。",
+        "snippet_links": [
+          {
+            "text": "パイプライン管理のKPI定義と集計例（ユニサーブ）",
+            "link": "https://unisrv.jp/knowledge/article/pipeline-management.php"
+          },
+          {
+            "text": "パイプライン管理の7ステップと運用設計（Salesforce）",
+            "link": "https://www.salesforce.com/jp/blog/jp-pipeline-management/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的な設計案やプロンプト／ワークフロー構成に落とし込むため、以下の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用中のCRM／SFA基盤（例：Salesforce、HubSpot、自社開発など）"
+          },
+          {
+            "snippet": "商談モデルと規模（B2B/B2C、平均リードタイム、営業人数）"
+          },
+          {
+            "snippet": "優先したい自動化範囲（検知と要約までか、CRM更新やフォロー起票の下書きまでか）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "パイプライン管理とは？フェーズ設計・KPI・売上予測の出し ...",
+        "link": "https://unisrv.jp/knowledge/article/pipeline-management.php",
+        "snippet": "## フェーズ設計と移行条件 * パイプラインの状態は、転換率、滞留日数、パイプラインカバレッジ、平均案件単価、リードタイムの5つの指標で追います。定義に加えて計算式まで決めておけば、担当者やチームが替わっても同じ基準で数字を比べられ、ExcelでもSFAでも同じ集計を再現できます。各指標の定義と計算式、見方は表2のとおりで...",
+        "source": "ユニファイド・サービス株式会社",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGuVr57ZgteAVPstHxyYsUqpWtuVty3eG8cZiP3U7n54morsa73CUjijISM9uI7vy-jbA-ncWv-3ZAZynGpHtFQzefwfSIGcfhOPQ-Tp6d1o6uWpgb-uY_nQH-syaSdRx7_6Bc9lJJpx7rtymkPFptVJ_Kng"
+      },
+      {
+        "index": 1,
+        "title": "パイプライン管理とは？効果的に運用するための7ステップを解説 - Salesforceブログ",
+        "link": "https://www.salesforce.com/jp/blog/jp-pipeline-management/",
+        "snippet": "パイプライン管理: 営業プロセスで見込み顧客の現在地を可視化し、課題発見や効率化を図る手法。 7ステップ: プロセス細分化、ゴール明確化、KPI設定、管理方法選択、問題可視化、共有とルール策定、分析と改善。 最適化と失敗対策: 過度な細分化を避け、共通認識や活用の仕組みを作り、入力形骸化・解釈のばらつき・浅い失注理由を防ぐ。",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZWg8M7-XZ4U3xLQJvxwAvZDWr6HucM4ZGkhGOpPG75ohqW7HeXRFzxXYfmZ6QXYAYSZAeChhO1zlcrphoeAIvTRsrljgDwr9lsJZtmQXeNKeE2hp5hHc5d5uubvPqhShM4yOBC2KnJTxER3oppYaWwh8bOA"
+      },
+      {
+        "index": 2,
+        "title": "Agentic CRMを活用したパイプライン管理のKPI設計と自律 ...",
+        "link": "https://cross-com.jp/agentic-crm-pipeline-kpi-monitoring/",
+        "snippet": "ステップ①パイプライン速度・転換率・受注率・在籍日数の定義と閾値をCRMに設定する. まず取りかかるのは、パイプライン速度・転換率・受注率・在籍日数という4つのKPIの定義と閾値を、CRMに設定することです。 モニタリングのすべての起点は、何をどの水準で管理するかという定義と閾値にあるからです。 たとえば、先ほどの企業では、",
+        "source": "cross-com.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ]
+  }
+}

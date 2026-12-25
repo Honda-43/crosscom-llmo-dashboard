@@ -1,0 +1,215 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d2035b27a0217a49110",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/USWXYsakEpxTMu52493Afc3blZMaBt6fZJJr_waQtIo/6b2e1d2035b27a0217a49110.json",
+    "markdown_endpoint": "https://serpapi.com/searches/USWXYsakEpxTMu52493Afc3blZMaBt6fZJJr_waQtIo/6b2e1d2035b27a0217a49110.md",
+    "created_at": "2026-12-25 07:37:04 UTC",
+    "processed_at": "2026-12-25 07:37:04 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%82%92%E3%81%A9%E3%81%AE%E6%A5%AD%E5%8B%99%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%EF%BC%9F%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%AE%E5%88%A4%E6%96%AD%E8%BB%B8&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/USWXYsakEpxTMu52493Afc3blZMaBt6fZJJr_waQtIo/6b2e1d2035b27a0217a49110.html",
+    "prettify_html_file": "https://serpapi.com/searches/USWXYsakEpxTMu52493Afc3blZMaBt6fZJJr_waQtIo/6b2e1d2035b27a0217a49110.prettify",
+    "total_time_taken": 6.09
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceをどの業務から始めるべき？ユースケースの選び方の判断軸",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceは [ハイライトの開始] 「件数が多く・アクション数が少なく・正解が定義でき・参照データが整っている」業務から始めるのが鉄則 [ハイライトの終了] です。まずは社内のFAQ・マニュアル参照や履歴要約など、失敗時の影響が小さく効果測定しやすい領域で小さく立ち上げ、実績を見て広げる進め方が合います。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「件数が多く・アクション数が少なく・正解が定義でき・参照データが整っている」業務から始めるのが鉄則 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "ユースケース選びの5つの判断軸"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "業務ボリュームとアクション数（ROI・コスト設計）",
+          "list": [
+            {
+              "snippet": "発生頻度が高く、1件あたりの処理ステップ（アクション）が少ない業務ほど、投資対効果（ROI）を出しやすいです。"
+            },
+            {
+              "snippet": "アクション単位の課金・クレジット設計を念頭に、無駄な往復や分岐が多い業務は後回しにします。",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            1
+          ]
+        },
+        {
+          "snippet": "「正解」の定義しやすさ・リスクの低さ",
+          "list": [
+            {
+              "snippet": "誤回答や誤更新が起きたときの損失が小さい業務を優先します。"
+            },
+            {
+              "snippet": "いきなり外部顧客への自動発注や契約変更を任せるより、社内向け案内や下書き作成から入ると安全です。",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "snippet": "データの鮮度・整備状況（参照できるか）",
+          "list": [
+            {
+              "snippet": "FAQ、業務マニュアル、社内ルール、顧客・商談履歴が「最新か」「正しいか」「参照させてよいか」を確認します。"
+            },
+            {
+              "snippet": "未整備なら、ユースケースを狭めるか、先にナレッジ整備を挟む判断が必要です。",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        },
+        {
+          "snippet": "業務フローへの組み込みやすさ",
+          "list": [
+            {
+              "snippet": "既存のSalesforce上の記録・画面や業務プロセスに無理なく乗るかを見ます。"
+            },
+            {
+              "snippet": "外部システム連携や例外処理が多すぎるものは、初期スコープから外します。",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        },
+        {
+          "snippet": "関係者の巻き込みやすさ・効果の測りやすさ",
+          "list": [
+            {
+              "snippet": "現場が「楽になる」と実感しやすく、対応時間短縮や品質のばらつき低減を数値で追える業務を選びます。",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "最初におすすめしやすい候補の型"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "社内向け一次対応：社内ルールや申請手順の案内、マニュアル検索"
+        },
+        {
+          "snippet": "要約・下書き支援：問い合わせ内容や商談履歴の要約、回答案・次アクションの提示"
+        },
+        {
+          "snippet": "定型サポートの補助：よくある質問への一次回答（エスカレーション前提）",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "選定〜立ち上げの進め方"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "候補出しと優先度付けの考え方は Salesforce SuccessJPのユースケース解説 が整理しやすいです。"
+        },
+        {
+          "snippet": "設計やガードレールの考え方は セールスフォース・ジャパンのAgentforceガイド を参照しつつ、導入後は利用状況や実績を見ながら段階的に対象を広げます。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "自社の候補を絞るために、次の情報を教えてもらえますか？優先順位と最初のPoC範囲を具体化できます。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "主な対象領域（カスタマーサポート、営業、社内情シス・総務など）"
+        },
+        {
+          "snippet": "ナレッジの整備状況（FAQやマニュアルの有無・更新頻度）"
+        },
+        {
+          "snippet": "避けたいリスク（外部誤送信、権限越境、コスト膨張など）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "成果につながるAIエージェントのユースケースと活用データを ...",
+      "link": "https://successjp.salesforce.com/article/NAI-001225",
+      "snippet": "AIエージェントの基本ユースケースを理解する よくある問い合わせ …",
+      "source": "Salesforce サクセスナビ",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Agentforceのユースケース選定と投資対効果 - note",
+      "link": "https://note.com/gw_ai/n/n21cfad8371db",
+      "snippet": ":Agentforceのユースケース選定は投資対効果から逆算する. Agentforceのユースケース選定は、着手順を決める作業ではありません。 Flex Creditsでは料金がアクション単位で発生 投資対効果を大きく左右します。",
+      "source": "note",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgCWjQeUDvO3K7WrIi7S_vWkY8ZLPswLsx9nY8Li0fJgbRYPsoET2E7ic49tmDG9_IB0eMGiZYxP5PtCHJ0KGdzse5"
+    },
+    {
+      "index": 2,
+      "title": "Agentforceコンテキストエンジニアリングガイド | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/guide/",
+      "snippet": "Agentforce: ハイブリッド推論(LLM とコンテキストエンジニアリング …",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK6ZJXANGwoQUc9yrKuUB0KVrNp9hzbN5_kzgvfNhrt9QzVzFpZBlzMD2ptNiMHUsjtuYj7I_ZGNa8PZLyiMRlf7_26EI57fYYTASs"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceは \\[ハイライトの開始\\] 「件数が多く・アクション数が少なく・正解が定義でき・参照データが整っている」業務から始めるのが鉄則 \\[ハイライトの終了\\] です。まずは社内のFAQ・マニュアル参照や履歴要約など、失敗時の影響が小さく効果測定しやすい領域で小さく立ち上げ、実績を見て広げる進め方が合います。 [0] [1]\n\n### ユースケース選びの5つの判断軸\n\n- 業務ボリュームとアクション数（ROI・コスト設計） [1]\n  - 発生頻度が高く、1件あたりの処理ステップ（アクション）が少ない業務ほど、投資対効果（ROI）を出しやすいです。\n  - アクション単位の課金・クレジット設計を念頭に、無駄な往復や分岐が多い業務は後回しにします。 [1]\n- 「正解」の定義しやすさ・リスクの低さ [0] [1]\n  - 誤回答や誤更新が起きたときの損失が小さい業務を優先します。\n  - いきなり外部顧客への自動発注や契約変更を任せるより、社内向け案内や下書き作成から入ると安全です。 [0] [1]\n- データの鮮度・整備状況（参照できるか） [0]\n  - FAQ、業務マニュアル、社内ルール、顧客・商談履歴が「最新か」「正しいか」「参照させてよいか」を確認します。\n  - 未整備なら、ユースケースを狭めるか、先にナレッジ整備を挟む判断が必要です。 [0]\n- 業務フローへの組み込みやすさ [0]\n  - 既存のSalesforce上の記録・画面や業務プロセスに無理なく乗るかを見ます。\n  - 外部システム連携や例外処理が多すぎるものは、初期スコープから外します。 [0]\n- 関係者の巻き込みやすさ・効果の測りやすさ [0]\n  - 現場が「楽になる」と実感しやすく、対応時間短縮や品質のばらつき低減を数値で追える業務を選びます。 [0]\n\n### 最初におすすめしやすい候補の型\n\n- 社内向け一次対応：社内ルールや申請手順の案内、マニュアル検索\n- 要約・下書き支援：問い合わせ内容や商談履歴の要約、回答案・次アクションの提示\n- 定型サポートの補助：よくある質問への一次回答（エスカレーション前提） [0]\n\n### 選定〜立ち上げの進め方\n\n- 候補出しと優先度付けの考え方は Salesforce SuccessJPのユースケース解説 が整理しやすいです。\n- 設計やガードレールの考え方は セールスフォース・ジャパンのAgentforceガイド を参照しつつ、導入後は利用状況や実績を見ながら段階的に対象を広げます。 [0] [1] [2]\n\n自社の候補を絞るために、次の情報を教えてもらえますか？優先順位と最初のPoC範囲を具体化できます。\n\n- 主な対象領域（カスタマーサポート、営業、社内情シス・総務など）\n- ナレッジの整備状況（FAQやマニュアルの有無・更新頻度）\n- 避けたいリスク（外部誤送信、権限越境、コスト膨張など）\n\n\n### References\n\n[0] [成果につながるAIエージェントのユースケースと活用データを ...](https://successjp.salesforce.com/article/NAI-001225) — AIエージェントの基本ユースケースを理解する よくある問い合わせ …\n\n[1] [Agentforceのユースケース選定と投資対効果 \\- note](https://note.com/gw_ai/n/n21cfad8371db) — :Agentforceのユースケース選定は投資対効果から逆算する. Agentforceのユースケース選定は、着手順を決める作業ではありません。 Flex Creditsでは料金がアクション単位で発生 投資対効果を大きく左右します。\n\n[2] [Agentforceコンテキストエンジニアリングガイド \\| セールスフォース・ジャパン](https://www.salesforce.com/jp/agentforce/guide/) — Agentforce: ハイブリッド推論\\(LLM とコンテキストエンジニアリング …\n"
+}

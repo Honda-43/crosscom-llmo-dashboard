@@ -1,0 +1,328 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f7125bc2cd512790f30",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/l-UOoWM7wHPHqpA0rS2hkcphoRkFIGw6X1wKUfenp9M/6b2e1f7125bc2cd512790f30.json",
+    "markdown_endpoint": "https://serpapi.com/searches/l-UOoWM7wHPHqpA0rS2hkcphoRkFIGw6X1wKUfenp9M/6b2e1f7125bc2cd512790f30.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/l-UOoWM7wHPHqpA0rS2hkcphoRkFIGw6X1wKUfenp9M/6b2e1f7125bc2cd512790f30.json_with_pixel_position",
+    "created_at": "2026-12-25 07:46:57 UTC",
+    "processed_at": "2026-12-25 07:46:57 UTC",
+    "google_url": "https://www.google.com/search?q=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&oq=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/l-UOoWM7wHPHqpA0rS2hkcphoRkFIGw6X1wKUfenp9M/6b2e1f7125bc2cd512790f30.html",
+    "total_time_taken": 13.83
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "営業の属人化を解消したい。手順書やCRM入力以外に、AIで判断を引き継ぐ方法はある？",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "営業の属人化を解消したい。手順書やCRM入力以外に、AIで判断を引き継ぐ方法はある？",
+    "total_results": 7730,
+    "time_taken_displayed": 0.22,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "-u9XbHicjVNLctpAFFzkIFmNVhagD2iGKlXqjRABgy2L2GDYqIT-WGLQx8h46bNklcPkADlNRgpKtqnSlF71dPfrVpU-vqfJ8eXXp4-4qk7luN-v67oXMRalQc9jWd8tL0evH7K0LLz4S5zqB1co2WvhBYmve3HBskCIOHq6olesx_bC5awrglfqAyFI9DDGr654lqcnZfNyth-OeJGoUAqtv-6EWTXOXD-9cRJ_TOXb6uLfOBxg48AXch2ZQ0RGiI6QOUIwRDBBpoKwhMBsrqiECB9URKF5OIKNht9wZERkZGIEGgKlkXMTjK9yonXD9DpgtR0GjZCTMUGYIpMg4Ei7nVBE8dUZq8bqrl03bFI1AzSEJgm9IqB2SXha2plLMO8wrdXhhtjYj7pyf4LzcrzKsEvHr7SmASFd8MFVRUlbTvlHhr-d5C4v3z9tDadClhZMH7haZRhsWCW0tKeQ35YT09_BZn5cGXSUmNsKhzVz08QLrZV4mtSRXayJDPP3mqzEyW7tJu5u8FSDGFi3Czqz19vYur8jb4V93IXlMyTlszw_sUVmfn18tFZDcZEzK1mnJLSUeb3Zf3OmS8XBk_3y4Xk3lw_E2mpePnL8hfJwnuQ-O1Wzu4smbo3Utc02dKlXtcle36GI41LICk83ANQI7m3YAHWB1rCLKCyArnL-XgKFPaNgz7ZgTyJ-GNgglJ7rBOVZV0NVxq7qq1jDEvYUIYuqy0knA6E8FrokeG4VRKy46GXg8j9AlAaScA58_uXip4VZH4pif4DEGm3h7cnPVXs-W4mxsaztoRrZnFnp0n9Re73kh1cEfJvvuNXPl97n_DfRewvU",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=-u9XbHicjVNLctpAFFzkIFmNVhagD2iGKlXqjRABgy2L2GDYqIT-WGLQx8h46bNklcPkADlNRgpKtqnSlF71dPfrVpU-vqfJ8eXXp4-4qk7luN-v67oXMRalQc9jWd8tL0evH7K0LLz4S5zqB1co2WvhBYmve3HBskCIOHq6olesx_bC5awrglfqAyFI9DDGr654lqcnZfNyth-OeJGoUAqtv-6EWTXOXD-9cRJ_TOXb6uLfOBxg48AXch2ZQ0RGiI6QOUIwRDBBpoKwhMBsrqiECB9URKF5OIKNht9wZERkZGIEGgKlkXMTjK9yonXD9DpgtR0GjZCTMUGYIpMg4Ei7nVBE8dUZq8bqrl03bFI1AzSEJgm9IqB2SXha2plLMO8wrdXhhtjYj7pyf4LzcrzKsEvHr7SmASFd8MFVRUlbTvlHhr-d5C4v3z9tDadClhZMH7haZRhsWCW0tKeQ35YT09_BZn5cGXSUmNsKhzVz08QLrZV4mtSRXayJDPP3mqzEyW7tJu5u8FSDGFi3Czqz19vYur8jb4V93IXlMyTlszw_sUVmfn18tFZDcZEzK1mnJLSUeb3Zf3OmS8XBk_3y4Xk3lw_E2mpePnL8hfJwnuQ-O1Wzu4smbo3Utc02dKlXtcle36GI41LICk83ANQI7m3YAHWB1rCLKCyArnL-XgKFPaNgz7ZgTyJ-GNgglJ7rBOVZV0NVxq7qq1jDEvYUIYuqy0knA6E8FrokeG4VRKy46GXg8j9AlAaScA58_uXip4VZH4pif4DEGm3h7cnPVXs-W4mxsaztoRrZnFnp0n9Re73kh1cEfJvvuNXPl97n_DfRewvU"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "営業の属人化を解消するには？引き継ぎが止まる原因と現場で ...",
+      "link": "https://stockwork.ai/sales-knowledge/column/eliminate-person-dependency/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://stockwork.ai/sales-knowledge/column/eliminate-person-dependency/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECCEQAQ&usg=AOvVaw0jjQ1oqpNpTTOZUA-z0E8H",
+      "displayed_link": "https://stockwork.ai › 営業ナレッジ管理 › コラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEVHcEz________________19_ijvc45ZIJ6hIyytbfc4ufk6u50m7VljKcTPFcMGiYAAABjY2OdnZ3P2uG2ytiSsMWApLwfRWAMKTxPUFGTlpnNzc4vXn0ECxHA0d2Hi46Fp76rrrHExcV4eHg2NjZPc40AABSlpaUmT2u5urpdp2buAAAABXRSTlMAatj_xvRJ76kAAADcSURBVHgBldNFEsMwDAVQQ8PMzHz_C1aloOOZ_u0zW0IIYUIZIRhBHvQmD5hHb4MRuUeCKCc7FERJVlQmaqJuSKZl247rnVDzxSA0pCgGhSRptkPviBDhiLqRm3HBxFIVBE-pEgYKVCtrI20yjVK1dbt-Q0ErYUt9iOLxdZpuaoF-WJawZa0Ps2l990w39C7onjCEN4BlrwhRNUFTvXZRprSSHWX_QoLq-TBXlqvUnZS2za4vlG_r2gLr-f5F9XfcL_XJhp9XCoZBTpvW066VwAi3wLilyS1qbjs8AfI6G0Tv5b51AAAAAElFTkSuQmCC.png",
+      "date": "2026/12/07",
+      "snippet": "営業の属人化解消とは専任の担当制をやめることではなく、商談の経緯や次の約束、判断基準を周囲へ共有し、担当者以外でも引き継げる状態をつくる取り組み ...",
+      "snippet_highlighted_words": [
+        "営業の属人化解消",
+        "判断",
+        "以外"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "営業の属人化解消とは専任の担当制をやめることではなく、商談の経緯や次の約束、判断基準を周囲へ共有し、担当者以外でも引き継げる状態をつくる取り組み ...",
+          "source_info_link": "https://stockwork.ai/sales-knowledge/column/eliminate-person-dependency/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEVHcEz________________19_ijvc45ZIJ6hIyytbfc4ufk6u50m7VljKcTPFcMGiYAAABjY2OdnZ3P2uG2ytiSsMWApLwfRWAMKTxPUFGTlpnNzc4vXn0ECxHA0d2Hi46Fp76rrrHExcV4eHg2NjZPc40AABSlpaUmT2u5urpdp2buAAAABXRSTlMAatj_xvRJ76kAAADcSURBVHgBldNFEsMwDAVQQ8PMzHz_C1aloOOZ_u0zW0IIYUIZIRhBHvQmD5hHb4MRuUeCKCc7FERJVlQmaqJuSKZl247rnVDzxSA0pCgGhSRptkPviBDhiLqRm3HBxFIVBE-pEgYKVCtrI20yjVK1dbt-Q0ErYUt9iOLxdZpuaoF-WJawZa0Ps2l990w39C7onjCEN4BlrwhRNUFTvXZRprSSHWX_QoLq-TBXlqvUnZS2za4vlG_r2gLr-f5F9XfcL_XJhp9XCoZBTpvW066VwAi3wLilyS1qbjs8AfI6G0Tv5b51AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3N0b2Nrd29yay5haS9zYWxlcy1rbm93bGVkZ2UvY29sdW1uL2VsaW1pbmF0ZS1wZXJzb24tZGVwZW5kZW5jeS8SBBoCCAAaxAcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAoAcICBAAGAAgACoNCgbllrbmpa0VdGLRQCoKCgPjga4VAAAAACodCgPlsZ4VqFG4QBoJ44Gu44Ge44GPGgbpmaTjgY8qEgoD5Lq6FWfCuEAaBuaTrOS6uioSCgPljJYVOGDAQBoG5pOs5Lq6KgoKA-OCkhUAAAAAKg0KBuino-a2iBU-F7VAKhgKCeOBl-OBn-OBhBWE-50_GgbmrbvkvZMqJgoG5omL6aCGFZ3gb0AaD-ODnuODi-ODpeOCouODqxoG6Kqs5piOKiMKA-abuBXWDdk_Gg_jg57jg4vjg6XjgqLjg6saBuabuOexjSoPCgPjgoQV23t9QBoD5bGLKgoKA2NybRXv734_Kg0KBuWFpeWKmxV_Y7s_Kg0KBuS7peWklhVBILQ-KgoKA-OBqxUAAAAAKh4KAmFpFThRvT8aBuOBguOBhBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqDQoG5Yik5patFXehCUAqCgoD44KSFQAAAAAqIQoM5byV44GN57aZ44GQFe6XGj8aDOW8leOBjee2meOBjioSCgbmlrnms5UVceLdPhoD5rOVKgoKA-OBrxUAAAAAKh0KBuOBguOCixUR5YQ-GgbjgqLjg6saBuacieOCizJIaHR0cHM6Ly9zdG9ja3dvcmsuYWkvc2FsZXMta25vd2xlZGdlL2NvbHVtbi9lbGltaW5hdGUtcGVyc29uLWRlcGVuZGVuY3kvOmY8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Gr44Gv77yfPGI-5byV44GN57aZ44GOPC9iPuOBjOatouOBvuOCi-WOn-WboOOBqOePvuWgtOOBpyAuLi5C9gE8Yj7llrbmpa3jga7lsZ7kurrljJbop6Pmtog8L2I-44Go44Gv5bCC5Lu744Gu5ouF5b2T5Yi244KS44KE44KB44KL44GT44Go44Gn44Gv44Gq44GP44CB5ZWG6KuH44Gu57WM57ev44KE5qyh44Gu57SE5p2f44CBPGI-5Yik5patPC9iPuWfuua6luOCkuWRqOWbsuOBuOWFseacieOBl-OAgeaLheW9k-iAhTxiPuS7peWkljwvYj7jgafjgoLlvJXjgY3ntpnjgZLjgovnirbmhYvjgpLjgaTjgY_jgovlj5bjgorntYTjgb8mbmJzcDsuLi5KA-OBr0oD44KSSgPjga5KA-OBq0oD44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3N0b2Nrd29yay5haS9zYWxlcy1rbm93bGVkZ2UvY29sdW1uL2VsaW1pbmF0ZS1wZXJzb24tZGVwZW5kZW5jeS8SBBoCCAAaxAcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAoAcICBAAGAAgACoNCgbllrbmpa0VdGLRQCoKCgPjga4VAAAAACodCgPlsZ4VqFG4QBoJ44Gu44Ge44GPGgbpmaTjgY8qEgoD5Lq6FWfCuEAaBuaTrOS6uioSCgPljJYVOGDAQBoG5pOs5Lq6KgoKA-OCkhUAAAAAKg0KBuino-a2iBU-F7VAKhgKCeOBl-OBn-OBhBWE-50_GgbmrbvkvZMqJgoG5omL6aCGFZ3gb0AaD-ODnuODi-ODpeOCouODqxoG6Kqs5piOKiMKA-abuBXWDdk_Gg_jg57jg4vjg6XjgqLjg6saBuabuOexjSoPCgPjgoQV23t9QBoD5bGLKgoKA2NybRXv734_Kg0KBuWFpeWKmxV_Y7s_Kg0KBuS7peWklhVBILQ-KgoKA-OBqxUAAAAAKh4KAmFpFThRvT8aBuOBguOBhBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqDQoG5Yik5patFXehCUAqCgoD44KSFQAAAAAqIQoM5byV44GN57aZ44GQFe6XGj8aDOW8leOBjee2meOBjioSCgbmlrnms5UVceLdPhoD5rOVKgoKA-OBrxUAAAAAKh0KBuOBguOCixUR5YQ-GgbjgqLjg6saBuacieOCizJIaHR0cHM6Ly9zdG9ja3dvcmsuYWkvc2FsZXMta25vd2xlZGdlL2NvbHVtbi9lbGltaW5hdGUtcGVyc29uLWRlcGVuZGVuY3kvOmY8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Gr44Gv77yfPGI-5byV44GN57aZ44GOPC9iPuOBjOatouOBvuOCi-WOn-WboOOBqOePvuWgtOOBpyAuLi5C9gE8Yj7llrbmpa3jga7lsZ7kurrljJbop6Pmtog8L2I-44Go44Gv5bCC5Lu744Gu5ouF5b2T5Yi244KS44KE44KB44KL44GT44Go44Gn44Gv44Gq44GP44CB5ZWG6KuH44Gu57WM57ev44KE5qyh44Gu57SE5p2f44CBPGI-5Yik5patPC9iPuWfuua6luOCkuWRqOWbsuOBuOWFseacieOBl-OAgeaLheW9k-iAhTxiPuS7peWkljwvYj7jgafjgoLlvJXjgY3ntpnjgZLjgovnirbmhYvjgpLjgaTjgY_jgovlj5bjgorntYTjgb8mbmJzcDsuLi5KA-OBr0oD44KSSgPjga5KA-OBq0oD44GnIgIQAUgAWABoAA",
+      "source": "stockwork.ai"
+    },
+    {
+      "position": 2,
+      "title": "営業の属人化とは？原因と解消法、型にすべき業務の見分け方",
+      "link": "https://frictio.ai/blog/sales-dependency-on-individuals",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://frictio.ai/blog/sales-dependency-on-individuals&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECCMQAQ&usg=AOvVaw0IXu-TmMSWZJzNK0MnncYU",
+      "displayed_link": "https://frictio.ai › ナレッジ・ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAA9klEQVR4AWJwL_ABtFsHGBACURiAZztALCCLvUY3aA-R9hgBxQCdogO0pM4SYPYY0YK3_dlpQTPDvG2hn19B76PxmKVEFMyVcxXxRX1mBtrR2HXuRL_LBGMBoXNiFjQAKMkhw_CkqiJKU3PH8UWGSOFyZoCEcKkVVMKG9T0GsYFkBeP4OwzvVbXdsvQE8bHGUAx0CB-Y5wzgAQLRbVt-0Lr8XddttmkeNGfyBgFF0YWEOFnrvYfAMCgMz0Dx3CoPmGX3FUOT5GYqx-Kf1t8ppSSH8IFFUf4HPMADVBYQe8gFKoDSBGLxdeu69gXl_tfE3S_Ce1_13wTO34wdCYhyAAAAAElFTkSuQmCC.png",
+      "date": "2026/12/08",
+      "snippet": "営業の属人化とは何かを、原因と解消法から解説します。4つの層での診断のしかた、型にすべき業務と個人に残す業務の見分け方、仕組み化の5つの手順、 ...",
+      "snippet_highlighted_words": [
+        "営業の属人化",
+        "解消",
+        "手順"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "営業の属人化とは何かを、原因と解消法から解説します。4つの層での診断のしかた、型にすべき業務と個人に残す業務の見分け方、仕組み化の5つの手順、 ...",
+          "source_info_link": "https://frictio.ai/blog/sales-dependency-on-individuals",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAA9klEQVR4AWJwL_ABtFsHGBACURiAZztALCCLvUY3aA-R9hgBxQCdogO0pM4SYPYY0YK3_dlpQTPDvG2hn19B76PxmKVEFMyVcxXxRX1mBtrR2HXuRL_LBGMBoXNiFjQAKMkhw_CkqiJKU3PH8UWGSOFyZoCEcKkVVMKG9T0GsYFkBeP4OwzvVbXdsvQE8bHGUAx0CB-Y5wzgAQLRbVt-0Lr8XddttmkeNGfyBgFF0YWEOFnrvYfAMCgMz0Dx3CoPmGX3FUOT5GYqx-Kf1t8ppSSH8IFFUf4HPMADVBYQe8gFKoDSBGLxdeu69gXl_tfE3S_Ce1_13wTO34wdCYhyAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL2ZyaWN0aW8uYWkvYmxvZy9zYWxlcy1kZXBlbmRlbmN5LW9uLWluZGl2aWR1YWxzEgQaAggAGqgHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIQHCAgQABgAIAAqDQoG5Za25qWtFZ3utUAqCgoD44GuFQAAAAAqHQoD5bGeFYr1ukAaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhVbScFAGgbmk6zkuroqEgoD5YyWFbOMu0AaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVYDqcQCoYCgnjgZfjgZ_jgYQV1m7HPBoG5q275L2TKiYKBuaJi-mghhVVMxpAGg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVDqPbPxoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFVEeDkAaA-WxiyoKCgNjcm0ViH0KQCoNCgblhaXlipsVaKIMQCoNCgbku6XlpJYVmdf9PSoKCgPjgasVAAAAACoeCgJhaRXqjKw_GgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRWHSLA_KgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBWE0YQ-GgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFRikJz8aA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVKVGUPxoG44Ki44OrGgbmnInjgosyN2h0dHBzOi8vZnJpY3Rpby5haS9ibG9nL3NhbGVzLWRlcGVuZGVuY3ktb24taW5kaXZpZHVhbHM6YjxiPuWWtualreOBruWxnuS6uuWMljwvYj7jgajjga_vvJ_ljp_lm6Djgag8Yj7op6Pmtog8L2I-5rOV44CB5Z6L44Gr44GZ44G544GN5qWt5YuZ44Gu6KaL5YiG44GR5pa5Qu8BPGI-5Za25qWt44Gu5bGe5Lq65YyWPC9iPuOBqOOBr-S9leOBi-OCkuOAgeWOn-WboOOBqDxiPuino-a2iDwvYj7ms5XjgYvjgonop6PoqqzjgZfjgb7jgZnjgII044Gk44Gu5bGk44Gn44Gu6Ki65pat44Gu44GX44GL44Gf44CB5Z6L44Gr44GZ44G544GN5qWt5YuZ44Go5YCL5Lq644Gr5q6L44GZ5qWt5YuZ44Gu6KaL5YiG44GR5pa544CB5LuV57WE44G_5YyW44GuNeOBpOOBrjxiPuaJi-mghjwvYj7jgIEmbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL2ZyaWN0aW8uYWkvYmxvZy9zYWxlcy1kZXBlbmRlbmN5LW9uLWluZGl2aWR1YWxzEgQaAggAGqgHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIQHCAgQABgAIAAqDQoG5Za25qWtFZ3utUAqCgoD44GuFQAAAAAqHQoD5bGeFYr1ukAaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhVbScFAGgbmk6zkuroqEgoD5YyWFbOMu0AaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVYDqcQCoYCgnjgZfjgZ_jgYQV1m7HPBoG5q275L2TKiYKBuaJi-mghhVVMxpAGg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVDqPbPxoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFVEeDkAaA-WxiyoKCgNjcm0ViH0KQCoNCgblhaXlipsVaKIMQCoNCgbku6XlpJYVmdf9PSoKCgPjgasVAAAAACoeCgJhaRXqjKw_GgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRWHSLA_KgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBWE0YQ-GgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFRikJz8aA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVKVGUPxoG44Ki44OrGgbmnInjgosyN2h0dHBzOi8vZnJpY3Rpby5haS9ibG9nL3NhbGVzLWRlcGVuZGVuY3ktb24taW5kaXZpZHVhbHM6YjxiPuWWtualreOBruWxnuS6uuWMljwvYj7jgajjga_vvJ_ljp_lm6Djgag8Yj7op6Pmtog8L2I-5rOV44CB5Z6L44Gr44GZ44G544GN5qWt5YuZ44Gu6KaL5YiG44GR5pa5Qu8BPGI-5Za25qWt44Gu5bGe5Lq65YyWPC9iPuOBqOOBr-S9leOBi-OCkuOAgeWOn-WboOOBqDxiPuino-a2iDwvYj7ms5XjgYvjgonop6PoqqzjgZfjgb7jgZnjgII044Gk44Gu5bGk44Gn44Gu6Ki65pat44Gu44GX44GL44Gf44CB5Z6L44Gr44GZ44G544GN5qWt5YuZ44Go5YCL5Lq644Gr5q6L44GZ5qWt5YuZ44Gu6KaL5YiG44GR5pa544CB5LuV57WE44G_5YyW44GuNeOBpOOBrjxiPuaJi-mghjwvYj7jgIEmbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "source": "Frictio"
+    },
+    {
+      "position": 3,
+      "title": "営業の属人化を解消するには？明日から見直せる7つの実践 ...",
+      "link": "https://tobem.jp/pardot_blog/20260622_sales-dep",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://tobem.jp/pardot_blog/20260622_sales-dep&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECCUQAQ&usg=AOvVaw1RdyVwDVT65TzVZeQFv8Y-",
+      "displayed_link": "https://tobem.jp › pardot_blog › 20260622_sales-dep",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAmVBMVEVHcEymywGpzACrzQJ4omQup-Aup-Aup-Aup-CrzQOszQKpzRcup-Aup-CrzQM6j7qrzQI_sedoxMJKwvNJuuwNod4hpd_e667H3W-Fy63T6_mq1vCkygDw9tm_2VrE4-hlyPT___96wenT5JHp9fwAnN6Sy-0up-C20zeoywEup-BmZGRmZGRmZGRmZGRmZGRmZGRmZGRmZGSXVFWXAAAAM3RSTlMAHf-4C1-evNSi_2__O_Ab1Pn6__n_____9v_-_____P______-P_t_0SIh0BmqnZXxJltlrDjAAABXklEQVR4AcyRVYLDMAwFXaWoMDOoTvn-91vZgeLn0oTjMT2J_8ACjOX9a7lab7bbzXp1_7dDRFMMrLbWzMYWAw4yYHIPVzff2bpawBHP9K1X7PsIgBiEYcROHMfJk-Gp9jQDzENFVBRFmcyeOyyyqtMGsC2KLuyoLGmfKG_PxlYIUwskK0lp3bMQHfp93LfHkmI9yVILsgJZVw0FHTH-XVgLYWgBlJAR5NR1xCP0wxTWiaO8Cw1VZwpDJRynzegsQZJqJUpZYPzkSEysR9BRVIBQnZtzdT4DB-JbSTIlrisEUmap5JtM1TP3X8IUi6bJpDxnWcOnTPFelZUYMQAAQYPNhQt3ZefEFZ25ODjB7R-57DwHHcMUP8Htq7jpNgAYBmGk7D4EhIz-_y11SptDr5KbRcTHFm4ZBHpFoqGpC8qkd0c6aVUmS5GMYkao7zWcXgJBO2XOO-18JJ3pZ1kBZsstwVVXf5UAAAAASUVORK5CYII.png",
+      "date": "2026/08/07",
+      "snippet": "営業の属人化を解消するには、情報共有だけでなく、営業プロセスの標準化、次回アクション管理、Salesforceの入力設計、営業活動の自動記録が重要です ...",
+      "snippet_highlighted_words": [
+        "営業の属人化を解消",
+        "営業",
+        "入力",
+        "営業"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "営業の属人化を解消するには、情報共有だけでなく、営業プロセスの標準化、次回アクション管理、Salesforceの入力設計、営業\n活動の自動記録が重要です ...",
+          "source_info_link": "https://tobem.jp/pardot_blog/20260622_sales-dep",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAmVBMVEVHcEymywGpzACrzQJ4omQup-Aup-Aup-Aup-CrzQOszQKpzRcup-Aup-CrzQM6j7qrzQI_sedoxMJKwvNJuuwNod4hpd_e667H3W-Fy63T6_mq1vCkygDw9tm_2VrE4-hlyPT___96wenT5JHp9fwAnN6Sy-0up-C20zeoywEup-BmZGRmZGRmZGRmZGRmZGRmZGRmZGRmZGSXVFWXAAAAM3RSTlMAHf-4C1-evNSi_2__O_Ab1Pn6__n_____9v_-_____P______-P_t_0SIh0BmqnZXxJltlrDjAAABXklEQVR4AcyRVYLDMAwFXaWoMDOoTvn-91vZgeLn0oTjMT2J_8ACjOX9a7lab7bbzXp1_7dDRFMMrLbWzMYWAw4yYHIPVzff2bpawBHP9K1X7PsIgBiEYcROHMfJk-Gp9jQDzENFVBRFmcyeOyyyqtMGsC2KLuyoLGmfKG_PxlYIUwskK0lp3bMQHfp93LfHkmI9yVILsgJZVw0FHTH-XVgLYWgBlJAR5NR1xCP0wxTWiaO8Cw1VZwpDJRynzegsQZJqJUpZYPzkSEysR9BRVIBQnZtzdT4DB-JbSTIlrisEUmap5JtM1TP3X8IUi6bJpDxnWcOnTPFelZUYMQAAQYPNhQt3ZefEFZ25ODjB7R-57DwHHcMUP8Htq7jpNgAYBmGk7D4EhIz-_y11SptDr5KbRcTHFm4ZBHpFoqGpC8qkd0c6aVUmS5GMYkao7zWcXgJBO2XOO-18JJ3pZ1kBZsstwVVXf5UAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nLzIwMjYwNjIyX3NhbGVzLWRlcBIEGgIIABqbBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3BggIEAAYACAAKg0KBuWWtualrRVonuxAKgoKA-OBrhUAAAAAKh0KA-WxnhXW0cVAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVwBrHQBoG5pOs5Lq6KhIKA-WMlhVmeclAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFa6ru0AqGAoJ44GX44Gf44GEFYOJzD8aBuatu-S9kyomCgbmiYvpoIYVAAAAABoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FewEpDwaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBVslMY_GgPlsYsqCgoDY3JtFa_37T8qDQoG5YWl5YqbFdwtWEAqDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkVW4TWPxoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VnbUwPyoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRWVFaY-GgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFfx_DT8aBuOCouODqxoG5pyJ44KLMi9odHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nLzIwMjYwNjIyX3NhbGVzLWRlcDpaPGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCi-OBq-OBr--8n-aYjuaXpeOBi-OCieimi-ebtOOBm-OCizfjgaTjga7lrp_ot7UgLi4uQvIBPGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCi-OBq-OBr-OAgeaDheWgseWFseacieOBoOOBkeOBp-OBquOBj-OAgTxiPuWWtualrTwvYj7jg5fjg63jgrvjgrnjga7mqJnmupbljJbjgIHmrKHlm57jgqLjgq_jgrfjg6fjg7PnrqHnkIbjgIFTYWxlc2ZvcmNl44GuPGI-5YWl5YqbPC9iPuioreioiOOAgTxiPuWWtualrTwvYj7mtLvli5Xjga7oh6rli5XoqJjpjLLjgYzph43opoHjgafjgZkmbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nLzIwMjYwNjIyX3NhbGVzLWRlcBIEGgIIABqbBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3BggIEAAYACAAKg0KBuWWtualrRVonuxAKgoKA-OBrhUAAAAAKh0KA-WxnhXW0cVAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVwBrHQBoG5pOs5Lq6KhIKA-WMlhVmeclAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFa6ru0AqGAoJ44GX44Gf44GEFYOJzD8aBuatu-S9kyomCgbmiYvpoIYVAAAAABoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FewEpDwaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBVslMY_GgPlsYsqCgoDY3JtFa_37T8qDQoG5YWl5YqbFdwtWEAqDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkVW4TWPxoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VnbUwPyoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRWVFaY-GgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFfx_DT8aBuOCouODqxoG5pyJ44KLMi9odHRwczovL3RvYmVtLmpwL3BhcmRvdF9ibG9nLzIwMjYwNjIyX3NhbGVzLWRlcDpaPGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCi-OBq-OBr--8n-aYjuaXpeOBi-OCieimi-ebtOOBm-OCizfjgaTjga7lrp_ot7UgLi4uQvIBPGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCi-OBq-OBr-OAgeaDheWgseWFseacieOBoOOBkeOBp-OBquOBj-OAgTxiPuWWtualrTwvYj7jg5fjg63jgrvjgrnjga7mqJnmupbljJbjgIHmrKHlm57jgqLjgq_jgrfjg6fjg7PnrqHnkIbjgIFTYWxlc2ZvcmNl44GuPGI-5YWl5YqbPC9iPuioreioiOOAgTxiPuWWtualrTwvYj7mtLvli5Xjga7oh6rli5XoqJjpjLLjgYzph43opoHjgafjgZkmbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "source": "toBeマーケティング株式会社"
+    },
+    {
+      "position": 4,
+      "title": "属人化の解消法｜原因と業務を標準化・引き継ぐ手順 - BizRobo!",
+      "link": "https://rpa-technologies.com/blog/zokujinka/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://rpa-technologies.com/blog/zokujinka/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECCIQAQ&usg=AOvVaw1RWRYjjpFL89cr7M1iPM8m",
+      "displayed_link": "https://rpa-technologies.com › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAApVBMVEX____8_Pn99vD8_vz87u_98_P9_Pz659j3egD3gyX68ej7___wg4_sADTuFz3vJ0b42t33jDz69PPzmaLvLkvvNU7wP1b56Or2hSv2yqvzn6fwQlr2o2r3ijb2mVfybXzwO1PxZ3X50bj43cj32dX0srnwXF_zjnX0qLD2jkHxkWXvVmn2lln2oGP3pWLyiWHyeHPwZln5oXHzlHXxfX3yd4X3ztIXVx9cAAAAy0lEQVR4Ad2PRQKDQAxFg7uEDukgQ91d73-zuiA34G3i8qFNSLIsK6VY1T7oj8AwLdP-1xzX84MnXviIbAstA0rVqMNiIgq6j0DhyBOoEKUZEXu5uRAFVHF6_f7g5Q05WqNqcRwQm7w8RSCiVBEw7RPT3_7QQlGUqtIsJjb_RjlHsfh-7IyWfeqvHPjG60fV2gxtSbKH211G_X4EP_QZChTcelDs-xRnavl1Jz3s8k1-PJ2zfj9wdajgdF32JriEDjRQrpM0nVx1aCN30T0Pmp0BrM8AAAAASUVORK5CYII.png",
+      "date": "2026/11/30",
+      "snippet": "担当者の頭の中にある手順や判断を聞き取る方法と、引き継ぎの資料の作り方と、AIのヒアリングで聞き取りの手間を減らす方法も紹介します。",
+      "snippet_highlighted_words": [
+        "ある手順",
+        "判断",
+        "方法",
+        "引き継ぎ",
+        "AI",
+        "方法"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "担当者の頭の中にある手順や判断を聞き取る方法と、引き継ぎの資料の作り方と、AIのヒアリングで聞き取りの手間を減らす方法も紹介します。",
+          "source_info_link": "https://rpa-technologies.com/blog/zokujinka/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAApVBMVEX____8_Pn99vD8_vz87u_98_P9_Pz659j3egD3gyX68ej7___wg4_sADTuFz3vJ0b42t33jDz69PPzmaLvLkvvNU7wP1b56Or2hSv2yqvzn6fwQlr2o2r3ijb2mVfybXzwO1PxZ3X50bj43cj32dX0srnwXF_zjnX0qLD2jkHxkWXvVmn2lln2oGP3pWLyiWHyeHPwZln5oXHzlHXxfX3yd4X3ztIXVx9cAAAAy0lEQVR4Ad2PRQKDQAxFg7uEDukgQ91d73-zuiA34G3i8qFNSLIsK6VY1T7oj8AwLdP-1xzX84MnXviIbAstA0rVqMNiIgq6j0DhyBOoEKUZEXu5uRAFVHF6_f7g5Q05WqNqcRwQm7w8RSCiVBEw7RPT3_7QQlGUqtIsJjb_RjlHsfh-7IyWfeqvHPjG60fV2gxtSbKH211G_X4EP_QZChTcelDs-xRnavl1Jz3s8k1-PJ2zfj9wdajgdF32JriEDjRQrpM0nVx1aCN30T0Pmp0BrM8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL3JwYS10ZWNobm9sb2dpZXMuY29tL2Jsb2cvem9rdWppbmthLxIEGgIIABqgBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD8BggIEAAYACAAKg0KBuWWtualrRUAAAAAKgoKA-OBrhUAAAAAKh0KA-WxnhW5eapAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVWmm8QBoG5pOs5Lq6KhIKA-WMlhXIfK1AGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFShGmEAqGAoJ44GX44Gf44GEFb3_zTwaBuatu-S9kyomCgbmiYvpoIYVyruNQBoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FSgK6j8aD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBWBgRlAGgPlsYsqCgoDY3JtFQAAAAAqDQoG5YWl5YqbFaFLGzwqDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkV94R2QBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0V__UmQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVwmxZQBoM5byV44GN57aZ44GOKhIKBuaWueazlRXdBas-GgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFS8gAkAaBuOCouODqxoG5pyJ44KLMixodHRwczovL3JwYS10ZWNobm9sb2dpZXMuY29tL2Jsb2cvem9rdWppbmthLzpoPGI-5bGe5Lq65YyWPC9iPuOBrjxiPuino-a2iDwvYj7ms5XvvZzljp_lm6Djgajmpa3li5njgpLmqJnmupbljJbjg7s8Yj7lvJXjgY3ntpnjgZDmiYvpoIY8L2I-IC0gQml6Um9ibyFC7AHmi4XlvZPogIXjga7poK3jga7kuK3jgas8Yj7jgYLjgovmiYvpoIY8L2I-44KEPGI-5Yik5patPC9iPuOCkuiBnuOBjeWPluOCizxiPuaWueazlTwvYj7jgajjgIE8Yj7lvJXjgY3ntpnjgY48L2I-44Gu6LOH5paZ44Gu5L2c44KK5pa544Go44CBPGI-QUk8L2I-44Gu44OS44Ki44Oq44Oz44Kw44Gn6IGe44GN5Y-W44KK44Gu5omL6ZaT44KS5rib44KJ44GZPGI-5pa55rOVPC9iPuOCgue0ueS7i-OBl-OBvuOBmeOAgkoD44GnSgPjgatKA-OBrkoD44KSSgPjga8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL3JwYS10ZWNobm9sb2dpZXMuY29tL2Jsb2cvem9rdWppbmthLxIEGgIIABqgBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD8BggIEAAYACAAKg0KBuWWtualrRUAAAAAKgoKA-OBrhUAAAAAKh0KA-WxnhW5eapAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVWmm8QBoG5pOs5Lq6KhIKA-WMlhXIfK1AGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFShGmEAqGAoJ44GX44Gf44GEFb3_zTwaBuatu-S9kyomCgbmiYvpoIYVyruNQBoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FSgK6j8aD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBWBgRlAGgPlsYsqCgoDY3JtFQAAAAAqDQoG5YWl5YqbFaFLGzwqDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkV94R2QBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0V__UmQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVwmxZQBoM5byV44GN57aZ44GOKhIKBuaWueazlRXdBas-GgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFS8gAkAaBuOCouODqxoG5pyJ44KLMixodHRwczovL3JwYS10ZWNobm9sb2dpZXMuY29tL2Jsb2cvem9rdWppbmthLzpoPGI-5bGe5Lq65YyWPC9iPuOBrjxiPuino-a2iDwvYj7ms5XvvZzljp_lm6Djgajmpa3li5njgpLmqJnmupbljJbjg7s8Yj7lvJXjgY3ntpnjgZDmiYvpoIY8L2I-IC0gQml6Um9ibyFC7AHmi4XlvZPogIXjga7poK3jga7kuK3jgas8Yj7jgYLjgovmiYvpoIY8L2I-44KEPGI-5Yik5patPC9iPuOCkuiBnuOBjeWPluOCizxiPuaWueazlTwvYj7jgajjgIE8Yj7lvJXjgY3ntpnjgY48L2I-44Gu6LOH5paZ44Gu5L2c44KK5pa544Go44CBPGI-QUk8L2I-44Gu44OS44Ki44Oq44Oz44Kw44Gn6IGe44GN5Y-W44KK44Gu5omL6ZaT44KS5rib44KJ44GZPGI-5pa55rOVPC9iPuOCgue0ueS7i-OBl-OBvuOBmeOAgkoD44GnSgPjgatKA-OBrkoD44KSSgPjga8iAhABSABYAGgA",
+      "source": "rpa-technologies.com"
+    },
+    {
+      "position": 5,
+      "title": "営業の属人化とは？原因・リスクと解消方法",
+      "link": "https://aitane.co.jp/ja/blog/sales/sales-personalization",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://aitane.co.jp/ja/blog/sales/sales-personalization&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECB8QAQ&usg=AOvVaw0B10NgsQob6FzTYoiWicdt",
+      "displayed_link": "https://aitane.co.jp › ホーム › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAtUlEQVR4AdXSIQiEMBQG4D8Mli4edrg2rgeD0Wiw92yxG812FgYvrNvBHuzBan9gnefkim5ePv82Pvb4Hzw8fuTfEdcvIMMVouZ1RByhHbPLEUO0m7GrY4jc22xbyAhOC_MyaNKQZ0S1Dx2IqEWAo_-oi7wytsARJdxmPQB01J0Q2V6nTMuOjE3kAYXyyGvfWGPs-4jfsjMSIjI4F1KTc-MTeDWNEsGeSBWErxbs6QNxqwML8gEejnJCJ_kDdAAAAABJRU5ErkJggg.png",
+      "snippet": "AIを活用すると、担当者の記憶や手入力だけに頼らず、商談前後の情報を組織へ残しやすくなります。商談準備、会話の記録、商談後の更新までをつなげることで、情報が ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "入力"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIを活用すると、担当者の記憶や手入力\nだけに頼らず、商談前後の情報を組織へ残しやすくなります。商談準備、会話の記録、商談後の更新までをつなげることで、情報が ...",
+          "source_info_link": "https://aitane.co.jp/ja/blog/sales/sales-personalization",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAtUlEQVR4AdXSIQiEMBQG4D8Mli4edrg2rgeD0Wiw92yxG812FgYvrNvBHuzBan9gnefkim5ePv82Pvb4Hzw8fuTfEdcvIMMVouZ1RByhHbPLEUO0m7GrY4jc22xbyAhOC_MyaNKQZ0S1Dx2IqEWAo_-oi7wytsARJdxmPQB01J0Q2V6nTMuOjE3kAYXyyGvfWGPs-4jfsjMSIjI4F1KTc-MTeDWNEsGeSBWErxbs6QNxqwML8gEejnJCJ_kDdAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL2FpdGFuZS5jby5qcC9qYS9ibG9nL3NhbGVzL3NhbGVzLXBlcnNvbmFsaXphdGlvbhIEGgIIABqoBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCEBwgIEAAYACAAKg0KBuWWtualrRUCcQlBKgoKA-OBrhUAAAAAKh0KA-WxnhXnM_VAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVdav7QBoG5pOs5Lq6KhIKA-WMlhUfiPNAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFcxmw0AqGAoJ44GX44Gf44GEFXCxsTwaBuatu-S9kyomCgbmiYvpoIYVAAAAABoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FStT-zwaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBVnIpxAGgPlsYsqCgoDY3JtFeVPvz8qDQoG5YWl5YqbFS_swD8qDQoG5Lul5aSWFYgbRD4qCgoD44GrFQAAAAAqHgoCYWkV82SUQBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VOpYkQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRU7CLhAGgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFe92hD8aBuOCouODqxoG5pyJ44KLMjhodHRwczovL2FpdGFuZS5jby5qcC9qYS9ibG9nL3NhbGVzL3NhbGVzLXBlcnNvbmFsaXphdGlvbjpTPGI-5Za25qWt44Gu5bGe5Lq65YyWPC9iPuOBqOOBr--8n-WOn-WboOODu-ODquOCueOCr-OBqDxiPuino-a2iOaWueazlTwvYj4gLSBBaXRhbmVC_QE8Yj5BSTwvYj7jgpLmtLvnlKjjgZnjgovjgajjgIHmi4XlvZPogIXjga7oqJjmhrbjgoTmiYs8Yj7lhaXlips8L2I-44Gg44GR44Gr6aC844KJ44Ga44CB5ZWG6KuH5YmN5b6M44Gu5oOF5aCx44KS57WE57mU44G45q6L44GX44KE44GZ44GP44Gq44KK44G-44GZ44CC5ZWG6KuH5rqW5YKZ44CB5Lya6Kmx44Gu6KiY6Yyy44CB5ZWG6KuH5b6M44Gu5pu05paw44G-44Gn44KS44Gk44Gq44GS44KL44GT44Go44Gn44CB5oOF5aCx44GMJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GrSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL2FpdGFuZS5jby5qcC9qYS9ibG9nL3NhbGVzL3NhbGVzLXBlcnNvbmFsaXphdGlvbhIEGgIIABqoBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCEBwgIEAAYACAAKg0KBuWWtualrRUCcQlBKgoKA-OBrhUAAAAAKh0KA-WxnhXnM_VAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVdav7QBoG5pOs5Lq6KhIKA-WMlhUfiPNAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFcxmw0AqGAoJ44GX44Gf44GEFXCxsTwaBuatu-S9kyomCgbmiYvpoIYVAAAAABoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FStT-zwaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBVnIpxAGgPlsYsqCgoDY3JtFeVPvz8qDQoG5YWl5YqbFS_swD8qDQoG5Lul5aSWFYgbRD4qCgoD44GrFQAAAAAqHgoCYWkV82SUQBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VOpYkQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRU7CLhAGgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFe92hD8aBuOCouODqxoG5pyJ44KLMjhodHRwczovL2FpdGFuZS5jby5qcC9qYS9ibG9nL3NhbGVzL3NhbGVzLXBlcnNvbmFsaXphdGlvbjpTPGI-5Za25qWt44Gu5bGe5Lq65YyWPC9iPuOBqOOBr--8n-WOn-WboOODu-ODquOCueOCr-OBqDxiPuino-a2iOaWueazlTwvYj4gLSBBaXRhbmVC_QE8Yj5BSTwvYj7jgpLmtLvnlKjjgZnjgovjgajjgIHmi4XlvZPogIXjga7oqJjmhrbjgoTmiYs8Yj7lhaXlips8L2I-44Gg44GR44Gr6aC844KJ44Ga44CB5ZWG6KuH5YmN5b6M44Gu5oOF5aCx44KS57WE57mU44G45q6L44GX44KE44GZ44GP44Gq44KK44G-44GZ44CC5ZWG6KuH5rqW5YKZ44CB5Lya6Kmx44Gu6KiY6Yyy44CB5ZWG6KuH5b6M44Gu5pu05paw44G-44Gn44KS44Gk44Gq44GS44KL44GT44Go44Gn44CB5oOF5aCx44GMJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GrSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "Aitane"
+    },
+    {
+      "position": 6,
+      "title": "営業の属人化を解消する5つの方法",
+      "link": "https://cloudassist.jp/knowledge/issues/eigyo-zokujinka/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cloudassist.jp/knowledge/issues/eigyo-zokujinka/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECDQQAQ&usg=AOvVaw0H9h6yLqpBFufB7dy3NMmk",
+      "displayed_link": "https://cloudassist.jp › コラム一覧 › AWSよくある課題集",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEyYAACYAACYAACYAACYAACXAACYAACYAACZAACYAACYAACYAACYAACYAACZAABemYEtAAAAD3RSTlMAOSBjzrwO4ZJaooP3KnSG-ZoeAAAA1klEQVQokXXSR4LFIAgAUBt25f63_ahMFJNhZfLEgij1X6QmPo02-8Pi_vDWIWI5bGPBGeWwP_QjK8T0LDuMsVUifWw-baEni0pajYy0Zr8MW1pI43ybVowBw9sYNaJ9G2PE6t_G6BA-TLXeKace19jGcdVMGGWWLzNaz5vkrzx6CdoT-JrXmut3X6VI0vwqm1lV90GcpfNUWKn-NHoot66Lsrgj3LMHHcxJg-OhaByOPjROzCbFzP3TMl4rzeYLEDOEMRJNQ_MBnwDZ6vP0KYNzkO3R9T9BWgx1DEDfbQAAAABJRU5ErkJggg.png",
+      "snippet": "どんな解決方法があるのか · 1. 同行・OJT で教える, トップ営業の商談に同行させ、上司がロープレの相手をする · 2. マニュアル・トークスクリプトを作る · 3. 顧客管理（SFA ...",
+      "snippet_highlighted_words": [
+        "方法",
+        "ある",
+        "営業"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "どんな解決方法があるのか · 1. 同行・OJT で教える, トップ営業の商談に同行させ、上司がロープレの相手をする · 2. マニュアル・トークスクリプトを作る · 3. 顧客管理（SFA ...",
+          "source_info_link": "https://cloudassist.jp/knowledge/issues/eigyo-zokujinka/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEyYAACYAACYAACYAACYAACXAACYAACYAACZAACYAACYAACYAACYAACYAACZAABemYEtAAAAD3RSTlMAOSBjzrwO4ZJaooP3KnSG-ZoeAAAA1klEQVQokXXSR4LFIAgAUBt25f63_ahMFJNhZfLEgij1X6QmPo02-8Pi_vDWIWI5bGPBGeWwP_QjK8T0LDuMsVUifWw-baEni0pajYy0Zr8MW1pI43ybVowBw9sYNaJ9G2PE6t_G6BA-TLXeKace19jGcdVMGGWWLzNaz5vkrzx6CdoT-JrXmut3X6VI0vwqm1lV90GcpfNUWKn-NHoot66Lsrgj3LMHHcxJg-OhaByOPjROzCbFzP3TMl4rzeYLEDOEMRJNQ_MBnwDZ6vP0KYNzkO3R9T9BWgx1DEDfbQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL2Nsb3VkYXNzaXN0LmpwL2tub3dsZWRnZS9pc3N1ZXMvZWlneW8tem9rdWppbmthLxIEGgIIABquBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCKBwgIEAAYACAAKg0KBuWWtualrRV-69VAKgoKA-OBrhUAAAAAKh0KA-WxnhUWsahAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVx3bDQBoG5pOs5Lq6KhIKA-WMlhU60qxAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFUmKh0AqGAoJ44GX44Gf44GEFQAAAAAaBuatu-S9kyomCgbmiYvpoIYVqLYYPxoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FYKHEkAaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBUhIts_GgPlsYsqCgoDY3JtFTMBLj8qDQoG5YWl5YqbFSiESj8qDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkVgb8jQBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VN_QSQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRVNmZRAGgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFVrLtj8aBuOCouODqxoG5pyJ44KLMjhodHRwczovL2Nsb3VkYXNzaXN0LmpwL2tub3dsZWRnZS9pc3N1ZXMvZWlneW8tem9rdWppbmthLzo8PGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCizXjgaTjga48Yj7mlrnms5U8L2I-QpoC44Gp44KT44Gq6Kej5rG6PGI-5pa55rOVPC9iPuOBjDxiPuOBguOCizwvYj7jga7jgYsgJm1pZGRvdDsgMS4g5ZCM6KGM44O7T0pUIOOBp-aVmeOBiOOCiywg44OI44OD44OXPGI-5Za25qWtPC9iPuOBruWVhuirh-OBq-WQjOihjOOBleOBm-OAgeS4iuWPuOOBjOODreODvOODl-ODrOOBruebuOaJi-OCkuOBmeOCiyAmbWlkZG90OyAyLiDjg57jg4vjg6XjgqLjg6vjg7vjg4jjg7zjgq_jgrnjgq_jg6rjg5fjg4jjgpLkvZzjgosgJm1pZGRvdDsgMy4g6aGn5a6i566h55CG77yIU0ZBJm5ic3A7Li4uSgPjgadKA-OBq0oD44GuSgPjgpJKA-OBryICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL2Nsb3VkYXNzaXN0LmpwL2tub3dsZWRnZS9pc3N1ZXMvZWlneW8tem9rdWppbmthLxIEGgIIABquBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCKBwgIEAAYACAAKg0KBuWWtualrRV-69VAKgoKA-OBrhUAAAAAKh0KA-WxnhUWsahAGgnjga7jgZ7jgY8aBumZpOOBjyoSCgPkuroVx3bDQBoG5pOs5Lq6KhIKA-WMlhU60qxAGgbmk6zkuroqCgoD44KSFQAAAAAqDQoG6Kej5raIFUmKh0AqGAoJ44GX44Gf44GEFQAAAAAaBuatu-S9kyomCgbmiYvpoIYVqLYYPxoP44Oe44OL44Ol44Ki44OrGgboqqzmmI4qIwoD5pu4FYKHEkAaD-ODnuODi-ODpeOCouODqxoG5pu457GNKg8KA-OChBUhIts_GgPlsYsqCgoDY3JtFTMBLj8qDQoG5YWl5YqbFSiESj8qDQoG5Lul5aSWFQAAAAAqCgoD44GrFQAAAAAqHgoCYWkVgb8jQBoG44GC44GEGgbjgqLjgqQaA-aEmyoKCgPjgacVAAAAACoNCgbliKTmlq0VN_QSQCoKCgPjgpIVAAAAACohCgzlvJXjgY3ntpnjgZAVAAAAABoM5byV44GN57aZ44GOKhIKBuaWueazlRVNmZRAGgPms5UqCgoD44GvFQAAAAAqHQoG44GC44KLFVrLtj8aBuOCouODqxoG5pyJ44KLMjhodHRwczovL2Nsb3VkYXNzaXN0LmpwL2tub3dsZWRnZS9pc3N1ZXMvZWlneW8tem9rdWppbmthLzo8PGI-5Za25qWt44Gu5bGe5Lq65YyW44KS6Kej5raIPC9iPuOBmeOCizXjgaTjga48Yj7mlrnms5U8L2I-QpoC44Gp44KT44Gq6Kej5rG6PGI-5pa55rOVPC9iPuOBjDxiPuOBguOCizwvYj7jga7jgYsgJm1pZGRvdDsgMS4g5ZCM6KGM44O7T0pUIOOBp-aVmeOBiOOCiywg44OI44OD44OXPGI-5Za25qWtPC9iPuOBruWVhuirh-OBq-WQjOihjOOBleOBm-OAgeS4iuWPuOOBjOODreODvOODl-ODrOOBruebuOaJi-OCkuOBmeOCiyAmbWlkZG90OyAyLiDjg57jg4vjg6XjgqLjg6vjg7vjg4jjg7zjgq_jgrnjgq_jg6rjg5fjg4jjgpLkvZzjgosgJm1pZGRvdDsgMy4g6aGn5a6i566h55CG77yIU0ZBJm5ic3A7Li4uSgPjgadKA-OBq0oD44GuSgPjgpJKA-OBryICEAFIAFgAaAA",
+      "source": "cloudassist.jp"
+    },
+    {
+      "position": 7,
+      "title": "【2026年 12月更新】営業の属人化を解消するには？法人 ...",
+      "link": "https://torchup.co.jp/column/c-sales/sales-process-standardization/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://torchup.co.jp/column/c-sales/sales-process-standardization/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECDkQAQ&usg=AOvVaw3dZRgsjxr4nB9-LfvMwpM8",
+      "displayed_link": "https://torchup.co.jp › お役立ちコラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA8FBMVEXz8vLy8vLy9PX07-fy8_X7s0fy9vr8nw_4wIzy9vny9_r6rVX8hwD2yav11rv6ewD2wqb3pWX5egz4bQj2p4fy9_j3l2D4aQ_3YBn2bT_z-_vy9_fxzMrz2tD3TwD2URX1QwD11MjyxcTwh37y-fnz4Nz2cVL1MQD2WSr3tInvW1ny1tXyjIb4hFX4yJPvNjL4pHD13r_xqKfwU075iUD13cfwfnz2YSb5fB_vZmP2dEz4cRf8rCTvFAjzloL5hBT8lxb9qAD9vxT514j158vzu7H0pZbvAADxoJv6hhn1mnLvKCHwcm_ysqn0hW_zmpc6_FAJAAABiklEQVR4AUWRhWLDIBCG767uyoRUs7q7u7FO3_9tRgMjF-X_TgEAUN6OkceDcq2WCsjH-Uevx-dHUGaYNoJAMKSjNHBpOBKNSajT6HSaeePRRNKJdKuav3AqnckyACO5boThp-eXV-6IipmGrBxRvlAslcOSKdWkIPutgqxaqzeaFEJlZgN4q8YBibc73WgPvf9hThaq9ot5kn_EwoNEYOgHdBuyRuOXCfOqaZuJ6NT7kDWszFrzTIQ0LWcWDFzIl-PVOroZ-v2SQ6haKJOZBvlyu3veH46n88Uvm2XXGwPUZbHSEe-F9f0QOB43sbDU3pnU9cSWLfrXwnpxv9_3mY8KQpskUhjQ-tx-XUsv6_X6-aX0zVAyNJNa32L7Vf0pSauLX6ar6VGRd8T28wr2aGRX22TOWO8xH4mt2C47nda4SjohmnOtwO_4ge1rn6sIh5qBuIXc7gtRJS0qJ-NFVfG5_bbcSN2YapDPtp9LmddEufkBHqECFNSGbgL-JVpVMpGKaSpD2yYr_gFRkCjzQcBbEQAAAABJRU5ErkJggg.png",
+      "date": "2026/12/12",
+      "snippet": "法人営業の属人化を、工程の標準化と部門間の引継ぎで解消する方法を解説。属人化の原因の見つけ方、8段階の営業工程と完了条件、営業と施設運営の ...",
+      "snippet_highlighted_words": [
+        "営業の属人化",
+        "解消",
+        "方法",
+        "属人化",
+        "営業",
+        "営業"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "法人営業の属人化を、工程の標準化と部門間の引継ぎで解消する方法を解説。属人化の原因の見つけ方、8段階の営業工程と完了条件、営業と施設運営の ...",
+          "source_info_link": "https://torchup.co.jp/column/c-sales/sales-process-standardization/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA8FBMVEXz8vLy8vLy9PX07-fy8_X7s0fy9vr8nw_4wIzy9vny9_r6rVX8hwD2yav11rv6ewD2wqb3pWX5egz4bQj2p4fy9_j3l2D4aQ_3YBn2bT_z-_vy9_fxzMrz2tD3TwD2URX1QwD11MjyxcTwh37y-fnz4Nz2cVL1MQD2WSr3tInvW1ny1tXyjIb4hFX4yJPvNjL4pHD13r_xqKfwU075iUD13cfwfnz2YSb5fB_vZmP2dEz4cRf8rCTvFAjzloL5hBT8lxb9qAD9vxT514j158vzu7H0pZbvAADxoJv6hhn1mnLvKCHwcm_ysqn0hW_zmpc6_FAJAAABiklEQVR4AUWRhWLDIBCG767uyoRUs7q7u7FO3_9tRgMjF-X_TgEAUN6OkceDcq2WCsjH-Uevx-dHUGaYNoJAMKSjNHBpOBKNSajT6HSaeePRRNKJdKuav3AqnckyACO5boThp-eXV-6IipmGrBxRvlAslcOSKdWkIPutgqxaqzeaFEJlZgN4q8YBibc73WgPvf9hThaq9ot5kn_EwoNEYOgHdBuyRuOXCfOqaZuJ6NT7kDWszFrzTIQ0LWcWDFzIl-PVOroZ-v2SQ6haKJOZBvlyu3veH46n88Uvm2XXGwPUZbHSEe-F9f0QOB43sbDU3pnU9cSWLfrXwnpxv9_3mY8KQpskUhjQ-tx-XUsv6_X6-aX0zVAyNJNa32L7Vf0pSauLX6ar6VGRd8T28wr2aGRX22TOWO8xH4mt2C47nda4SjohmnOtwO_4ge1rn6sIh5qBuIXc7gtRJS0qJ-NFVfG5_bbcSN2YapDPtp9LmddEufkBHqECFNSGbgL-JVpVMpGKaSpD2yYr_gFRkCjzQcBbEQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL3RvcmNodXAuY28uanAvY29sdW1uL2Mtc2FsZXMvc2FsZXMtcHJvY2Vzcy1zdGFuZGFyZGl6YXRpb24vEgQaAggAGsQHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKAHCAgQABgAIAAqDQoG5Za25qWtFbq96EAqCgoD44GuFQAAAAAqHQoD5bGeFS0xt0AaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhXjAbdAGgbmk6zkuroqEgoD5YyWFe4Xy0AaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVAkyPQCoYCgnjgZfjgZ_jgYQVmpn8PRoG5q275L2TKiYKBuaJi-mghhUOuYU-Gg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVA0i-PhoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFexkIUAaA-WxiyoKCgNjcm0V-HXwPyoNCgblhaXlipsVuKRLPyoNCgbku6XlpJYVX4OiPCoKCgPjgasVAAAAACoeCgJhaRUAAAAAGgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRWzZis_KgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBUAAAAAGgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFYtBGkAaA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVjJngPhoG44Ki44OrGgbmnInjgosyQ2h0dHBzOi8vdG9yY2h1cC5jby5qcC9jb2x1bW4vYy1zYWxlcy9zYWxlcy1wcm9jZXNzLXN0YW5kYXJkaXphdGlvbi86YeOAkDIwMjblubQgMTLmnIjmm7TmlrDjgJE8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Gr44Gv77yf5rOV5Lq6PGI-5Za25qWtPC9iPiAuLi5CgALms5Xkuro8Yj7llrbmpa3jga7lsZ7kurrljJY8L2I-44KS44CB5bel56iL44Gu5qiZ5rqW5YyW44Go6YOo6ZaA6ZaT44Gu5byV57aZ44GO44GnPGI-6Kej5raIPC9iPuOBmeOCizxiPuaWueazlTwvYj7jgpLop6PoqqzjgII8Yj7lsZ7kurrljJY8L2I-44Gu5Y6f5Zug44Gu6KaL44Gk44GR5pa544CBOOautemajuOBrjxiPuWWtualrTwvYj7lt6XnqIvjgajlrozkuobmnaHku7bjgIE8Yj7llrbmpa08L2I-44Go5pa96Kit6YGL5Za244GuJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GrSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkNodHRwczovL3RvcmNodXAuY28uanAvY29sdW1uL2Mtc2FsZXMvc2FsZXMtcHJvY2Vzcy1zdGFuZGFyZGl6YXRpb24vEgQaAggAGsQHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKAHCAgQABgAIAAqDQoG5Za25qWtFbq96EAqCgoD44GuFQAAAAAqHQoD5bGeFS0xt0AaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhXjAbdAGgbmk6zkuroqEgoD5YyWFe4Xy0AaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVAkyPQCoYCgnjgZfjgZ_jgYQVmpn8PRoG5q275L2TKiYKBuaJi-mghhUOuYU-Gg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVA0i-PhoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFexkIUAaA-WxiyoKCgNjcm0V-HXwPyoNCgblhaXlipsVuKRLPyoNCgbku6XlpJYVX4OiPCoKCgPjgasVAAAAACoeCgJhaRUAAAAAGgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRWzZis_KgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBUAAAAAGgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFYtBGkAaA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVjJngPhoG44Ki44OrGgbmnInjgosyQ2h0dHBzOi8vdG9yY2h1cC5jby5qcC9jb2x1bW4vYy1zYWxlcy9zYWxlcy1wcm9jZXNzLXN0YW5kYXJkaXphdGlvbi86YeOAkDIwMjblubQgMTLmnIjmm7TmlrDjgJE8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Gr44Gv77yf5rOV5Lq6PGI-5Za25qWtPC9iPiAuLi5CgALms5Xkuro8Yj7llrbmpa3jga7lsZ7kurrljJY8L2I-44KS44CB5bel56iL44Gu5qiZ5rqW5YyW44Go6YOo6ZaA6ZaT44Gu5byV57aZ44GO44GnPGI-6Kej5raIPC9iPuOBmeOCizxiPuaWueazlTwvYj7jgpLop6PoqqzjgII8Yj7lsZ7kurrljJY8L2I-44Gu5Y6f5Zug44Gu6KaL44Gk44GR5pa544CBOOautemajuOBrjxiPuWWtualrTwvYj7lt6XnqIvjgajlrozkuobmnaHku7bjgIE8Yj7llrbmpa08L2I-44Go5pa96Kit6YGL5Za244GuJm5ic3A7Li4uSgPjgpJKA-OBrkoD44GrSgPjga9KA-OBpyICEAFIAFgAaAA",
+      "source": "株式会社TorchUp"
+    },
+    {
+      "position": 8,
+      "title": "属人化をAIで解消する方法｜営業で使う3つの場面と5ステップ",
+      "link": "https://weeva.co.jp/column/sales/depersonalization-ai/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://weeva.co.jp/column/sales/depersonalization-ai/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECDcQAQ&usg=AOvVaw1hMd9a6aDy14Uku5KnFSjR",
+      "displayed_link": "https://weeva.co.jp › コラム › 営業コラム",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEVHcExHR64rK8EsLMQqKr0sLMIsLMUtLchPT8IrK8BbW6RdXcwsLMReXtFfX9NhYdYsLMZdXc4zM7qOjtdeXtBgYNSRkd2UlOGWluNeXtGTk9-JidCRkdth4TSlAAAAHXRSTlMAEl6qSZDf_yl4CVvAn-P_8nQ3TYj4j-T_vLcpbcNtQXMAAADFSURBVHgBzc9FkgNBEATBGGZm-P83F1JQpoG7_BwNyVdyXM_nXhBGf-4L_EhibiWRpNzyFIRccLIMIFSRcxAXZVVVBUCtIjgETiXNfxuJe7yiktamtIciqyS2KY7d3wH0Cob0PaVGunGa5ykFFhXlcco4_5sAShULkD6mIKuKFUgHFb0-agGTitGmZNBaAOksHTbFAtlm2TRFUgukm8WmZBZwnDJYEGJsSvkMPNfB2BQFS8wnm7Kz9C0HNmUaO-51u8NX-gXuihLIkZOXLAAAAABJRU5ErkJggg.png",
+      "date": "2026/10/16",
+      "snippet": "AIで営業の属人化を解消するとは、記録・整理・参照の手間をAIに任せ、判断と検証を人に残すことです。進め方は、対象を絞り、項目と置き場を決め、AIで ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "営業の属人化を解消",
+        "AI",
+        "判断",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIで営業の属人化を解消するとは、記録・整理・参照の手間をAIに任せ、判断と検証を人に残すことです。進め方は、対象を絞り、項目と置き場を決め、AI\nで ...",
+          "source_info_link": "https://weeva.co.jp/column/sales/depersonalization-ai/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEVHcExHR64rK8EsLMQqKr0sLMIsLMUtLchPT8IrK8BbW6RdXcwsLMReXtFfX9NhYdYsLMZdXc4zM7qOjtdeXtBgYNSRkd2UlOGWluNeXtGTk9-JidCRkdth4TSlAAAAHXRSTlMAEl6qSZDf_yl4CVvAn-P_8nQ3TYj4j-T_vLcpbcNtQXMAAADFSURBVHgBzc9FkgNBEATBGGZm-P83F1JQpoG7_BwNyVdyXM_nXhBGf-4L_EhibiWRpNzyFIRccLIMIFSRcxAXZVVVBUCtIjgETiXNfxuJe7yiktamtIciqyS2KY7d3wH0Cob0PaVGunGa5ykFFhXlcco4_5sAShULkD6mIKuKFUgHFb0-agGTitGmZNBaAOksHTbFAtlm2TRFUgukm8WmZBZwnDJYEGJsSvkMPNfB2BQFS8wnm7Kz9C0HNmUaO-51u8NX-gXuihLIkZOXLAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3dlZXZhLmNvLmpwL2NvbHVtbi9zYWxlcy9kZXBlcnNvbmFsaXphdGlvbi1haS8SBBoCCAAayQcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApQcICBAAGAAgACoNCgbllrbmpa0VUBfuQCoKCgPjga4VAAAAACodCgPlsZ4Vpp_eQBoJ44Gu44Ge44GPGgbpmaTjgY8qEgoD5Lq6Fal35EAaBuaTrOS6uioSCgPljJYV_l_eQBoG5pOs5Lq6KgoKA-OCkhUAAAAAKg0KBuino-a2iBXHmblAKhgKCeOBl-OBn-OBhBXMBp49GgbmrbvkvZMqJgoG5omL6aCGFQAAAAAaD-ODnuODi-ODpeOCouODqxoG6Kqs5piOKiMKA-abuBVbvi0_Gg_jg57jg4vjg6XjgqLjg6saBuabuOexjSoPCgPjgoQV_Es8QBoD5bGLKgoKA2NybRUAAAAAKg0KBuWFpeWKmxUDhlg_Kg0KBuS7peWklhUAAAAAKgoKA-OBqxUAAAAAKh4KAmFpFSfw7EAaBuOBguOBhBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqDQoG5Yik5patFdKF8T8qCgoD44KSFQAAAAAqIQoM5byV44GN57aZ44GQFQAAAAAaDOW8leOBjee2meOBjioSCgbmlrnms5UV5vCKQBoD5rOVKgoKA-OBrxUAAAAAKh0KBuOBguOCixV2mx8_GgbjgqLjg6saBuacieOCizI2aHR0cHM6Ly93ZWV2YS5jby5qcC9jb2x1bW4vc2FsZXMvZGVwZXJzb25hbGl6YXRpb24tYWkvOnU8Yj7lsZ7kurrljJY8L2I-44KSPGI-QUk8L2I-44GnPGI-6Kej5raIPC9iPuOBmeOCizxiPuaWueazlTwvYj7vvZw8Yj7llrbmpa08L2I-44Gn5L2_44GGM-OBpOOBruWgtOmdouOBqDXjgrnjg4bjg4Pjg5dC_gE8Yj5BSTwvYj7jgac8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Go44Gv44CB6KiY6Yyy44O75pW055CG44O75Y-C54Wn44Gu5omL6ZaT44KSPGI-QUk8L2I-44Gr5Lu744Gb44CBPGI-5Yik5patPC9iPuOBqOaknOiovOOCkuS6uuOBq-aui-OBmeOBk-OBqOOBp-OBmeOAgumAsuOCgeaWueOBr-OAgeWvvuixoeOCkue1nuOCiuOAgemgheebruOBqOe9ruOBjeWgtOOCkuaxuuOCgeOAgTxiPkFJPC9iPuOBpyZuYnNwOy4uLkoD44GnSgPjgatKA-OBrkoD44KSSgPjga8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3dlZXZhLmNvLmpwL2NvbHVtbi9zYWxlcy9kZXBlcnNvbmFsaXphdGlvbi1haS8SBBoCCAAayQcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApQcICBAAGAAgACoNCgbllrbmpa0VUBfuQCoKCgPjga4VAAAAACodCgPlsZ4Vpp_eQBoJ44Gu44Ge44GPGgbpmaTjgY8qEgoD5Lq6Fal35EAaBuaTrOS6uioSCgPljJYV_l_eQBoG5pOs5Lq6KgoKA-OCkhUAAAAAKg0KBuino-a2iBXHmblAKhgKCeOBl-OBn-OBhBXMBp49GgbmrbvkvZMqJgoG5omL6aCGFQAAAAAaD-ODnuODi-ODpeOCouODqxoG6Kqs5piOKiMKA-abuBVbvi0_Gg_jg57jg4vjg6XjgqLjg6saBuabuOexjSoPCgPjgoQV_Es8QBoD5bGLKgoKA2NybRUAAAAAKg0KBuWFpeWKmxUDhlg_Kg0KBuS7peWklhUAAAAAKgoKA-OBqxUAAAAAKh4KAmFpFSfw7EAaBuOBguOBhBoG44Ki44KkGgPmhJsqCgoD44GnFQAAAAAqDQoG5Yik5patFdKF8T8qCgoD44KSFQAAAAAqIQoM5byV44GN57aZ44GQFQAAAAAaDOW8leOBjee2meOBjioSCgbmlrnms5UV5vCKQBoD5rOVKgoKA-OBrxUAAAAAKh0KBuOBguOCixV2mx8_GgbjgqLjg6saBuacieOCizI2aHR0cHM6Ly93ZWV2YS5jby5qcC9jb2x1bW4vc2FsZXMvZGVwZXJzb25hbGl6YXRpb24tYWkvOnU8Yj7lsZ7kurrljJY8L2I-44KSPGI-QUk8L2I-44GnPGI-6Kej5raIPC9iPuOBmeOCizxiPuaWueazlTwvYj7vvZw8Yj7llrbmpa08L2I-44Gn5L2_44GGM-OBpOOBruWgtOmdouOBqDXjgrnjg4bjg4Pjg5dC_gE8Yj5BSTwvYj7jgac8Yj7llrbmpa3jga7lsZ7kurrljJbjgpLop6Pmtog8L2I-44GZ44KL44Go44Gv44CB6KiY6Yyy44O75pW055CG44O75Y-C54Wn44Gu5omL6ZaT44KSPGI-QUk8L2I-44Gr5Lu744Gb44CBPGI-5Yik5patPC9iPuOBqOaknOiovOOCkuS6uuOBq-aui-OBmeOBk-OBqOOBp-OBmeOAgumAsuOCgeaWueOBr-OAgeWvvuixoeOCkue1nuOCiuOAgemgheebruOBqOe9ruOBjeWgtOOCkuaxuuOCgeOAgTxiPkFJPC9iPuOBpyZuYnNwOy4uLkoD44GnSgPjgatKA-OBrkoD44KSSgPjga8iAhABSABYAGgA",
+      "source": "株式会社WEEVA"
+    },
+    {
+      "position": 9,
+      "title": "属人化とは？背景とリスク、標準化とAIで解消する方法を解説",
+      "link": "https://ex.ipros.jp/article/insight/key-person-dependency/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://ex.ipros.jp/article/insight/key-person-dependency/&sa=U&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQFnoECDgQAQ&usg=AOvVaw2Ye-oHbR5Un4BwpHNuFuIA",
+      "displayed_link": "https://ex.ipros.jp › ナレッジ記事一覧",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABBElEQVR4AWL4z8DwmYrYyr3AhwGG4xjkGUG0lEhylrRIKqD9MsBgGAiiKAK9QIGeIgV6nCIlV8khCnqQIPQsAVhYIJ2hX8ens5GuDbV4EGb_M5lM7CIEYobAkoG4QoAJVaAKeAIPoRN6YhBiCYFOixl53pYS6O1BOExDiguAXQUSHYi_CMTVM0ACDASIpMAoPIWJujEIrXAhOhKY3vWj0H5Cr2dwOt7unsDBMNq2OixAw0x9g7ab0KB4Ag2AgIUDGQ3UWoSzQIKA9-oJuNhhU4oLoH6zgBbkEEBwWiDzEGog6r_MAAZw38-wwCKiTQhyreK__xlVgSpQBaoA46_i7dfzmXkBSR8hgs_5-WkAAAAASUVORK5CYII.png",
+      "date": "2026/11/25",
+      "snippet": "また同ガイドラインは、AIの出力をうのみにしないための対策として、AIの判断などを人が承認する際には、承認する理由や根拠を人が自分で考えてから承認 ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "AI",
+        "判断"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "また同ガイドラインは、AIの出力をうのみにしないための対策として、AIの判断\nなどを人が承認する際には、承認する理由や根拠を人が自分で考えてから承認 ...",
+          "source_info_link": "https://ex.ipros.jp/article/insight/key-person-dependency/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABBElEQVR4AWL4z8DwmYrYyr3AhwGG4xjkGUG0lEhylrRIKqD9MsBgGAiiKAK9QIGeIgV6nCIlV8khCnqQIPQsAVhYIJ2hX8ens5GuDbV4EGb_M5lM7CIEYobAkoG4QoAJVaAKeAIPoRN6YhBiCYFOixl53pYS6O1BOExDiguAXQUSHYi_CMTVM0ACDASIpMAoPIWJujEIrXAhOhKY3vWj0H5Cr2dwOt7unsDBMNq2OixAw0x9g7ab0KB4Ag2AgIUDGQ3UWoSzQIKA9-oJuNhhU4oLoH6zgBbkEEBwWiDzEGog6r_MAAZw38-wwCKiTQhyreK__xlVgSpQBaoA46_i7dfzmXkBSR8hgs_5-WkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvaW5zaWdodC9rZXktcGVyc29uLWRlcGVuZGVuY3kvEgQaAggAGroHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQJYHCAgQABgAIAAqDQoG5Za25qWtFSwlljwqCgoD44GuFQAAAAAqHQoD5bGeFb5wpEAaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhXjFLdAGgbmk6zkuroqEgoD5YyWFY84qkAaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVWGFCQCoYCgnjgZfjgZ_jgYQVAAAAABoG5q275L2TKiYKBuaJi-mghhWU1zdAGg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVIf7HPxoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFXF9H0AaA-WxiyoKCgNjcm0VAUFxPCoNCgblhaXlipsVHPC9PSoNCgbku6XlpJYVAAAAACoKCgPjgasVAAAAACoeCgJhaRUoUOdAGgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRVTCRpAKgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBVoMTs_GgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFcyuGEAaA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVjuIQPxoG44Ki44OrGgbmnInjgosyOmh0dHBzOi8vZXguaXByb3MuanAvYXJ0aWNsZS9pbnNpZ2h0L2tleS1wZXJzb24tZGVwZW5kZW5jeS86bzxiPuWxnuS6uuWMljwvYj7jgajjga_vvJ_og4zmma_jgajjg6rjgrnjgq_jgIHmqJnmupbljJbjgag8Yj5BSTwvYj7jgac8Yj7op6Pmtog8L2I-44GZ44KLPGI-5pa55rOVPC9iPuOCkuino-iqrELxAeOBvuOBn-WQjOOCrOOCpOODieODqeOCpOODs-OBr-OAgTxiPkFJPC9iPuOBruWHuuWKm-OCkuOBhuOBruOBv-OBq-OBl-OBquOBhOOBn-OCgeOBruWvvuetluOBqOOBl-OBpuOAgTxiPkFJPC9iPuOBrjxiPuWIpOaWrTwvYj7jgarjganjgpLkurrjgYzmib_oqo3jgZnjgovpmpvjgavjga_jgIHmib_oqo3jgZnjgovnkIbnlLHjgoTmoLnmi6DjgpLkurrjgYzoh6rliIbjgafogIPjgYjjgabjgYvjgonmib_oqo0mbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjpodHRwczovL2V4Lmlwcm9zLmpwL2FydGljbGUvaW5zaWdodC9rZXktcGVyc29uLWRlcGVuZGVuY3kvEgQaAggAGroHEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQJYHCAgQABgAIAAqDQoG5Za25qWtFSwlljwqCgoD44GuFQAAAAAqHQoD5bGeFb5wpEAaCeOBruOBnuOBjxoG6Zmk44GPKhIKA-S6uhXjFLdAGgbmk6zkuroqEgoD5YyWFY84qkAaBuaTrOS6uioKCgPjgpIVAAAAACoNCgbop6PmtogVWGFCQCoYCgnjgZfjgZ_jgYQVAAAAABoG5q275L2TKiYKBuaJi-mghhWU1zdAGg_jg57jg4vjg6XjgqLjg6saBuiqrOaYjiojCgPmm7gVIf7HPxoP44Oe44OL44Ol44Ki44OrGgbmm7jnsY0qDwoD44KEFXF9H0AaA-WxiyoKCgNjcm0VAUFxPCoNCgblhaXlipsVHPC9PSoNCgbku6XlpJYVAAAAACoKCgPjgasVAAAAACoeCgJhaRUoUOdAGgbjgYLjgYQaBuOCouOCpBoD5oSbKgoKA-OBpxUAAAAAKg0KBuWIpOaWrRVTCRpAKgoKA-OCkhUAAAAAKiEKDOW8leOBjee2meOBkBVoMTs_GgzlvJXjgY3ntpnjgY4qEgoG5pa55rOVFcyuGEAaA-azlSoKCgPjga8VAAAAACodCgbjgYLjgosVjuIQPxoG44Ki44OrGgbmnInjgosyOmh0dHBzOi8vZXguaXByb3MuanAvYXJ0aWNsZS9pbnNpZ2h0L2tleS1wZXJzb24tZGVwZW5kZW5jeS86bzxiPuWxnuS6uuWMljwvYj7jgajjga_vvJ_og4zmma_jgajjg6rjgrnjgq_jgIHmqJnmupbljJbjgag8Yj5BSTwvYj7jgac8Yj7op6Pmtog8L2I-44GZ44KLPGI-5pa55rOVPC9iPuOCkuino-iqrELxAeOBvuOBn-WQjOOCrOOCpOODieODqeOCpOODs-OBr-OAgTxiPkFJPC9iPuOBruWHuuWKm-OCkuOBhuOBruOBv-OBq-OBl-OBquOBhOOBn-OCgeOBruWvvuetluOBqOOBl-OBpuOAgTxiPkFJPC9iPuOBrjxiPuWIpOaWrTwvYj7jgarjganjgpLkurrjgYzmib_oqo3jgZnjgovpmpvjgavjga_jgIHmib_oqo3jgZnjgovnkIbnlLHjgoTmoLnmi6DjgpLkurrjgYzoh6rliIbjgafogIPjgYjjgabjgYvjgonmib_oqo0mbmJzcDsuLi5KA-OCkkoD44GuSgPjgatKA-OBr0oD44GnIgIQAUgAWABoAA",
+      "source": "イプロスAI"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDh0jfNuqSvLt0S8KFfesDDl1Saf3w:1798184830383&ei=fh8ua-v2Fp3WkvQPn8Ki4As&start=10&sa=N&sstk=AYl2yk-LaYk4lO8itb9CTRlmMYIbCcOmVF5K6mrqOK5GIhegS7_G62mzj-4zWrp7EFanNZHJ1Mx1rOfp6HFiNWl8CXvVeHopm0Es_g&ved=2ahUKEwjrrbjAiO6YAxUdq4QIHR-hCLwQ8NMDegQILhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E5%96%B6%E6%A5%AD%E3%81%AE%E5%B1%9E%E4%BA%BA%E5%8C%96%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%9F%E3%81%84%E3%80%82%E6%89%8B%E9%A0%86%E6%9B%B8%E3%82%84CRM%E5%85%A5%E5%8A%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E3%80%81AI%E3%81%A7%E5%88%A4%E6%96%AD%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%90%E6%96%B9%E6%B3%95%E3%81%AF%E3%81%82%E3%82%8B%EF%BC%9F&start=10"
+  }
+}

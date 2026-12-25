@@ -1,0 +1,173 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d7fa02ca9b2ba8e7f88",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/n97aFvc3kNkWa1TRjvyMjWfWpWS-8qXASWISEjh47K8/6b2e1d7fa02ca9b2ba8e7f88.json",
+    "markdown_endpoint": "https://serpapi.com/searches/n97aFvc3kNkWa1TRjvyMjWfWpWS-8qXASWISEjh47K8/6b2e1d7fa02ca9b2ba8e7f88.md",
+    "created_at": "2026-12-25 07:38:39 UTC",
+    "processed_at": "2026-12-25 07:38:39 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&hl=ja&gl=jp&yv=3&cs=0&ei=fx0ua8mpBsnNkPIPiNnY4Ac&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agent+Script%E3%81%A8%E3%81%AF%EF%BC%9FAgentforce%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%82%92%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%82%B3%E3%83%BC%E3%83%89%E3%81%A7%E7%AE%A1%E7%90%86%E3%81%99%E3%81%B9%E3%81%8D%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AF%EF%BC%9F&mlro=0a49zyFxLyXDVlz6QpxK3u5seKZF4Pln_vADZiS-V8HTdHxeKURFewTDlxshK_0wob-h5KNTAyBvxwEWHyDKmPbZyDQyzsIhez83737a2oLjhf7Dbm-SNzZW-vluUpatTtt6VpkvnsenLhqEMXOXcWxPsmxuodKeH1VhNd7b80KkFw&mlros=UqPthTm8jso&mrc=CAA4gANQAWAAaABwAJgBAKABAKgBALABALoBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwiJ5dLMhu6YAxXJJkQIHYgsFnwQ54gQ&vet=10ahUKEwiJ5dLMhu6YAxXJJkQIHYgsFnwQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/n97aFvc3kNkWa1TRjvyMjWfWpWS-8qXASWISEjh47K8/6b2e1d7fa02ca9b2ba8e7f88.html",
+    "total_time_taken": 9.41
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "8V76sHicjVLNspowFF70ObpMNq0KghKcyXTCBcYrXiu9_m8chAhcgXBJFHDZZ-mqD9MH6NMUvTq93XWRnC_nfOf7TjL5_iOJs8PvDygSIueDTqcsy3bIWJjQts_SjsfrzO_sWcILP_rC2bHwKfajgqW0zXbwLREHtxSMEvziwbDZc1ifsAJ9jiVIY7yvpKOH0tzg2eQwfZzGk2ytEh9e9fF2n4pB6gXJ520cDIzuSNTB522TYAMawFdMQpqJT89-EecCWApAMiDoDmxg2cB4ALp9pe1ZM9G9ZgELXajEBFbvctTJtdQFehdYGtBVYBjA0oFuAtK9d2nvpN8AuQFk39oN5QqUi_EbQPq7du3iReSrhQRQ_1bS7xzjDpB5F5T_Fez-5by7IUyTgmHJU_VzbVfjemUuknPfzStHOfY4dTa2Ok2y7YmYm_i5tUDDWTCsqDP_ZtNyZiYVj5ytVLJdK-o5kxmpjVNVWsthbTrpdLepTbc-88eInpGiKZrXZeOXaK-Zu7T1PDlvlq1TcpznnpgJ0V_kh1PGaTaOXq2n1deVv6ymPK2OLHDoUF5Ek0DbIck52OV1Zo7nr1MRzVL0whlMCx8_EKKGZOKSJSEeMUoyCg3ikGY1cdzEMTOIO1wT1wybxYhLIPe9LeUnrO7VLvLUQEUakpGvwDQUdY51CfKswDL0PUFDVtSYU6_5ty1ZkuGJBs3DRXPHKuNRLxg_Rcf-mlSr0ejgPg7XIbez0u2podswBZb_i9puxz_9gjZuwdYTvw7tj-IPVCkD0A"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agent Scriptは、SalesforceのAgentforceにおいて、 [ハイライトの開始] LLMの推論に任せきりにせず条件分岐・変数・遷移ルールなどの挙動をスクリプト（コード）で定義するための仕組み [ハイライトの終了] です。Agentforce Builderと組み合わせて「確定的実行（決まった手順・制御）」と「LLM推論」を分離できるのが特徴です。",
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agent Scriptでできる主なこと"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "変数で状態を保持する：会話の文脈や判定結果をLLMの記憶だけに頼らず変数で扱えます。"
+          },
+          {
+            "snippet": "明確な制御・分岐を書く：if文などの条件や繰り返し、ガードレール的なルールを明示できます。"
+          },
+          {
+            "snippet": "遷移や構成を扱いやすくする：サブエージェント間の遷移を定義したり、スクリプト単位で複製・共有したりしやすくなります。",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Agentforceの設定を画面ではなくコードで管理すべきケース"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "画面（Agentforce Builderの自然文・UI操作）は業務担当者が素早く試作・調整するのに向いていますが、次のようなケースではコード管理（Agent ScriptやSalesforce CLI／VS Code等でのファイル管理）が有利です。",
+        "reference_indexes": [
+          1,
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "厳密な条件分岐や状態管理が必要な業務：開いているレコード種別やユーザーID、変数の有無などで挙動をブレなく切り替えたいとき。"
+          },
+          {
+            "snippet": "差分レビューやバージョン管理が必須のとき：Git等で変更前後を比較し、誰がいつ何を直したか・コメントの意図を追いたいとき。"
+          },
+          {
+            "snippet": "複数環境への展開・CI/CDに乗せたいとき：Sandboxから本番への反映やテスト実行をまとめて自動化したいとき。"
+          },
+          {
+            "snippet": "テンプレート化・横展開が多いとき：エージェントやトピックの構成をコピーして別案件・別部門へ流用したいとき。"
+          },
+          {
+            "snippet": "複数人・開発チームで並行改修するとき：画面ポチポチだとコンフリクトや属人化が起きやすい規模の運用。",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "逆に、FAQ対応の初期検証や業務側が毎日文言を微調整するフェーズでは、画面ベースから始めて、固まった制御部分だけをAgent Scriptへ寄せるハイブリッド運用が現実的です。詳しい設計思想は Salesforce Architectsのハイブリッド推論ガイド も参考になります。",
+        "reference_indexes": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在の運用に合わせて、次のような整理もできます。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "画面／Agent Script／Apex・Flowの分担表（自社チーム体制向け）Git・CLIを使ったリリース／レビュー手順のたたき台自然文プロンプトからAgent Scriptへ移すときのチェックポイント",
+        "snippet_links": [
+          {
+            "text": "画面／Agent Script／Apex・Flowの分担表（自社チーム体制向け）",
+            "link": "https://www.google.com/search?q=%E7%94%BB%E9%9D%A2%EF%BC%8FAgent+Script%EF%BC%8FApex%E3%83%BBFlow%E3%81%AE%E5%88%86%E6%8B%85%E8%A1%A8%EF%BC%88%E8%87%AA%E7%A4%BE%E3%83%81%E3%83%BC%E3%83%A0%E4%BD%93%E5%88%B6%E5%90%91%E3%81%91%EF%BC%89&udm=50",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=%E7%94%BB%E9%9D%A2%EF%BC%8FAgent+Script%EF%BC%8FApex%E3%83%BBFlow%E3%81%AE%E5%88%86%E6%8B%85%E8%A1%A8%EF%BC%88%E8%87%AA%E7%A4%BE%E3%83%81%E3%83%BC%E3%83%A0%E4%BD%93%E5%88%B6%E5%90%91%E3%81%91%EF%BC%89"
+          },
+          {
+            "text": "Git・CLIを使ったリリース／レビュー手順のたたき台",
+            "link": "https://www.google.com/search?q=Git%E3%83%BBCLI%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%EF%BC%8F%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%89%8B%E9%A0%86%E3%81%AE%E3%81%9F%E3%81%9F%E3%81%8D%E5%8F%B0&udm=50",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=Git%E3%83%BBCLI%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%EF%BC%8F%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%89%8B%E9%A0%86%E3%81%AE%E3%81%9F%E3%81%9F%E3%81%8D%E5%8F%B0"
+          },
+          {
+            "text": "自然文プロンプトからAgent Scriptへ移すときのチェックポイント",
+            "link": "https://www.google.com/search?q=%E8%87%AA%E7%84%B6%E6%96%87%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%81%8B%E3%82%89Agent+Script%E3%81%B8%E7%A7%BB%E3%81%99%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88&udm=50",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=%E8%87%AA%E7%84%B6%E6%96%87%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%81%8B%E3%82%89Agent+Script%E3%81%B8%E7%A7%BB%E3%81%99%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "新しい Agentforce Builder と Agent スクリプトを使用した ...",
+        "link": "https://architect.salesforce.com/docs/architect/ja-jp/fundamentals/guide/hybrid-reasoning-agentforce-builder-agent-script.html",
+        "snippet": "新しい Agentforce Builder と Agent Script は、確定的実行と LLM 推論を分離することで、この問題に対処します。Agentforceのハイブリッド・モデルでは、エージェントが ...",
+        "source": "Salesforce Architects",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://architect.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCUs1JQ4LDwUxQNx5hIR_ycRdyZnTKzuaZgMxN3tHokJSPanajt80aoShL85CSoR_JWSU9q2A0ckm6pHumJCc-0W6mTw"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce開発とは？業務に組み込む作り方と費用を解説",
+        "link": "https://lassic.co.jp/media/column/agentforce-development/",
+        "snippet": "## Agentforceとは Agentforceで作るAIエージェントは、あらかじめ決めた会話の筋書きをなぞる従来のチャットボットとは違います。 相手の言葉を理解して対応の計画を立て、使える道具の中から最善の行動を選んで動きます。 *1 Salesforceの公式サイトは、使いどころとして次のような場面を挙げています。 ...",
+        "source": "株式会社LASSIC",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://lassic.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvcIhURru-x_oegakB2FQ_0SWcvRIdjYZ2Nikt0-AXiKulLDXbpV5-fQSVbbEh5UhnHaP6qKR4GMrWXXttGwyu_8418KdiHc9drUqZ_tU"
+      },
+      {
+        "index": 2,
+        "title": "【Salesforce】Agent Script入門｜Agentforceの従業員 ... - Zenn",
+        "link": "https://zenn.dev/actbe_tech/articles/57561ffebaf9ed",
+        "snippet": "Agent Scriptはざっくり言うと、次の3つができます。 変数に状態を持たせる（LLMの記憶に頼らない）; サブエージェント間の遷移をコードで決める ...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk6lt9sPcYXd4P0sbv9_qVpDJ9hd_5XmkotoPGjp739dej3F9IGdMSr5xuZXWwNZVBjqsa-a-cOgy0DGE6MIEMrR4BMw"
+      },
+      {
+        "index": 3,
+        "title": "LLMに任せっぱなしじゃなくていい Agent Scriptで変わる ...",
+        "link": "https://note.com/yuka913/n/n80c97d97419c",
+        "snippet": "Agent Scriptは、新しくなったAgentforce Builder上で使えます。 画面も刷新されて、自然文とScriptが同居するCanvas画面と、Scriptのみが表示される ...",
+        "source": "note",
+        "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3NzctNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzctNzc3Nzc3Nys1Kzc3NS01Lf_AABEIACAAIAMBIgACEQEDEQH_xAAYAAEBAAMAAAAAAAAAAAAAAAAFBgIEB__EACsQAAEEAQMCBQMFAAAAAAAAAAECAwQRBQASIQZBEzFhcZFRobEiMoHB0f_EABgBAAMBAQAAAAAAAAAAAAAAAAIEBQMB_8QAGxEBAAIDAQEAAAAAAAAAAAAAAQACERIhA3H_2gAMAwEAAhEDEQA_ANyVhJrmYelTo4TPlOFYjpTdE88DvoxEiWrMOYtMdSJKUqJCqs7fx2-dKYlyW91LHlqlF6Ww1vLi-bJAsffU-vIMJ62fE1SQ7I4QokhO8Ksix5WPxqVqWVlGtuh8mWVdQ7KkxFoWh2MKUl0AK9-NJ4CS9CblNR0NqTLYLTm9N0PT10H1O4wjqhpEZpQqBTi-aXZVRF_Shzq3wOOQphpe3ktg_YaJrbbIzl7VDDCYjYwuWO3xFsqaCbPmPL_NA5VpoZpmYlhT7DaS6r9W1RdP7R6Cir49tUub2qccII3BFj41ORZUHIgIaeebU6tBHiJHNHm6vtZ_nWfiqw_agERj5NACl5GM26l0eHsUncSnk8dxXFV66tenFoXERSdu1O3ae1a5rLfaTl2Y5cC9yzSgfJIoHt9LN1q2wUoBt07iU-JxfsP6rTBivYv6G3J__9k.jpg",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR05rov2H_FDjGAjCI4E_tQWIs_GmyQ8QF_gDXY_f-DZAt-GI_55r_HcBDMsAgB8W7rlrY_njAzgIfwJ9T53nBd0_sj7OIbkhD5JeR0Hs"
+      },
+      {
+        "index": 4,
+        "title": "Agent Scriptのここがすごい！",
+        "link": "https://tech-waves.hakuhodody-one.co.jp/entry/agent-script-tips",
+        "snippet": "### ポイント1）エージェントやトピックの複製が簡単にできる それがAgent Scriptの登場により、スクリプトをコピー＆ペーストするだけで複製が可能になりました。 他の人にエージェントの設定を共有するときにも便利です。 ### ポイント2）if文や変数などを活用して明確に挙動を制御できる Agent Scriptでは...",
+        "source": "株式会社Hakuhodo DY ONE",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://tech-waves.hakuhodody-one.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROeYSKS3XdGn0l6pdL568t4vZ7M-LST-IawqboRoQGeIwBOmcFeEUg8zXCwlEHXuBGkFfliy6GGr8xjGNRUTVS9QelXK2kbWFZVaHCFlI"
+      }
+    ]
+  }
+}

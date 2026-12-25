@@ -1,0 +1,263 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d50fdb977a3afe16a59",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CChYmXAsjnpvVqgk1IIkCY_Y9njSQ4uvuPw8_gS3pjA/6b2e1d50fdb977a3afe16a59.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CChYmXAsjnpvVqgk1IIkCY_Y9njSQ4uvuPw8_gS3pjA/6b2e1d50fdb977a3afe16a59.md",
+    "created_at": "2026-12-25 07:37:52 UTC",
+    "processed_at": "2026-12-25 07:37:52 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&hl=ja&sourceid=chrome&yv=3&cs=0&ei=Tx0ua9LYJYGNwbkPh6ylwAg&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%82%921%E4%BD%93%E4%BD%9C%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86%E3%82%92%E6%95%99%E3%81%88%E3%81%A6&mlro=0a7MTla7b-cC8GgMdaMzN76Bvr6vwkYR1Vt2PpZLdBPQdHlnkv3t9eu0Fi64qCK3oonujS2yRXvgy8qlRLOZj0h7M5t_MpOSIoN8GK8DEekfG7V1CKwPU_rRuQXzf2pIUhs0fsc8MAfIgnbu6hRYYzEBRmo-Dxosk-szleT5-5ygsjw&mlros=aQzHTl7JTdw&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwiSvIC2hu6YAxWBRjABHQdWCYgQ54gQ&vet=10ahUKEwiSvIC2hu6YAxWBRjABHQdWCYgQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/CChYmXAsjnpvVqgk1IIkCY_Y9njSQ4uvuPw8_gS3pjA/6b2e1d50fdb977a3afe16a59.html",
+    "total_time_taken": 4.79
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "ZuigKHicjVJJktowFF3kGslSXjXgCVumSpWSjMNMYzc9uDeU8SCDbQSWhzbLnCWrHCYHyGniJtCVZRaSnv77779XKn3_ke4Oye9Pn-OiOPJBr1fXdZcyRtOw67Os5_Hm4PcilvLcj79yVuZ-iPw4Z1nYZVuBpmh_FOJ294S_5C640kJTIUXwORKFcIfWb2LpGXN36o6W9TZZxVqT1pgKl_loE2XFIPOC9G6zCwZEnhZNcLdpC2wQBsIJYRoeioi144GlACgBrANLA4YJoAisPoAQGMMbZV2ADDC8AAUQ81oh8EbpN0q5AnijDFkClgrIEBjKDdz0kFw9iPVPjg9X-G6Jh--B2quB3yNC46IyABYB1D48Lun7wDCu8qt9O0cTsjRnSPT0xTr19G3HN-GILgJvcV7qGqlyraoT15GeCnl1fJ0HZGUH4_SQVEphhKX4baepJ3OmMHYo9w9y47xUtIGn1Jnfv-7FWF_0i83ieP8wYUs4msGhFSbRSH-SzFm9etzkTmm_nCP5OHmMuRhxHy5wNKGHbanFjuueLeJkrDN8Yzzp8HMarvudfkP5vr6E5sizz-N1qk_XQVvJfWRirFK8tPEzxh4mNZ5SgmeYOKf2nGOCt4xge-xie0jbxbCNBe57m5BXSI1UGXpqoEIdStBXhIwWzREZosAPOZIE3ytCyvIG8dBr_2ZHEiWhCoP25eLHmVXvHqqJKcel5uK3Z-LsMRnbwbPpUruvUrvtLJD0X63d7u6nn4etW7Dxil9J94v5B8UU-PQ"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforce Agentforceで最初の1体を作るまでは、 [ハイライトの開始] 「事前準備（有効化・権限）→ エージェント作成 → トピック／アクション設定 → プレビュー検証・有効化（公開）」 [ハイライトの終了] の4ステップで進められます。",
+        "snippet_links": [
+          {
+            "text": "Salesforce Agentforce",
+            "link": "https://successjp.salesforce.com/ai-solution/agentforce"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「事前準備（有効化・権限）→ エージェント作成 → トピック／アクション設定 → プレビュー検証・有効化（公開）」 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 事前準備（環境・有効化・権限）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "検証環境を用意する：本番ライセンスがない場合は Developer Edition などで試すのが一般的です。"
+          },
+          {
+            "snippet": "機能を有効化する：右上の歯車アイコンから「設定」を開き、クイック検索で Einstein 設定 をオン → Agentforce エージェント（またはAgentforce）をオンにします（必要に応じて Data Cloud の有効化や Einstein Trust Layer の確認も実施）。"
+          },
+          {
+            "snippet": "権限セットを割り当てる：作成者・利用者向けに、管理者系やエージェント利用系の権限セット（例：Agentforce 管理者／利用権限など、組織の案内通り）を付与します。",
+            "reference_indexes": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Agentforce Builder でエージェントを作成"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "アプリケーションランチャーから Agentforce スタジオ（または設定画面の Agentforce 一覧）を開き、[新しいエージェント]を選択します。"
+          },
+          {
+            "snippet": "テンプレートを選びます（社内業務なら Employee Agent、外部向けなら Service Agent など）。"
+          },
+          {
+            "snippet": "エージェント名・API 参照名を入力して開始し、役割・説明・ウェルカムメッセージ・言語設定（日本語など）を整えます。",
+            "reference_indexes": [
+              1,
+              3,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. トピックとアクション（＋必要ならデータ）を設定"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "トピックを追加：エージェントが扱う業務単位（FAQ対応、レコード確認など）を定義、またはアセットライブラリから追加します。"
+          },
+          {
+            "snippet": "アクションを紐付け：トピック配下に標準アクションやフロー／Apex、プロンプトテンプレートなどを割り当てます。"
+          },
+          {
+            "snippet": "参照データ（グラウンディング）：ナレッジやデータライブラリを使う場合は、対象データや権限（カテゴリ参照など）を合わせて確認します。",
+            "reference_indexes": [
+              0,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. プレビュー検証・有効化・公開"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "ビルダーの Preview（プレビュー） で想定質問を投げ、回答内容だけでなく参照元や挙動を確認します。"
+          },
+          {
+            "snippet": "問題がなければ 有効化 し、エージェントアクセスやユーザー割り当てを設定して画面上から使えるようにします。"
+          },
+          {
+            "snippet": "有効化後に内容を直したくなった場合は、そのまま編集せず 新しいバージョン を作成して調整する流れになります。",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい画面操作やチェックリストは、Salesforce公式のAIエージェント作成ガイド や クロスコムのAgentforce使い方4ステップ解説 もあわせて参照してみてください。",
+        "snippet_links": [
+          {
+            "text": "Salesforce公式のAIエージェント作成ガイド",
+            "link": "https://successjp.salesforce.com/article/NAI-001234"
+          },
+          {
+            "text": "クロスコムのAgentforce使い方4ステップ解説",
+            "link": "https://cross-com.jp/agentforce-usage/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "画面の遷移イメージを動画で掴みたい場合は、こちらの解説動画も参考になります:"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "最初の1体をより具体的に進めるために、以下を教えてもらえますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "想定する用途（社内FAQ、営業支援、外部問い合わせなど）"
+          },
+          {
+            "snippet": "利用中の環境（Developer Edition、本番組織など）"
+          },
+          {
+            "snippet": "つまずいている箇所（有効化、権限、アクション設定など）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "用途に合わせたトピック構成案や、詰まりやすい設定チェックポイントを優先してお伝えできます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforceの使い方4ステップ｜最初のエージェント1体を作る ...",
+        "link": "https://cross-com.jp/agentforce-usage/",
+        "snippet": "# Agentforceの使い方4ステップ｜最初のエージェント1体を作る ... Agentforceの使い方4ステップ｜最初のエージェント1体を作るまでの設定手順 - 合同会社クロスコム * サービスService * ブログBlog * メディアMedia # Agentforceの使い方4ステップ｜最初のエージェント1...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStA2KIttmMtQQ0TDZvwrMHsTARQNw-SmJdISarr-pv28SOXtDApvFbaFauzyKhu8Q89LBA3VQda8SCgfj9lvn2oLLjekDfRpWjcbC4kM4"
+      },
+      {
+        "index": 1,
+        "title": "AIエージェントを作成して動作を確認しよう｜Agentforce",
+        "link": "https://successjp.salesforce.com/article/NAI-001234",
+        "snippet": "## 組織を準備する 1. Einstein が有効になっていることを確認する 2. Agentforce が有効になっていることを確認する 1. 新しい Employee Agent を作成する 2. エージェントにサブエージェントを追加する 3. Agentforce Builder のPreview（プレビュー）機能で...",
+        "source": "Salesforce サクセスナビ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR63xnx-KkNh3y6sw5ZBS97vIuxxpRVKKuDQ-m7U8i7CaAD-4RLyHfp_5fnRsaGjotNDLeOvQFSUHK_H36bbQNM92eUjtC6CmWnXHpBfLk"
+      },
+      {
+        "index": 2,
+        "title": "[2026 Edition] Step-by-Step Guide to Creating Agentforce AI ...",
+        "link": "https://www.youtube.com/watch?v=SCWq6r-Dv_E",
+        "snippet": "# [2026 Edition] Step-by-Step Guide to Creating Agentforce AI ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSgZn4qTzdDynxRYmOVniq0Fq3ckTP-mxQcc3-PEHJtWZZVlyG9YCDGs_Llt9z97p4Jgrx_IFvP__aux91jplO_ApW6BBS3ZIKeb7jOtM"
+      },
+      {
+        "index": 3,
+        "title": "freee for Agentforce の初期設定",
+        "link": "https://support.freee.co.jp/hc/ja/articles/51569872449433-freee-for-Agentforce-%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A",
+        "snippet": "### freee for Salesforceを導入前の場合 詳細は、「freee for Salesforce」のヘルプページ をご確認ください。 ## Agentforce の有効化 #### 権限をユーザーに付与する 権限セットに「Agentforce デフォルト管理者」「freee for Agentforceユー...",
+        "source": "freee ヘルプセンター",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://support.freee.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsql0ttM__dpif9wDTQ5wKt9pWfz9NyaGAmjINhCpFf3FXaASwgdnEA5Rq4tFD2bMhLQskOaOWp6fbBE8XBim8Hpfq0JAfkmXMtdiO9Eo"
+      },
+      {
+        "index": 4,
+        "title": "【Salesforce Agentforce入門】AIエージェントの仕組みと作成 ...",
+        "link": "https://note.com/samuraijuku_biz/n/n08b3a08e8d5d",
+        "snippet": "## 目次 * 必要な権限について Agentforceを使用するには、Sales CloudやService Cloudライセンスの他にAgentforceアドオンが必要です。料金形態については公式サイトをご確認ください。 すでにアドオンやライセンスをお持ちの方はそのまま進んでいただき、お持ちでない場合は、Develope...",
+        "source": "note",
+        "source_icon": "https://serpapi.com/searches/6b2e1d50fdb977a3afe16a59/images/6LgYr8QpeYpU4fRMSRxeRIPa0r9L69cDCUZiFxRCx5dgH8JZgLrUebNnzW6fqG6i.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNhtP6O0cEKHCvAnI-9viu5WahW34teAfCJAfyw3pAIG-gWTEh4JgWS_PNUBAB6UiLoLQ8rm_IrVnUPdpRZEPA9NkdQoD91ss7xXhyFYc"
+      },
+      {
+        "index": 5,
+        "title": "Salesforce Agentforceを使って、ナレッジ回答AIエージェントを構築してみました（設定～動作確認） | 東京システムリサーチ｜tsr",
+        "link": "https://www.tsrweb.co.jp/blog/article_19867/",
+        "snippet": "Salesforce Agentforceによるナレッジ回答AIエージェント構築手順。 事前設定: Data Cloud、Einstein、Agentforceを有効化。 データライブラリ作成: ナレッジデータを割り当て。 エージェント設定: 従業員向けエージェント（Agentforce (Default)）にデータライブラ...",
+        "source": "東京システムリサーチ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.tsrweb.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzF2vB3SWPLpWWfgbgSTcPXK0RKDwL9Ae5v0l0_w-HMFLfO714jpQjvO6HwrR2_DDbqxTgKhDM5nFDEGma0lcJJrqI5KPktzpPYnP-I3s"
+      },
+      {
+        "index": 6,
+        "title": "Salesforce Agentforce Agent Builder | Create & Configure Your ...",
+        "link": "https://www.youtube.com/watch?t=63&v=ap3b1P1aHBM",
+        "snippet": "okay now let's get back to the our today's topic okay in this video uh we will learn how to create custom agents using to the Salesforce agent builder understand a...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLtivfFt1n9kWYSyxHOONnnH1U-sOY_iqo40oYv7e3YfeUQAkofkyXBDek02_ETEISmhB1vacmK1ThJXGh_iJCSyf3Zg"
+      },
+      {
+        "index": 7,
+        "title": "【第3回】Agentforceを設計・実装する！ #Tech",
+        "link": "https://note.dcs.co.jp/n/nd8db2e73f000",
+        "snippet": "### @InvocableMethod * エージェントアクション作成画面の「参照アクション種別」にて、「フロー」または「Apex」を選択し、①で作成したフローまたはApexを「参照アクション」より選択します。 この際に、作成したフローが参照アクションに表示されない場合は、入力変数と出力変数が正しく設定されているか、または...",
+        "source": "三菱総研ＤＣＳ",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://note.dcs.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIVCxur7-i9vvx6Fk2Jr8U-ZohWTbV0kPXmTcNtiuVy3FWnkwRJx812-_b879ngRAew5mZKi962XAgzo6TklJfozqtE9S5f0CzLl3y9YQ"
+      },
+      {
+        "index": 8,
+        "title": "Agentforce導入の始め方 — 失敗しないための5ステップ",
+        "link": "https://hatenabase.jp/blog/salesforce-agentforce-getting-started/",
+        "snippet": "設定の流れ. エージェントを作成 — Salesforceの設定画面から「Agentforce」→「新規エージェント」で作成。名前、説明、アバターを設定する; トピックを定義 — エージェントが対応する業務範囲を定義。たとえば「注文に関する問い合わせ」「返品・ · 設定の流れ. エージェントを作成 — Salesforceの...",
+        "source": "はてなベース株式会社",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://hatenabase.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbfl2WhfXp_9nWNjZrSEpZ7e3OJ5ODyVDBu4NkAUlgF0HOJNoQ6Ivlr4VqtIp2Gl6pxpztx7EAcCRzzas4g6rszBmkML1EhnFJup7Zf6A"
+      }
+    ]
+  }
+}

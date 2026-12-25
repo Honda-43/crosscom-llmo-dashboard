@@ -1,0 +1,238 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e4d4814e5d03dca07c6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/sDomsy169n5re_m-Kgq2O-Sf0ZD4UnopFNfCy13yKmM/6b2e1e4d4814e5d03dca07c6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/sDomsy169n5re_m-Kgq2O-Sf0ZD4UnopFNfCy13yKmM/6b2e1e4d4814e5d03dca07c6.md",
+    "created_at": "2026-12-25 07:42:05 UTC",
+    "processed_at": "2026-12-25 07:42:05 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AFAI%E3%81%A8AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%81%95%E3%81%84%E3%81%AF%EF%BC%9F%E5%96%B6%E6%A5%AD%E3%82%84CRM%E3%81%A7%E4%BD%95%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/sDomsy169n5re_m-Kgq2O-Sf0ZD4UnopFNfCy13yKmM/6b2e1e4d4814e5d03dca07c6.html",
+    "prettify_html_file": "https://serpapi.com/searches/sDomsy169n5re_m-Kgq2O-Sf0ZD4UnopFNfCy13yKmM/6b2e1e4d4814e5d03dca07c6.prettify",
+    "total_time_taken": 3.81
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "エージェンティックAIとAIエージェントの違いは？営業やCRMで何が変わる？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "一言でいうと、 [ハイライトの開始] AIエージェントは「単発・定型の実務をこなす部品（実行役）」で、エージェンティックAIは「目標達成に向けて複数のエージェントやツールを束ねて自律的に進める仕組み（全体アーキテクチャ・考え方）」 [ハイライトの終了] です。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] AIエージェントは「単発・定型の実務をこなす部品（実行役）」で、エージェンティックAIは「目標達成に向けて複数のエージェントやツールを束ねて自律的に進める仕組み（全体アーキテクチャ・考え方）」 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "営業やCRMでは、これまでの「人間が入力してAIが要約・下書きする道具」から、「商談や顧客状態を見て、次の打ち手まで自律的に回すシステム」へと役割が変わります。",
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "エージェンティックAIとAIエージェントの違い"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "観点",
+          "AIエージェント",
+          "エージェンティックAI"
+        ],
+        [
+          "役割の単位",
+          "特定タスクの実行（例：メール仕分け、予定調整、項目抽出）",
+          "ゴール達成に向けた一連のワークフロー統括"
+        ],
+        [
+          "動き方",
+          "指示・トリガー待ちの反応型が中心",
+          "現状と目標のギャップを見て計画・軌道修正する能動型"
+        ],
+        [
+          "構成",
+          "単体、または決まった手順の連鎖",
+          "複数エージェントや外部ツールを協調させるオーケストレーション層"
+        ],
+        [
+          "例外処理",
+          "想定外だと止まりやすい・人手が必要",
+          "履歴や文脈を踏まえて別ルートを試しやすい"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "観点"
+          },
+          {
+            "snippet": "AIエージェント"
+          },
+          {
+            "snippet": "エージェンティックAI"
+          }
+        ],
+        [
+          {
+            "snippet": "役割の単位"
+          },
+          {
+            "snippet": "特定タスクの実行（例：メール仕分け、予定調整、項目抽出）"
+          },
+          {
+            "snippet": "ゴール達成に向けた一連のワークフロー統括"
+          }
+        ],
+        [
+          {
+            "snippet": "動き方"
+          },
+          {
+            "snippet": "指示・トリガー待ちの反応型が中心"
+          },
+          {
+            "snippet": "現状と目標のギャップを見て計画・軌道修正する能動型"
+          }
+        ],
+        [
+          {
+            "snippet": "構成"
+          },
+          {
+            "snippet": "単体、または決まった手順の連鎖"
+          },
+          {
+            "snippet": "複数エージェントや外部ツールを協調させるオーケストレーション層"
+          }
+        ],
+        [
+          {
+            "snippet": "例外処理"
+          },
+          {
+            "snippet": "想定外だと止まりやすい・人手が必要"
+          },
+          {
+            "snippet": "履歴や文脈を踏まえて別ルートを試しやすい"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "観点": "役割の単位",
+          "aiエージェント": "特定タスクの実行（例：メール仕分け、予定調整、項目抽出）",
+          "エージェンティックai": "ゴール達成に向けた一連のワークフロー統括"
+        },
+        {
+          "観点": "動き方",
+          "aiエージェント": "指示・トリガー待ちの反応型が中心",
+          "エージェンティックai": "現状と目標のギャップを見て計画・軌道修正する能動型"
+        },
+        {
+          "観点": "構成",
+          "aiエージェント": "単体、または決まった手順の連鎖",
+          "エージェンティックai": "複数エージェントや外部ツールを協調させるオーケストレーション層"
+        },
+        {
+          "観点": "例外処理",
+          "aiエージェント": "想定外だと止まりやすい・人手が必要",
+          "エージェンティックai": "履歴や文脈を踏まえて別ルートを試しやすい"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "（詳しくはPalo Alto Networks の解説でも構造やセキュリティ面の違いが整理されています。）",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "営業・CRMで何が変わるか"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "入力作業から「状態同期」へ：商談ログやメール、サポート履歴を拾ってCRMを更新・クレンジングし、抜け漏れを自動で埋める方向へシフトします。"
+        },
+        {
+          "snippet": "リード対応・日程調整の高速化：条件判定、文面作成、候補日提示などを一連で回し、反応が鈍い相手には別チャネルや別切り口へ切り替えるといった調整がしやすくなります。"
+        },
+        {
+          "snippet": "パイプライン管理と予実の見え方：単なる件数集計ではなく、停滞理由や過去の失注パターンを踏まえたリスク検知・売上予測の精度向上が狙えます。"
+        },
+        {
+          "snippet": "営業担当者の主戦場が変化：定型フォローや事務処理はAI側に寄せ、人間は価格交渉、要件定義、キーマンとの関係構築など「判断と信頼」が必要な場面に集中しやすくなります。"
+        },
+        {
+          "snippet": "ガバナンス・設計の重要度が上がる：自律度が高いほど、誤送信や誤更新を防ぐ権限設計、承認ライン、監査ログがボトルネックになります（Oliver Wyman の調査でも導入企業の多くで成果が報告される一方、既存モデルとの噛み合わせや運用の難しさが指摘されています。OMMAX の記事でもCRM運用の変化がまとめられています。）。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "現在の状況に合わせて具体化するために、次の点を教えていただけますか？"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "営業形態（インサイドセールス、フィールドセールス、PLGなど）"
+        },
+        {
+          "snippet": "利用中のCRMや周辺ツール"
+        },
+        {
+          "snippet": "最優先の課題（入力負荷、商談化率、解約防止、承認フローなど）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentic AI vs. AI Agents: Differences, Risks & Security",
+      "link": "https://www.paloaltonetworks.com/cyberpedia/agentic-ai-vs-ai-agents",
+      "snippet": "Agentic AI employs a recursive reasoning loop. Agentic AI uses proactive logic. It assesses the current state of a system against the desired \"gold\" state",
+      "source": "Palo Alto Networks",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.paloaltonetworks.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRowyYaiofjBDfPGIiDh12_oIIOQrEwKh6XKjJ4T_FXDGhR3yrdj9fHODaD56cQPBW9GQYCmP5oF6WnzyCcZBj6qX7J0FdmntU9PJgf"
+    },
+    {
+      "index": 1,
+      "title": "Agentic AI's impact on sales growth is getting real - Oliver Wyman",
+      "link": "https://www.oliverwyman.com/en/insights/agentic-ai-drives-sales-growth-productivity/",
+      "snippet": "In a new survey of 100 sales leaders at companies already using agentic AI, a remarkable 89% reported seeing a positive impact on sales growth.",
+      "source": "Oliver Wyman",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.oliverwyman.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmmrtAtdBQDy50IuCKUI9NIzgfCSnUrSh-9_WYwIS4KfuYBP1vHmfWklfJeCqkelqSbJGEIY9_MRXRajT3lUi-iPK3LpMwtRBmH0YL"
+    },
+    {
+      "index": 2,
+      "title": "Agentic AI and the Next Revolution in CRM | OMMAX",
+      "link": "https://www.ommax.com/en_en/insights/industry-insights/agentic-ai-and-the-next-revolution-in-crm",
+      "snippet": "Agents enhance sales optimization by automatically qualifying leads, scheduling meetings, and personalizing outreach. AI manages administrative tasks.",
+      "source": "OMMAX",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.ommax.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "一言でいうと、 \\[ハイライトの開始\\] AIエージェントは「単発・定型の実務をこなす部品（実行役）」で、エージェンティックAIは「目標達成に向けて複数のエージェントやツールを束ねて自律的に進める仕組み（全体アーキテクチャ・考え方）」 \\[ハイライトの終了\\] です。 [0]\n\n営業やCRMでは、これまでの「人間が入力してAIが要約・下書きする道具」から、「商談や顧客状態を見て、次の打ち手まで自律的に回すシステム」へと役割が変わります。 [0] [1] [2]\n\n### エージェンティックAIとAIエージェントの違い\n\n| 観点 | AIエージェント | エージェンティックAI |\n| --- | --- | --- |\n| 役割の単位 | 特定タスクの実行（例：メール仕分け、予定調整、項目抽出） | ゴール達成に向けた一連のワークフロー統括 |\n| 動き方 | 指示・トリガー待ちの反応型が中心 | 現状と目標のギャップを見て計画・軌道修正する能動型 |\n| 構成 | 単体、または決まった手順の連鎖 | 複数エージェントや外部ツールを協調させるオーケストレーション層 |\n| 例外処理 | 想定外だと止まりやすい・人手が必要 | 履歴や文脈を踏まえて別ルートを試しやすい |\n\n（詳しくはPalo Alto Networks の解説でも構造やセキュリティ面の違いが整理されています。） [0]\n\n### 営業・CRMで何が変わるか\n\n- 入力作業から「状態同期」へ：商談ログやメール、サポート履歴を拾ってCRMを更新・クレンジングし、抜け漏れを自動で埋める方向へシフトします。\n- リード対応・日程調整の高速化：条件判定、文面作成、候補日提示などを一連で回し、反応が鈍い相手には別チャネルや別切り口へ切り替えるといった調整がしやすくなります。\n- パイプライン管理と予実の見え方：単なる件数集計ではなく、停滞理由や過去の失注パターンを踏まえたリスク検知・売上予測の精度向上が狙えます。\n- 営業担当者の主戦場が変化：定型フォローや事務処理はAI側に寄せ、人間は価格交渉、要件定義、キーマンとの関係構築など「判断と信頼」が必要な場面に集中しやすくなります。\n- ガバナンス・設計の重要度が上がる：自律度が高いほど、誤送信や誤更新を防ぐ権限設計、承認ライン、監査ログがボトルネックになります（Oliver Wyman の調査でも導入企業の多くで成果が報告される一方、既存モデルとの噛み合わせや運用の難しさが指摘されています。OMMAX の記事でもCRM運用の変化がまとめられています。）。 [0] [1] [2]\n\n現在の状況に合わせて具体化するために、次の点を教えていただけますか？\n\n- 営業形態（インサイドセールス、フィールドセールス、PLGなど）\n- 利用中のCRMや周辺ツール\n- 最優先の課題（入力負荷、商談化率、解約防止、承認フローなど）\n\n\n### References\n\n[0] [Agentic AI vs. AI Agents: Differences, Risks & Security](https://www.paloaltonetworks.com/cyberpedia/agentic-ai-vs-ai-agents) — Agentic AI employs a recursive reasoning loop. Agentic AI uses proactive logic. It assesses the current state of a system against the desired \"gold\" state\n\n[1] [Agentic AI's impact on sales growth is getting real \\- Oliver Wyman](https://www.oliverwyman.com/en/insights/agentic-ai-drives-sales-growth-productivity/) — In a new survey of 100 sales leaders at companies already using agentic AI, a remarkable 89% reported seeing a positive impact on sales growth.\n\n[2] [Agentic AI and the Next Revolution in CRM \\| OMMAX](https://www.ommax.com/en_en/insights/industry-insights/agentic-ai-and-the-next-revolution-in-crm) — Agents enhance sales optimization by automatically qualifying leads, scheduling meetings, and personalizing outreach. AI manages administrative tasks.\n"
+}

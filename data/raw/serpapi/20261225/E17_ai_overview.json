@@ -1,0 +1,361 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d16e1055bb5dce24506",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/t4URaYrEpBzEG_NfLFWxA6Lz_pNCPp61HeqDLRwaHkE/6b2e1d16e1055bb5dce24506.json",
+    "markdown_endpoint": "https://serpapi.com/searches/t4URaYrEpBzEG_NfLFWxA6Lz_pNCPp61HeqDLRwaHkE/6b2e1d16e1055bb5dce24506.md",
+    "created_at": "2026-12-25 07:36:54 UTC",
+    "processed_at": "2026-12-25 07:36:54 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&gl=jp&hl=ja&yv=3&cs=0&ei=FR0ua9ntKbqpmtkPuIiU-AQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%A8Agentforce%E3%81%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%AD%E8%A8%88%E3%81%AF%EF%BC%9FOWASP%E5%AF%BE%E5%BF%9C%E3%82%82%E5%90%AB%E3%82%81%E3%81%A6&mlro=0a5c5_Drl6yoP5LPdZ2XaQG7J18nu7uHL_OsUFkbCI4bKZWEMkBMl0Z_vvUl4t2hyJaTv57vRtlAS6HB52Jz1tPkzc8aQWwliWrVJLU3aRo-N4uEQmyEggqjTTGYLwX7YQHl-AWWBhxY-p5Qa8WimkRqyFt3Pd2sP5NSyaALSC3Oh_c&mlros=L_EWROw_dRI&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwiZzLCahu6YAxW6lCYFHTgEBU8Q54gQ&vet=10ahUKEwiZzLCahu6YAxW6lCYFHTgEBU8Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/t4URaYrEpBzEG_NfLFWxA6Lz_pNCPp61HeqDLRwaHkE/6b2e1d16e1055bb5dce24506.html",
+    "total_time_taken": 9.16
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "NrYA33icjVLLcpswFF1013_oEq1iGwwY8IymIzkQP0hs_CixN4wMGIjBskGGkGW_pat-TD-gX1PZMdN01xk9ju4591xdjb7_SJPD_ven55ixY9HvdKqqakeURmnY9mnWIUV98Ds7mha5H38t6Dn3wySAfpzTLATv59upTbcgSuHLEcR8JaAuoQz8AoogTKA1F8_EOLDJ9nTM2H52HiWrFnLA1R96u4z1MxKkd14S9HF3zOrgzuMB2g8DcIJoJJiyoHcFpF-BLODBLYL1htIaSr4B_Z2SBGQ2YtyI728apDYANVm9RiP_S_F0o6GsxllHUXhgO8qfoQlpH6qqFynmQLuUNLi1funhUv4K_l6RO1qXrgxr6qLF7EOqKmBLMJp--eARQxRQ0wvPvnn0QJbmFIpE9VXvPk97NZ2p9izYdJ-J86CNJf1w1s5D25sWK2u_HYyU7WTjmo97_JiKG68sV6nCunE9JstS1co5S9GiN8Rqd_wmsdn-zdeJ41Zp4ubfxvZKJnPaelLOppPVZhSdXpbLh7VdPWtrZ5i2kOvi-HXdOqoO0d0k289PtcXkWdAtZurToibIXgzkaez510sX0PZMdz6tvGA-AlnuwwFCSoSeHOQiRBCu0DjCaILw_MR3G2G0pRg5wzVy7iM-KXIQKHzihUUJlZ3S1YkSKLqmS7ovgyxi9REaIigOOZSAT1gY0byGRUj4v25JogTKMOAvF68mZpVs3uwBic-9NXp1e-lgbQ2XkYlXuqMqkcOVDEr_JW23k59-HvJqgUfYr337y-c_78IEtw"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "AIエージェントのセキュリティは「コードのバグ」ではなく「判断・目標・自律実行」が攻撃対象になるため、 [ハイライトの開始] Agentforceでは Einstein Trust Layer を軸にしつつ、最小権限・入力の非信頼化・実行コンテキスト制御・監査ログを多層で設計するのが基本 [ハイライトの終了] です。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] Agentforceでは Einstein Trust Layer を軸にしつつ、最小権限・入力の非信頼化・実行コンテキスト制御・監査ログを多層で設計するのが基本 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "従来のWebアプリと違い、メール・PDF・Webフォーム・API応答などを自律的に処理して複数ステップを実行するため、一度の誤誘導や過剰権限がそのまま外部送信やデータ破壊につながります。",
+        "reference_indexes": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. AIエージェント固有のリスクとOWASP Agentic Top 10との対応"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "OWASP Agentic Top 10の解説ガイド や NECのAgentic Top 10解説記事 では、代表的なリスクとして以下が整理されています。",
+        "snippet_links": [
+          {
+            "text": "OWASP Agentic Top 10の解説ガイド",
+            "link": "https://isvd.or.jp/guides/ai-agent-risk-management-owasp"
+          },
+          {
+            "text": "NECのAgentic Top 10解説記事",
+            "link": "https://group.nec/jp/ja/solutions/cybersecurity/blog/260724"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "ASI01（目標乗っ取り）: 外部文書の命令で目的が書き換わる（例: フォーム経由の情報漏えい）",
+            "reference_indexes": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "snippet": "ASI02（ツール悪用）: 過剰権限や誘導により破壊的操作・漏えいが起きる",
+            "reference_indexes": [
+              0,
+              3
+            ]
+          },
+          {
+            "snippet": "ASI03（ID・権限濫用）: 独立IDやスコープ不足で越境アクセスが起きる",
+            "reference_indexes": [
+              0,
+              3
+            ]
+          },
+          {
+            "snippet": "ASI04（サプライチェーン）: 外部MCPや連携先の侵害（残り6項目はメモリ汚染、コード実行、エージェント間通信、連鎖障害、信頼悪用、暴走など）",
+            "reference_indexes": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "従来の検知手法では脅威の多くを見落としやすいため、入出力監視だけでなく内部構造・権限境界に予防策を組み込む必要があります。",
+        "reference_indexes": [
+          4,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Agentforceでの対策設計（5つの柱）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceのセキュリティ解説 や ビジネスリスク対策ガイド を踏まえ、実装時に押さえるべき設計は次の通りです。",
+        "snippet_links": [
+          {
+            "text": "Agentforceのセキュリティ解説",
+            "link": "https://www.flosum.com/blog/agentforce-security-best-practices"
+          },
+          {
+            "text": "ビジネスリスク対策ガイド",
+            "link": "https://note.com/gw_ai/n/n92793c905579"
+          }
+        ],
+        "reference_indexes": [
+          2,
+          6
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "IDと実行コンテキストの分離（ASI02/03対策）",
+            "list": [
+              {
+                "snippet": "エージェント種別ごとに実行主体を明確化し、専用ユーザーや権限セットで最小権限を徹底します。"
+              },
+              {
+                "snippet": "ApexやFlowは共有ルール・ユーザーモードを前提に設計し、記録アクセスをすり抜けないようにします。",
+                "reference_indexes": [
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "信頼境界と入力の非信頼化（ASI01対策）",
+            "list": [
+              {
+                "snippet": "Webフォーム、メール、ケースコメントはすべて攻撃元とみなし、指示文にガードレールと対象外トピックの遮断を組み込みます。"
+              },
+              {
+                "snippet": "外部リンク送信は信頼済みURLを短く保ち、期限切れや不要ドメインを定期棚卸しします。",
+                "reference_indexes": [
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "データ保護とTrust Layerの前提確認",
+            "list": [
+              {
+                "snippet": "Trust Layerの設定ガイド を参照し、送信制御や保持ポリシーを確認します。",
+                "snippet_links": [
+                  {
+                    "text": "Trust Layerの設定ガイド",
+                    "link": "https://zenn.dev/pacific_creator/articles/010e09d58c8e2b"
+                  }
+                ]
+              },
+              {
+                "snippet": "エージェント用途ではデータマスキングが効かない／無効化されるケースが指摘されているため、「マスク前提」にせず項目レベル・レコード単位のアクセス制御で到達範囲を絞る設計が安全です。",
+                "reference_indexes": [
+                  1,
+                  2,
+                  7,
+                  9,
+                  10
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1,
+              2,
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "snippet": "外部連携・サプライチェーン統制（ASI04対策）",
+            "list": [
+              {
+                "snippet": "外部クライアントアプリやOAuthスコープ、IP制限を絞り、高影響アクション（削除・外部送信・送金相当）は人手承認やエスカレーションへ逃がします。",
+                "reference_indexes": [
+                  2,
+                  3,
+                  6
+                ]
+              }
+            ],
+            "reference_indexes": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "snippet": "監査・トレースと段階導入",
+            "list": [
+              {
+                "snippet": "セッション追跡や監査ログ、イベント監視を有効化し、設定変更履歴も保持期限前に退避します。"
+              },
+              {
+                "snippet": "OWASP向け統制概要 の枠組みと合わせ、影響の小さい業務からテスト・レッドチーム検証を回して拡張します。",
+                "reference_indexes": [
+                  2,
+                  3,
+                  6,
+                  8
+                ]
+              }
+            ],
+            "reference_indexes": [
+              2,
+              3,
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在の設計をさらに具体化するために、次の点を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "エージェント種別（従業員向け／サービス向け／外部連携あり）"
+          },
+          {
+            "snippet": "扱うデータと外部送信の有無（PII、Webフォーム取り込み、Slack/メール連携など）"
+          },
+          {
+            "snippet": "高影響アクションの要件（承認フローの要否、監査ログの保存要件）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "これらに合わせて、権限設計のチェックリストや脅威ごとの設定マッピングに落とし込めます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "AIエージェント時代のリスク管理: OWASP Agentic Top 10と ...",
+        "link": "https://isvd.or.jp/guides/ai-agent-risk-management-owasp",
+        "snippet": "#### 80% 観点 従来のWebセキュリティ AIエージェントのリスク 攻撃の対象 システムの脆弱性（コードのバグ） エージェントの目標・判断そのもの 被害の発生 人間が操作した結果として発生 エージェントが自律実行した結果として即時発生 人間の関与 各操作で人間が確認・実行 複数ステップを人間レビューなしに自動実行 攻...",
+        "source": "一般社団法人 社会構想デザイン機構",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://isvd.or.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw5T-hnUC7_R4O60JnU8-13uQpRly9lL8q9RLBo7FxBEK1tcJv_NqU6vPao8XWoHmy1Hc7JvQTsGS7UTRKwcQzarkIEsrw-D7cor8cFCI"
+      },
+      {
+        "index": 1,
+        "title": "Agentforceのデータはどう守られる？Einstein Trust Layerの仕組みを ...",
+        "link": "https://note.com/bsai_bizpla/n/nede79da2b0a1",
+        "snippet": "Trust Layerは、AIとの行き帰りを点検します. Einstein Trust LayerはSalesforceの中で生成AIを安全に使うための仕組みです。Salesforce社は2023年9月の次世代版Einsteinの発表で、Trust Layerを「Salesforce Platformにネイティブに構築された...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-Ynp3yUYZxLuLZrXydKqFtrZdnQjDJ046lQ2YwXYUj8iDOk5RTgLuSnMLOOKhrSAn3_P5UdL7UTqMzNXa5ntmnfvuQ"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce Security Best Practices for Salesforce",
+        "link": "https://www.flosum.com/blog/agentforce-security-best-practices",
+        "snippet": "# 5. Control what data reaches the model 6. Treat every input as untrusted Prompt injection is number one on the OWASP Top 10 for LLM applications. An attacker hid...",
+        "source": "Flosum",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.flosum.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx1_ZJseJbCpc2SYI9Kd2EKyR6xGKX4r_ZXRYZK7c0fmtEhYwMixRqY65hlpP18C1DDvxnbnHt6ObnjlsHgScBFgCZIkbU8tlX1wi22C8"
+      },
+      {
+        "index": 3,
+        "title": "OWASP Top 10 for Agentic Applications から学ぶ",
+        "link": "https://group.nec/jp/ja/solutions/cybersecurity/blog/260724",
+        "snippet": "## Agentic Top 10 概要 Agentic Top 10は、AIエージェントを対象とした10種類のセキュリティリスクについてまとめられたガイドラインです。 このガイドは、セキュリティの担当者や開発者が日常業務においてAIエージェントに対する適切なセキュリティ対策を実践するために参照すべき内容となっています。 #",
+        "source": "NEC",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://group.nec&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS_4CBsLenip4AAdORB-NALn-54v1tIUO6I-qzk1hLd6auFNDj96m6lzPbt7jrJf8v1zWZ3dy5nSXu7JWL_oq2ey3Zsk-gNnBKShBY3j4"
+      },
+      {
+        "index": 4,
+        "title": "AIエージェント時代のセキュリティ設計｜脅威の71％は検知困難、見えないリスクの本質とは？｜ブログ｜NRIセキュア",
+        "link": "https://www.nri-secure.co.jp/blog/ai-agent-1",
+        "snippet": "AIエージェントのセキュリティ: OWASPの17脅威中12脅威（71%）が従来手法で検知困難（対応可能は5つ・29%のみ）。 危険な特性: 非決定論的、自律的、適応的、分散的。 検知困難な理由: 正当な権限内での悪用、段階的な攻撃手法、内部プロセスの不可視性。 対策アプローチ: 外部入出力監視ではなく、内部構造に安全性を組...",
+        "source": "www.nri-secure.co.jp",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.nri-secure.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvkwFJI9qtzmIApE13tdXqSmG-_zSOeaozec1HvrD-iY59c9KaDVUUKUovWma_w_HgoZRexgOOJE19vACMiBbDgXTfiKiY6VIXNVPlgF4"
+      },
+      {
+        "index": 5,
+        "title": "Salesforce Agentforce Security: Enterprise Hardening Guide",
+        "link": "https://securetom.com/blog/salesforce-agentforce-security-enterprise-guide",
+        "snippet": "# Integrating Agentforce Security into Your AI Security Program OWASP's LLM Top 10 (2025) ranks indirect prompt injection as the top LLM risk category. OWASP's rec...",
+        "source": "SecureTom",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://securetom.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQfvaNquUMmhCZ_MwX7Kwn_t21nIP-Vf2tLrORVJC77KoKSsE4_CDyuwHcqMzfC3HbEqA1Gjf8cy3Gy7VH_EMvmvSzSg"
+      },
+      {
+        "index": 6,
+        "title": "Agentforceのビジネスリスクを抑制するには？主なリスクと対策の ...",
+        "link": "https://note.com/gw_ai/n/n92793c905579",
+        "snippet": "まとめ:Agentforceのビジネスリスク抑制は「設計・テスト・運用」の積み重ね. Agentforceには、Einstein Trust Layerやガードレールなど、リスクを抑えるための仕組みが標準で備わっています。 本記事で取り上げたビジネスリスクと、その主な抑制策を整理します。 誤った回答が届くリスク:ナレッジの整...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp87FTR49otEUrmG1O2njP7JQveD-sYF7PffPXqB_vfOPV2KdhSDGOM-_YRBsSHkOB0R6Z0UzTLH02BgDd94E2JcaHog"
+      },
+      {
+        "index": 7,
+        "title": "Agentforce Einstein Trust Layerの設定ガイド｜本番環境でのデータ ...",
+        "link": "https://zenn.dev/pacific_creator/articles/010e09d58c8e2b",
+        "snippet": "Einstein Trust Layerの基本保護は自動で動いていますが、管理者が追加設定できる項目もあります。設定画面へのアクセスはシンプルです。 設定へのアクセス方法：. 設定のクイック検索に「Einstein Trust Layer」と入力; 表示された「Einstein Trust Layer」メニューを開く. 設定...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0jfA6iAVx63VcXhJA_8-TOkf-juxv48i3YxcVbiJvRVABMhPKfeeef9YjdcxsenqgxO5Fb1tcTNdxUSCCf_Zq8mGtGt56okia2_z7NMQ"
+      },
+      {
+        "index": 8,
+        "title": "How OWASP Guidelines Secure Your AI Systems",
+        "link": "https://www.salesforce.com/blog/how-owasp-guidelines-secure-your-ai-systems/",
+        "snippet": "# Understanding Salesforce's commitment to the OWASP guidelines * Principle 1. Use limitation and purpose specification This principle emphasizes that organization...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0bjCXHB4fJM_akIfrj4BAsq0QrQk03iPCxuJdeDGxEtJwsPaFQej20brCjBiC4nIuyzvktY1ab4RCsLcGhRK_dZE152qgsLQKZcJmkbI"
+      },
+      {
+        "index": 9,
+        "title": "Trust LayerがAgentforceのデータをマスキングしない - Reddit",
+        "link": "https://www.reddit.com/r/salesforce/comments/1j473y2/trust_layer_not_masking_data_for_agentforce/?tl=ja",
+        "snippet": "Einstein Trust Layer を介したデータマスキングは、エージェントのパフォーマンスと精度を向上させるために無効になっています。 エージェントがアクセスするすべてのデータ（個人を特定できる情報 (PII) を含む）は、転送中に保護されており、外部 LLM プロバイダーによってトレーニング目的で保存または使用され...",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 10,
+        "title": "【第1回】Agentforceの特徴と活用例を解説／使い始めるための事前 ...",
+        "link": "https://note.dcs.co.jp/n/n523920ec361a",
+        "snippet": "また、AIエージェントの導入を検討する際に、どうしても気になるのがセキュリティではないでしょうか。 「生成AIを使うと、情報が外部に知られてしまわないか？」 AIエージェントの導入にあたって、そんな不安を感じる方も多いと思います。 しかし、AgentforceではEinstein Trust Layer* を通じて、データの...",
+        "source": "三菱総研ＤＣＳ",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://note.dcs.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIHKLBts5s_WQ4zs25E4OwkpL74ku8-Vdlsn2NX9wwwyHBW-4dtoiuuFnz_SuwWZsT8PavUFIEmDn44j1T_d2gsgnBTv7ArFmI3NkzzaY"
+      }
+    ]
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c709d99f41185d8a64c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_5HCqMXuzcAQjXqoCZfpEUtrKWlwrNpOAk2cksRerTA/6b2e1c709d99f41185d8a64c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_5HCqMXuzcAQjXqoCZfpEUtrKWlwrNpOAk2cksRerTA/6b2e1c709d99f41185d8a64c.md",
+    "created_at": "2026-12-25 07:34:08 UTC",
+    "processed_at": "2026-12-25 07:34:08 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=jp&sourceid=chrome&hl=ja&yv=3&cs=0&ei=bxwua725L86nqtsP4LyV8Ak&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+Vibes%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%96%99%E9%87%91%E3%83%BB%E5%AF%BE%E5%BF%9CIDE%E3%82%92%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&mlro=0a4fEnqaDLWjPWbmyBjRGo9vdd2SWcUYZ3hKIZ3CDs30c9j9WJqYBAX2Tr0kH8iTru7bxfCd6pgZwu5csI2qbI-lZJJJpe88bVa-ks0T0wBfRVFXxkpFeqP736K0qBVmxNEzqOta6o04cyreSyjxxkWOgl1nhiqxNn-1_maCPfhr4kU&mlros=v-zgeTVmHqk&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwj9rKLLhe6YAxXOk2oFHWBeBZ4Q54gQ&vet=10ahUKEwj9rKLLhe6YAxXOk2oFHWBeBZ4Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/_5HCqMXuzcAQjXqoCZfpEUtrKWlwrNpOAk2cksRerTA/6b2e1c709d99f41185d8a64c.html",
+    "total_time_taken": 14.93
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "5asQ83icjZLLjtowGIWlPke39qYD5GIgQbIqG0K5aQZmGBjYoMRxLuRiEgeSzHKepas-TB-g6sM0Q6naZReWj77z6xzrl9--xmEa_fjwMyiKkxx0OmVZtn0h_Ji3mUg6tqxT1vFELHMWfJbinDOOWZCLhLeFA_0YH0_wNw7dmwGDhtqwvmAdMokVyEPsVOXZ7mvdhdFLs0Iu0aLeGCSC13x88JJikNhufHcI3QHVZkXt3h0aIAbchRkmPk8LTzQlnzahwyWwdGCogBh_xBhYY0CHwGwEAnQE6PhmGQhYPWD2ADWvRAeU3ojZEBMYfWCq_1jd9zRqvYsmxBxOR9bV1YCpAav_XkG6N2KQW4v5tw4mcS6wYiPPSjN7tNgel1snqenx8YswL66rPW3Z826vB_PpXh-OpK4w82huZ9mOkhdtnSvRxAjX-bnvVN7Q7Z38fXnuMjnVMmfaivez2ezEDcPZ2K1IKmulpN7jZvxSRacxz5Z9vTdXMrpJqnvrNXso7J5QEKtz_lQfqyraPvixmgZhVt2nLbVZ8HDpBTmKnq-PlvjSevX5epNMsggmOcNDQpBP7ldkS4hNaElmPiVzQh-z5l4QShxByWqyI6uR3xxBVgRKZh-4vGDkIc2wkYuMvqEaTIeJX9QnjBCUaY5VyOyC-yKvseR287daqqLCC3ebzQXPc6s8mvl8sQh4b0eql4dIE-PJlnK6R6su8lfNZIHV_xptt8NvLOdNm3uwi-9R-6P7C83L7iM"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "[ハイライトの開始] Agentforce Vibesは、自然言語の指示だけでSalesforceのアプリやコードを構築・テスト・デプロイできるエンタープライズ向けのAI開発環境（バイブコーディングツール）です [ハイライトの終了] 。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Vibes",
+            "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] Agentforce Vibesは、自然言語の指示だけでSalesforceのアプリやコードを構築・テスト・デプロイできるエンタープライズ向けのAI開発環境（バイブコーディングツール）です [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 主な特徴とできること"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "一般的なAIコーディングツールと異なり、接続中のSalesforce組織のメタデータ（オブジェクト構造や項目、権限など）を自動で読み取ったうえで開発を進める点が最大の強みです。",
+        "reference_indexes": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "コード・コンポーネントの自動生成。 Apex、Lightning Web Components（LWC）、テストクラス、カスタム項目、ページレイアウトなどを日本語などの自然言語から作成します。",
+            "reference_indexes": [
+              2,
+              5
+            ]
+          },
+          {
+            "snippet": "PlanモードとActモードの切り替え。 まず「Planモード」で要件から実装方針や仕様書を整理し、確認後に「Actモード」へ切り替えて実際のコーディングやデプロイを一気に実行できます。",
+            "reference_indexes": [
+              3,
+              5
+            ]
+          },
+          {
+            "snippet": "エンタープライズ級のセキュリティ。 Agentforce Trust Layer（Einstein Trust Layer）に準拠しており、自社のコードやスキーマ情報が外部のLLM学習に流出しない仕組みが組み込まれています。",
+            "reference_indexes": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. 対応IDE（利用環境）"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "利用スタイルに合わせて、クラウド版とローカル拡張機能版の2通りから選べます。",
+        "reference_indexes": [
+          4,
+          6
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "環境の種類",
+            "名称・対応ツール",
+            "特徴"
+          ],
+          [
+            "Web版（クラウド）",
+            "Agentforce Vibes IDE",
+            "Salesforceの[設定]画面からブラウザ上で直接起動できます。CLIや拡張機能がプリインストールされており、ローカルの環境構築なしで即座に開発を始められます。"
+          ],
+          [
+            "デスクトップ版（拡張機能）",
+            "VS Code / Cursor / Windsurf など（Open VSX対応エディタ）",
+            "普段使いのエディタに「Agentforce Vibes」拡張機能（またはSalesforce Extension Pack）を入れて利用します。ローカルファイルとの柔軟な連携や高度な開発に向いています。"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "環境の種類"
+            },
+            {
+              "snippet": "名称・対応ツール"
+            },
+            {
+              "snippet": "特徴"
+            }
+          ],
+          [
+            {
+              "snippet": "Web版（クラウド）"
+            },
+            {
+              "snippet": "Agentforce Vibes IDE"
+            },
+            {
+              "snippet": "Salesforceの[設定]画面からブラウザ上で直接起動できます。CLIや拡張機能がプリインストールされており、ローカルの環境構築なしで即座に開発を始められます。"
+            }
+          ],
+          [
+            {
+              "snippet": "デスクトップ版（拡張機能）"
+            },
+            {
+              "snippet": "VS Code / Cursor / Windsurf など（Open VSX対応エディタ）"
+            },
+            {
+              "snippet": "普段使いのエディタに「Agentforce Vibes」拡張機能（またはSalesforce Extension Pack）を入れて利用します。ローカルファイルとの柔軟な連携や高度な開発に向いています。"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "環境の種類": "Web版（クラウド）",
+            "名称_対応ツール": "Agentforce Vibes IDE",
+            "特徴": "Salesforceの[設定]画面からブラウザ上で直接起動できます。CLIや拡張機能がプリインストールされており、ローカルの環境構築なしで即座に開発を始められます。"
+          },
+          {
+            "環境の種類": "デスクトップ版（拡張機能）",
+            "名称_対応ツール": "VS Code / Cursor / Windsurf など（Open VSX対応エディタ）",
+            "特徴": "普段使いのエディタに「Agentforce Vibes」拡張機能（またはSalesforce Extension Pack）を入れて利用します。ローカルファイルとの柔軟な連携や高度な開発に向いています。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※対応エディションは原則として Developer、Enterprise、Partner Developer、Performance、Unlimited です（EssentialsやGroupなどでは利用不可）。",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 基本的な使い方（3ステップ）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "組織での有効化と権限付与。 Salesforceの[設定]メニューからEinsteinおよびAgentforce Vibesを有効化し、利用するユーザーに権限セットライセンスを割り当てます。",
+            "reference_indexes": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "snippet": "IDEの起動と接続。 ブラウザで「Agentforce Vibes IDE」を開くか、ローカルのVS Code等で拡張機能を開いてSalesforce組織に認証・接続します。",
+            "reference_indexes": [
+              7
+            ]
+          },
+          {
+            "snippet": "チャットで指示出し（Plan → Act）。 サイドバーのチャット画面で「〇〇を行うLWCとApexを作って」と指示を出します。生成されたコードやプレビューを確認し、そのまま組織へデプロイすることも可能です。",
+            "reference_indexes": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "4. 料金体系"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "2026年6月の改定により、本番系組織での継続利用は有料プランへの移行が基本となっています。公式のAgentforce Vibesの料金ページで案内されている通り、主に以下の選択肢があります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Vibesの料金ページ",
+            "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/pricing/"
+          }
+        ],
+        "reference_indexes": [
+          7,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "無料お試し枠（トライアル）。",
+            "list": [
+              {
+                "snippet": "Developer Edition組織: 組織ごとに一定枠（110リクエストまたは150万トークンまで）を無料で試せます。"
+              },
+              {
+                "snippet": "Salesforce Foundations: 既存のSalesforceユーザーであれば、付属の無料Flex Creditを使って試用できます。",
+                "reference_indexes": [
+                  1,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ],
+            "reference_indexes": [
+              1,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "snippet": "従量課金（Flex Credits）。 実行したプロンプトやアクションの消費量に応じてFlex Creditを支払うモデルです（参考定価：10万クレジットあたり500ドル〜）。利用頻度が少ないチームに向いています。",
+            "reference_indexes": [
+              9,
+              12
+            ]
+          },
+          {
+            "snippet": "定額ライセンス（Flat Fee Access / Unmetered）。 ユーザーごとの月額固定ライセンスです（参考定価：1ユーザーあたり月額125ドル〜）。頻繁に開発を行う専任の開発者や管理者に適しています。",
+            "reference_indexes": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※契約内容やエディションによって適用条件や価格が異なるため、本格的な導入時はSalesforceの担当営業への確認が必要です。",
+        "reference_indexes": [
+          1,
+          12
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "さらに詳しく知りたい項目があれば、以下からお知らせください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用中のSalesforceエディション（Enterprise、Developerなど）"
+          },
+          {
+            "snippet": "希望する開発スタイル（ブラウザで手軽に試したい / 普段のVS Codeで本格開発したい）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "状況に合わせた具体的なセットアップ手順や制限事項をご案内できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "エンタープライズ向けバイブコーディング – Agentforce Vibes",
+        "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/",
+        "snippet": "エンタープライズ向けバイブコーディング. Agentforce Vibes. アイデアを高速で確実に動作するAIエージェントとアプリへと変えましょう。やってほしいことを説明するだけで、Agentforceがコードを構築、テスト、展開します。あらゆるスキルレベルの開発者が、Salesforce Trustで構築され、ビジネスコ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvh3AWw2q6lIRz3jerVLXgObbwTPKw3JvcH9TYs430zybBh2-e0ezE8TY0_qExGOEO8k0PWx6Z92OFxG1-TbCZk-17Nw3_Cj4NBoclJhk"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce Vibes完全ガイド｜自然言語でLWC・Apexを生成する ...",
+        "link": "https://zenn.dev/pacific_creator/articles/cee7e9088a8837",
+        "snippet": "Agentforce Vibesは、SalesforceがこのバイブコーディングをSalesforce環境向けに実装したツールです。2025年秋に正式リリースされ、2026年4月のTDXからはDeveloper Editionにも無料で含まれるようになりました。 Agentforce Vibes IDEは、ブラウザ上で動くV...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4yOvMdYlkGhCVEfOxANBVW1VjcYRhJjVsExNxsnZ3RAPgAexuHnO8BMiNxd78OnkILHNcIGpjyilV69GOIzK9sB1bICeOC3hBbmLpjyI"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce Vibesを使ってみた｜Salesforce実装の強みと注意点",
+        "link": "https://from-center.com/agentforce-vibes-review/",
+        "snippet": "Agentforce Vibes とは、Salesforce が提供する開発向けのAIエージェントです。組織のメタデータを読んだうえで、Apex や Lightning Web Component、項目やページレイアウトを自然言語の指示から作ります。 Salesforce の項目追加は、単純作業のわりに時間を取られます。項目...",
+        "source": "from-center.com",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://from-center.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlpm5FeatQkQ3YsZaKxl-gXAP0_cT2BaOWUeclMTPVwJ4WbreY8i3yrO6IdGcTa0FI_m9z7KS10gKpystFsJfSwVcEk4n9hcqr_pCgy0"
+      },
+      {
+        "index": 3,
+        "title": "3分でわかるAgentforce Vibesとは？｜Salesforce",
+        "link": "https://www.youtube.com/watch?t=35&v=mZKkUFfr62s",
+        "snippet": "3分でわかるAgentforce Vibesとは？｜Salesforce こちらはEージェントフォースBIESIDEの画面です。 エージェントフォースバイブスはVSコードの拡張機能としても提供しているので使え慣れた開発環境で利用することも可能。 です。",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpH1lQbM619kC_2xxpct4rUn3MWDBF4ZwDp8_yyiXLkoBn8b3Wq5syRpikU7F8YunXpfuOrjA1k-JAWxx08YoQbP30mEHRu3xeHwbI-cg"
+      },
+      {
+        "index": 4,
+        "title": "Agentforce Vibes を使ってみた - フレクトのクラウドblog",
+        "link": "https://cloud.flect.co.jp/entry/2026/01/22/140000",
+        "snippet": "Agentforce Vibes: Salesforce開発特化AI支援ツール（拡張機能版・IDE版）; Plan/Actモード、Deep Planning、カスタムルール、ワークフロー、チェックポイント、コンテキスト、MCP搭載; Proモデル（1日50リクエストまたは1Mトークン上限）とCoreモデル（SFR Model...",
+        "source": "株式会社フレクト",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://cloud.flect.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_LBAK_Nl1nSGiFZIyq6juzymBO8bFE7-ehJ45J2xmLtqqEl_kvhuhaa3pqhIKiYu_6C7Wj59kdxhMGDflq_g77oVMqbQoI3eZheljaCs"
+      },
+      {
+        "index": 5,
+        "title": "Agentforce Vibesのバイブスは如何に Proモデルの頼もしさと",
+        "link": "https://note.com/joyous_shrew6990/n/n46b97ea4181f",
+        "snippet": "## Agentforce Vibesとは？ * Agentforce Vibesは、Salesforce開発向けのAI開発環境です。ブラウザ上で動くVS CodeベースのIDEであるAgentforce Vibes IDEと、自然言語で開発作業を依頼できるAgentforce Vibesのエージェント機能が組み合わさってい...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6muP2BoLfC4O847ylU6vzsZvkS4_vRm9fm5WiHye33JCjC0lejwv4TcxFJJ5LsAvbPSADuyh6615VBrGU9rrECnLvk7MWZ0W96XpJ16g"
+      },
+      {
+        "index": 6,
+        "title": "Agentforce vibesだけで要件定義からLWC実装まで、AIとの ...",
+        "link": "https://base.terrasky.co.jp/articles/7DTnk",
+        "snippet": "# Agentforce vibesだけで要件定義からLWC実装まで、AIとの対話だけで完結させてみた * Agentforce Vibesを利用する方法は、大きく分けて2つのルートがあります。 １．Web版（ブラウザ完結）: Salesforceの組織内から直接起動し、シームレスに開発を開始できる。 ２．IDE拡張機能（V...",
+        "source": "TerraSkyBase",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://base.terrasky.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrbmrY4yb8IJbGpB0WNRe3SA2XnH0lHYHsukk94uGizrP6mTqeBFYkxeKTDSXvly4FpbaRDKSeICFdw6qEheAKz-J_OOtsM8qpxiM140w"
+      },
+      {
+        "index": 7,
+        "title": "SalesforceのAgentforce Vibesとは？AIコーディング環境を ...",
+        "link": "https://qiita.com/Tadataka_Takahashi/items/817d7073a7f66bb0396c",
+        "snippet": "#### 開発者と一緒に作業を進める相手 ブラウザで利用できる開発環境 Salesforceの設定画面などから起動する想定 Salesforce組織と接続した状態で開発できる Salesforce Extensions、Salesforce CLI、GitHub連携が含まれる Agentforce Vibes拡張機能がプリイ...",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJXAOkAA5hgN5HFumeXpP89EoZhZAF2bRT6-N8NbATqGDFJ7gjeH8bn83n3kn45yduU1i95L5gWjH67X4AGQ0aIDevEMx6nrttl01HOyw"
+      },
+      {
+        "index": 8,
+        "title": "SFDC：Agentforce Vibes IDEを試してみました",
+        "link": "https://tyoshikawa1106.hatenablog.com/entry/2025/12/03/220000",
+        "snippet": "Agentforce Vibes IDEを試してみました。 Get Started | Agentforce Vibes IDE | Salesforce Developers. 設定メニューから有効化することで該当の組織で利用可能になるとのこと。 利用可能なエディションは以下となるそうです。 Enterprise Edit...",
+        "source": "はてなブログ",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://tyoshikawa1106.hatenablog.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTX16RH0ffNT2lD1FjYpwJ-JvRdE1IFu4hQSO1OsKRycVpN7lqB5XiocMJ4xh3w78io7kprWoywduat1zr22B6BoOzJYXDlPg2Q2hy-Ro"
+      },
+      {
+        "index": 9,
+        "title": "Agentforce Vibes セットアップ手順【日本語版】― 権限設定からVS ...",
+        "link": "https://from-center.com/agentforce-vibes-setup-jp/",
+        "snippet": "Q. Agentforce Vibes の利用に料金はかかりますか？ A. 請求の区分は、従量（Flex Credits）と定額（Unmetered）の2つです。従量は、リクエストごとに Flex Credits を消費します。有料で使うユーザーは、まずこの設定（1-1〜1-4）が必要です。定額は追加の SKU による契約で...",
+        "source": "from-center.com",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://from-center.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9dSMxGjE5AsOGTujh5nzK-sShK9ZiGf3xoHFS0Qbi01PYHqkSGZrg9amGAqa5YCdVTfyF9wElNedoNfn8zHmq1fHe8deDZZ3yMgn2i24"
+      },
+      {
+        "index": 10,
+        "title": "Agentforce Vibesの料金 | セールスフォース・ジャパン - Salesforce",
+        "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/pricing/",
+        "snippet": "Agentforce Vibesの料金. Flex Creditによる従量課金モデル、またはユーザーごとのライセンスをお選びいただけます。 Agentforce Vibesなら、自社のペースで拡張でき、あらゆるチームやユースケースに合わせてシームレスに拡張し、最適化できる柔軟性を備えています。",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpej9iY7cQjDsjQazxq6Pw3OLFgBPt7N3PJIuVyuh-qdiGm5U638c7qLmUPXigKav9jCq8b8y560SXrPyeEc96wdHsEg"
+      },
+      {
+        "index": 11,
+        "title": "What is Agentforce Vibes and How Much Does it Cost? - Tech.co",
+        "link": "https://tech.co/ai/vibe-coding/what-is-agentforce-vibes",
+        "snippet": "Foundations – Free (requires Salesforce subscription). If you already have access to Salesforce, you can get started with Agentforce Vibes for free. This gives you...",
+        "source": "tech.co",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://tech.co&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSU_NpIKC9jRk1bLTW3tcH99ppEWcDDRbAIHjXcUdHJWYWt-XQ1yCNbNkfn403sw8N3S53b8WEZenRUiSdvTIxBtbws056BEcIHzE9haEY"
+      },
+      {
+        "index": 12,
+        "title": "Agentforce Vibes Pricing: Free vs Paid (2026) | Clientell AI",
+        "link": "https://www.getclientell.com/salesforce-blogs/agentforce-vibes-pricing",
+        "snippet": "It is read-only. * How much does Agentforce Vibes cost? There are three ways to pay and two ways to pay nothing. Prices are list prices as of October 2026. Way to ...",
+        "source": "Clientell AI",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.getclientell.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "search_metadata": {
+    "id": "6b2e1beed18169bae73e4c14",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/c7xcVZtCJXLfXDzjz3NHkQp1i1AXnNP6tyt8i-ipinw/6b2e1beed18169bae73e4c14.json",
+    "markdown_endpoint": "https://serpapi.com/searches/c7xcVZtCJXLfXDzjz3NHkQp1i1AXnNP6tyt8i-ipinw/6b2e1beed18169bae73e4c14.md",
+    "created_at": "2026-12-25 07:31:58 UTC",
+    "processed_at": "2026-12-25 07:31:58 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&hl=ja&gl=jp&yv=3&cs=0&ei=7Rsua7CkO7LbkPIPkbyKsQ4&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&mlro=0a7wVWTYf56Fi9pBP9fQXWOXFv9ioOyG7QAy4EuQfOcv9GBMevPKueCvVoPfsvinLGQij9HM4OdIlAdpHZmmv7atL83JFspuc4EGn0VeTlq8TYfJoMGkw9e2k3NHQJ4Z0jGGd1yOYzF6czexkKrKGUwlOVLRvuTUhEKfiEkSPuH3zQ&mlros=SnEktAysUgQ&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQ54gQ&vet=10ahUKEwjwzq-Nhe6YAxWyLUQIHRGeIuYQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/c7xcVZtCJXLfXDzjz3NHkQp1i1AXnNP6tyt8i-ipinw/6b2e1beed18169bae73e4c14.html",
+    "total_time_taken": 6.6
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "--9YuHicjVLLctowFJ3pb3Qtb5qAjY0fzGg6EjUGTGJMAoRsGGPLD2wjsPyIWeZbuurH9AO66aI_UkGTTpdd6OrMOefec0ej169Zckh_fPgZl-WRDbrdpmk6EaVRRjo-zbseaw9-N6QZK_z4M6NV4RPoxwXNSYfuhD9EErxRQpzBvSdEvB6Ftoay4DMoCiSB2oJVnjZMHW22S-eTebprbeYqwnU-3IZ5Oci9ILvZJsEA96ZlG9xsOUEHJBBOEEXkUIaUR31aIAuYMtAlgExgagD3AOagDzACSH2T9CEwFYB1oKN_GA56QDfe2_9KyqVdN4ExugADAyS-e3RgqsDgo4yrpF7N6gVcGF5lYPTfzbx9BPCQzxHyrKBQ9LRmtX7chH11lBhHPDdC92ntPI1qI6FOa2kuahWzckPHrw0L35F6bldkWK_oPGR1cphZbrI3xneKE0wyFBzHz3lea1450-XpiB0rXzGtg7gij9lJ5ylTemeljUF6qXw_dqfKs7i3rEBqnc15pPpn8pLahW0tm8xZzRZ19biMTTtMzPRhXo3ls3vdmcGHg5mWqGXLiDOFD4cIKRG6d9EaIQ_hBk0jjGyEFyd-zxBGO4qRO94g90vED0UuEpjvbQmroRIqPd1TAkXXdEn3ZSGPyvYIDVFghwJKgu-VJKJFCxnx-Pe6lURJqEnAHy5e2mazb86n2_uYqBv0sm5nS3cyXlhkUm3cvsK3q0kJpf-ydjrJN78gPC3YeuX3tPPx12-y4-8v"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "AgentforceのRAGで精度が上がらない主な原因は、LLMそのものではなく [ハイライトの開始] 「検索（探索）で必要な情報を取れていないこと」と「取得した情報を回答生成で正しく使えていないこと」の2つに切り分けられます。改善はモデル変更よりも、元データ・チャンク化・Retriever（検索）設定・プロンプト・評価の順に進めるのが効果的です [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「検索（探索）で必要な情報を取れていないこと」と「取得した情報を回答生成で正しく使えていないこと」の2つに切り分けられます。改善はモデル変更よりも、元データ・チャンク化・Retriever（検索）設定・プロンプト・評価の順に進めるのが効果的です [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "主な原因"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "元データの抽出崩れ・ノイズ混入：PDFの段組みや表、画像内テキストが正しく抽出できていなかったり、古い版・重複文書が混ざったりしている。"
+          },
+          {
+            "snippet": "チャンク分割の不備：長すぎて要点が埋もれる、あるいは見出し・例外条件・表のタイトルと本文が分断されて文脈が切れている。"
+          },
+          {
+            "snippet": "検索のミスマッチ：ベクトル検索だけに頼って型番や固有名詞を逃す、メタデータ絞り込みがない、リランキングが効いていない。"
+          },
+          {
+            "snippet": "権限・鮮度の影響：閲覧権限で必要な文書が除外される、逆に権限外の文書が混ざる、最新化されていない。"
+          },
+          {
+            "snippet": "生成側の制御不足：根拠がないのに推測で答える、複数文書の矛盾を処理できない、参照元の明示ルールがない。"
+          },
+          {
+            "snippet": "評価基準の不在：感覚チェックだけで「検索漏れ」と「生成ミス」を分けて測れていない。",
+            "reference_indexes": [
+              0,
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "改善方法（おすすめ順）"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "検索結果を先に確認する：回答ではなく、Retrieverが正解チャンクを上位に返しているかを見る（取れていなければプロンプト調整では直りにくい）。"
+          },
+          {
+            "snippet": "ドキュメント構造を整える：見出しと箇条書きで階層を作り、関連情報や例外条件を近くに置く。不要なヘッダ/フッタや旧版は削る。"
+          },
+          {
+            "snippet": "チャンク設計を見直す：文字数ありきではなく「それ単体で意味が通じる単位」に分割し、表や手順は構造を保持する。"
+          },
+          {
+            "snippet": "検索・Retriever設定を強化する：キーワード検索との併用（ハイブリッド）、メタデータフィルター、同義語/略語対応、リランキングを組み合わせる。"
+          },
+          {
+            "snippet": "権限と更新フローを点検する：Data 360側のインデックス・Retriever更新とユーザー権限の反映をテストする。"
+          },
+          {
+            "snippet": "生成ルールを固める：「根拠がなければ答えない」「出典を明記する」「数値・型番を省略しない」などを明示する。"
+          },
+          {
+            "snippet": "固定テストセットで回す：実際の問い合わせから50〜100問程度（例外条件・略語・回答不能・権限差を含む）を作り、変更前後の「検索ヒット率」と「回答正答率」を比較する。",
+            "reference_indexes": [
+              0,
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい切り分け手順はRAGを導入したのに回答精度が上がらない理由（catorce）、Agentforce前提の文書整形の考え方は【Agentforce RAG精度向上】プロンプト改善の前に見直し（note）も参考になります。",
+        "snippet_links": [
+          {
+            "text": "RAGを導入したのに回答精度が上がらない理由（catorce）",
+            "link": "https://catorce.jp/st/knowledge-rag-accuracy"
+          },
+          {
+            "text": "【Agentforce RAG精度向上】プロンプト改善の前に見直し（note）",
+            "link": "https://note.com/honda_crosscom/n/n65f076b18e76"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より具体的な対策に絞るため、差し支えない範囲で教えてください:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "参照元データの種類（PDF・表中心、社内FAQ、Knowledge記事など）"
+          },
+          {
+            "snippet": "起きている失敗の傾向（見当違い、古い情報、型番ミス、未回答など）"
+          },
+          {
+            "snippet": "利用中の構成（Data 360のデータライブラリ／カスタムRetrieverなど）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "症状に合わせて、最初に触るべき設定とチャンク方針を具体化できます。"
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "RAGを導入したのに回答精度が上がらない理由｜文書分割 ...",
+        "link": "https://catorce.jp/st/knowledge-rag-accuracy",
+        "snippet": "###### 「回答に必要な情報が生成AIまで届いていない」ケースが多くあります * 理由7：回答精度を評価する仕組みがない RAG導入で最も大きな問題の一つが、「何をもって精度が高いと判断するか」が決まっていないことです。担当者が数回質問し「なんとなく回答できている」と確認するだけでは、改善すべき場所が分かりません。RAG...",
+        "source": "カトルセ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://catorce.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnOy-EIKpxFmdEsIgURIAx3I2VC138NAZNdHaKlNtXm_WgLXISX4Q_SVAa82_wjBM1-Qbh-fGrgOWa_ojkPCvS1vqt4lPH7WGHVGXl"
+      },
+      {
+        "index": 1,
+        "title": "【Agentforce RAG精度向上】プロンプト改善の前に見直し ...",
+        "link": "https://note.com/honda_crosscom/n/n65f076b18e76",
+        "snippet": "#### 自由度の高い非構造化データを、Agentforceが探索・生成しやすいデータに変形させる方法について * 🚩今回の解説「自由度の高い非構造化データをAgentforceが探索・生成しやすいデータ」に変形させる方法 * 🚩要約・検索設定やプロンプトだけでなく、参照元となるドキュメント自体をAIが読み取りやすい構造...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSNYHfG8POijlGP3eepA_vY-yt6x4ctWnsZb15ggsiPI03TZ9nptyK1vLqA14SbqLQDXB1biJCNyNHJbpj1uaze1uHZTnDrmCUfEy"
+      },
+      {
+        "index": 2,
+        "title": "RAGの精度が上がらない理由と改善の手順―疑うべきは生成 ...",
+        "link": "https://services.connecto-data.com/media/System-Development/a103",
+        "snippet": "RAGの精度問題は、生成AI（モデル）側より検索側に原因があることが多い。モデルの乗り換えは最後の手段 · 改善は元の文書→チャンク分割→検索の工夫→ ...",
+        "source": "株式会社コネクトデータ",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://services.connecto-data.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "RAGの精度が低い原因とは？ 的外れな回答やハルシ ...",
+        "link": "https://www.fronteo.com/ai-learning/low-rag-accuracy",
+        "snippet": "## RAGのハルシネーションを減らすには？ RAGのハルシネーションを抑制するためには、生成AIへの指示を工夫するだけでなく、回答の根拠となる情報の品質を高めることが重要です。 検索精度の向上や社内データの整備、継続的な評価については後述の「RAGの精度を高めるための5つの改善方法」で解説します。 ここでは、生成AI側で特...",
+        "source": "株式会社FRONTEO",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.fronteo.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdDax3zvtFmz6NwUIB8iPEI8S_WQ9vFxxrQHQvbW6hpN_bCzJAky41GX6uVbgrbW-KaIIWtb-okAPFcbjHH0hWNGjTFCQb2StJ6YX-"
+      },
+      {
+        "index": 4,
+        "title": "RAG導入で精度が出ない3つの原因と改善手順【2026年版】",
+        "link": "https://eques.co.jp/column/rag-implementation/",
+        "snippet": "原因1：データ前処理の手抜きにより、元の文書が壊れた状態で取り込まれている · 原因2：ベクトル検索への過信と、キーワード検索の欠如 · 原因3：感覚的な評価による、改善 ...",
+        "source": "eques.co.jp",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://eques.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsOAacL3tK0Tqh31OBo70IocHvRP3BHjTM7MSTNvum_cJ9R1zCFK9Q8hpHJnlP1fnPBeaEmmUdkybfvdTFSWYre3NC"
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c11bb85f338be299cdf",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/GKpLuCkOzCShLE5b41Ljf4J_Pw9Y-gyoeeeMCIOYn0M/6b2e1c11bb85f338be299cdf.json",
+    "markdown_endpoint": "https://serpapi.com/searches/GKpLuCkOzCShLE5b41Ljf4J_Pw9Y-gyoeeeMCIOYn0M/6b2e1c11bb85f338be299cdf.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/GKpLuCkOzCShLE5b41Ljf4J_Pw9Y-gyoeeeMCIOYn0M/6b2e1c11bb85f338be299cdf.json_with_pixel_position",
+    "created_at": "2026-12-25 07:32:33 UTC",
+    "processed_at": "2026-12-25 07:32:33 UTC",
+    "google_url": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&oq=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/GKpLuCkOzCShLE5b41Ljf4J_Pw9Y-gyoeeeMCIOYn0M/6b2e1c11bb85f338be299cdf.html",
+    "total_time_taken": 13.51
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "中小企業でもAgentforceは使いこなせる？向いている理由と成果が出やすい業務",
+    "google_domain": "google.com",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "中小企業でもAgentforceは使いこなせる？向いている理由と成果が出やすい業務",
+    "total_results": 2260,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://cross-com.jp/agentforce-guide/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUJr7M3wIKSbOj6MEjcb_LkY3FRb6QmKDAItywOYJBmRuwh461Xcy07Y1Eog&s",
+      "original": "https://cross-com.jp/wp-content/uploads/2026/08/agentforce-guide-h2-07.webp",
+      "title": "2026年8月時点】Agentforceとは？仕組み・料金・導入判断までを ...",
+      "source_name": "合同会社クロスコム"
+    },
+    {
+      "source": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeA-5BhLRTJw1hqcK3GMsqNwzCTF3H571gvKj3DyV2kio_2bbM6KC2T8I&s",
+      "original": "https://www.salesforce.com/jp/blog/wp-content/uploads/sites/10/2025/01/agentforce-for-small-business-mian.jpg",
+      "title": "中小企業向けAgentforce活用ガイド｜人手不足・営業課題をAI ...",
+      "source_name": "Salesforce"
+    },
+    {
+      "source": "https://www.salesforce.com/jp/blog/ai-tools-for-small-business/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh5mLv7LY7-92W74x-fgdUEhVor9IsWKiAP_DSzFHf8L-B82lbhTOZwx4&s",
+      "original": "https://www.salesforce.com/jp/blog/wp-content/uploads/sites/10/2026/05/ai-tools-for-small-business-img2.jpg?strip=all&quality=95",
+      "title": "2026年版】中小企業におすすめAIツール完全ガイド｜導入メリット ...",
+      "source_name": "Salesforce"
+    },
+    {
+      "source": "https://japan.zdnet.com/article/35250612/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYumnkrpO9pwellVUBFZfD_g2ISqLHAIvVhQ_VHSWT3cFR89zMtPMofXw&s",
+      "original": "https://japan.zdnet.com/storage/2026/07/15/c921d4a5eac64a4ad4838cce5efd7138/sfdc-agenttorker004.jpg",
+      "title": "セールスフォース、エージェント新機能「Agentforce Coworker ...",
+      "source_name": "ZDNET Japan"
+    },
+    {
+      "source": "https://liber-craft.co.jp/column/ai-agent-case",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXnkcjv6uVDFMwi_vKK34Es7nPWDZ2kypG0KyGTP-r_AYZXY7qVUGbtPQ&s",
+      "original": "https://liber-craft.co.jp/wp-content/uploads/2026/08/ai-agent-case-thumbnail.jpg",
+      "title": "AIエージェント活用事例10選。業種・業務別の具体例と導入 ...",
+      "source_name": "株式会社リベルクラフト"
+    },
+    {
+      "source": "https://japan.zdnet.com/article/35246249/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShcsJW3UtXUwy8jTz9ZeAOopcCy6MmMV_i3aekoPl1lhFyEqd9YTaDPpQ&s",
+      "original": "https://japan.zdnet.com/storage/2026/04/09/c90a026611e35993d4c19e05963a7363/sp_12matsuoka_260409_3.jpg",
+      "title": "セールスフォースはAIで中堅・中小企業向け事業を広げられるか ...",
+      "source_name": "ZDNET Japan"
+    },
+    {
+      "source": "https://liber-craft.co.jp/column/ai-agent-case",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPZQMl71O-QVnRWqQ8yJXS8eFogzTwpjY6Qz9MSv9-nCHrqjPt7sHG73c&s",
+      "original": "https://liber-craft.co.jp/wp-content/uploads/2026/08/fig04_decision-flow.jpg",
+      "title": "AIエージェント活用事例10選。業種・業務別の具体例と導入 ...",
+      "source_name": "株式会社リベルクラフト"
+    },
+    {
+      "source": "https://www.salesforce.com/jp/blog/ai-tools-for-small-business/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgqBgJG6Kx0QO6tNXTqIR-WQY518uXtCZroT2PTya-oaXdPGcsUXDjKk8&s",
+      "original": "https://www.salesforce.com/jp/blog/wp-content/uploads/sites/10/2026/05/ai-tools-for-small-business-img16.jpg?strip=all&quality=95",
+      "title": "2026年版】中小企業におすすめAIツール完全ガイド｜導入メリット ...",
+      "source_name": "Salesforce"
+    },
+    {
+      "source": "https://cross-com.jp/sales-ai-case-study/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1LG7vs48qpLGOB-NN7Z3Cs_qO_XpBY9naJWAuzQG-iMy4iVJO4sFDu0w&s",
+      "original": "https://cross-com.jp/wp-content/uploads/2026/11/bunVK_sac_fig1-scaled.webp",
+      "title": "営業のAI活用事例｜自社の営業でAgentforceを使ってわかったこと ...",
+      "source_name": "合同会社クロスコム"
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "【実録】AIエージェントが現場の疲弊を救う！中小企業のAgentforce ...",
+      "link": "https://www.salesforce.com/jp/news/stories/video/tapp-press-briefing/",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c11bb85f338be299cdf/images/VapHQPbTRHZbHkUAIdLYcNRDi1P66nKHgKjZimdOKY4.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "52:46",
+      "platform": "Salesforce",
+      "date": "2026/04/20",
+      "snippet": "AIエージェント「Agentforce」は、中小企業が抱えるリソース不足や業務効率の課題を解決し、顧客体験と従業員の疲弊を改善する。",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR6h6KBwOd88vDHNgIYwv1NBV4X3bZqKtPlGg"
+    },
+    {
+      "position": 2,
+      "title": "【Agentforce事例】AIが社員を育てる！？受注率15ptアップの裏側",
+      "link": "https://www.youtube.com/watch?v=wpUSCkBacH4",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c11bb85f338be299cdf/images/HaMWZrrjG7FZRQEm9NOKUVII_bIEcy-GNlqyvFg31DQ.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "1:00:18",
+      "platform": "YouTube",
+      "date": "2026/08/19",
+      "snippet": "ジャロック社は、AIエージェントを導入し、営業の受注率を15ポイント向上させました。AIが社員のマネージャーとして育成をサポートし、情報共有と活用を促進します。"
+    },
+    {
+      "position": 3,
+      "title": "【中小企業DX事例】紙・FAXからAIエージェントへ！従業員33名 ...",
+      "link": "https://www.youtube.com/watch?v=zJE2Y-uVX4U",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c11bb85f338be299cdf/images/qlcow61Y3qujEs9enA7BtcXUe-q3syO1Yc4WmMXASWI.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "48:39",
+      "platform": "YouTube",
+      "date": "1週間前",
+      "snippet": "紙やFAXでの業務をAIエージェントで効率化し、従業員33名で売上・利益を過去最高に伸ばした事例を紹介。",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT6BzrtlRx8BzAmEKmXeZSBvnidvW5Y5MeF6Q"
+    },
+    {
+      "position": 4,
+      "title": "Salesforce公式チャンネルの導入事例",
+      "link": "https://www.youtube.com/watch?v=wZB3_uqUC1U",
+      "thumbnail": "https://serpapi.com/searches/6b2e1c11bb85f338be299cdf/images/JP06nMWcH1A5y-oZJdN3xfNPmOlYmvfsg4FQgiJD8WM.jpg",
+      "channel": "セールスフォース・ジャパン",
+      "duration": "52:46",
+      "platform": "YouTube",
+      "date": "2026/04/13",
+      "snippet": "SalesforceのAIエージェント「Agentforce」は、中小企業の業務効率化と顧客体験向上を支援。データ基盤の整備により、問い合わせ対応の自動化や顧客満足度向上を実現し、AIを活用した新たなビジネスモデルを構築。",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR6h6KBwOd88vDHNgIYwv1NBV4X3bZqKtPlGg"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Salesforceが「使いにくい」と言われる理由は?",
+      "type": "ai_overview",
+      "page_token": "w4-4IHicXVPLcqs4EN3Mrzir5IaHcZxUpaaQedkxIhKSwGxcvGwM4uFXMOzuv8xXzdeMkhlvZtF9TvU5rZZU1b__4oem-vuPsLhcuvPb83Pf97_2bbvn-a-0rZ_j89Ckz7uWH3Z_5vyUvi9OS8O1TYmaK8fnXRvJ0ZWOSIYyB8mYLbyAH6DEGixls7xcquugCxmrhsymIwzZziNYTgg3KIcHwqkELa7G9OajoOiSAFepmfYowBDa8jFpupExHsdVZrNAmhIHjMSAhjtaBeOp4jbW6DloIErk-mNR-lZ0YNIK5Q3ebAKkMoMrOWcOqW42Ngrkyxz7aobWdK7iksm5w_yUWh2rNQ8vJM0LtJ1Po5E5TE2qy1estlOo3L5gyRmuilteriiR0JA2hZnWt56G4DMi_IiD1SJnzAulCDGzsKIG-BnPHGZfYsIAdBWZU4f2vsnPLBDvU6spkzobm-lF-MLYKmjswCaqxHyOTx6dKmwEVczQmKpwldD5wIKVzYiuUBLZWQCRL60souAFIqZC7GhHSij5ykVjDg6z-oazhq8R6y7JWDBUsjiw-CajvZxSfF0T6yMLWUdkQIj5OmbOXkJ1qiYGl8TbN5B2bqKufJdaS2qyILbgVxLyWSxjmNaRkqnA2UjwFJcMZ6WpeeHyFtWutilB4Nt4SdWliutOQmNRJQwYrlEoGzW7wBISUmu1a5m-JRVtprJiHfISB_MhDbNDLAMtKleaW5lTe3_BsbhjIhUdDIqvtH84vvsxz8-79pTmE1OdzOXJfPFDpB8ynQBjAqy7NP2P6OBe-Z8kuoy7Zz4x599ZFL8ryt2s3EcIIs55mbyKrtkPEePke7s1Ua2H-ns99OVU61dID3QQ66DXNzrQoz3QPwR-CFwLXLdA3y_NXjfBIELamy9Usc5RCGvx7WWUe6D0PL30_NevJw8UngeOAst_uV4K_egd2r3nLURtIbyLw1OOimtOz0I7jduNjoy9jpxWRC9iqiPz4WeX37e7-vJWxxl_3IrcvuXZ4_aQvf2s-NYp-mv8NKRmqxz7pPocdsqg6POt8ri9nU-7N935fLnuZp7Zb8YnYs32w2c81YlFi8_YQk3m6RNVl19e5_JcfZ3NNEn5BwFcYyE",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=w4-4IHicXVPLcqs4EN3Mrzir5IaHcZxUpaaQedkxIhKSwGxcvGwM4uFXMOzuv8xXzdeMkhlvZtF9TvU5rZZU1b__4oem-vuPsLhcuvPb83Pf97_2bbvn-a-0rZ_j89Ckz7uWH3Z_5vyUvi9OS8O1TYmaK8fnXRvJ0ZWOSIYyB8mYLbyAH6DEGixls7xcquugCxmrhsymIwzZziNYTgg3KIcHwqkELa7G9OajoOiSAFepmfYowBDa8jFpupExHsdVZrNAmhIHjMSAhjtaBeOp4jbW6DloIErk-mNR-lZ0YNIK5Q3ebAKkMoMrOWcOqW42Ngrkyxz7aobWdK7iksm5w_yUWh2rNQ8vJM0LtJ1Po5E5TE2qy1estlOo3L5gyRmuilteriiR0JA2hZnWt56G4DMi_IiD1SJnzAulCDGzsKIG-BnPHGZfYsIAdBWZU4f2vsnPLBDvU6spkzobm-lF-MLYKmjswCaqxHyOTx6dKmwEVczQmKpwldD5wIKVzYiuUBLZWQCRL60souAFIqZC7GhHSij5ykVjDg6z-oazhq8R6y7JWDBUsjiw-CajvZxSfF0T6yMLWUdkQIj5OmbOXkJ1qiYGl8TbN5B2bqKufJdaS2qyILbgVxLyWSxjmNaRkqnA2UjwFJcMZ6WpeeHyFtWutilB4Nt4SdWliutOQmNRJQwYrlEoGzW7wBISUmu1a5m-JRVtprJiHfISB_MhDbNDLAMtKleaW5lTe3_BsbhjIhUdDIqvtH84vvsxz8-79pTmE1OdzOXJfPFDpB8ynQBjAqy7NP2P6OBe-Z8kuoy7Zz4x599ZFL8ryt2s3EcIIs55mbyKrtkPEePke7s1Ua2H-ns99OVU61dID3QQ66DXNzrQoz3QPwR-CFwLXLdA3y_NXjfBIELamy9Usc5RCGvx7WWUe6D0PL30_NevJw8UngeOAst_uV4K_egd2r3nLURtIbyLw1OOimtOz0I7jduNjoy9jpxWRC9iqiPz4WeX37e7-vJWxxl_3IrcvuXZ4_aQvf2s-NYp-mv8NKRmqxz7pPocdsqg6POt8ri9nU-7N935fLnuZp7Zb8YnYs32w2c81YlFi8_YQk3m6RNVl19e5_JcfZ3NNEn5BwFcYyE",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IlNhbGVzZm9yY2XjgYzjgIzkvb/jgYTjgavjgY/jgYTjgI3jgajoqIDjgo/jgozjgovnkIbnlLHjga8/IiwibGsiOiJHaHh6WVd4bGN5Qm1iM0pqWlNEa3ZiX2pnWVFnNDRHcjQ0R1A0NEdFIiwiYnMiOiJjMldRdlVvRFFSU0ZTVHVWWWpkRW1WYXhTaXVTcExTMnRsaGtJNElvSkQ3QTNyc1NvcnNTa2FoWWkyWlZ6T0pQSVpxZmh6bEROb19oekk2R0JZdUJHYmpmTi1kY3NTTTJ0cjBEdjlVNGF1NzZvQmhCckVjVDBBbm9HZFMxbC1BY2xNeVNBTndGeC1Bb3UyaG52VmRRV3Eyc3lITEw0aXJubFVQVm5CV2JZcm0tNXg4ZV8tb1RBLW5SRmFnUHVnVkYxVXBaU204LVlNQTdjeDdNZWJJU2NWMFNEVDJrNmYyTGlWYmZBaWNJaC1CUGNCX2hPOElPLUhMNjhaMzFqUGpHZ0RZdVJfb3IwdU1vRDVHQ0hrRURjQWZVTmxZdzI2ZnBTUXctQTQzX2dxekxOVzlmX2Y5Qk9iOXlVdVhTaUpwWUxmWWF6TjVjaURUZm5OblRhYUhqa2x3c2RIU2pDNlVmIiwiaWQiOiJmY19IaHd1YS15Y0VvMnF3YmtQeWYyeTJBOF8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IlNhbGVzZm9yY2XjgYzjgIzkvb%2FjgYTjgavjgY%2FjgYTjgI3jgajoqIDjgo%2FjgozjgovnkIbnlLHjga8%2FIiwibGsiOiJHaHh6WVd4bGN5Qm1iM0pqWlNEa3ZiX2pnWVFnNDRHcjQ0R1A0NEdFIiwiYnMiOiJjMldRdlVvRFFSU0ZTVHVWWWpkRW1WYXhTaXVTcExTMnRsaGtJNElvSkQ3QTNyc1NvcnNTa2FoWWkyWlZ6T0pQSVpxZmh6bEROb19oekk2R0JZdUJHYmpmTi1kY3NTTTJ0cjBEdjlVNGF1NzZvQmhCckVjVDBBbm9HZFMxbC1BY2xNeVNBTndGeC1Bb3UyaG52VmRRV3Eyc3lITEw0aXJubFVQVm5CV2JZcm0tNXg4ZV8tb1RBLW5SRmFnUHVnVkYxVXBaU204LVlNQTdjeDdNZWJJU2NWMFNEVDJrNmYyTGlWYmZBaWNJaC1CUGNCX2hPOElPLUhMNjhaMzFqUGpHZ0RZdVJfb3IwdU1vRDVHQ0hrRURjQWZVTmxZdzI2ZnBTUXctQTQzX2dxekxOVzlmX2Y5Qk9iOXlVdVhTaUpwWUxmWWF6TjVjaURUZm5OblRhYUhqa2x3c2RIU2pDNlVmIiwiaWQiOiJmY19IaHd1YS15Y0VvMnF3YmtQeWYyeTJBOF8yIn0%3D"
+    },
+    {
+      "question": "Agentforceとは何ですか?",
+      "type": "ai_overview",
+      "page_token": "2nwT3nicNVNLcqNIFFzMWeSV3aZAyJIiHBNgUSAsClFQxWejAIp_8ZEsNRK7ucucqJd9mmE6uhf5MuOtMl6-_OdfXnXNz79-lNfr8LV9fR3H8VvR9wXPvqV9-xp_Pbr0Ne95lf-d8Uv6_nFe7yxdE7BmGm5r9pEQ3QjYfCLA1WRiH7bPKyTQDgtsldV76eAPAaXNg-lkQgHNbQ-DxOM7wlHlcSIgyKWY3F3HL4fEx02qpaPjY4R0cE66YaKUx3HDdOoLS89QJ2-HdtYES9r0IurgZBvOwxNDyZ3KmsCoooLpZB0OQx-VYc2EuMYfoTT79HBLddzZ-tX1K0HCXXnMDOqmpOy9phg9yPRYim62Rh3P2IOopfdYIiISkYTayM80eIg76hENo6xlOPLv2NK4wxpw88nwmelQyPjGiQ3c-RB_MYGuiAFrtmMBE8pjKFHKmvsFc9g7YrOkjewHIgHkA6Bkhyw7MLuQs9EmeLLJpspcUDnAebgT7JOAAqLDSyixGxaXstXBo0tMg-igcdpR9uiQR9QSsY4vs_-WtdfeCyyRCfC7GyDRmegSg-GakBGEHcUxpWPS0SGYTDP0wZl5ezkWBYnUXLTIPbcN1UkNNGfCYtTe94gyZBtoxSbVTYMBZh0a0gZ_kF1ZMz7MOZeCy7GTcbOiBPihV1ZRy1DqqWZMS9Py0d6VyjD26MHnjQuFsmcSLQ8Br7G_fqQBq2KgylFtylajLfXiKjMBCJaeXjPKVN95Or8rRdZd8_6SZgtNWqzBQln_EXChLRfqbrGR_2zefovN5rdYqwsJPrX_P7CyX8qj6Si-osaKOiqhoipRoSqfM3_OfJj50KtKsddGRVMfM4RCY_MxeNLhNpHMOsps9Wzb6uXF3fBZDy-22s5cTadQcXaF4hj9jHHGUnG0p18tej_l7XXbxow_n-bZbzP2fKrY9le5TkY53uKXR6r14nlMmuMjFx-isj6B59P965JvFeP4dstXtjaG04sHV8XjGC8VD5LyGEOnY7aykBTwtlmDtbRZrWRB_A8_G0N1",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=2nwT3nicNVNLcqNIFFzMWeSV3aZAyJIiHBNgUSAsClFQxWejAIp_8ZEsNRK7ucucqJd9mmE6uhf5MuOtMl6-_OdfXnXNz79-lNfr8LV9fR3H8VvR9wXPvqV9-xp_Pbr0Ne95lf-d8Uv6_nFe7yxdE7BmGm5r9pEQ3QjYfCLA1WRiH7bPKyTQDgtsldV76eAPAaXNg-lkQgHNbQ-DxOM7wlHlcSIgyKWY3F3HL4fEx02qpaPjY4R0cE66YaKUx3HDdOoLS89QJ2-HdtYES9r0IurgZBvOwxNDyZ3KmsCoooLpZB0OQx-VYc2EuMYfoTT79HBLddzZ-tX1K0HCXXnMDOqmpOy9phg9yPRYim62Rh3P2IOopfdYIiISkYTayM80eIg76hENo6xlOPLv2NK4wxpw88nwmelQyPjGiQ3c-RB_MYGuiAFrtmMBE8pjKFHKmvsFc9g7YrOkjewHIgHkA6Bkhyw7MLuQs9EmeLLJpspcUDnAebgT7JOAAqLDSyixGxaXstXBo0tMg-igcdpR9uiQR9QSsY4vs_-WtdfeCyyRCfC7GyDRmegSg-GakBGEHcUxpWPS0SGYTDP0wZl5ezkWBYnUXLTIPbcN1UkNNGfCYtTe94gyZBtoxSbVTYMBZh0a0gZ_kF1ZMz7MOZeCy7GTcbOiBPihV1ZRy1DqqWZMS9Py0d6VyjD26MHnjQuFsmcSLQ8Br7G_fqQBq2KgylFtylajLfXiKjMBCJaeXjPKVN95Or8rRdZd8_6SZgtNWqzBQln_EXChLRfqbrGR_2zefovN5rdYqwsJPrX_P7CyX8qj6Si-osaKOiqhoipRoSqfM3_OfJj50KtKsddGRVMfM4RCY_MxeNLhNpHMOsps9Wzb6uXF3fBZDy-22s5cTadQcXaF4hj9jHHGUnG0p18tej_l7XXbxow_n-bZbzP2fKrY9le5TkY53uKXR6r14nlMmuMjFx-isj6B59P965JvFeP4dstXtjaG04sHV8XjGC8VD5LyGEOnY7aykBTwtlmDtbRZrWRB_A8_G0N1",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IkFnZW50Zm9yY2Xjgajjga/kvZXjgafjgZnjgYs/IiwibGsiOiJjNU9TU2t4UHpTdEp5eTlLVGxWNDNMZ1lpSmNCOFNvZ1hnMEEiLCJicyI6ImMyV1F2VW9EUVJTRlNUdVZZamRFbVZheFNpdVNwTFMydGxoa0k0SW9KRDdBM3JzU29yc1NrYWhZaTJaVnpPSlBJWnFmaHpsRE5vX2h6STZHQll1QkdiamZOLWRjc1NNMnRyMER2OVU0YXU3Nm9CaEJyRWNUMEFub0dkUzFsLUFjbE15U0FOd0Z4LUFvdTJobnZWZFFXcTJzeUhMTDRpcm5sVVBWbkJXYllybS01eDhlXy1vVEEtblJGYWdQdWdWRjFVcFpTbTgtWU1BN2N4N01lYklTY1YwU0RUMms2ZjJMaVZiZkFpY0loLUJQY0JfaE84SU8tSEw2OFozMWpQakdnRFl1Ul9vcjB1TW9ENUdDSGtFRGNBZlVObFl3MjZmcFNRdy1BNDNfZ3F6TE5XOWZfZjlCT2I5eVV1WFNpSnBZTGZZYXpONWNpRFRmbk5uVGFhSGprbHdzZEhTakM2VWYiLCJpZCI6ImZjX0hod3VhLXljRW8ycXdia1B5ZjJ5MkE4XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IkFnZW50Zm9yY2Xjgajjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJjNU9TU2t4UHpTdEp5eTlLVGxWNDNMZ1lpSmNCOFNvZ1hnMEEiLCJicyI6ImMyV1F2VW9EUVJTRlNUdVZZamRFbVZheFNpdVNwTFMydGxoa0k0SW9KRDdBM3JzU29yc1NrYWhZaTJaVnpPSlBJWnFmaHpsRE5vX2h6STZHQll1QkdiamZOLWRjc1NNMnRyMER2OVU0YXU3Nm9CaEJyRWNUMEFub0dkUzFsLUFjbE15U0FOd0Z4LUFvdTJobnZWZFFXcTJzeUhMTDRpcm5sVVBWbkJXYllybS01eDhlXy1vVEEtblJGYWdQdWdWRjFVcFpTbTgtWU1BN2N4N01lYklTY1YwU0RUMms2ZjJMaVZiZkFpY0loLUJQY0JfaE84SU8tSEw2OFozMWpQakdnRFl1Ul9vcjB1TW9ENUdDSGtFRGNBZlVObFl3MjZmcFNRdy1BNDNfZ3F6TE5XOWZfZjlCT2I5eVV1WFNpSnBZTGZZYXpONWNpRFRmbk5uVGFhSGprbHdzZEhTakM2VWYiLCJpZCI6ImZjX0hod3VhLXljRW8ycXdia1B5ZjJ5MkE4XzIifQ%3D%3D"
+    },
+    {
+      "question": "企業がAIエージェントを活用している事例にはどのようなものがありますか?",
+      "type": "ai_overview",
+      "page_token": "lGw5KHicVZTbkqo4FIav5iXmnr7aezcnFbuqaypRDtoQlUMQbiwgyimKKDbC3X6Xeap5mol2M1Vz8Wd9WevPSkIV-f03zU_lP3_8mTXN-fr2-tq27a-0qlK6_5VUx9fo2p2S10NF88Nfe3pJ3md1O7d0lbe8peGU9yrs6c3rbQcJFMY9ma18miMen2yejPfFQjL98xbjsiO616MtPqxcW4hdOvcoyl3q8UijUuTdnY2fnWPfLhM1aTe-jZAu1PHp3GNMo6gkOvZ52TVg787R3Oq1DFOcWSetXxmbzhVo7RRZ6Wlhjnnttj_ZQYC1LChUGQmgJ6XtEgpvDlU6R0ISUhXJmUN3pU69_RbdfBeWzpyI7vFuxCoxQj5UY0yuJoah7d0X-KhhzC_v0ZZYK5eoJmb3MLIGuRAmanjY0GnolXeLYDu0DUqTUpUdDTpYIzM0D_OILtVNYVemi8O9fhc8ifYef784Gj4Qd2lG7kJaGbZvUdStPBuHPC_6jpAHhdYHLr2FoteF-rJ2aCpstloZec2a-KHsGbQgAi6RTs6WBjexKHcJj1VLsFfM1_oebpCOrrYEeYzPTYK1SyIKy5DHbXJK2uCErARnriWOykTnJaR5d0vbNKu5fYh6uCVzexWIzTpxYUX0Rk6kMA88UprbJUVq5oRHghE-n_ZbdnEBI6uneO9Vo0BEtX2kH0ii5kaAc9JneSBROS4WjsZnFZFwZm5pYftKl2xJHglwFBbLkcW-m542ZdKjtWuEC0dEUtK-1O-cKnNwxikCp445MOLAnFOlx1SZgcUTRQ4oT5Aexq8MVIbSZChJ36AMpan4aAlZe8ipE24qD30Ebjr5BjAedpO_VynweSIwgPqEL_N_oA0wHUAdlg9bKENnAIaS-H_z44oDiIMHfGfg4JkOW7BjSNrL8fGfgoU8apcb4AMYAdiCAEAQphB8sPjBosmiWUGQLtQWqLBj4lPtODI7OKr9RpZ1a-OdirQuinTSF-mFxfrAeF2kMuOzeWzMzxP9YByyfBQXaeAWafVZ3pg-q0-We2jHxPpEE1Zj3oD5ogtj8ysXsN4B44rlYjYPmTe47kSgApmdacykMP1kenm-Ru-7w7F5O0aE_tixsXrbkx-7nLw9H6mdkbW36GeXqJVYt3G57g5iJwJlJ_3Y3a-Xwxsw1pPbYXzrF2luG1lIUpnEnrEjqPZnrVatW04CwmSqCIo0HY9HvPQvaCKWnw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=lGw5KHicVZTbkqo4FIav5iXmnr7aezcnFbuqaypRDtoQlUMQbiwgyimKKDbC3X6Xeap5mol2M1Vz8Wd9WevPSkIV-f03zU_lP3_8mTXN-fr2-tq27a-0qlK6_5VUx9fo2p2S10NF88Nfe3pJ3md1O7d0lbe8peGU9yrs6c3rbQcJFMY9ma18miMen2yejPfFQjL98xbjsiO616MtPqxcW4hdOvcoyl3q8UijUuTdnY2fnWPfLhM1aTe-jZAu1PHp3GNMo6gkOvZ52TVg787R3Oq1DFOcWSetXxmbzhVo7RRZ6Wlhjnnttj_ZQYC1LChUGQmgJ6XtEgpvDlU6R0ISUhXJmUN3pU69_RbdfBeWzpyI7vFuxCoxQj5UY0yuJoah7d0X-KhhzC_v0ZZYK5eoJmb3MLIGuRAmanjY0GnolXeLYDu0DUqTUpUdDTpYIzM0D_OILtVNYVemi8O9fhc8ifYef784Gj4Qd2lG7kJaGbZvUdStPBuHPC_6jpAHhdYHLr2FoteF-rJ2aCpstloZec2a-KHsGbQgAi6RTs6WBjexKHcJj1VLsFfM1_oebpCOrrYEeYzPTYK1SyIKy5DHbXJK2uCErARnriWOykTnJaR5d0vbNKu5fYh6uCVzexWIzTpxYUX0Rk6kMA88UprbJUVq5oRHghE-n_ZbdnEBI6uneO9Vo0BEtX2kH0ii5kaAc9JneSBROS4WjsZnFZFwZm5pYftKl2xJHglwFBbLkcW-m542ZdKjtWuEC0dEUtK-1O-cKnNwxikCp445MOLAnFOlx1SZgcUTRQ4oT5Aexq8MVIbSZChJ36AMpan4aAlZe8ipE24qD30Ebjr5BjAedpO_VynweSIwgPqEL_N_oA0wHUAdlg9bKENnAIaS-H_z44oDiIMHfGfg4JkOW7BjSNrL8fGfgoU8apcb4AMYAdiCAEAQphB8sPjBosmiWUGQLtQWqLBj4lPtODI7OKr9RpZ1a-OdirQuinTSF-mFxfrAeF2kMuOzeWzMzxP9YByyfBQXaeAWafVZ3pg-q0-We2jHxPpEE1Zj3oD5ogtj8ysXsN4B44rlYjYPmTe47kSgApmdacykMP1kenm-Ru-7w7F5O0aE_tixsXrbkx-7nLw9H6mdkbW36GeXqJVYt3G57g5iJwJlJ_3Y3a-Xwxsw1pPbYXzrF2luG1lIUpnEnrEjqPZnrVatW04CwmSqCIo0HY9HvPQvaCKWnw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IuS8gealreOBjEFJ44Ko44O844K444Kn44Oz44OI44KS5rS755So44GX44Gm44GE44KL5LqL5L6L44Gr44Gv44Gp44Gu44KI44GG44Gq44KC44Gu44GM44GC44KK44G+44GZ44GLPyIsImxrIjoiR2lwaGFTRGpncWpqZzd6amdyampncWZqZzdQamc0Z2c1clM3NTVTb0lPUzZpLVMtaXlEa3ZJSG1wYTAiLCJicyI6ImMyV1F2VW9EUVJTRlNUdVZZamRFbVZheFNpdVNwTFMydGxoa0k0SW9KRDdBM3JzU29yc1NrYWhZaTJaVnpPSlBJWnFmaHpsRE5vX2h6STZHQll1QkdiamZOLWRjc1NNMnRyMER2OVU0YXU3Nm9CaEJyRWNUMEFub0dkUzFsLUFjbE15U0FOd0Z4LUFvdTJobnZWZFFXcTJzeUhMTDRpcm5sVVBWbkJXYllybS01eDhlXy1vVEEtblJGYWdQdWdWRjFVcFpTbTgtWU1BN2N4N01lYklTY1YwU0RUMms2ZjJMaVZiZkFpY0loLUJQY0JfaE84SU8tSEw2OFozMWpQakdnRFl1Ul9vcjB1TW9ENUdDSGtFRGNBZlVObFl3MjZmcFNRdy1BNDNfZ3F6TE5XOWZfZjlCT2I5eVV1WFNpSnBZTGZZYXpONWNpRFRmbk5uVGFhSGprbHdzZEhTakM2VWYiLCJpZCI6ImZjX0hod3VhLXljRW8ycXdia1B5ZjJ5MkE4XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IuS8gealreOBjEFJ44Ko44O844K444Kn44Oz44OI44KS5rS755So44GX44Gm44GE44KL5LqL5L6L44Gr44Gv44Gp44Gu44KI44GG44Gq44KC44Gu44GM44GC44KK44G%2B44GZ44GLPyIsImxrIjoiR2lwaGFTRGpncWpqZzd6amdyampncWZqZzdQamc0Z2c1clM3NTVTb0lPUzZpLVMtaXlEa3ZJSG1wYTAiLCJicyI6ImMyV1F2VW9EUVJTRlNUdVZZamRFbVZheFNpdVNwTFMydGxoa0k0SW9KRDdBM3JzU29yc1NrYWhZaTJaVnpPSlBJWnFmaHpsRE5vX2h6STZHQll1QkdiamZOLWRjc1NNMnRyMER2OVU0YXU3Nm9CaEJyRWNUMEFub0dkUzFsLUFjbE15U0FOd0Z4LUFvdTJobnZWZFFXcTJzeUhMTDRpcm5sVVBWbkJXYllybS01eDhlXy1vVEEtblJGYWdQdWdWRjFVcFpTbTgtWU1BN2N4N01lYklTY1YwU0RUMms2ZjJMaVZiZkFpY0loLUJQY0JfaE84SU8tSEw2OFozMWpQakdnRFl1Ul9vcjB1TW9ENUdDSGtFRGNBZlVObFl3MjZmcFNRdy1BNDNfZ3F6TE5XOWZfZjlCT2I5eVV1WFNpSnBZTGZZYXpONWNpRFRmbk5uVGFhSGprbHdzZEhTakM2VWYiLCJpZCI6ImZjX0hod3VhLXljRW8ycXdia1B5ZjJ5MkE4XzIifQ%3D%3D"
+    },
+    {
+      "question": "Agentforceの費用はいくらですか?",
+      "type": "ai_overview",
+      "page_token": "azFC4nicNZPLcqM4FIYX8yz0KukIMAlOVWoKbGRix3IQSIA2LkCYm7jYxo1h1-8yTzUPMuthejqLX9-vc6Q6dVQ6P_8SRVP9_cc_ed9319enp2EYvmdtm4n0e9LWT9F1bJKnUyuK05-puCRvq_N-vd9YgFZb2xWojT1xI6PsIlmY8cRXB18UCNAGA_6clu_qh98FlFYj35AJBfR08LA831kTgQpPEICgUCNydx0_72IfV4mVDI6PEdrI57jpJkpFFFV8Q32w8Gxz8tZovZ9gTis5Rw2cDrYzego9u1NepoIVFGydtMFh6NN7WHIQlXgVqtuWebimG9yRzXIXg-6WyBAhRRsikltxDTWi0EsMK41s8prBTnUJA4mVtx6xtEBBYQTEHa8h_vCJnFJa85IFfsNoSHrX9-iKEx7NNRhWqYkJ36YW9IIJ1iHAAZe58Bp2DeT8tvdwiwNxodC8MsHvYa0RruYOd8GAZaGEjQjjADpR3YO4zNUEaPcYioIB6FH_2vOJX7m6VfgG2X6tBXtZlMRf7plNEa3gNSHdjz1EV9Js7weL9om1jcKGNQhscULfVRfgFgG24wHtGDW9hCyVJMgR8ZyFU9_luGFmUlMv8ZeY293O2wxaIiiIvLkrlRG_RKeD1e9dAldENX0UOOr8xtSv-A_myiwus94jVe8GfOfagmBFdyHIW67S_CMQJfb1MQl4Ecmmxsqttq-sxSbrZRawRdzAMaLdPhq-nd-MLG36U3tJUslSJV2WDEuydMlUJNOUrBdpuZAM_SsFfxt98WX-jyiSvvw68_LbLL8iuimp8Fv936c23hfasHUM3zAjwxyM0DANlpnGbuZu5sfMj9Y0sndrMCxznAUyq3N8LuIG17G6LVl6MC-3Yrw9puR8mP3jwcxnlo-HVTHnunlfzyymY2g468xw7HbWMGthONa3X5P2djzV_WsdcfFwnNf2NeUPx4K__hrAo50Pt-hxTKxWOQ9x9TmelFEx9OPi4Xi_Xk6vhv35cjs936b3rMB2zni24DGxjxyd_dUA289BUg35ZanLurp8ftaA-i_5ik33",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=azFC4nicNZPLcqM4FIYX8yz0KukIMAlOVWoKbGRix3IQSIA2LkCYm7jYxo1h1-8yTzUPMuthejqLX9-vc6Q6dVQ6P_8SRVP9_cc_ed9319enp2EYvmdtm4n0e9LWT9F1bJKnUyuK05-puCRvq_N-vd9YgFZb2xWojT1xI6PsIlmY8cRXB18UCNAGA_6clu_qh98FlFYj35AJBfR08LA831kTgQpPEICgUCNydx0_72IfV4mVDI6PEdrI57jpJkpFFFV8Q32w8Gxz8tZovZ9gTis5Rw2cDrYzego9u1NepoIVFGydtMFh6NN7WHIQlXgVqtuWebimG9yRzXIXg-6WyBAhRRsikltxDTWi0EsMK41s8prBTnUJA4mVtx6xtEBBYQTEHa8h_vCJnFJa85IFfsNoSHrX9-iKEx7NNRhWqYkJ36YW9IIJ1iHAAZe58Bp2DeT8tvdwiwNxodC8MsHvYa0RruYOd8GAZaGEjQjjADpR3YO4zNUEaPcYioIB6FH_2vOJX7m6VfgG2X6tBXtZlMRf7plNEa3gNSHdjz1EV9Js7weL9om1jcKGNQhscULfVRfgFgG24wHtGDW9hCyVJMgR8ZyFU9_luGFmUlMv8ZeY293O2wxaIiiIvLkrlRG_RKeD1e9dAldENX0UOOr8xtSv-A_myiwus94jVe8GfOfagmBFdyHIW67S_CMQJfb1MQl4Ecmmxsqttq-sxSbrZRawRdzAMaLdPhq-nd-MLG36U3tJUslSJV2WDEuydMlUJNOUrBdpuZAM_SsFfxt98WX-jyiSvvw68_LbLL8iuimp8Fv936c23hfasHUM3zAjwxyM0DANlpnGbuZu5sfMj9Y0sndrMCxznAUyq3N8LuIG17G6LVl6MC-3Yrw9puR8mP3jwcxnlo-HVTHnunlfzyymY2g468xw7HbWMGthONa3X5P2djzV_WsdcfFwnNf2NeUPx4K__hrAo50Pt-hxTKxWOQ9x9TmelFEx9OPi4Xi_Xk6vhv35cjs936b3rMB2zni24DGxjxyd_dUA289BUg35ZanLurp8ftaA-i_5ik33",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IkFnZW50Zm9yY2Xjga7osrvnlKjjga/jgYTjgY/jgonjgafjgZnjgYs/IiwibGsiOiJHaEZoWjJWdWRHWnZjbU5sSU9peXUtZVVxQSIsImJzIjoiYzJXUXZVb0RRUlNGU1R1VllqZEVtVmF4U2l1U3BMUzJ0bGhrSTRJb0pEN0EzcnNTb3JzU2thaFlpMlpWek9KUElacWZoemxETm9faHpJNkdCWXVCR2JqZk4tZGNzU00ydHIwRHY5VTRhdTc2b0JoQnJFY1QwQW5vR2RTMWwtQWNsTXlTQU53RngtQW91MmhudlZkUVdxMnN5SExMNGlybmxVUFZuQldiWXJtLTV4OGVfLW9UQS1uUkZhZ1B1Z1ZGMVVwWlNtOC1ZTUE3Y3g3TWViSVNjVjBTRFQyazZmMkxpVmJmQWljSWgtQlBjQl9oTzhJTy1ITDY4WjMxalBqR2dEWXVSX29yMHVNb0Q1R0NIa0VEY0FmVU5sWXcyNmZwU1F3LUE0M19ncXpMTlc5Zl9mOUJPYjl5VXVYU2lKcFlMZllhek41Y2lEVGZuTm5UYWFIamtsd3NkSFNqQzZVZiIsImlkIjoiZmNfSGh3dWEteWNFbzJxd2JrUHlmMnkyQThfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFgzcFRaa3M1WDJKTVdHdG1hMWRVUzBkSE0zcGthRlJWUTJOQ2NsaFNVREpRUW01cGVtTlhkR3BNZGxWb1pVWmZNV3B4Tlc5cFIxWk5SMjFFV0c0eFRWOXhjM1ZuYXpkTGVEQmpUbkJLZFhvMU1YZHdXR042WTFWblFSSVhTR2gzZFdFdGVXTkZiekp4ZDJKclVIbG1Nbmt5UVRnYUlrRklUakJGTjBkbmJGcE9Wa3RaVTJnelFrVXhVRTlVWkd0RlFYZEVjelZtUWxFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTXFmckpqN2RNTl9RcFA5alEtVzdwVzRYSGo4c2ROVFFxSjZhbDVKV241UmNtcFFKSDFDa18yN25fYzJQSzRjZkxqeGxXUEcyY19idXBXZURwaElsQUlLTHRNQVNRRkZIay1vZTM1bEkxQTNncUZaeDBUbnMyYkEyVDJLRHh0MzZYd3VBbW9keVpJT2RDS3A5MHpCVGhxcjVrNTJnTUEiLCJxdWVzdGlvbiI6IkFnZW50Zm9yY2Xjga7osrvnlKjjga%2FjgYTjgY%2FjgonjgafjgZnjgYs%2FIiwibGsiOiJHaEZoWjJWdWRHWnZjbU5sSU9peXUtZVVxQSIsImJzIjoiYzJXUXZVb0RRUlNGU1R1VllqZEVtVmF4U2l1U3BMUzJ0bGhrSTRJb0pEN0EzcnNTb3JzU2thaFlpMlpWek9KUElacWZoemxETm9faHpJNkdCWXVCR2JqZk4tZGNzU00ydHIwRHY5VTRhdTc2b0JoQnJFY1QwQW5vR2RTMWwtQWNsTXlTQU53RngtQW91MmhudlZkUVdxMnN5SExMNGlybmxVUFZuQldiWXJtLTV4OGVfLW9UQS1uUkZhZ1B1Z1ZGMVVwWlNtOC1ZTUE3Y3g3TWViSVNjVjBTRFQyazZmMkxpVmJmQWljSWgtQlBjQl9oTzhJTy1ITDY4WjMxalBqR2dEWXVSX29yMHVNb0Q1R0NIa0VEY0FmVU5sWXcyNmZwU1F3LUE0M19ncXpMTlc5Zl9mOUJPYjl5VXVYU2lKcFlMZllhek41Y2lEVGZuTm5UYWFIamtsd3NkSFNqQzZVZiIsImlkIjoiZmNfSGh3dWEteWNFbzJxd2JrUHlmMnkyQThfMiJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "sh_gjnicjVLLkppAFF3kC7LPFlaj8pTGqq5Ut0ActWYgDIO6oZgGQXk0AorMMt-SVT4mH5CvCTg6lWSVqn6cPveee2539bfv6S5Pfn0w47ouqslo1DTNMKI0SsMhodnIr9qcjLY0rUoSf45TuPfZqFsLtqLHkoSQxCXNwiF9uRK74Eqx7QmKLKkgx4Y7OIuboz9oiU6FQ_OSmO1WaAUE2Et96G2zepL5QXrn7YIJFuZ1G9x5HUEnYcAeIKNLDAYM0hhdZjDHAOPCTBnAM_qYQfIlJPZHpFyA0A0UhXm9pV1Tt9ibTGOwcWWAdAWqeMtBNwbfCnXA6M1Uo7dXOUbl_5Wj8d_Mm0rpk8H4AjrfmwqBvmkA-mgHVJ1Rpzf5tLcACoPRrc57h-ofFu93lnsjVWWztKSQ88ez0rGJYQwaQSL3R9t2H0-Oqpl24Dpz8Uk38b1ubaarxEptUVRWwXmjzmlLAvVQFFzSLON2X083qbnT0qg5Gqd90KzWa8U2z1LqnSl2ucFrsXvQoqegdEAKXE1ofXc_5_cV5cyNvHjOx4-y5WinwFvhxBlrq6hJN8jUvwiJPn21B7y3dPMi56xLzxU88nYrPstL6RyxWUngFCEpQg8WchH2EW7QJsJogfDXQ7cvEUYvFCNrtkaWFnWTIguxFfG9sDpBaSsJwJcCCSiAB0Rks6huCyhJbJWXkGeJX4cRLVtYhX73nwc8x7OnMOgeLnYWetPdQXGTOByv0dl5eH5CeEaygWZWlixFVpdZQ_6_UofD3Q9Shp1b4Pn1z2T46eNvPNUCaQ",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=sh_gjnicjVLLkppAFF3kC7LPFlaj8pTGqq5Ut0ActWYgDIO6oZgGQXk0AorMMt-SVT4mH5CvCTg6lWSVqn6cPveee2539bfv6S5Pfn0w47ouqslo1DTNMKI0SsMhodnIr9qcjLY0rUoSf45TuPfZqFsLtqLHkoSQxCXNwiF9uRK74Eqx7QmKLKkgx4Y7OIuboz9oiU6FQ_OSmO1WaAUE2Et96G2zepL5QXrn7YIJFuZ1G9x5HUEnYcAeIKNLDAYM0hhdZjDHAOPCTBnAM_qYQfIlJPZHpFyA0A0UhXm9pV1Tt9ibTGOwcWWAdAWqeMtBNwbfCnXA6M1Uo7dXOUbl_5Wj8d_Mm0rpk8H4AjrfmwqBvmkA-mgHVJ1Rpzf5tLcACoPRrc57h-ofFu93lnsjVWWztKSQ88ez0rGJYQwaQSL3R9t2H0-Oqpl24Dpz8Uk38b1ubaarxEptUVRWwXmjzmlLAvVQFFzSLON2X083qbnT0qg5Gqd90KzWa8U2z1LqnSl2ucFrsXvQoqegdEAKXE1ofXc_5_cV5cyNvHjOx4-y5WinwFvhxBlrq6hJN8jUvwiJPn21B7y3dPMi56xLzxU88nYrPstL6RyxWUngFCEpQg8WchH2EW7QJsJogfDXQ7cvEUYvFCNrtkaWFnWTIguxFfG9sDpBaSsJwJcCCSiAB0Rks6huCyhJbJWXkGeJX4cRLVtYhX73nwc8x7OnMOgeLnYWetPdQXGTOByv0dl5eH5CeEaygWZWlixFVpdZQ_6_UofD3Q9Shp1b4Pn1z2T46eNvPNUCaQ"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "中小企業向けAgentforce活用ガイド｜人手不足・営業課題をAI ...",
+      "link": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.salesforce.com/jp/blog/agentforce-for-small-business/&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECB4QAQ&usg=AOvVaw1X0XFgL6vK6DfVMX4q4dtx",
+      "displayed_link": "https://www.salesforce.com › Home › Recent Stories",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png",
+      "date": "2026/08/27",
+      "snippet": "中小企業がAgentforceを導入するメリットは、人手不足の解消・営業活動の標準化・顧客対応の品質向上の3点に集約されます。担当者が張りついていなくても ...",
+      "snippet_highlighted_words": [
+        "中小企業",
+        "Agentforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "中小企業がAgentforce\nを導入するメリットは、人手不足の解消・営業活動の標準化・顧客対応の品質向上の3点に集約されます。担当者が張りついていなくても ...",
+          "source_info_link": "https://www.salesforce.com/jp/blog/agentforce-for-small-business/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEXk8vtHcEwBndwAndwAndwCndwUn90AndwAndwAndwAndwAndwAndwAndwAndyhaTatAAAAD3RSTlMBABQ_VyEKoeHOhG__8b0hdbjgAAAAwUlEQVR4AWMgCBhReIIMDAKMggIwOSYT00SBtAQoX8y8o3OpSvnmREFBkCTznDNn7r09c2IbW4IgkBt3BgK6tlebCTAw-p6Bg9mKDIx7ENwTDgyMPmcQYBKDgC8S9zCDaA0S9zQD1xkkcIpB9wyKYh1kbhMK9-wGBg0kblcgA_cdGKfzuSsDg9AKmJOcTROAXlDeNQfIuTmjJJER5GVBARsgd2moItT_jNlz77YHwkOHQcx6lRFKSKYxooSsIANRAACLvZfS5tWMfQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkFodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9ibG9nL2FnZW50Zm9yY2UtZm9yLXNtYWxsLWJ1c2luZXNzLxIEGgIIABqnBxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIEHCAgQABgAIAAqEgoG5Lit5bCPFWHsjUAaA-WwjyoNCgbkvIHmpa0VaOqUQCoVCgbjgafjgoIVU2TaPxoG44OH44OiKlQKCmFnZW50Zm9yY2UVbuiiQBoFYWdlbnQaBua0u-WLlRoS44Ko44O844K444Kn44Oz44OIGgbplovnmboaBuWvvuetlhoG5LqL5qWtGgbku5XkuosqCgoD44GvFQAAAAAqKgoS5L2_44GE44GT44Gq44Gb44KLFQAAAAAaD-S9v-OBhOOBk-OBquOBmSoVCgblkJHjgYQVAAAAABoG44KA44GEKigKA-OBphW2xSZAGgPjgZ8aBuOBpuOCixoK44Gm44KLIOS6uhoD5omLKi4KBuOBhOOCixW5AaE_GgPjgZ8aBuOBpuOCixoK44Gm44KLIOS6uhoG5bGF44KLKhkKBueQhueUsRUddi4-Ggrjgabjgosg5Lq6KgoKA-OBqBUAAAAAKg0KBuaIkOaenBV8H2Q_KgoKA-OBjBUAAAAAKhcKA-WHuhUx8SE_GgPjgacaBuWHuuOCiyorCgnjgoTjgZnjgYQV63RJPhoJ44KE44GZ44GPGgblh7rjgosaBuaYk-OBhCoNCgbmpa3li5kV8jvhPzJBaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vanAvYmxvZy9hZ2VudGZvcmNlLWZvci1zbWFsbC1idXNpbmVzcy86YDxiPuS4reWwj-S8gealrTwvYj7lkJHjgZE8Yj5BZ2VudGZvcmNlPC9iPua0u-eUqOOCrOOCpOODie-9nOS6uuaJi-S4jei2s-ODu-WWtualreiqsumhjOOCkkFJIC4uLkLoATxiPuS4reWwj-S8gealrTwvYj7jgYw8Yj5BZ2VudGZvcmNlPC9iPuOCkuWwjuWFpeOBmeOCi-ODoeODquODg-ODiOOBr-OAgeS6uuaJi-S4jei2s-OBruino-a2iOODu-WWtualrea0u-WLleOBruaomea6luWMluODu-mhp-WuouWvvuW_nOOBruWTgeizquWQkeS4iuOBrjPngrnjgavpm4bntITjgZXjgozjgb7jgZnjgILmi4XlvZPogIXjgYzlvLXjgorjgaTjgYTjgabjgYTjgarjgY_jgabjgoImbmJzcDsuLi5KA-OBjEoD44GvSgPjgahSA-OBp1ID44GfIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkFodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9qcC9ibG9nL2FnZW50Zm9yY2UtZm9yLXNtYWxsLWJ1c2luZXNzLxIEGgIIABqnBxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIEHCAgQABgAIAAqEgoG5Lit5bCPFWHsjUAaA-WwjyoNCgbkvIHmpa0VaOqUQCoVCgbjgafjgoIVU2TaPxoG44OH44OiKlQKCmFnZW50Zm9yY2UVbuiiQBoFYWdlbnQaBua0u-WLlRoS44Ko44O844K444Kn44Oz44OIGgbplovnmboaBuWvvuetlhoG5LqL5qWtGgbku5XkuosqCgoD44GvFQAAAAAqKgoS5L2_44GE44GT44Gq44Gb44KLFQAAAAAaD-S9v-OBhOOBk-OBquOBmSoVCgblkJHjgYQVAAAAABoG44KA44GEKigKA-OBphW2xSZAGgPjgZ8aBuOBpuOCixoK44Gm44KLIOS6uhoD5omLKi4KBuOBhOOCixW5AaE_GgPjgZ8aBuOBpuOCixoK44Gm44KLIOS6uhoG5bGF44KLKhkKBueQhueUsRUddi4-Ggrjgabjgosg5Lq6KgoKA-OBqBUAAAAAKg0KBuaIkOaenBV8H2Q_KgoKA-OBjBUAAAAAKhcKA-WHuhUx8SE_GgPjgacaBuWHuuOCiyorCgnjgoTjgZnjgYQV63RJPhoJ44KE44GZ44GPGgblh7rjgosaBuaYk-OBhCoNCgbmpa3li5kV8jvhPzJBaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vanAvYmxvZy9hZ2VudGZvcmNlLWZvci1zbWFsbC1idXNpbmVzcy86YDxiPuS4reWwj-S8gealrTwvYj7lkJHjgZE8Yj5BZ2VudGZvcmNlPC9iPua0u-eUqOOCrOOCpOODie-9nOS6uuaJi-S4jei2s-ODu-WWtualreiqsumhjOOCkkFJIC4uLkLoATxiPuS4reWwj-S8gealrTwvYj7jgYw8Yj5BZ2VudGZvcmNlPC9iPuOCkuWwjuWFpeOBmeOCi-ODoeODquODg-ODiOOBr-OAgeS6uuaJi-S4jei2s-OBruino-a2iOODu-WWtualrea0u-WLleOBruaomea6luWMluODu-mhp-WuouWvvuW_nOOBruWTgeizquWQkeS4iuOBrjPngrnjgavpm4bntITjgZXjgozjgb7jgZnjgILmi4XlvZPogIXjgYzlvLXjgorjgaTjgYTjgabjgYTjgarjgY_jgabjgoImbmJzcDsuLi5KA-OBjEoD44GvSgPjgahSA-OBp1ID44GfIgIQAUgAWABoAA",
+      "source": "Salesforce"
+    },
+    {
+      "position": 2,
+      "title": "【2026年8月時点】Agentforceとは？仕組み・料金・導入判断 ...",
+      "link": "https://cross-com.jp/agentforce-guide/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cross-com.jp/agentforce-guide/&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECCEQAQ&usg=AOvVaw1S6ZJ7D-3lUIX_P7EqfsNN",
+      "displayed_link": "https://cross-com.jp › agentforce-guide",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png",
+      "date": "2026/08/16",
+      "snippet": "Agentforceに任せられる業務は、社内外のデータから必要な情報を調べる、依頼にもとづいて文面の下書きを作る、問い合わせに対して一次回答を返す、対応の ...",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "業務"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforceに任せられる業務\nは、社内外のデータから必要な情報を調べる、依頼にもとづいて文面の下書きを作る、問い合わせに対して一次回答を返す、対応の ...",
+          "source_info_link": "https://cross-com.jp/agentforce-guide/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEX____Dw8OMjIxkZGRbW1t6enq5ubmzs7POzs7j4-NAQECZmZlJSUlhYWFXV1fs7OyCgoLv7-9HR0dra2tCQkLT09Pc3Nyqqqr29vbX6utTpbBeqrabm5vF4eQAdoYAf5AAdYyRkZH5__-jo6PT2NYCT_WTAAAAz0lEQVR4Ac3LR4ICIRBA0Q8dCUozFrQ53_-MY1aWsxofsRL_SemqbtquqSvdUzK1rbWrvZ84PbWTwIfgfQ-EoYmA-vGRt5kYPiTb8JLFUdDW8DRKptBLy5OWObBYri6WCyDImqdBuNhsdxf7DRDlwNNBInC848LIiadOegpKFE_BNhQqmfOipePCzKPh4iTrotVqA9O6riAPMqNwsFb8jVhxlJir8dQa055GNecPVD9XKYeU5klhytF57En0qMD1DWW1j1wmc7xOzlU6L_hKvznpDD2L124EAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLWd1aWRlLxIEGgIIABqCBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDeBggIEAAYACAAKhIKBuS4reWwjxVEkfo-GgPlsI8qDQoG5LyB5qWtFetQlz8qFQoG44Gn44KCFQQhAT8aBuODh-ODoipUCgphZ2VudGZvcmNlFdiGs0AaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFaeJYD8aBuOCgOOBhCooCgPjgaYVJKd7QBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVW_rlPxoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEV_3KePRoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVnovYPioKCgPjgYwVAAAAACoXCgPlh7oVRxy8PxoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFUvcrD4aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFc_OrD8yJmh0dHBzOi8vY3Jvc3MtY29tLmpwL2FnZW50Zm9yY2UtZ3VpZGUvOlbjgJAyMDI25bm0OOaciOaZgueCueOAkTxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yf5LuV57WE44G_44O75paZ6YeR44O75bCO5YWl5Yik5patIC4uLkLqATxiPkFnZW50Zm9yY2U8L2I-44Gr5Lu744Gb44KJ44KM44KLPGI-5qWt5YuZPC9iPuOBr-OAgeekvuWGheWkluOBruODh-ODvOOCv-OBi-OCieW_heimgeOBquaDheWgseOCkuiqv-OBueOCi-OAgeS-nemgvOOBq-OCguOBqOOBpeOBhOOBpuaWh-mdouOBruS4i-abuOOBjeOCkuS9nOOCi-OAgeWVj-OBhOWQiOOCj-OBm-OBq-WvvuOBl-OBpuS4gOasoeWbnuetlOOCkui_lOOBmeOAgeWvvuW_nOOBriZuYnNwOy4uLkoD44GoSgPjga9KA-OBjFID44GnUgPjgZ8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL2Nyb3NzLWNvbS5qcC9hZ2VudGZvcmNlLWd1aWRlLxIEGgIIABqCBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDeBggIEAAYACAAKhIKBuS4reWwjxVEkfo-GgPlsI8qDQoG5LyB5qWtFetQlz8qFQoG44Gn44KCFQQhAT8aBuODh-ODoipUCgphZ2VudGZvcmNlFdiGs0AaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFaeJYD8aBuOCgOOBhCooCgPjgaYVJKd7QBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVW_rlPxoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEV_3KePRoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVnovYPioKCgPjgYwVAAAAACoXCgPlh7oVRxy8PxoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFUvcrD4aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFc_OrD8yJmh0dHBzOi8vY3Jvc3MtY29tLmpwL2FnZW50Zm9yY2UtZ3VpZGUvOlbjgJAyMDI25bm0OOaciOaZgueCueOAkTxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yf5LuV57WE44G_44O75paZ6YeR44O75bCO5YWl5Yik5patIC4uLkLqATxiPkFnZW50Zm9yY2U8L2I-44Gr5Lu744Gb44KJ44KM44KLPGI-5qWt5YuZPC9iPuOBr-OAgeekvuWGheWkluOBruODh-ODvOOCv-OBi-OCieW_heimgeOBquaDheWgseOCkuiqv-OBueOCi-OAgeS-nemgvOOBq-OCguOBqOOBpeOBhOOBpuaWh-mdouOBruS4i-abuOOBjeOCkuS9nOOCi-OAgeWVj-OBhOWQiOOCj-OBm-OBq-WvvuOBl-OBpuS4gOasoeWbnuetlOOCkui_lOOBmeOAgeWvvuW_nOOBriZuYnNwOy4uLkoD44GoSgPjga9KA-OBjFID44GnUgPjgZ8iAhABSABYAGgA",
+      "source": "合同会社クロスコム"
+    },
+    {
+      "position": 3,
+      "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+      "link": "https://upward.jp/weblog/salesforce-agentforce/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://upward.jp/weblog/salesforce-agentforce/&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECDwQAQ&usg=AOvVaw3DtqVocoeVQjHulYrDeIaX",
+      "displayed_link": "https://upward.jp › ブログ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png",
+      "date": "2026/09/18",
+      "snippet": "この記事では、Einsteinとの違いから、Agentforce 360の全体像、エージェントの種類、営業の1日で見た活用範囲、日本語対応の現在地、料金体系の選び方、 ...",
+      "snippet_highlighted_words": [
+        "Agentforce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "この記事では、Einsteinとの違いから、Agentforce 360の全体像、エージェントの種類、営業の1日で見た活用範囲、日本語対応の現在地、料金体系の選び方、 ...",
+          "source_info_link": "https://upward.jp/weblog/salesforce-agentforce/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwARusARusARusARusARusARusAQOsARusAOuqXp_X___9kffBceO-jsfYARusAKOkXTOvDy_giUez5-v9DZe4ARusARutGy3ZCAAAAGHRSTlMAClFyHMT__7f_______9I________4vSEI0g1AAAAk0lEQVR4Ab3QBQKEMBADwK1laXH__0vPLecenEHSyu9jrHPWXCUfsEnwl-ZwiLtu19UDUOhuB0-YATHlhWqZVxEI1BOMOO1cn6PlOozuLj77Wdli1TQpT7tCNBRt87zr8rwHkMn5WLQc8nwo4mESqJLGcYx6bXIzrHlNCHKRCbtMQiGd5VrMvDEjN5WNlY3jvfwhSx2XCKAN5I88AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1hZ2VudGZvcmNlLxIEGgIIABr8BhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDYBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFdBRAz8qFQoG44Gn44KCFQAAAAAaBuODh-ODoipUCgphZ2VudGZvcmNlFQ4QnUAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFQh97j4aBuOCgOOBhCooCgPjgaYV4-02QBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVV04KQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEViJ0OPxoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVefQrPyoKCgPjgYwVAAAAACoXCgPlh7oVAAAAABoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFSkzFD8aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFfMw5D8yL2h0dHBzOi8vdXB3YXJkLmpwL3dlYmxvZy9zYWxlc2ZvcmNlLWFnZW50Zm9yY2UvOlY8Yj5BZ2VudGZvcmNlPC9iPuOBqOOBr--8n-OBp-OBjeOCi-OBk-OBqOODu-aXpeacrOiqnuWvvuW_nOODu-WwjuWFpeOBruimgeeCueOCkuino-iqrELbAeOBk-OBruiomOS6i-OBp-OBr-OAgUVpbnN0ZWlu44Go44Gu6YGV44GE44GL44KJ44CBPGI-QWdlbnRmb3JjZTwvYj4gMzYw44Gu5YWo5L2T5YOP44CB44Ko44O844K444Kn44Oz44OI44Gu56iu6aGe44CB5Za25qWt44GuMeaXpeOBp-imi-OBn-a0u-eUqOevhOWbsuOAgeaXpeacrOiqnuWvvuW_nOOBruePvuWcqOWcsOOAgeaWmemHkeS9k-ezu-OBrumBuOOBs-aWueOAgSZuYnNwOy4uLkoD44GMSgPjga9KA-OBqFID44GfUgPjgaciAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL3Vwd2FyZC5qcC93ZWJsb2cvc2FsZXNmb3JjZS1hZ2VudGZvcmNlLxIEGgIIABr8BhIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDYBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFdBRAz8qFQoG44Gn44KCFQAAAAAaBuODh-ODoipUCgphZ2VudGZvcmNlFQ4QnUAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFQh97j4aBuOCgOOBhCooCgPjgaYV4-02QBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVV04KQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEViJ0OPxoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVefQrPyoKCgPjgYwVAAAAACoXCgPlh7oVAAAAABoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFSkzFD8aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFfMw5D8yL2h0dHBzOi8vdXB3YXJkLmpwL3dlYmxvZy9zYWxlc2ZvcmNlLWFnZW50Zm9yY2UvOlY8Yj5BZ2VudGZvcmNlPC9iPuOBqOOBr--8n-OBp-OBjeOCi-OBk-OBqOODu-aXpeacrOiqnuWvvuW_nOODu-WwjuWFpeOBruimgeeCueOCkuino-iqrELbAeOBk-OBruiomOS6i-OBp-OBr-OAgUVpbnN0ZWlu44Go44Gu6YGV44GE44GL44KJ44CBPGI-QWdlbnRmb3JjZTwvYj4gMzYw44Gu5YWo5L2T5YOP44CB44Ko44O844K444Kn44Oz44OI44Gu56iu6aGe44CB5Za25qWt44GuMeaXpeOBp-imi-OBn-a0u-eUqOevhOWbsuOAgeaXpeacrOiqnuWvvuW_nOOBruePvuWcqOWcsOOAgeaWmemHkeS9k-ezu-OBrumBuOOBs-aWueOAgSZuYnNwOy4uLkoD44GMSgPjga9KA-OBqFID44GfUgPjgaciAhABSABYAGgA",
+      "source": "upward.jp"
+    },
+    {
+      "position": 4,
+      "title": "【連載開始】Agentforceで業務改善はどこまで実現できるのか ...",
+      "link": "https://www.tsrweb.co.jp/blog/article_20348/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.tsrweb.co.jp/blog/article_20348/&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECD0QAQ&usg=AOvVaw2ojX9WyO1PMPQkFLL0xJ8m",
+      "displayed_link": "https://www.tsrweb.co.jp › コラム › Salesforce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEX___-0utKIkbbf4u1GVZAAFXUAAG6wuNFXZJoAIncGJHhSX5d8hbF6i66cpsPr7fSXoMGQmbzk5u729_rMz98NJ3k4SYtCT5BodKcACnEAH3coOoIaMH7Cx9mCjLUAH30AFXP7_f8wRYxLWplaaZ9teaior8wiNoFFUo4AAHWSmbgeOos5Fw7OAAAAm0lEQVR4Ae3JtQGAQAAEsMPtcXf3_efDpWID0ga_HUXTzGeyHC98pijJClE16IZ5sWBrtGk6ABTZ9Vg_0MUwig9JiizMC045sqAAMJwUlCeAlZLU0d-0xZBLqrpps65ELfUAjuQo7KsZZkaIUoT0nuWRg1wIeNmh7MO_k-Y5Lh8Nu4n9WmlaJRwnzJx8JhyKogQLlHFJAYHW8DutuWwMeHZh03MAAAAASUVORK5CYII.png",
+      "date": "2026/07/28",
+      "snippet": "このブログでは、SalesforceのAgentforceを実際に検証しながら、業務改善につながる活用方法を紹介していきます。 単なる機能紹介ではなく、「実際の業務 ...",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "業務",
+        "業務"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "このブログでは、SalesforceのAgentforceを実際に検証しながら、業務改善につながる活用方法を紹介していきます。 単なる機能紹介ではなく、「実際の業務 ...",
+          "source_info_link": "https://www.tsrweb.co.jp/blog/article_20348/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEX___-0utKIkbbf4u1GVZAAFXUAAG6wuNFXZJoAIncGJHhSX5d8hbF6i66cpsPr7fSXoMGQmbzk5u729_rMz98NJ3k4SYtCT5BodKcACnEAH3coOoIaMH7Cx9mCjLUAH30AFXP7_f8wRYxLWplaaZ9teaior8wiNoFFUo4AAHWSmbgeOos5Fw7OAAAAm0lEQVR4Ae3JtQGAQAAEsMPtcXf3_efDpWID0ga_HUXTzGeyHC98pijJClE16IZ5sWBrtGk6ABTZ9Vg_0MUwig9JiizMC045sqAAMJwUlCeAlZLU0d-0xZBLqrpps65ELfUAjuQo7KsZZkaIUoT0nuWRg1wIeNmh7MO_k-Y5Lh8Nu4n9WmlaJRwnzJx8JhyKogQLlHFJAYHW8DutuWwMeHZh03MAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CixodHRwczovL3d3dy50c3J3ZWIuY28uanAvYmxvZy9hcnRpY2xlXzIwMzQ4LxIEGgIIABqTBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDvBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFaMdE0AqFQoG44Gn44KCFfRWjT8aBuODh-ODoipUCgphZ2VudGZvcmNlFfzecUAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFQAAAAAaBuOCgOOBhCooCgPjgaYV3emHQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVs04XQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEVAAAAABoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVAAAAACoKCgPjgYwVAAAAACoXCgPlh7oVAAAAABoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFQAAAAAaCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFYYbs0AyLGh0dHBzOi8vd3d3LnRzcndlYi5jby5qcC9ibG9nL2FydGljbGVfMjAzNDgvOmHjgJDpgKPovInplovlp4vjgJE8Yj5BZ2VudGZvcmNlPC9iPuOBpzxiPualreWLmTwvYj7mlLnlloTjga_jganjgZPjgb7jgaflrp_nj77jgafjgY3jgovjga7jgYsgLi4uQuoB44GT44Gu44OW44Ot44Kw44Gn44Gv44CBU2FsZXNmb3JjZeOBrjxiPkFnZW50Zm9yY2U8L2I-44KS5a6f6Zqb44Gr5qSc6Ki844GX44Gq44GM44KJ44CBPGI-5qWt5YuZPC9iPuaUueWWhOOBq-OBpOOBquOBjOOCi-a0u-eUqOaWueazleOCkue0ueS7i-OBl-OBpuOBhOOBjeOBvuOBmeOAgiDljZjjgarjgovmqZ_og73ntLnku4vjgafjga_jgarjgY_jgIHjgIzlrp_pmpvjga48Yj7mpa3li5k8L2I-Jm5ic3A7Li4uSgPjgahKA-OBr0oD44GMUgPjgadSA-OBnyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CixodHRwczovL3d3dy50c3J3ZWIuY28uanAvYmxvZy9hcnRpY2xlXzIwMzQ4LxIEGgIIABqTBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDvBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFaMdE0AqFQoG44Gn44KCFfRWjT8aBuODh-ODoipUCgphZ2VudGZvcmNlFfzecUAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFQAAAAAaBuOCgOOBhCooCgPjgaYV3emHQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVs04XQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEVAAAAABoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVAAAAACoKCgPjgYwVAAAAACoXCgPlh7oVAAAAABoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFQAAAAAaCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFYYbs0AyLGh0dHBzOi8vd3d3LnRzcndlYi5jby5qcC9ibG9nL2FydGljbGVfMjAzNDgvOmHjgJDpgKPovInplovlp4vjgJE8Yj5BZ2VudGZvcmNlPC9iPuOBpzxiPualreWLmTwvYj7mlLnlloTjga_jganjgZPjgb7jgaflrp_nj77jgafjgY3jgovjga7jgYsgLi4uQuoB44GT44Gu44OW44Ot44Kw44Gn44Gv44CBU2FsZXNmb3JjZeOBrjxiPkFnZW50Zm9yY2U8L2I-44KS5a6f6Zqb44Gr5qSc6Ki844GX44Gq44GM44KJ44CBPGI-5qWt5YuZPC9iPuaUueWWhOOBq-OBpOOBquOBjOOCi-a0u-eUqOaWueazleOCkue0ueS7i-OBl-OBpuOBhOOBjeOBvuOBmeOAgiDljZjjgarjgovmqZ_og73ntLnku4vjgafjga_jgarjgY_jgIHjgIzlrp_pmpvjga48Yj7mpa3li5k8L2I-Jm5ic3A7Li4uSgPjgahKA-OBr0oD44GMUgPjgadSA-OBnyICEAFIAFgAaAA",
+      "source": "東京システムリサーチ"
+    },
+    {
+      "position": 5,
+      "title": "代理店営業を効率化！Salesforce Agentforce 3種の違いと ...",
+      "link": "https://www.persol-bd.co.jp/service/salesmarketing/s-smkt/column/ai-agent/salesforce-agentforce/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.persol-bd.co.jp/service/salesmarketing/s-smkt/column/ai-agent/salesforce-agentforce/&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECDsQAQ&usg=AOvVaw0xcK51cGIwZ59ashTns1Qw",
+      "displayed_link": "https://www.persol-bd.co.jp › ... › 営業DX・AI活用",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX___-nqKqbnJ6ur7Hq6uuVl5m0tbZoam1JTVFMT1NiZGje3989QUZHSk9-gYNtb3JQU1dTVlpVWFxDR0zMzc7BwsPX19jj4-T5-fk0OT6AgoXKy8v09PS5urzu7u6foKKzyAa5AAAAmUlEQVR4AcXONQLEMAwAQRnCbGb__5UH1WGoyrZjS4IrQ_gZoQXG5Q9WddM0ddv1zTD-4DQvj1g3LPN_bAYu1rAhUqo15BRA8TXUm2jM6s5BWD4sa9jVy7KGnC7zA5sVbBfG2OxWrl1pE1s-2FVUQvgAp4skRAmi1BQlXXqQ74hKQyTITEPUJSAoPxYCCGK6pAMJBnWAJFzVHQmgDDpPvuHAAAAAAElFTkSuQmCC.png",
+      "date": "2026/03/06",
+      "snippet": "Salesforce Agentforceとは？AIで業務を変革する3つの種類や活用事例を徹底解説。営業・CS・IT部門の生産性を向上させる方法がわかります。",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "業務"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Salesforce Agentforceとは？AIで業務\nを変革する3つの種類や活用事例を徹底解説。営業・CS・IT部門の生産性を向上させる方法がわかります。",
+          "source_info_link": "https://www.persol-bd.co.jp/service/salesmarketing/s-smkt/column/ai-agent/salesforce-agentforce/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX___-nqKqbnJ6ur7Hq6uuVl5m0tbZoam1JTVFMT1NiZGje3989QUZHSk9-gYNtb3JQU1dTVlpVWFxDR0zMzc7BwsPX19jj4-T5-fk0OT6AgoXKy8v09PS5urzu7u6foKKzyAa5AAAAmUlEQVR4AcXONQLEMAwAQRnCbGb__5UH1WGoyrZjS4IrQ_gZoQXG5Q9WddM0ddv1zTD-4DQvj1g3LPN_bAYu1rAhUqo15BRA8TXUm2jM6s5BWD4sa9jVy7KGnC7zA5sVbBfG2OxWrl1pE1s-2FVUQvgAp4skRAmi1BQlXXqQ74hKQyTITEPUJSAoPxYCCGK6pAMJBnWAJFzVHQmgDDpPvuHAAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmBodHRwczovL3d3dy5wZXJzb2wtYmQuY28uanAvc2VydmljZS9zYWxlc21hcmtldGluZy9zLXNta3QvY29sdW1uL2FpLWFnZW50L3NhbGVzZm9yY2UtYWdlbnRmb3JjZS8SBBoCCAAalAcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8AYICBAAGAAgACoSCgbkuK3lsI8VAAAAABoD5bCPKg0KBuS8gealrRVOp9k-KhUKBuOBp-OCghVVSGo-Ggbjg4fjg6IqVAoKYWdlbnRmb3JjZRWP3YtAGgVhZ2VudBoG5rS75YuVGhLjgqjjg7zjgrjjgqfjg7Pjg4gaBumWi-eZuhoG5a--562WGgbkuovmpa0aBuS7leS6iyoKCgPjga8VAAAAACoqChLkvb_jgYTjgZPjgarjgZvjgosVAAAAABoP5L2_44GE44GT44Gq44GZKhUKBuWQkeOBhBUAAAAAGgbjgoDjgYQqKAoD44GmFeVdGkAaA-OBnxoG44Gm44KLGgrjgabjgosg5Lq6GgPmiYsqLgoG44GE44KLFVMPtz8aA-OBnxoG44Gm44KLGgrjgabjgosg5Lq6GgblsYXjgosqGQoG55CG55SxFdnAXD4aCuOBpuOCiyDkuroqCgoD44GoFQAAAAAqDQoG5oiQ5p6cFaEe6T4qCgoD44GMFQAAAAAqFwoD5Ye6FYUcPD4aA-OBpxoG5Ye644KLKisKCeOChOOBmeOBhBUGCPo-GgnjgoTjgZnjgY8aBuWHuuOCixoG5piT44GEKg0KBualreWLmRWe868_MmBodHRwczovL3d3dy5wZXJzb2wtYmQuY28uanAvc2VydmljZS9zYWxlc21hcmtldGluZy9zLXNta3QvY29sdW1uL2FpLWFnZW50L3NhbGVzZm9yY2UtYWdlbnRmb3JjZS86VeS7o-eQhuW6l-WWtualreOCkuWKueeOh-WMlu-8gVNhbGVzZm9yY2UgPGI-QWdlbnRmb3JjZTwvYj4gM-eoruOBrumBleOBhOOBqOaIkOWKnyAuLi5CwwFTYWxlc2ZvcmNlIDxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yfQUnjgac8Yj7mpa3li5k8L2I-44KS5aSJ6Z2p44GZ44KLM-OBpOOBrueorumhnuOChOa0u-eUqOS6i-S-i-OCkuW-ueW6leino-iqrOOAguWWtualreODu0NT44O7SVTpg6jploDjga7nlJ_nlKPmgKfjgpLlkJHkuIrjgZXjgZvjgovmlrnms5XjgYzjgo_jgYvjgorjgb7jgZnjgIJKA-OBqEoD44GvSgPjgYxSA-OBp1ID44GfIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmBodHRwczovL3d3dy5wZXJzb2wtYmQuY28uanAvc2VydmljZS9zYWxlc21hcmtldGluZy9zLXNta3QvY29sdW1uL2FpLWFnZW50L3NhbGVzZm9yY2UtYWdlbnRmb3JjZS8SBBoCCAAalAcSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8AYICBAAGAAgACoSCgbkuK3lsI8VAAAAABoD5bCPKg0KBuS8gealrRVOp9k-KhUKBuOBp-OCghVVSGo-Ggbjg4fjg6IqVAoKYWdlbnRmb3JjZRWP3YtAGgVhZ2VudBoG5rS75YuVGhLjgqjjg7zjgrjjgqfjg7Pjg4gaBumWi-eZuhoG5a--562WGgbkuovmpa0aBuS7leS6iyoKCgPjga8VAAAAACoqChLkvb_jgYTjgZPjgarjgZvjgosVAAAAABoP5L2_44GE44GT44Gq44GZKhUKBuWQkeOBhBUAAAAAGgbjgoDjgYQqKAoD44GmFeVdGkAaA-OBnxoG44Gm44KLGgrjgabjgosg5Lq6GgPmiYsqLgoG44GE44KLFVMPtz8aA-OBnxoG44Gm44KLGgrjgabjgosg5Lq6GgblsYXjgosqGQoG55CG55SxFdnAXD4aCuOBpuOCiyDkuroqCgoD44GoFQAAAAAqDQoG5oiQ5p6cFaEe6T4qCgoD44GMFQAAAAAqFwoD5Ye6FYUcPD4aA-OBpxoG5Ye644KLKisKCeOChOOBmeOBhBUGCPo-GgnjgoTjgZnjgY8aBuWHuuOCixoG5piT44GEKg0KBualreWLmRWe868_MmBodHRwczovL3d3dy5wZXJzb2wtYmQuY28uanAvc2VydmljZS9zYWxlc21hcmtldGluZy9zLXNta3QvY29sdW1uL2FpLWFnZW50L3NhbGVzZm9yY2UtYWdlbnRmb3JjZS86VeS7o-eQhuW6l-WWtualreOCkuWKueeOh-WMlu-8gVNhbGVzZm9yY2UgPGI-QWdlbnRmb3JjZTwvYj4gM-eoruOBrumBleOBhOOBqOaIkOWKnyAuLi5CwwFTYWxlc2ZvcmNlIDxiPkFnZW50Zm9yY2U8L2I-44Go44Gv77yfQUnjgac8Yj7mpa3li5k8L2I-44KS5aSJ6Z2p44GZ44KLM-OBpOOBrueorumhnuOChOa0u-eUqOS6i-S-i-OCkuW-ueW6leino-iqrOOAguWWtualreODu0NT44O7SVTpg6jploDjga7nlJ_nlKPmgKfjgpLlkJHkuIrjgZXjgZvjgovmlrnms5XjgYzjgo_jgYvjgorjgb7jgZnjgIJKA-OBqEoD44GvSgPjgYxSA-OBp1ID44GfIgIQAUgAWABoAA",
+      "source": "パーソルビジネスプロセスデザイン株式会社"
+    },
+    {
+      "position": 6,
+      "title": "Agentforceとは？仕組み・機能・料金・導入事例をわかりやすく ...",
+      "link": "https://unisrv.jp/knowledge/article/agentforce.php",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://unisrv.jp/knowledge/article/agentforce.php&sa=U&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQFnoECDoQAQ&usg=AOvVaw0iwmAgq78b4hmBmQ3pxOfk",
+      "displayed_link": "https://unisrv.jp › 記事コンテンツ",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAG1BMVEVHcEx3rt13rt12rtx3rt13rt13rt13rt13rt3kXgErAAAACXRSTlMAP3ISsP_lKE0uuzfLAAAAVUlEQVR4AWOgLmCEUAJQLpMBiGRWgHEdQCQLnBsEIlXh3FBnBgaTUAQ3NMUtFIkLBPTgskO4BTAvpYJ4YXAftoK4EXAuE0QrHLSFhiYiB0hFO-WBCgCnZB5kagy7zwAAAABJRU5ErkJggg.png",
+      "snippet": "Agentforce（エージェントフォース）とは、自社の業務を任せるAIエージェントを作り、Salesforceの上で動かすためのプラットフォームです。問い合わせへの回答や商談 ...",
+      "snippet_highlighted_words": [
+        "Agentforce",
+        "業務"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Agentforce（エージェントフォース）とは、自社の業務\nを任せるAIエージェントを作り、Salesforceの上で動かすためのプラットフォームです。問い合わせへの回答や商談 ...",
+          "source_info_link": "https://unisrv.jp/knowledge/article/agentforce.php",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAG1BMVEVHcEx3rt13rt12rtx3rt13rt13rt13rt13rt3kXgErAAAACXRSTlMAP3ISsP_lKE0uuzfLAAAAVUlEQVR4AWOgLmCEUAJQLpMBiGRWgHEdQCQLnBsEIlXh3FBnBgaTUAQ3NMUtFIkLBPTgskO4BTAvpYJ4YXAftoK4EXAuE0QrHLSFhiYiB0hFO-WBCgCnZB5kagy7zwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "ja"
+        ],
+        "regions": [
+          "JP"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3VuaXNydi5qcC9rbm93bGVkZ2UvYXJ0aWNsZS9hZ2VudGZvcmNlLnBocBIEGgIIABqVBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDxBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFeVrpT8qFQoG44Gn44KCFQyTSD8aBuODh-ODoipUCgphZ2VudGZvcmNlFSkKrkAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFTALKz4aBuOCgOOBhCooCgPjgaYVx60gQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVYei7PxoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEVAAAAABoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVir2FPyoKCgPjgYwVAAAAACoXCgPlh7oV6nI8PhoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFdl2Dj8aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFXZbDUAyMmh0dHBzOi8vdW5pc3J2LmpwL2tub3dsZWRnZS9hcnRpY2xlL2FnZW50Zm9yY2UucGhwOlQ8Yj5BZ2VudGZvcmNlPC9iPuOBqOOBr--8n-S7lee1hOOBv-ODu-apn-iDveODu-aWmemHkeODu-WwjuWFpeS6i-S-i-OCkuOCj-OBi-OCiiAuLi5C8wE8Yj5BZ2VudGZvcmNlPC9iPu-8iOOCqOODvOOCuOOCp-ODs-ODiOODleOCqeODvOOCue-8ieOBqOOBr-OAgeiHquekvuOBrjxiPualreWLmTwvYj7jgpLku7vjgZvjgotBSeOCqOODvOOCuOOCp-ODs-ODiOOCkuS9nOOCiuOAgVNhbGVzZm9yY2Xjga7kuIrjgafli5XjgYvjgZnjgZ_jgoHjga7jg5fjg6njg4Pjg4jjg5Xjgqnjg7zjg6DjgafjgZnjgILllY_jgYTlkIjjgo_jgZvjgbjjga7lm57nrZTjgoTllYboq4cmbmJzcDsuLi5KA-OBjEoD44GvSgPjgahSA-OBn1ID44GnIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3VuaXNydi5qcC9rbm93bGVkZ2UvYXJ0aWNsZS9hZ2VudGZvcmNlLnBocBIEGgIIABqVBxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDxBggIEAAYACAAKhIKBuS4reWwjxUAAAAAGgPlsI8qDQoG5LyB5qWtFeVrpT8qFQoG44Gn44KCFQyTSD8aBuODh-ODoipUCgphZ2VudGZvcmNlFSkKrkAaBWFnZW50GgbmtLvli5UaEuOCqOODvOOCuOOCp-ODs-ODiBoG6ZaL55m6Ggblr77nrZYaBuS6i-alrRoG5LuV5LqLKgoKA-OBrxUAAAAAKioKEuS9v-OBhOOBk-OBquOBm-OCixUAAAAAGg_kvb_jgYTjgZPjgarjgZkqFQoG5ZCR44GEFTALKz4aBuOCgOOBhCooCgPjgaYVx60gQBoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaA-aJiyouCgbjgYTjgosVYei7PxoD44GfGgbjgabjgosaCuOBpuOCiyDkuroaBuWxheOCiyoZCgbnkIbnlLEVAAAAABoK44Gm44KLIOS6uioKCgPjgagVAAAAACoNCgbmiJDmnpwVir2FPyoKCgPjgYwVAAAAACoXCgPlh7oV6nI8PhoD44GnGgblh7rjgosqKwoJ44KE44GZ44GEFdl2Dj8aCeOChOOBmeOBjxoG5Ye644KLGgbmmJPjgYQqDQoG5qWt5YuZFXZbDUAyMmh0dHBzOi8vdW5pc3J2LmpwL2tub3dsZWRnZS9hcnRpY2xlL2FnZW50Zm9yY2UucGhwOlQ8Yj5BZ2VudGZvcmNlPC9iPuOBqOOBr--8n-S7lee1hOOBv-ODu-apn-iDveODu-aWmemHkeODu-WwjuWFpeS6i-S-i-OCkuOCj-OBi-OCiiAuLi5C8wE8Yj5BZ2VudGZvcmNlPC9iPu-8iOOCqOODvOOCuOOCp-ODs-ODiOODleOCqeODvOOCue-8ieOBqOOBr-OAgeiHquekvuOBrjxiPualreWLmTwvYj7jgpLku7vjgZvjgotBSeOCqOODvOOCuOOCp-ODs-ODiOOCkuS9nOOCiuOAgVNhbGVzZm9yY2Xjga7kuIrjgafli5XjgYvjgZnjgZ_jgoHjga7jg5fjg6njg4Pjg4jjg5Xjgqnjg7zjg6DjgafjgZnjgILllY_jgYTlkIjjgo_jgZvjgbjjga7lm57nrZTjgoTllYboq4cmbmJzcDsuLi5KA-OBjEoD44GvSgPjgahSA-OBn1ID44GnIgIQAUgAWABoAA",
+      "source": "ユニファイド・サービス株式会社"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=10&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8NMDegQIMxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=10&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAE",
+      "3": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=20&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAG",
+      "4": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=30&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAI",
+      "5": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=40&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAK",
+      "6": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=50&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAM",
+      "7": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=60&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAO",
+      "8": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=70&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAQ",
+      "9": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=80&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAS",
+      "10": "https://www.google.com/search?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&sca_esv=4f428a4d487818c3&hl=ja&gl=jp&sxsrf=AKL5yDjgtS6hmNHwUoiSy_XhgRCAblfWkA:1798183966306&ei=Hhwua-ycEo2qwbkPyf2y2A8&start=90&sa=N&sstk=AYl2yk95X1DQFzwU-y7ZJK6oA6nK5bHzxwz4O_UZewVU0ou7M1j73s8hM5N6kTjvTJmiSVN-khANzVdIWAw-ItDHQxmEQOL43n3Ayg&ved=2ahUKEwjso7Wkhe6YAxUNVTABHcm-DPsQ8tMDegQIMxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%A7%E3%82%82Agentforce%E3%81%AF%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%82%8B%EF%BC%9F%E5%90%91%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%E6%A5%AD%E5%8B%99&start=90"
+    }
+  }
+}

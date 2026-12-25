@@ -1,0 +1,328 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c809bc9c992b1c935f2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-ViAVrnDQm2muWM26g-51w5fzwd3ibA-GsUqRpWYuMg/6b2e1c809bc9c992b1c935f2.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-ViAVrnDQm2muWM26g-51w5fzwd3ibA-GsUqRpWYuMg/6b2e1c809bc9c992b1c935f2.md",
+    "created_at": "2026-12-25 07:34:24 UTC",
+    "processed_at": "2026-12-25 07:34:24 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%80%82360%E3%83%BBCoworker%E3%83%BBVoice%E3%81%AE%E9%81%95%E3%81%84%E3%82%82&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/-ViAVrnDQm2muWM26g-51w5fzwd3ibA-GsUqRpWYuMg/6b2e1c809bc9c992b1c935f2.html",
+    "prettify_html_file": "https://serpapi.com/searches/-ViAVrnDQm2muWM26g-51w5fzwd3ibA-GsUqRpWYuMg/6b2e1c809bc9c992b1c935f2.prettify",
+    "total_time_taken": 4.96
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceの機能一覧を整理して教えて。360・Coworker・Voiceの違いも",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Salesforceの Agentforce は、顧客データや業務ワークフローをもとに自律的に推論・対話・処理を実行するAIエージェント基盤で、 [ハイライトの開始] Agentforce 360 が土台となり、その上に社内向け相棒の Coworker や電話・音声窓口を担う Voice などが展開されます [ハイライトの終了] 。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Agentforce 360 が土台となり、その上に社内向け相棒の Coworker や電話・音声窓口を担う Voice などが展開されます [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforce の主な機能一覧"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "カテゴリ",
+          "主な機能・要素",
+          "できること"
+        ],
+        [
+          "構築・開発",
+          "Agent Builder、サブAIエージェント、AIスキルライブラリ",
+          "標準／カスタムアクションやプロンプトを組み合わせてエージェントを作成・再利用"
+        ],
+        [
+          "自動化・連携",
+          "Flow、MuleSoft APIコネクター、Apex／JavaScript",
+          "Salesforce内外の業務自動化、外部システム接続、独自ロジックの実装"
+        ],
+        [
+          "データ活用・推論",
+          "データグラウンディング、ハイブリッド推論、Data 360連携",
+          "社内データやメタデータを踏まえた回答生成、ゼロコピー統合によるデータ活用"
+        ],
+        [
+          "対話・チャネル",
+          "マルチチャネル対応、Slack／外部ツール連携",
+          "Web・チャット・音声など複数チャネルでの自動対話と業務処理"
+        ],
+        [
+          "ガバナンス・運用",
+          "共有ルール継承、可観測性・モニタリング、承認／監査",
+          "権限・セキュリティを維持した実行、稼働状況の監視や分析"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "カテゴリ"
+          },
+          {
+            "snippet": "主な機能・要素"
+          },
+          {
+            "snippet": "できること"
+          }
+        ],
+        [
+          {
+            "snippet": "構築・開発"
+          },
+          {
+            "snippet": "Agent Builder、サブAIエージェント、AIスキルライブラリ"
+          },
+          {
+            "snippet": "標準／カスタムアクションやプロンプトを組み合わせてエージェントを作成・再利用"
+          }
+        ],
+        [
+          {
+            "snippet": "自動化・連携"
+          },
+          {
+            "snippet": "Flow、MuleSoft APIコネクター、Apex／JavaScript"
+          },
+          {
+            "snippet": "Salesforce内外の業務自動化、外部システム接続、独自ロジックの実装"
+          }
+        ],
+        [
+          {
+            "snippet": "データ活用・推論"
+          },
+          {
+            "snippet": "データグラウンディング、ハイブリッド推論、Data 360連携"
+          },
+          {
+            "snippet": "社内データやメタデータを踏まえた回答生成、ゼロコピー統合によるデータ活用"
+          }
+        ],
+        [
+          {
+            "snippet": "対話・チャネル"
+          },
+          {
+            "snippet": "マルチチャネル対応、Slack／外部ツール連携"
+          },
+          {
+            "snippet": "Web・チャット・音声など複数チャネルでの自動対話と業務処理"
+          }
+        ],
+        [
+          {
+            "snippet": "ガバナンス・運用"
+          },
+          {
+            "snippet": "共有ルール継承、可観測性・モニタリング、承認／監査"
+          },
+          {
+            "snippet": "権限・セキュリティを維持した実行、稼働状況の監視や分析"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "カテゴリ": "構築・開発",
+          "主な機能_要素": "Agent Builder、サブAIエージェント、AIスキルライブラリ",
+          "できること": "標準／カスタムアクションやプロンプトを組み合わせてエージェントを作成・再利用"
+        },
+        {
+          "カテゴリ": "自動化・連携",
+          "主な機能_要素": "Flow、MuleSoft APIコネクター、Apex／JavaScript",
+          "できること": "Salesforce内外の業務自動化、外部システム接続、独自ロジックの実装"
+        },
+        {
+          "カテゴリ": "データ活用・推論",
+          "主な機能_要素": "データグラウンディング、ハイブリッド推論、Data 360連携",
+          "できること": "社内データやメタデータを踏まえた回答生成、ゼロコピー統合によるデータ活用"
+        },
+        {
+          "カテゴリ": "対話・チャネル",
+          "主な機能_要素": "マルチチャネル対応、Slack／外部ツール連携",
+          "できること": "Web・チャット・音声など複数チャネルでの自動対話と業務処理"
+        },
+        {
+          "カテゴリ": "ガバナンス・運用",
+          "主な機能_要素": "共有ルール継承、可観測性・モニタリング、承認／監査",
+          "できること": "権限・セキュリティを維持した実行、稼働状況の監視や分析"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "360・Coworker・Voice の違い"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "区分",
+          "役割・位置づけ",
+          "主な利用シーン・特徴"
+        ],
+        [
+          "Agentforce 360",
+          "統合プラットフォーム（土台）",
+          "AIエージェントの設計・導入・調整を担う基盤。ビジネスデータやメタデータ連携、ハイブリッド推論、セキュリティ／可観測性を一元化"
+        ],
+        [
+          "Agentforce Coworker",
+          "社内向けAIチームメイト（窓口・オーケストレーション）",
+          "Salesforce、Slack、Teams、モバイル、外部AIアプリなどから使える単一エントリポイント。設定や共有ルールを引き継ぎ、状況に応じて専門エージェントを呼び分け"
+        ],
+        [
+          "Agentforce Voice",
+          "音声・電話チャネル特化型",
+          "単なる自動応答にとどまらず、音声での聞き取りからSalesforceデータ更新、後続ワークフローの起動までを実行"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "区分"
+          },
+          {
+            "snippet": "役割・位置づけ"
+          },
+          {
+            "snippet": "主な利用シーン・特徴"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce 360"
+          },
+          {
+            "snippet": "統合プラットフォーム（土台）"
+          },
+          {
+            "snippet": "AIエージェントの設計・導入・調整を担う基盤。ビジネスデータやメタデータ連携、ハイブリッド推論、セキュリティ／可観測性を一元化"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce Coworker"
+          },
+          {
+            "snippet": "社内向けAIチームメイト（窓口・オーケストレーション）"
+          },
+          {
+            "snippet": "Salesforce、Slack、Teams、モバイル、外部AIアプリなどから使える単一エントリポイント。設定や共有ルールを引き継ぎ、状況に応じて専門エージェントを呼び分け"
+          }
+        ],
+        [
+          {
+            "snippet": "Agentforce Voice"
+          },
+          {
+            "snippet": "音声・電話チャネル特化型"
+          },
+          {
+            "snippet": "単なる自動応答にとどまらず、音声での聞き取りからSalesforceデータ更新、後続ワークフローの起動までを実行"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "区分": "Agentforce 360",
+          "役割_位置づけ": "統合プラットフォーム（土台）",
+          "主な利用シーン_特徴": "AIエージェントの設計・導入・調整を担う基盤。ビジネスデータやメタデータ連携、ハイブリッド推論、セキュリティ／可観測性を一元化"
+        },
+        {
+          "区分": "Agentforce Coworker",
+          "役割_位置づけ": "社内向けAIチームメイト（窓口・オーケストレーション）",
+          "主な利用シーン_特徴": "Salesforce、Slack、Teams、モバイル、外部AIアプリなどから使える単一エントリポイント。設定や共有ルールを引き継ぎ、状況に応じて専門エージェントを呼び分け"
+        },
+        {
+          "区分": "Agentforce Voice",
+          "役割_位置づけ": "音声・電話チャネル特化型",
+          "主な利用シーン_特徴": "単なる自動応答にとどまらず、音声での聞き取りからSalesforceデータ更新、後続ワークフローの起動までを実行"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "ざっくり整理すると、360 が「動かすための基盤」、Coworker が「社員が普段のツールから呼び出す相棒」、Voice が「電話などの音声業務を実処理までつなぐ層」という関係です。日本語提供状況は機能ごとに差があり、コア系エージェントに続き Coworker や Voice も国内展開が進んでいます。",
+      "reference_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "公式の全体像や設定導線は Salesforce Agentforce、Agentforce 360プラットフォーム、Agentforce Coworker から確認できます。"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "導入検討や設計の整理を進めるために、対象業務（営業・サポート・社内問い合わせ・電話窓口など）と、連携したい既存ツール（Slack、Teams、外部CTI/DWHなど）を教えていただけますか？優先して確認すべき権限設計や導入ステップに絞ってまとめます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce Coworker、登場",
+      "link": "https://www.salesforce.com/jp/agentforce/coworker/",
+      "snippet": "Agentforce Coworkerは、Salesforce、Slack、Microsoft Teams、Claude、ChatGPT、モバイルなど、従業員が日常的に使用するアプリ内で利用できます。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJo6gZ4gQrqkd1n2FRl5wYo_mlFlZ8dBV6mgMRFOORvPWUnd9Ohu3UY5urzggYnRwcI01JKXUNpl7kI6-wyegBQmlEwdhc549euQV2"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce 360プラットフォーム – AIエージェント機能 - Salesforce",
+      "link": "https://www.salesforce.com/jp/platform/agentforce-platform/",
+      "snippet": "Agentforceでは、あらゆるアプリケーション、ワークフロー、インタラクションで信頼性の高い自律型AIエージェントを活用できます。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqRa8Ru01c3rMY2N3N5DxbZ_xVjN0mSTqgt_m7O4NAuhwV17o_i20y8kRbcgtmpotRYLJVPW_Up_lxlaPiV7M5XWhp7t3v3903izyH"
+    },
+    {
+      "index": 2,
+      "title": "Agentforceとは？できること・日本語対応・導入の要点を解説",
+      "link": "https://upward.jp/weblog/salesforce-agentforce/",
+      "snippet": "Agentforceの日本語対応と2026年の提供状況. Sales、Service、Marketingのコアエージェントは、すでに日本語で利用できます。",
+      "source": "upward.jp",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://upward.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJOBduBl9iJ4tRU2zTfrQ_AMoUX_xyjTwKwd6TQwXqKJCd6kgj_rjdYsfUe5vTREJMunXNISjtSBGRNBjaqiEp9_tRG0wZ6sXr-Z5A"
+    },
+    {
+      "index": 3,
+      "title": "Agentforce Voiceとは？電話業務のどこまでを任せるかの設計",
+      "link": "https://cross-com.jp/agentforce-voice/",
+      "snippet": "Agentforce Voiceが担う3つの動作. Agentforce Voiceは実際に何をするのでしょうか。従来の自動音声応答との違いは、応答するだけで終わるか、業務の処理まで進むかにあります。Agentforce Voiceは聞き取りを担うだけでなく、Salesforceのデータを更新",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_uPrTzSrljuBAFPGzQnyS_VIQi55ydBSY6tvLFrM4RfG4E5qvP84z1f7NNIGx7UwlTirmMCrJfbbSTjCpVHTYiQLFjmUbjnK45F_x"
+    },
+    {
+      "index": 4,
+      "title": "Agentforce：AIエージェントプラットフォーム - Salesforce",
+      "link": "https://www.salesforce.com/jp/agentforce/",
+      "snippet": "AIエージェントの構築方法は？ Agent BuilderでAIエージェントを構築できます。既存のSalesforce Platformツールを使用して、標準およびカスタムのサブAIエージェントやアクションを作成できます。信頼できるエンタープライズデータでグラウンディングされたプロンプトを使用できます。Flowを使用して、あ...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQTTairecrnyv4O2UubdCNsZ2wNtvs_Tz0acRz65TC9EyCMWHcZeHAdIlnZUpxCQh1IWhyd21_uArH3b4"
+    }
+  ],
+  "reconstructed_markdown": "Salesforceの Agentforce は、顧客データや業務ワークフローをもとに自律的に推論・対話・処理を実行するAIエージェント基盤で、 \\[ハイライトの開始\\] Agentforce 360 が土台となり、その上に社内向け相棒の Coworker や電話・音声窓口を担う Voice などが展開されます \\[ハイライトの終了\\] 。 [0] [1] [2] [3]\n\n### Agentforce の主な機能一覧\n\n| カテゴリ | 主な機能・要素 | できること |\n| --- | --- | --- |\n| 構築・開発 | Agent Builder、サブAIエージェント、AIスキルライブラリ | 標準／カスタムアクションやプロンプトを組み合わせてエージェントを作成・再利用 |\n| 自動化・連携 | Flow、MuleSoft APIコネクター、Apex／JavaScript | Salesforce内外の業務自動化、外部システム接続、独自ロジックの実装 |\n| データ活用・推論 | データグラウンディング、ハイブリッド推論、Data 360連携 | 社内データやメタデータを踏まえた回答生成、ゼロコピー統合によるデータ活用 |\n| 対話・チャネル | マルチチャネル対応、Slack／外部ツール連携 | Web・チャット・音声など複数チャネルでの自動対話と業務処理 |\n| ガバナンス・運用 | 共有ルール継承、可観測性・モニタリング、承認／監査 | 権限・セキュリティを維持した実行、稼働状況の監視や分析 |\n\n### 360・Coworker・Voice の違い\n\n| 区分 | 役割・位置づけ | 主な利用シーン・特徴 |\n| --- | --- | --- |\n| Agentforce 360 | 統合プラットフォーム（土台） | AIエージェントの設計・導入・調整を担う基盤。ビジネスデータやメタデータ連携、ハイブリッド推論、セキュリティ／可観測性を一元化 |\n| Agentforce Coworker | 社内向けAIチームメイト（窓口・オーケストレーション） | Salesforce、Slack、Teams、モバイル、外部AIアプリなどから使える単一エントリポイント。設定や共有ルールを引き継ぎ、状況に応じて専門エージェントを呼び分け |\n| Agentforce Voice | 音声・電話チャネル特化型 | 単なる自動応答にとどまらず、音声での聞き取りからSalesforceデータ更新、後続ワークフローの起動までを実行 |\n\nざっくり整理すると、360 が「動かすための基盤」、Coworker が「社員が普段のツールから呼び出す相棒」、Voice が「電話などの音声業務を実処理までつなぐ層」という関係です。日本語提供状況は機能ごとに差があり、コア系エージェントに続き Coworker や Voice も国内展開が進んでいます。 [0] [1] [2] [3]\n\n公式の全体像や設定導線は Salesforce Agentforce、Agentforce 360プラットフォーム、Agentforce Coworker から確認できます。\n\n導入検討や設計の整理を進めるために、対象業務（営業・サポート・社内問い合わせ・電話窓口など）と、連携したい既存ツール（Slack、Teams、外部CTI/DWHなど）を教えていただけますか？優先して確認すべき権限設計や導入ステップに絞ってまとめます。\n\n\n### References\n\n[0] [Agentforce Coworker、登場](https://www.salesforce.com/jp/agentforce/coworker/) — Agentforce Coworkerは、Salesforce、Slack、Microsoft Teams、Claude、ChatGPT、モバイルなど、従業員が日常的に使用するアプリ内で利用できます。\n\n[1] [Agentforce 360プラットフォーム – AIエージェント機能 \\- Salesforce](https://www.salesforce.com/jp/platform/agentforce-platform/) — Agentforceでは、あらゆるアプリケーション、ワークフロー、インタラクションで信頼性の高い自律型AIエージェントを活用できます。\n\n[2] [Agentforceとは？できること・日本語対応・導入の要点を解説](https://upward.jp/weblog/salesforce-agentforce/) — Agentforceの日本語対応と2026年の提供状況. Sales、Service、Marketingのコアエージェントは、すでに日本語で利用できます。\n\n[3] [Agentforce Voiceとは？電話業務のどこまでを任せるかの設計](https://cross-com.jp/agentforce-voice/) — Agentforce Voiceが担う3つの動作. Agentforce Voiceは実際に何をするのでしょうか。従来の自動音声応答との違いは、応答するだけで終わるか、業務の処理まで進むかにあります。Agentforce Voiceは聞き取りを担うだけでなく、Salesforceのデータを更新\n\n[4] [Agentforce：AIエージェントプラットフォーム \\- Salesforce](https://www.salesforce.com/jp/agentforce/) — AIエージェントの構築方法は？ Agent BuilderでAIエージェントを構築できます。既存のSalesforce Platformツールを使用して、標準およびカスタムのサブAIエージェントやアクションを作成できます。信頼できるエンタープライズデータでグラウンディングされたプロンプトを使用できます。Flowを使用して、あ...\n"
+}

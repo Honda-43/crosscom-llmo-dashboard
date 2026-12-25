@@ -1,0 +1,208 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bb92d916a52849dca2d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CoP2Ja61O6xarU1WyUwyLiSJUVXRDcDR1-vPmYdwEmA/6b2e1bb92d916a52849dca2d.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CoP2Ja61O6xarU1WyUwyLiSJUVXRDcDR1-vPmYdwEmA/6b2e1bb92d916a52849dca2d.md",
+    "created_at": "2026-12-25 07:31:05 UTC",
+    "processed_at": "2026-12-25 07:31:05 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=ja&gl=jp&sourceid=chrome&source=chrome.ob&yv=3&cs=0&ei=uBsua9mbEpyzkvQPze-hoAw&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce+Observability%E3%81%A8%E3%81%AF%EF%BC%9F%E5%AE%9A%E7%9D%80%E3%81%A8%E7%B2%BE%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E6%8C%87%E6%A8%99%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%EF%BC%9F&mlro=0a7ysb38GOuTuhT3YphyFYRzRgJhvvJ7QWH1NRtLd2bdNeRjhqlwVbq6kK-Ltj_gH9f3aJK2ad9U2nyX0iOmiZh8G_1B96pRvAB1B5DGQ4X0KnvsO4Pt2dgX2f0isydTYO-DKbCDWHYEFl6CWQNLKjfuswGLyo-PCghd7d2HtN8cNg&mlros=2QVWtld_l_g&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQ54gQ&vet=10ahUKEwjZ1-PzhO6YAxWcmYQIHc13CMQQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/CoP2Ja61O6xarU1WyUwyLiSJUVXRDcDR1-vPmYdwEmA/6b2e1bb92d916a52849dca2d.html",
+    "total_time_taken": 8.15
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "X_JAT3icjVLRkpowFH1o_6LP4aWrAqIGZzKdBFGrVsXZXZd9YYBAQMEoiVB87Lf0qdNv6Qf0a4q77sw-9iHJuSfnnnsmkx8_s_Sw__vhYyLlUQw7naqq2oxzlkXtkOcdX9SHsBPzTBRh8iXJ0M5XWLMfFcHPRRilFIVJwfPoVt-qNg-UukRdJRRIVaIUnYk4-2Ye2Mf6si-d9SVqJRxXyos_8uJcDnOfZndeSodEn8ma3nkNwYcRVU4Is-ggY974f14FIipKP0izVNbA7gKoAQzfwBjYY0AsYDagB7ANTAzsATBHAKrvxANAdEDsq4ZggPsvVzowdWD3AYEAWzcGkisDLQAHV9D0mua7Wa_gjYGND7xq8OgG4FuwW9er4S2hkmcFR6o_qEXQhZPV-f6c3HfdY1KP3c1lw2ZJWc4GznaqLTdyQfWALqPNLjll1WNw6u_nrYXceWxqxl1_Ntd9aj7oh_pJTVd5-pzAiacRs3_clJhopDeaOMaTOj-UYmWspU7Zkx6rqajpvbtqjeaBNdpOXXuc9a2ts1zMd_FZVJNFzVtriyV0QPWpXMJwyV4yC6Q7j1uZUS_zGqYIkYWxwfDSwVtMfEwq_MwInmOyOTXnAhMccIKdqYudEWsWxw5WROh7kSiRERs69A1qwAHUYNhVcibrIzJVRRwKpCmhLyPGixqJyG_-YEtTNaWMaPNwycPcrnbPWmt9SVZ9F3_fhrnrfJ2GWtf65jg9gzmNUiLtv6TtdvorLKJmGvV8-Wff_vT7H4j79lY"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforce Observabilityは、SalesforceのAgentforce Studioに組み込まれたAIエージェントの監視・分析・最適化ツール群で、 [ハイライトの開始] セッション記録をもとに「定着（使われているか）」と「精度（正しく解決できているか）」を数値化し、継続的な改善につなげる仕組み [ハイライトの終了] です。単なる処理件数だけでなく、推論ステップやガードレール結果まで追えるため、本番稼働後の「観測→分析→改善」を回しやすくなります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce Observability",
+            "link": "https://www.salesforce.com/agentforce/observability/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] セッション記録をもとに「定着（使われているか）」と「精度（正しく解決できているか）」を数値化し、継続的な改善につなげる仕組み [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳細はセールスフォース・ジャパンのAgentforceオブザーバビリティや、Agentforce Observability完全ガイドでも確認できます。",
+        "snippet_links": [
+          {
+            "text": "セールスフォース・ジャパンのAgentforceオブザーバビリティ",
+            "link": "https://www.salesforce.com/jp/agentforce/observability/"
+          },
+          {
+            "text": "Agentforce Observability完全ガイド",
+            "link": "https://zenn.dev/pacific_creator/articles/5813ac7a23732a"
+          }
+        ],
+        "reference_indexes": [
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "主な構成と基盤"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Agent Analytics：全体のKPIトレンドや利用状況、有効性指標を俯瞰して異常や弱点トピックを見つける分析機能"
+          },
+          {
+            "snippet": "Agent Optimization：セッション単位のトレース、クラスタリング、品質スコア・モーメント確認で原因を深掘りする最適化機能"
+          },
+          {
+            "snippet": "Agent Health Monitoring：稼働状況のニアリアルタイム監視（Spring 2026 GA）"
+          },
+          {
+            "snippet": "Session Tracing Data Model（STDM）：入力・応答・推論ステップ・ガードレール結果をセッション単位で記録する基盤。有効化後の会話のみ記録されるため、早めの設定が前提です。",
+            "reference_indexes": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "定着を測る指標の設計"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "「使われているか」だけでなく「業務に根付いているか」を見るために、量と継続性を組み合わせます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "利用規模：週間アクティブユーザー数（WAU）、セッション数（チャネル・エージェント種別別）"
+          },
+          {
+            "snippet": "継続・反復利用：同一ユーザー・部署の再利用率、特定業務フローでの定着推移"
+          },
+          {
+            "snippet": "離脱・摩擦：放棄されたセッション数、特定時間帯やトピックでの急増"
+          },
+          {
+            "snippet": "コスト効率：消費データ・コストデータとセッション数のバランス（単価に見合う利用か）",
+            "reference_indexes": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "精度を測る指標の設計"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "「返答したか」ではなく「人間への引き継ぎなしで納得解を出せたか」を軸に置きます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "解決・回避率：デフレクション率（問い合わせの転送回避率）、エスカレーション率"
+          },
+          {
+            "snippet": "応答品質：自動評価の品質スコア、トピック／インテント別の偏り"
+          },
+          {
+            "snippet": "体感満足度：ユーザーフィードバックの平均評価、問題発生ポイントを示すモーメントの頻度"
+          },
+          {
+            "snippet": "原因別内訳：知識不足（ナレッジ／プロンプト起因）、設定・ガードレール起因の比率",
+            "reference_indexes": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "運用・設計の実務ポイント"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "KPIは「全体→トピック→セッション」でつなぐ：Agent Analyticsでエスカレーション率やスコア低下を検知し、Agent Optimizationで該当セッションを特定してナレッジや指示文を直します。"
+          },
+          {
+            "snippet": "ガードレールとセットで見る：精度が上がってもガードレール違反や誤案内が増えていないか、STDMのログで突き合わせます。"
+          },
+          {
+            "snippet": "更新タイムラグを前提に目標設定する：セッション記録や指標、品質スコアには更新間隔があるため、リアルタイム障害対応はHealth Monitoring、週次・月次の改善レビューはAnalytics/Optimizationと役割を分けます。",
+            "reference_indexes": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的なKPI設計やダッシュボード構成に落とし込むため、以下の情報を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象エージェント種別（Service Agent、Employee Agentなど）"
+          },
+          {
+            "snippet": "主な利用チャネル（顧客サポート、社内問い合わせなど）"
+          },
+          {
+            "snippet": "レポートの主な読者（現場リーダー、情シス、経営層）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【2026年8月時点】Agentforce Observabilityとは？定着と精度 ...",
+        "link": "https://cross-com.jp/agentforce-observability/",
+        "snippet": "Agentforce Observabilityは、エージェントのセッションを記録して定着と精度を数値で確認する仕組みです。処理件数だけでは効果を語れない理由、 ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLw65NPVDRozPuQyDAAKBXs6bAXW2mDXGIRsYhDgWMzsB4qvCCIJD_1WEXuqaFict5q4It5GbC9IyyUAvo0rJmazM52A"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce Observability完全ガイド｜エージェント品質を改善 ...",
+        "link": "https://zenn.dev/pacific_creator/articles/5813ac7a23732a",
+        "snippet": "## Agentforce Observabilityとは * Agentforce Observability は、Agentforce Studioに組み込まれた可視化・監視・最適化のための製品群です。エージェントのパフォーマンスをリアルタイムに近い形で計測・分析し、継続的に品質を改善するためのツールセットが揃っています...",
+        "source": "Zenn",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenn.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNs_RCtOaSP7yfnF3FC4WGOrySagoDu4xSiwZPh9YHfhCSyzw3oGA__LQUBkPmjCrtmQC0pg-A9pFkUBEU9WaXTKoBaCQ6hGPJnr8m36s"
+      },
+      {
+        "index": 2,
+        "title": "Agentforceオブザーバビリティ | セールスフォース・ジャパン",
+        "link": "https://www.salesforce.com/jp/agentforce/observability/",
+        "snippet": "Agentforceオブザーバビリティ: 単一のミッションコントロールからすべてのAIエージェントを可視化・制御し、リアルタイムモニタリング、分析、最適化を提供。 機能: 導入AIエージェントの一元管理、セッションレベルの追跡・ログ分析、プロアクティブ型の健全性モニタリング、インテント別の会話クラスター化、品質スコア測定、ユ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuh9SqNd4apfNRW4MHxXeJeQ0wnue-ZpU2BaYqC24eCm98BDLeeLsYpdicO9KSblwqw3BzMMuP8DyjV8aKYpfiQ2h4L7Kyv0Df6JE2RtE"
+      }
+    ]
+  }
+}

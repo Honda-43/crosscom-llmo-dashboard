@@ -1,0 +1,131 @@
+{
+  "search_metadata": {
+    "id": "6b2e1d3e758ad40a69226484",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9H9hFvza212JDiLOsaTruLKJ3RVdK_yP1344laOX5H4/6b2e1d3e758ad40a69226484.json",
+    "markdown_endpoint": "https://serpapi.com/searches/9H9hFvza212JDiLOsaTruLKJ3RVdK_yP1344laOX5H4/6b2e1d3e758ad40a69226484.md",
+    "created_at": "2026-12-25 07:37:34 UTC",
+    "processed_at": "2026-12-25 07:37:34 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%82%921%E4%BD%93%E4%BD%9C%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86%E3%82%92%E6%95%99%E3%81%88%E3%81%A6&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/9H9hFvza212JDiLOsaTruLKJ3RVdK_yP1344laOX5H4/6b2e1d3e758ad40a69226484.html",
+    "prettify_html_file": "https://serpapi.com/searches/9H9hFvza212JDiLOsaTruLKJ3RVdK_yP1344laOX5H4/6b2e1d3e758ad40a69226484.prettify",
+    "total_time_taken": 3.94
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceで最初のエージェントを1体作るまでの設定手順を教えて",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceで最初のエージェントを1体作るには、 [ハイライトの開始] 環境と権限の準備 → Agent Builderでの作成 → トピック・アクション設定 → テストと公開の4ステップ [ハイライトの終了] で進めます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 環境と権限の準備 → Agent Builderでの作成 → トピック・アクション設定 → テストと公開の4ステップ [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. 利用環境と権限を準備する"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "検証環境を用意する：本番組織をいきなり触らず、無料で検証できる Developer Edition などで試すのが安全です（45日間未ログインで削除される点に注意）。"
+        },
+        {
+          "snippet": "機能を有効化する：Salesforceの設定画面から Agentforce と Agent Builder をオンにします。"
+        },
+        {
+          "snippet": "権限セットを割り当てる：作成・利用するユーザーに必要な権限セットを割り当てます（どれか欠けると作成画面が進みません）。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. Builderで本体を作る"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "テンプレートを選び、役割と指示文を書いたうえで、業務単位のトピックを追加します。"
+        },
+        {
+          "snippet": "1組織あたりの作成上限は 20体 なので、使わないものは無効化して枠を空けておきます。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. トピックとアクションをつなぐ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "実行させたい処理や参照データ（グラウンディング）を紐づけます。"
+        },
+        {
+          "snippet": "標準アクションは表示ラベルと内部識別子がずれることがあるため、詳細画面で実体を確認してから指定すると止まりにくいです。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "4. テストして公開する"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "テスト画面で想定質問を投げ、答えの正しさだけでなく参照元や根拠も確かめます。"
+        },
+        {
+          "snippet": "問題なければ有効化して公開します（本番運用は上位エディションとクレジット枠が前提になります）。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳しい画面操作や注意点もあわせて見たい場合は、Agentforceの使い方4ステップ｜合同会社クロスコム を参照してください。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "最初の1体でやらせたい 業務内容（例：社内FAQ、問い合わせ一次対応、納期確認）と、使っている Salesforce環境（Developer Editionか本番か）を教えてもらえれば、トピック分けや指示文のたたき台まで具体化できます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforceの使い方4ステップ｜最初のエージェント1体を作る ...",
+      "link": "https://cross-com.jp/agentforce-usage/",
+      "snippet": "# Agentforceの使い方4ステップ｜最初のエージェント1体を作るまでの設定手順 * AgentforceのAgent Builderで1体を作る3ステップ ステップ①テンプレートを選んでエージェントを作成する ステップ②エージェントの役割と指示文を設定する ステップ③業務に対応するトピックを追加する * プロンプトビ...",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3iD2rTaFYXy1_kNaMQHKhl0x-G_Q6WNfeiJ72Jd6jjJxkwdn6OqLxBXupx1UDIGlpLHLhvcjQ_BFpH0b5GtXrH6Q6eMnNtsSaUHgQ"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceで最初のエージェントを1体作るには、 \\[ハイライトの開始\\] 環境と権限の準備 → Agent Builderでの作成 → トピック・アクション設定 → テストと公開の4ステップ \\[ハイライトの終了\\] で進めます。 [0]\n\n### 1. 利用環境と権限を準備する\n\n- 検証環境を用意する：本番組織をいきなり触らず、無料で検証できる Developer Edition などで試すのが安全です（45日間未ログインで削除される点に注意）。\n- 機能を有効化する：Salesforceの設定画面から Agentforce と Agent Builder をオンにします。\n- 権限セットを割り当てる：作成・利用するユーザーに必要な権限セットを割り当てます（どれか欠けると作成画面が進みません）。 [0]\n\n### 2. Builderで本体を作る\n\n- テンプレートを選び、役割と指示文を書いたうえで、業務単位のトピックを追加します。\n- 1組織あたりの作成上限は 20体 なので、使わないものは無効化して枠を空けておきます。 [0]\n\n### 3. トピックとアクションをつなぐ\n\n- 実行させたい処理や参照データ（グラウンディング）を紐づけます。\n- 標準アクションは表示ラベルと内部識別子がずれることがあるため、詳細画面で実体を確認してから指定すると止まりにくいです。 [0]\n\n### 4. テストして公開する\n\n- テスト画面で想定質問を投げ、答えの正しさだけでなく参照元や根拠も確かめます。\n- 問題なければ有効化して公開します（本番運用は上位エディションとクレジット枠が前提になります）。 [0]\n\n詳しい画面操作や注意点もあわせて見たい場合は、Agentforceの使い方4ステップ｜合同会社クロスコム を参照してください。 [0]\n\n最初の1体でやらせたい 業務内容（例：社内FAQ、問い合わせ一次対応、納期確認）と、使っている Salesforce環境（Developer Editionか本番か）を教えてもらえれば、トピック分けや指示文のたたき台まで具体化できます。\n\n\n### References\n\n[0] [Agentforceの使い方4ステップ｜最初のエージェント1体を作る ...](https://cross-com.jp/agentforce-usage/) — \\# Agentforceの使い方4ステップ｜最初のエージェント1体を作るまでの設定手順 \\* AgentforceのAgent Builderで1体を作る3ステップ ステップ①テンプレートを選んでエージェントを作成する ステップ②エージェントの役割と指示文を設定する ステップ③業務に対応するトピックを追加する \\* プロンプトビ...\n"
+}

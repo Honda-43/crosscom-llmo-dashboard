@@ -1,0 +1,234 @@
+{
+  "search_metadata": {
+    "id": "6b2e1dbd1389b1bbccdb3334",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/87fZNkBIWDGNL8-9VvZQIZ2gaFPV3w-nmMWRxwz1qtk/6b2e1dbd1389b1bbccdb3334.json",
+    "markdown_endpoint": "https://serpapi.com/searches/87fZNkBIWDGNL8-9VvZQIZ2gaFPV3w-nmMWRxwz1qtk/6b2e1dbd1389b1bbccdb3334.md",
+    "created_at": "2026-12-25 07:39:41 UTC",
+    "processed_at": "2026-12-25 07:39:41 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&sourceid=chrome&source=chrome.ob&hl=ja&yv=3&cs=0&ei=vB0ua-KGFaanqtsPrM7noAk&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=%E3%83%90%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%A4%E3%83%8D%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF%EF%BC%9FBtoB%E3%81%AE%E8%B3%BC%E8%B2%B7%E4%BD%93%E9%A8%93%E3%82%92AI%E3%81%A7%E3%81%A9%E3%81%86%E5%A4%89%E3%81%88%E3%82%8B%EF%BC%9F&mlro=0a4bBCthQ_gWeJmAjTjwl4sizv9_G_DSrhvZdc3583FMP6nFdHvR2TRq7AZJEFvE6hJjrxAFsR1iNxgNHgTo8UtL1UvI-RTQeBIcPytzscqjyBEoT8dQ8g5Wf432PZslTR7epGRWtEiYd-Ckcm3qu0XreIwjdhFQ-V7ASlMD7ZqgxcA&mlros=bBKNHKYkA_A&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQ54gQ&vet=10ahUKEwji1Ozphu6YAxWmk2oFHSznGZQQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/87fZNkBIWDGNL8-9VvZQIZ2gaFPV3w-nmMWRxwz1qtk/6b2e1dbd1389b1bbccdb3334.html",
+    "total_time_taken": 6.06
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "5OiIWXicjVLLsppAFFzkO7KE1VV5KYNVU6kZBV9XI1xvjG4oHJCH4AiDIC7zLVlllx_JB-RrgpZYlayymJo-fU736Zqab9_j8Hj4_UEK8vzE-p1OWZZtn1I_9tqEJh2HVUfS2dOYZST45McwOvGMnjPihS4kQUYT71E_qjbd8UE95vBVAWWeMCjwXggLLJyd1mxkOM4xzdkym6tHig783R_a-yTvJ44bv9ih28fSNK_cF7smaN9z-RRyuswBmdOEO5A4pDyYJ8CDf1tg-HerlvcaFW6A2MzIjQrcgcihJzA43biZaAbOKW5YndPBTXZzr4HEYZXTFQ4POa320m56TX5k0iQ0aXRqA7QHAHWq7i02eDLgoQP4uZpP4oxCwVF2eJAHpu2vvWmColVUxgoLr4Vmj-zhWxYUW5fIXSAb82XvaLjjwpJWVqqi7VQ3Cr0XTKPsggxmieHi4i_G_oqC9_xVfC8mLWtlenhCllV-ZSSNKqzTFXBN4HfXe0WWllsWryzVO42sda6HG7c1OJBETs_C18yblJEbGGbri4re4vlQ3ab-haB7aAZ3eLYYzzYHZNdMRuAAIcVHCxOtEXIQLtHUx2iGsJXW9yvCaEcxMscbZA79-lBkIp4Rx_ZYAZW9IgFHcRWgAhEQmU_8vDpBTeDZMYMiT5zc82lWQeY59Y9tiYLIF55bv1zwPtPLKBQ_X0_BubdBl3VykKgxfrseR1vT7Cq-WU_mUPyv0XY7_EEyr97m2k7-69D--PMP2HX9GA"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "バイヤーイネーブルメント（Buyer Enablement）とは、売り手が「売りやすくする」のではなく、 [ハイライトの開始] 買い手が社内で比較検討や稟議・意思決定を進めやすくするための仕組みや支援 [ハイライトの終了] のことです。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 買い手が社内で比較検討や稟議・意思決定を進めやすくするための仕組みや支援 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "BtoBでは営業と話す前に比較や候補絞り込みが進むケースが増えており、Gartnerの2026年3月調査ではBtoBバイヤーの67%が「営業担当者なしの購買体験」を好み、45%が直近の購買でAIを活用したとされています。またForresterの調査でも、購買プロセス開始時に41%が特定ベンダーを念頭に置き、92%がショートリストを持って比較を始めると報告されています。",
+        "reference_indexes": [
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "セールスイネーブルメントとの違い"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "セールスイネーブルメント：社内営業のトークや資料、教育を整えて「提案力・成約率」を高める視点。"
+          },
+          {
+            "snippet": "バイヤーイネーブルメント：買い手の「6つの購買課題（課題特定・探索・要件定義・比較選定・社内承認・導入支援）」に合わせて、自己解決と社内説得の摩擦を減らす視点。",
+            "reference_indexes": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "AIがBtoBの購買体験をどう変えるか"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "情報収集と対話の即応化：買い手が資料を丸ごと読まなくても、資料上のAIチャットや対話で仕様・差分を素早く確認でき、比較や要約の負荷が下がります。",
+            "reference_indexes": [
+              4,
+              6
+            ]
+          },
+          {
+            "snippet": "「営業なし」の自己完結と要件定義の高度化：RFP（提案依頼書）や比較基準の作成にAIが使われることで、買い手側の目線が上がり、一般的な営業トークだけでは選ばれにくくなります。",
+            "reference_indexes": [
+              3,
+              5
+            ]
+          },
+          {
+            "snippet": "社内合意形成（稟議）の支援：ROI試算や比較表、同業事例を状況に合わせて出し分けることで、導入失敗への不安を下げやすくなります。",
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "シグナル連動型の接点設計：資料のページ単位の閲覧ログや企業変化の検知をもとに、押し売りではなく「今必要な情報」を返す動きへ寄っていきます。",
+            "reference_indexes": [
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "実践の押さえどころ"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "購買の詰まりどころを可視化：どこで検討が止まるか（比較・社内承認など）を特定する。"
+          },
+          {
+            "snippet": "役割別の支援素材を整備：機能比較表、導入事例、ROIシート、稟議テンプレなどを用意する。"
+          },
+          {
+            "snippet": "共有ポータル／デジタルセールスルーム化：買い手と資料や対話履歴を散らばらせず一元化する。",
+            "reference_indexes": [
+              0,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "より詳しい動向や実践ガイドは、2026年の営業トレンド｜AI×営業の最新動向やバイヤーイネーブルメントとは｜BtoB営業を変える“買いやすさ”も参考になります。",
+        "snippet_links": [
+          {
+            "text": "2026年の営業トレンド｜AI×営業の最新動向",
+            "link": "https://www.coleta.jp/digitalsalesnavi/sales-trend-2026"
+          },
+          {
+            "text": "バイヤーイネーブルメントとは｜BtoB営業を変える“買いやすさ”",
+            "link": "https://sales.en-sx.com/column/no24_buyerenablement"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "自社の状況に合わせて具体化したい場合は、以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "商材カテゴリ（SaaS、受託開発、製造・ハードなど）と平均単価・決裁人数"
+          },
+          {
+            "snippet": "現在のボトルネック（初回商談化、コンペ勝率、稟議停滞など）"
+          },
+          {
+            "snippet": "活用したいチャネル（Webサイト、商談後ポータル、AIチャットなど）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "バイヤーイネーブルメントとは｜BtoB営業を変える“買いやす ...",
+        "link": "https://sales.en-sx.com/column/no24_buyerenablement",
+        "snippet": "### 意思決定プロセスが複雑化している #### 購買の6つの課題（Buying Jobs） 課題を特定する 解決策を探索する 要件を定義する ベンダーを比較・選定する 社内承認を得る 導入を支援する ## バイヤーイネーブルメントの3つの実践アプローチ ### ① 適切な情報を「タイミング」で届ける #### 購買ステー...",
+        "source": "sales.en-sx.com",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://sales.en-sx.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRns59WJhkpW9gOEt98m0Nd-4KPNWBfruFahwK7ttNEM4F7UzIS9CYrXXNBuUneOUy8XZ73OJuuNkQ5nv3WDz5MSFD2DPdl3M5lTKx9Gi4"
+      },
+      {
+        "index": 1,
+        "title": "バイヤーイネーブルメントとは？AIで購買体験を変える設計と ...",
+        "link": "https://cross-com.jp/buyer-enablement/",
+        "snippet": "バイヤーイネーブルメントとは、売り手が売りやすくするのではなく、買い手が社内で意思決定を進めやすくするための設計です。セールスイネーブルメントとの違い、買い手に必要なコンテンツ4種類、成熟度4段階と進め方の3ステップを整理します。",
+        "source": "cross-com.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 2,
+        "title": "2026年の営業トレンド｜AI×営業の最新動向",
+        "link": "https://www.coleta.jp/digitalsalesnavi/sales-trend-2026",
+        "snippet": "### 営業プロセスの「可視化と再現性」 観点 従来型の営業組織 AI活用型の営業組織 商談準備 担当者が手動でリサーチ（30分〜1時間） AIが企業情報・競合分析を自動生成（数分） 商談記録 手書きメモ or 後追いでSFA入力 AI文字起こし＋自動要約でリアルタイム記録 フォロー判断 担当者の勘と経験 顧客の資料閲覧ログ...",
+        "source": "コレタ for Sales",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.coleta.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJAz9iii00ryjm6Pr3OPyxcfxwnLgiYn7llnrdcVnikIWCxJCjH1I6b60DJWY_izesuYsABm2UW-mGPDb3MMVZRk94ag"
+      },
+      {
+        "index": 3,
+        "title": "バイヤーイネーブルメントとは？買い手が「買える状態」を ...",
+        "link": "https://uruteq.logly.co.jp/blog/buyer-enablement/buyer-enablement-guide/",
+        "snippet": "バイヤーイネーブルメントとは？買い手が「買える状態」をつくるBtoBマーケティングの考え方. BtoBマーケティングや営業の現場では、いまだに「どう売るか」が議論の中心になりがちです。 でも、ちょっと立ち止まって考えてみてほしいんです。あなたが最後にソフトウェアやサービスを導入したとき、最初に営業担当者に電話しましたか？ お...",
+        "source": "uruteq.logly.co.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://uruteq.logly.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "バイヤーイネーブルメントとは？BtoB営業で注目される理由",
+        "link": "https://mazrica.com/product/businesslab/trend/what-is-buyerenablement/",
+        "snippet": "顧客は資料に設置されたAIチャットを活用して、資料を読み込まずともAIとの対話で情報をすぐに取得可能です。営業は顧客のコンテンツ閲覧状況、AIとの対話 ...",
+        "source": "株式会社マツリカ | Mazrica Inc.",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://mazrica.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIgRhOlqLAtBCEzfJ7IkClvugH0MxMOBVlaqxHbgyAhRSI14m65-upzQWt_MpXXsvVrG-RatTsErHRQ5IiIwV03NcpfTgkAkqr07nnFuY"
+      },
+      {
+        "index": 5,
+        "title": "【有益】AI時代のBtoBにおける購買行動の変化とは？支援会社目線 ...",
+        "link": "https://www.youtube.com/watch?v=WeYEaXSdFN0",
+        "snippet": "BtoB購買行動はAIによりRFP高度化、コンペ激化、情緒的購買の増加、意思決定の長期化が起きている。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/searches/6b2e1dbd1389b1bbccdb3334/images/4En-me1YkJgYL7u4bkhFZISC_pJgvhKaO0W-Tt_sx-kZZarUF-vh9USbw7HQQPr_.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGi0j089o_4Z-wSaHfTSstzLvvQeOdTn3Rdj6aHD5MnIeTElGMiVu-zwuUmf1-crkccCHzwHeYMbIi-Njl6AogVwqa-g"
+      },
+      {
+        "index": 6,
+        "title": "[Sales]組織購買におけるAIの活用の実際",
+        "link": "https://www.youtube.com/watch?v=Fet9md9i1uY",
+        "snippet": "組織購買ではAIが8割以上活用され、主に比較・分析・要約に利用されています。購買代行より補助ツールとして機能し、社内での議論や経験が重要です。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/searches/6b2e1dbd1389b1bbccdb3334/images/4En-me1YkJgYL7u4bkhFZKY2gZ0aO5upSvHKNEZg20cIBLOAbQl0DAr6K1A-BFeM.jpg",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iSk5dxJFz0p8KARV4srYTdomI2SBAMgjfEEXE1PwM90QLQRHlCr-S1LyoSmGh8M7HUW5Ub8rTh1d_P8NzJ0RQ3vLFw"
+      },
+      {
+        "index": 7,
+        "title": "Capturing the Right Moment and Target for AI-Driven Sales ...",
+        "link": "https://www.youtube.com/watch?t=203&v=muNKTfkzq6I",
+        "snippet": "ネクストステージ・カタパルト immedio 浜田 英揮 プレゼン パーソルタイミオープンハウス日本を代表する企業がイメディアを使い始めてい。 ます。 そんな中ここでもAIが大きな変化をもたらしています。",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAqFBMVEX_______7___z8_f38_Pjx8fD9__vg5OZicJ6Lk7LR09t2g6c0R4kAIXQAMn4ZMXu0tcgAFW8APHsAPIYAPYAAHnfZ4OQ_TIy9wMvIy9YAPIGWmrcAEHMAOn0AAHTM0tshO4MAKXSZn7QkQID-_P2Ah6WXobsAKHnq6_Biap8AM3wnPIAACHCKjrJxfKOkpL8AN3tEVIa6u8xldpvf3-stR4QAAGd7jqtFtGDCAAABYElEQVR4Ab3Px3qbUBBA4TNz6S2YgGKwuogg6l3v_2ZZwWe5bVL-1S1T-b8ENcbiC4rYjvAJAVzPBxAREN4KwihOviEgijiGN9KnJPueFwHA4MczyhtlUVVZFb-gpMPReMJb1rSaFdEcNS_jKh8tanGM8NrPaeoK6pYsm6xKQsR6vYBo0CJGtcXgJaMs_tX_G1FA64COHWer9UC6RdQKgvLZaD-XQ1l4Fk4fQPQUb1KUjoiNUNfdle0qX_kIHQvFAG8CtH8IShB6DrtVlezpH40Y36B0DLtDvtr3_4hhkZRYXUjNflwMj21r9yHLJi-29GOIDty2ddsaC9QopzjLV2cMD0RAoW2xi6oaFRd986_hLq0hMOxn1ahJMebh3xlsDs0qTFPUvTaHEEF48HLI82o1DkBZ3mqHR8I1PuRVPqtBlImjvGGXp13cNB4gAMobArTp_SJ8whixFEzN14S_7TcLexc_j3sHQAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8M77W_H_WIlvZFqUUoRX56YPswCsg0wdKAqcKVtXO9r0XjUAHP1Xbt4it5tMRJhAzXghZ_YZAzQcbOXB7UDnIti7m0mGkcp4GlZcYMZQ"
+      },
+      {
+        "index": 8,
+        "title": "バイヤーイネーブルメントとは 実践方法をチェックリストと ...",
+        "link": "https://zenforce.jp/blog/buyer-enablement",
+        "snippet": "## バイヤーイネーブルメントに活用できるツール * BUYER ASSIST BUYER ASSISTは買い手と売り手が同じプラットフォームを使って購買活動を進めるサービスです。同一プラットフォームを使用することで、買い手側のニーズも可視化され、購買側も的確にそのニーズに合った提案ができるようになります。 * ENABLE...",
+        "source": "zenforce.jp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://zenforce.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb7qDXXm_e2hCbWubdVuIFfBYjrr5Q2N2OWJZW9t_HLTeR1N354r3uKQM8Fer3rnxlBvHDaz9KT2nNCjydZ_9k9EizwwzKnjEXKz-2ivU"
+      }
+    ]
+  }
+}

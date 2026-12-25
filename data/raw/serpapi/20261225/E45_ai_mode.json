@@ -1,0 +1,225 @@
+{
+  "search_metadata": {
+    "id": "6b2e1fe72cbc872c50d5fe33",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/hngrcZEIekOEjy8Iy8k5iTEJDeWJoakC5beqcxVZxL4/6b2e1fe72cbc872c50d5fe33.json",
+    "markdown_endpoint": "https://serpapi.com/searches/hngrcZEIekOEjy8Iy8k5iTEJDeWJoakC5beqcxVZxL4/6b2e1fe72cbc872c50d5fe33.md",
+    "created_at": "2026-12-25 07:48:55 UTC",
+    "processed_at": "2026-12-25 07:48:55 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AB%E5%85%A5%E3%82%8C%E3%82%8B%E6%96%87%E6%9B%B8%E3%81%AF%E3%81%A9%E3%81%86%E9%81%B8%E3%81%B6%EF%BC%9F%E7%A4%BE%E5%86%85%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%84%E8%AD%B0%E4%BA%8B%E9%8C%B2%E3%82%92%E8%AA%AD%E3%81%BE%E3%81%9B%E3%81%9F%E3%81%84&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/hngrcZEIekOEjy8Iy8k5iTEJDeWJoakC5beqcxVZxL4/6b2e1fe72cbc872c50d5fe33.html",
+    "prettify_html_file": "https://serpapi.com/searches/hngrcZEIekOEjy8Iy8k5iTEJDeWJoakC5beqcxVZxL4/6b2e1fe72cbc872c50d5fe33.prettify",
+    "total_time_taken": 2.97
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforceのデータライブラリに入れる文書はどう選ぶ？社内マニュアルや議事録を読ませたい",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforceのデータライブラリに入れる文書は、 [ハイライトの開始] 「最新で・根拠が明確で・権限を閉じられるもの」 [ハイライトの終了] を優先して選ぶのが基本です。社内マニュアルと議事録を混ぜて入れる場合は、そのまま全部放り込むのではなく、用途と鮮度で切り分けると回答精度が安定します。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 「最新で・根拠が明確で・権限を閉じられるもの」 [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. まず押さえる3つの選定基準"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "新旧が混ざらないか：改訂前のマニュアルや下書きが残っていると、古いルールを根拠に答える原因になります。"
+        },
+        {
+          "snippet": "出典と更新担当がはっきりしているか：誰がいつ更新するか決まっている文書ほど、運用後のハルシネーションや陳腐化を防げます。"
+        },
+        {
+          "snippet": "アクセス権限を文書単位で閉じられるか：社内向けの機密・人事・未公開情報まで広い範囲に露出しないよう、公開範囲を揃えます。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 社内マニュアルの選び方"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "向いているもの：手順書、規定集、FAQ、ナレッジ記事など「恒久的に参照されるルール」。",
+          "reference_indexes": [
+            1,
+            2
+          ]
+        },
+        {
+          "snippet": "入れ込む前にやること：",
+          "list": [
+            {
+              "snippet": "版管理を徹底し、最新だけを残す。"
+            },
+            {
+              "snippet": "見出し・要約（概要や対象範囲）を整えて、検索でヒットしやすくする。"
+            },
+            {
+              "snippet": "画像だらけのPDFやレイアウト崩れが大きい資料は、テキストが欠落しないか事前に確認する。",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 議事録の選び方（おすすめは「選別・要約して入れる」）"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "議事録は文脈が飛びやすく、雑談や撤回された案も混ざるため、生ログを丸ごと入れるとノイズになりがちです。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "入れてよいもの：確定した仕様変更、合意事項、運用ルールの例外、顧客との公式な決定事項。",
+          "reference_indexes": [
+            3
+          ]
+        },
+        {
+          "snippet": "外したほうがよいもの：ブレストの没案、個人評価・給与・採用など機密性の高いメモ、日時や前提が抜けた断片メモ。"
+        },
+        {
+          "snippet": "運用のコツ：",
+          "list": [
+            {
+              "snippet": "「決定事項・背景・対象範囲・日付」を構造化した要約メモにしてから入れる。"
+            },
+            {
+              "snippet": "マニュアル（正本）と議事録（補足・経緯）を分ける。可能なら、議事録で決まった内容はマニュアル側へ反映して入れ替える。",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ],
+          "reference_indexes": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "4. 設計・確認に使える公式リソース"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "ライブラリ構成や更新時の挙動（検索インデックスやリトリーバーの扱い）は Salesforce Help（Data 360: Agentforce Data Library – Best Practices） を確認しておくと設計ミスを減らせます。"
+        },
+        {
+          "snippet": "ナレッジ中心で使う場合は、Salesforce Help（Best Practices for Grounding Service Assistant in Knowledge） のように公開状態やサマリー整備の要件も合わせてチェックしてください。"
+        },
+        {
+          "snippet": "選定基準や更新設計の全体像は クロス・コミュニケーションの解説記事 も参考になります。",
+          "reference_indexes": [
+            0,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "もう少し具体的に絞り込むために、次の点を教えてください："
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "エージェントの 主な利用対象（社内問い合わせ、営業支援、カスタマーサポートなど）"
+        },
+        {
+          "snippet": "文書の 保管場所と形式（Salesforce Knowledge、PDF、Word、Googleドキュメントなど）"
+        },
+        {
+          "snippet": "議事録の 想定件数と更新頻度"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "これらに合わせて、ライブラリ分割案と 投入前の整形ルール を作れます。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforceのデータライブラリとは？入れる文書の選び方と更新の設計",
+      "link": "https://cross-com.jp/agentforce-data-library/",
+      "snippet": "Agentforceのデータライブラ 、技術サービスが4名という体制で、Sales Cloudを3年運用してきました。 新旧が同時に出る, 最新だけが残る. 更新の担当, 決まっていない, 文書ごとに決まる. 文書の単位で閉じる. 整備にかかる工数",
+      "source": "合同会社クロスコム",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Q40z6VfRQSqSfLuCstiy_RfGkuQz68zZIYfz4G9u8QM2UAkKugq3LA1gkxOtR6H0gVJZ4GgaxSRNPBiainciXDjr"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Data Library: Setup and Grounding Guide",
+      "link": "https://swapnilzambare.com/blog/agentforce-data-library/",
+      "snippet": "An Agentforce Data Library gives an AI agent your own documents to answer from, such as fee rules, policies or help articles.",
+      "source": "swapnilzambare.com",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://swapnilzambare.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 2,
+      "title": "Best Practices for Grounding Service Assistant in Knowledge",
+      "link": "https://help.salesforce.com/s/articleView?id=service.sp_knowledge_practices.htm&language=en_US&type=5",
+      "snippet": "Grant the ServicePlanner User access to the data categories used in your knowledge base and to any custom knowledge record types. Confirm that your articles are pu...",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlYlZnWTa2EqZK6WCdIpOEgXs45ZV9orGFpLgwr_UgfmT8hXMRvzHmKg61UEUfxI7kAN5-G6RP4IQlzTSkQE9NZNY1bSFCCiD9V345"
+    },
+    {
+      "index": 3,
+      "title": "【Agentforce入門】テキストファイルから日報を自動作成！実用 ...",
+      "link": "https://qiita.com/yabutaryouichi/items/2ba223e20ebe0bf52e53",
+      "snippet": "決定事項やネクストアクション(ToDo)を漏らさず抽出してください。 3. 顧客の懸念点やポジティブな反応があれば強調してください。 4. 出力は以下のフォーマットを厳守してください。",
+      "source": "Qiita",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbld7hK9Y8EVquxiVCtOVGAK_v0dpKtMsZIVWHOgdpvzs8vvC2pR0DcOKl6OznKUJr52Gk4HXH4P6BuIkSmih3R0StbCZwjEzgYSRO"
+    },
+    {
+      "index": 4,
+      "title": "Data 360: Agentforce Data Library – Best Practices - Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=004980107&language=en_US&type=1",
+      "snippet": "A new Search Index and Retriever will be created. · 3. Creating a New Library for a Different Data Category. A new search index will be created.",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Agentforceのデータライブラリに入れる文書は、 \\[ハイライトの開始\\] 「最新で・根拠が明確で・権限を閉じられるもの」 \\[ハイライトの終了\\] を優先して選ぶのが基本です。社内マニュアルと議事録を混ぜて入れる場合は、そのまま全部放り込むのではなく、用途と鮮度で切り分けると回答精度が安定します。 [0] [1]\n\n### 1. まず押さえる3つの選定基準\n\n- 新旧が混ざらないか：改訂前のマニュアルや下書きが残っていると、古いルールを根拠に答える原因になります。\n- 出典と更新担当がはっきりしているか：誰がいつ更新するか決まっている文書ほど、運用後のハルシネーションや陳腐化を防げます。\n- アクセス権限を文書単位で閉じられるか：社内向けの機密・人事・未公開情報まで広い範囲に露出しないよう、公開範囲を揃えます。 [0]\n\n### 2. 社内マニュアルの選び方\n\n- 向いているもの：手順書、規定集、FAQ、ナレッジ記事など「恒久的に参照されるルール」。 [1] [2]\n- 入れ込む前にやること： [0] [2]\n  - 版管理を徹底し、最新だけを残す。\n  - 見出し・要約（概要や対象範囲）を整えて、検索でヒットしやすくする。\n  - 画像だらけのPDFやレイアウト崩れが大きい資料は、テキストが欠落しないか事前に確認する。 [0] [2]\n\n### 3. 議事録の選び方（おすすめは「選別・要約して入れる」）\n\n議事録は文脈が飛びやすく、雑談や撤回された案も混ざるため、生ログを丸ごと入れるとノイズになりがちです。\n\n- 入れてよいもの：確定した仕様変更、合意事項、運用ルールの例外、顧客との公式な決定事項。 [3]\n- 外したほうがよいもの：ブレストの没案、個人評価・給与・採用など機密性の高いメモ、日時や前提が抜けた断片メモ。\n- 運用のコツ： [0] [3]\n  - 「決定事項・背景・対象範囲・日付」を構造化した要約メモにしてから入れる。\n  - マニュアル（正本）と議事録（補足・経緯）を分ける。可能なら、議事録で決まった内容はマニュアル側へ反映して入れ替える。 [0] [3]\n\n### 4. 設計・確認に使える公式リソース\n\n- ライブラリ構成や更新時の挙動（検索インデックスやリトリーバーの扱い）は Salesforce Help（Data 360: Agentforce Data Library – Best Practices） を確認しておくと設計ミスを減らせます。\n- ナレッジ中心で使う場合は、Salesforce Help（Best Practices for Grounding Service Assistant in Knowledge） のように公開状態やサマリー整備の要件も合わせてチェックしてください。\n- 選定基準や更新設計の全体像は クロス・コミュニケーションの解説記事 も参考になります。 [0] [2] [4]\n\nもう少し具体的に絞り込むために、次の点を教えてください：\n\n- エージェントの 主な利用対象（社内問い合わせ、営業支援、カスタマーサポートなど）\n- 文書の 保管場所と形式（Salesforce Knowledge、PDF、Word、Googleドキュメントなど）\n- 議事録の 想定件数と更新頻度\n\nこれらに合わせて、ライブラリ分割案と 投入前の整形ルール を作れます。\n\n\n### References\n\n[0] [Agentforceのデータライブラリとは？入れる文書の選び方と更新の設計](https://cross-com.jp/agentforce-data-library/) — Agentforceのデータライブラ 、技術サービスが4名という体制で、Sales Cloudを3年運用してきました。 新旧が同時に出る, 最新だけが残る. 更新の担当, 決まっていない, 文書ごとに決まる. 文書の単位で閉じる. 整備にかかる工数\n\n[1] [Agentforce Data Library: Setup and Grounding Guide](https://swapnilzambare.com/blog/agentforce-data-library/) — An Agentforce Data Library gives an AI agent your own documents to answer from, such as fee rules, policies or help articles.\n\n[2] [Best Practices for Grounding Service Assistant in Knowledge](https://help.salesforce.com/s/articleView?id=service.sp_knowledge_practices.htm&language=en_US&type=5) — Grant the ServicePlanner User access to the data categories used in your knowledge base and to any custom knowledge record types. Confirm that your articles are pu...\n\n[3] [【Agentforce入門】テキストファイルから日報を自動作成！実用 ...](https://qiita.com/yabutaryouichi/items/2ba223e20ebe0bf52e53) — 決定事項やネクストアクション\\(ToDo\\)を漏らさず抽出してください。 3. 顧客の懸念点やポジティブな反応があれば強調してください。 4. 出力は以下のフォーマットを厳守してください。\n\n[4] [Data 360: Agentforce Data Library – Best Practices \\- Salesforce Help](https://help.salesforce.com/s/articleView?id=004980107&language=en_US&type=1) — A new Search Index and Retriever will be created. · 3. Creating a New Library for a Different Data Category. A new search index will be created.\n"
+}

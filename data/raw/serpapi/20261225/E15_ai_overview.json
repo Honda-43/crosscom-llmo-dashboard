@@ -1,0 +1,252 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ce52c7c698d3881da24",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oLDQufVB59YTj2pXW1cLsRbxPMKlvzXg8zm6KPptX5w/6b2e1ce52c7c698d3881da24.json",
+    "markdown_endpoint": "https://serpapi.com/searches/oLDQufVB59YTj2pXW1cLsRbxPMKlvzXg8zm6KPptX5w/6b2e1ce52c7c698d3881da24.md",
+    "created_at": "2026-12-25 07:36:05 UTC",
+    "processed_at": "2026-12-25 07:36:05 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&hl=ja&gl=jp&source=chrome.ob&yv=3&cs=0&ei=5Bwua7HfO_e3wt0Po6PD8Q4&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B9%E3%83%88%E8%B3%87%E6%A0%BC%E3%81%AE%E8%A9%A6%E9%A8%93%E5%86%85%E5%AE%B9%E3%81%A8%E5%8B%89%E5%BC%B7%E6%B3%95%E3%81%AF%EF%BC%9F&mlro=0a4kfCJ3IMdqz5-Wi1eO8bxh6IfObUP4inmkkaf4YNRbwOPQ6YGv-OESZhJHWH_7a5ie6wypJO56FgxRRfE3h7Lfx8y0v8gd8qHeY7T5rcAgrGYCvyAom5BbC9pYkCCCGX7hdPVFrZ0WF2dY6GUWVbOnc8xLHn9PlNYTpZWSZJS-Fyk&mlros=xkiDFMcF2oA&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=41&snr=1&category=search-101&ved=0ahUKEwix4ZODhu6YAxX3m7AFHaPRMO4Q54gQ&vet=10ahUKEwix4ZODhu6YAxX3m7AFHaPRMO4Q54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/oLDQufVB59YTj2pXW1cLsRbxPMKlvzXg8zm6KPptX5w/6b2e1ce52c7c698d3881da24.html",
+    "total_time_taken": 6.39
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "KXHk1nicjZJJkpswGIWrco5spVV7wEzCVarUDwa73QPGPbjxxoVBDMFYNtAGssxZssphcoA-RM4Q2eneZJWFfr1679UnlUrff-yyff726Xda14dqPBg0TdNPOE92rB_yYhBU3T4cxHxXlWH6peKvZciyiIZpyQuG0x39GuBEzAP-m70nfb7F3YnKOKzoELOMqmbzGuiz2N0wuamHC64tJsRT8IVPN3FRj4sg2l1tsmhsjuZ1F11thMHHLMJHCgnb1zEXfGTLiIyQaVyEjAz4cPR3B-QPAf-WCUE2QaYQoqwhGCLTukQSAvscgYFAQ7aYBBmCoyKiIaKehSi8c6Rzeo5MRIyzEBDzAhRkQ_3oOMh2zpHh4GJXcjoMlDy25vL1XXT8pvZWmcRcsm1T7Tp2t08LJdsXeR7Ein-_3DbuwtP86ann2g_rdD5bzTZ6oGZMa7rD3FU1J2mXy9iWU_02bkk3PJEkIscZ8_VHtQwhKae-deqAF6q5tYyDn1uWNX3R02jx7JTr4coZRb42fVo9b919SNrb2d5Y7O79x8N69bCeP_ScLr9cuqJtnk2cu9AZccBFGVILQEng3oMVQABmA_PEhBswl0ex34IJW26CN_PBmyRicfAAV2GwYdWJKrEyIoESKUQnEgllXCR1d6CKhKt9SSUcBjVLeNnRigXit_WkoYRPLBIvlz7d2E3WKmt3kr5qPrQvcqGDMwsWyztX8VQl8USzptJ_Vfv97GdYMnFatAnqX3n_89sfVnTt8g"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Salesforce認定 Agentforce スペシャリスト資格は、前提資格なしで受験できる（多肢選択60問・最大5問の採点対象外、105分、合格点目安72%・改定前表記73%、受験料30,000円税抜／再受験15,000円税抜）実践寄りの試験で、 [ハイライトの開始] Trailheadの公式学習＋実機ハンズオン＋模擬問題の3軸で進めるのが近道 [ハイライトの終了] です。",
+        "snippet_links": [
+          {
+            "text": "Salesforce認定 Agentforce スペシャリスト資格",
+            "link": "https://trailhead.salesforce.com/ja/credentials/agentforcespecialist"
+          },
+          {
+            "text": "Trailhead",
+            "link": "https://trailhead.salesforce.com/ja/content/learn/trails/get-ready-for-agentforce"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] Trailheadの公式学習＋実機ハンズオン＋模擬問題の3軸で進めるのが近道 [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "※改定時期やガイド版（Spring '26／2026年秋時点の日本語版ガイド等）で合格ラインや比率の表記に揺れがあるため、出願前に公式受験ガイドで最新値を確認してください。",
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "試験概要・出題内容"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "受験形式・言語：テストセンターまたは監督付きオンライン／日本語・英語・フランス語対応",
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "想定される背景：必須資格はなし。ただしデータ権限やオブジェクト理解など、Salesforce Platformの基本設定と実機操作のイメージがあると解きやすいです（LLMのファインチューニングや高度なコーディングは主眼ではありません）",
+            "snippet_links": [
+              {
+                "text": "Salesforce Platform",
+                "link": "https://www.salesforce.com/jp/platform/"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "snippet": "出題範囲（6領域・現行ガイド基準の目安）：",
+            "list": [
+              {
+                "snippet": "AI エージェント（35%）：推論エンジンの仕組み、標準／カスタムのトピック・アクション設計、エージェント種別やチャネル連携、セキュリティ"
+              },
+              {
+                "snippet": "プロンプトエンジニアリング（20%）：Prompt Builderの使い分け、テンプレート作成・有効化、グラウンディング手法"
+              },
+              {
+                "snippet": "Data 360 の基礎（20%）：非構造化データの取り込み・分割・インデックス化、リトリーバー、検索方式の選択"
+              },
+              {
+                "snippet": "テスト、リリース、メンテナンス（10%）：Testing Centerでの検証、Sandboxから本番へのデプロイ、運用保守"
+              },
+              {
+                "snippet": "ガバナンスとオブザーバビリティ（10%）：統制・監視の仕組み"
+              },
+              {
+                "snippet": "マルチエージェントオーケストレーション（5%）：複数エージェント連携、外部連携の考え方",
+                "reference_indexes": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "合格に向けた勉強法"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "公式ガイドとAgentblazerで土台を作る：最新の試験範囲を確認し、Trailheadの試験準備モジュールやAgentblazer（Champion／Innovator／Legendなど）で用語と全体像を揃えます。古い5領域ベースの教材・解説は現行比率とズレることがあるため注意が必要です。",
+            "snippet_links": [
+              {
+                "text": "Trailhead",
+                "link": "https://trailhead.salesforce.com/content/learn/trails/get-ready-for-agentforce"
+              },
+              {
+                "text": "Agentblazer",
+                "link": "https://www.salesforce.com/jp/agentforce/resources/agentblazer-playbook/"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "snippet": "実機で「作って会話プレビュー」まで触る：トピックや指示、プロンプトテンプレートは文章暗記だけだと迷いやすいです。練習環境で構築し、応答や挙動を確かめておきます。",
+            "reference_indexes": [
+              1
+            ]
+          },
+          {
+            "snippet": "一般AI用語もセットで押さえる：RAG、グラウンディング、リトリーバー、検索方式などの「なぜそれを選ぶか」を整理しておくと応用問題に対応しやすくなります。",
+            "reference_indexes": [
+              2,
+              3
+            ]
+          },
+          {
+            "snippet": "時間配分を意識した問題演習：60問／105分（1問あたり約1分45秒目安）で解き、失点した問題を6領域のどこに紐づくかで復習します。公式の過去問やダンプ教材は規約違反リスクがあるため避け、解説付きのオリジナル問題集を使います。",
+            "reference_indexes": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "詳しい試験範囲の整理や最新案内は Agentforce スペシャリスト試験の勉強方法と出題範囲（Escortia Academy） や 【2026年最新】Agentforceスペシャリスト資格の試験概要（クロスコム） も参考になります。",
+        "snippet_links": [
+          {
+            "text": "Agentforce スペシャリスト試験の勉強方法と出題範囲（Escortia Academy）",
+            "link": "https://www.escortia.net/course/agentforce-specialist-exam/"
+          },
+          {
+            "text": "【2026年最新】Agentforceスペシャリスト資格の試験概要（クロスコム）",
+            "link": "https://cross-com.jp/agentforce-certification/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在の状況に合わせて学習プランを具体化できます。次を教えてください："
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Salesforce経験の有無（Platform管理者レベルか初学か）"
+          },
+          {
+            "snippet": "受験までの期間と週あたりの学習時間"
+          },
+          {
+            "snippet": "苦手そうな領域（Data 360・プロンプト・テスト/運用など）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "【2026年最新】Agentforceスペシャリスト資格の試験概要や ...",
+        "link": "https://cross-com.jp/agentforce-certification/",
+        "snippet": "# 【2026年最新】Agentforceスペシャリスト資格とは？試験の概要と勉強法をまとめて解説 * Agentforceスペシャリスト資格の試験概要4項目 概要①出題範囲は6つのセクション 概要②試験時間は105分で問題数は60問 概要③受験料は登録200ドル・再受験100ドル 概要④合格点は現行ガイドで72% 出題範囲...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzC6jDbO6IetktUm7z_6d2_3VN5wgM0IkI42ZmQVmFKip9OuKIBGy9_mBl9p6ilXuKTfSibldzPxQJQ2bKeEoCj-A0pYPDXqws8XuEqsA"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce スペシャリスト試験の勉強方法と出題範囲",
+        "link": "https://www.escortia.net/course/agentforce-specialist-exam/",
+        "snippet": "# Agentforce スペシャリスト試験の勉強方法と出題範囲 Agentforce スペシャリスト試験の勉強方法と出題範囲｜Escortia Academy｜株式会社エスコーティア ホーム/Escortia Academy（Salesforce認定資格講座）/Salesforce認定 Agentforce スペシャリスト...",
+        "source": "株式会社エスコーティア",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.escortia.net&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSudLQqHQFZOMMKo_RmlE4cQfKyYA0c2hyDqcGtEqyxT7tWoQZ8LDbx5yPlYTTnM3Qu09nqi3yS5vX862ONMQbpd-oCGg"
+      },
+      {
+        "index": 2,
+        "title": "Agentforce スペシャリスト認定資格の完全ガイド｜試験範囲 ...",
+        "link": "https://aurant-technologies.com/blog/agentforce-specialist-certification-guide/",
+        "snippet": "## 試験範囲・出題領域 | 領域 | 主な内容 | | --- | --- | | AIエージェント | エージェントの仕組みと推論エンジンの理解、標準／カスタムのトピックとアクションの選定・設定、エージェントの種類（従業員向け・サービス・セールス等）の使い分け、チャネル連携、セキュリティ（エージェントユーザーの概念） |...",
+        "source": "Aurant Technologies",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://aurant-technologies.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1nckVkvmHs1CTZtz3Sh1yKF8CVPqHJ5VxgqBfIMErK22sTeUdTfE9ILcht00RtITJaTGmwX957IcHj14EX9VOTYCr92g9xSWHKsMl_Pg"
+      },
+      {
+        "index": 3,
+        "title": "Salesforce Agentforceスペシャリスト資格 受験体験記 - Tech Waves",
+        "link": "https://tech-waves.hakuhodody-one.co.jp/entry/salesforce-agentforce-certification-experience",
+        "snippet": "## Agentforceスペシャリスト資格とは Agentforceスペシャリスト資格は、SalesforceのAI機能であるAgentforce の機能と、 Salesforce Platform の設定の両方の知識を証明する資格です。 Agentforceの設定方法や管理方法、AI活用のための基盤となるData Clo...",
+        "source": "株式会社Hakuhodo DY ONE",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://tech-waves.hakuhodody-one.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpEs8lA8nvJjX4ngOJTcEnd4cggRI4qL3sH167PQszlClMdHmkl9J1H0XAZxGn67Mbmup-J2yj1k632AaF4A1N--fTb0SLKNvyXNY8WDA"
+      },
+      {
+        "index": 4,
+        "title": "忙しい社会人でも30hで合格！Agentforceスペシャリスト試験 ...",
+        "link": "https://note.com/brave_panda3063/n/nacdb9e7ae911",
+        "snippet": "## 【本記事はこんな方にオススメです】 Agentforceスペシャリストに短期間で合格したい人 Agentforceスペシャリストの勉強方法に困っている人 Agentforceスペシャリストの模擬問題に何を選べばよいか迷っている人 ## 目次 【本記事はこんな方にオススメです】 1️⃣ 自己紹介 2️⃣. 試験概要 3️...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsjDi8vViwQPB8d1E2s92jTIyyR_qUTkc-Ib2bsyg2ndIy_JQCh1jj0nHIEa4iny7JLqbrjNDbe2OGrnUZfmE4-QQUWXvtrl2vl-6uGu0"
+      },
+      {
+        "index": 5,
+        "title": "Salesforce認定Agentforceスペシャリストの勉強方法",
+        "link": "https://qiita.com/low-code-media/items/0d1df63f58fc19dd226e",
+        "snippet": "## Why not login to Qiita and try out its useful features? * Salesforce認定Agentforceスペシャリストとは？まず試験概要を押さえる 旧AIスペシャリストから名称・内容が刷新された背景 試験の基本スペック：60問・105分・合格点73% 前提条件なし...",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhZQOjSeRVUZMPlfF79GKZ_-grofPV2COTO1a3J_n6jJT61naQsGEgKiaiai5IdecyiuZbivJZzC_UC1mGYxfGVIIhHELhakkZ-7291xU"
+      }
+    ]
+  }
+}

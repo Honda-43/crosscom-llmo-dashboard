@@ -1,0 +1,184 @@
+{
+  "search_metadata": {
+    "id": "6b2e1cc0dff9a3560310e841",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JTsRsV91gRuq5HCVCU1jD7tRF14xWEWcflE7EcpOYfY/6b2e1cc0dff9a3560310e841.json",
+    "markdown_endpoint": "https://serpapi.com/searches/JTsRsV91gRuq5HCVCU1jD7tRF14xWEWcflE7EcpOYfY/6b2e1cc0dff9a3560310e841.md",
+    "created_at": "2026-12-25 07:35:28 UTC",
+    "processed_at": "2026-12-25 07:35:28 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+in+Slack%E3%81%A7%E4%BD%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%9F%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86%E3%82%82%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/JTsRsV91gRuq5HCVCU1jD7tRF14xWEWcflE7EcpOYfY/6b2e1cc0dff9a3560310e841.html",
+    "prettify_html_file": "https://serpapi.com/searches/JTsRsV91gRuq5HCVCU1jD7tRF14xWEWcflE7EcpOYfY/6b2e1cc0dff9a3560310e841.prettify",
+    "total_time_taken": 3.27
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce in Slackで何ができる？導入手順も知りたい",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce in Slack を使うと、 [ハイライトの開始] Salesforce の AI エージェントを Slack 上の「デジタルのチームメイト」として呼び出し、画面を切り替えることなく情報照会や業務アクションを実行できます [ハイライトの終了] 。導入や使い方の詳細は、公式ガイドの Agentforce in Slack を使用する でも確認できます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Salesforce の AI エージェントを Slack 上の「デジタルのチームメイト」として呼び出し、画面を切り替えることなく情報照会や業務アクションを実行できます [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Agentforce in Slack でできること"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Slack 上での情報取得とチャット連携：「エージェント」タブからエージェントを選んで直接チャットしたり、チャンネルに招待して会話したりできます。"
+        },
+        {
+          "snippet": "業務アクションの実行： 営業支援や社内問い合わせ対応など、業務に応じたアクションを Slack 内で完結させられます。"
+        },
+        {
+          "snippet": "プロンプトの共有： よく使うプロンプトをチーム内で共有し、メンバー全員が同じようにエージェントから必要な情報を引き出せます。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "導入手順"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "導入は「事前準備・エージェント側の接続設定」と「Slack 管理者による承認・インストール」の2段階で行います。"
+    },
+    {
+      "type": "heading",
+      "snippet": "1. Salesforce 側で接続要求を設定する"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Salesforce の Agentforce Builder などで、Slack との接続要求を設定します。"
+        },
+        {
+          "snippet": "Slack の全プランにおいて、Salesforce Agentforce ライセンスの取得とメンバーへの割り当てが必要です。",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. Slack 管理者ダッシュボードから承認・インストールする"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "※Slack 側のオーナー／管理者権限と、Salesforce システム管理者ロールの両方が必要です。",
+      "reference_indexes": [
+        3
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Slack の「ホーム」タブから、Org 名をクリックしてドロップダウンメニューを開きます。"
+        },
+        {
+          "snippet": "「ツールと設定」＞「オーガナイゼーションの設定」を選び、Slack 管理者ダッシュボードを開きます。"
+        },
+        {
+          "snippet": "Salesforce 側から送られた接続要求を確認し、承認してエージェントをインストールします。",
+          "reference_indexes": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. メンバーが利用を開始する"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "デスクトップのサイドバーにある「ツール」（または「その他」）＞「エージェント」から、インストール済みエージェントを選択してメッセージを送信します。"
+        },
+        {
+          "snippet": "チャンネルに追加して、他のメンバーと一緒にやり取りすることもできます。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "具体的な設定や運用に合わせて調整するために、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "想定している 主な用途（営業支援、社内 IT サポート、商品管理など）"
+        },
+        {
+          "snippet": "現在の 管理権限やライセンス状況（管理者として設定中か、一般ユーザーとして利用予定か）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Agentforce in Slack を使用する",
+      "link": "https://slack.com/intl/ja-jp/help/articles/36218786859667-Agentforce-in-Slack-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+      "snippet": "Agentforce in Slack を使用する. 誰がこの機能を利用できますか? Agentforce エージェントと連携できます。 Agentforce エージェントから適切な情報を取得できるようにします。",
+      "source": "Slack",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX8PGdpQzKo42wgT7sf7OLvACIUnc9_xwrCr7ZMNY9-95NHNmIKlFV2d98_zpp3muakM4k88YlGB4QOpouwefUMUuiQKiisLJkvy1S"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce in Slack で、スマートに営業活動の成果をアップ",
+      "link": "https://slack.com/intl/ja-jp/blog/transformation/sales-agent-slack-productivity",
+      "snippet": "Slack 環境で利用できることで、システムを切り替えたり、新しいアプリを開いたりする必要がなくなります。Agentforce はデジタルのチームメイトとして、チャンネルで情報を提供し、アクションを実行してくれます",
+      "source": "Slack",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwxPyQmfUF9gmfzs9ShNj_F8WXiXTPSH8JH1pP53BVz1t9-7NFr-2hKmVpVC8kSypCCtSOeL77puUOXKKSTrDK9GQ"
+    },
+    {
+      "index": 2,
+      "title": "Agentforce in Slack による回答の迅速化で、Salesforce は IT ...",
+      "link": "https://slack.com/intl/ja-jp/blog/productivity/techforce-agent-ai-it-support-slack",
+      "snippet": "Techforce エージェントは Service Cloud 上で実行され、Slack の「Bring Your Own Channel」機能を使用します。",
+      "source": "Slack",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://slack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg9pP_gwj-kkf-5mZuyWB92HUaisyFgcLAEbswAdyw6c9CWMnplYlxUpHWD8B-i4Y9EZKEqutegY_tPKuNQQqI-4_U1VY1cJD9xzh3"
+    },
+    {
+      "index": 3,
+      "title": "エージェントを Slack にリリースする - Trailhead - Salesforce",
+      "link": "https://trailhead.salesforce.com/ja/content/learn/modules/agentforce-configuration-for-slack-deployment/deploy-an-agent-in-slack",
+      "snippet": "Agentforce Builder から接続要求を設定すると、要求が Slack OrG に表示されます。 エージェントを Slack にリリースすることができます。",
+      "source": "Trailhead",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA5v3Utde4eX_KKBvosgXy1y75z-mniGKmjIOx2cvErb6P4uAFVRxql5poirYrAfsCfa8OjkkCBNO3gttf1w07WoU"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce in Slack を使うと、 \\[ハイライトの開始\\] Salesforce の AI エージェントを Slack 上の「デジタルのチームメイト」として呼び出し、画面を切り替えることなく情報照会や業務アクションを実行できます \\[ハイライトの終了\\] 。導入や使い方の詳細は、公式ガイドの Agentforce in Slack を使用する でも確認できます。 [0] [1]\n\n### Agentforce in Slack でできること\n\n- Slack 上での情報取得とチャット連携：「エージェント」タブからエージェントを選んで直接チャットしたり、チャンネルに招待して会話したりできます。\n- 業務アクションの実行： 営業支援や社内問い合わせ対応など、業務に応じたアクションを Slack 内で完結させられます。\n- プロンプトの共有： よく使うプロンプトをチーム内で共有し、メンバー全員が同じようにエージェントから必要な情報を引き出せます。 [0] [1] [2]\n\n### 導入手順\n\n導入は「事前準備・エージェント側の接続設定」と「Slack 管理者による承認・インストール」の2段階で行います。\n\n### 1. Salesforce 側で接続要求を設定する\n\n- Salesforce の Agentforce Builder などで、Slack との接続要求を設定します。\n- Slack の全プランにおいて、Salesforce Agentforce ライセンスの取得とメンバーへの割り当てが必要です。 [0] [3]\n\n### 2. Slack 管理者ダッシュボードから承認・インストールする\n\n※Slack 側のオーナー／管理者権限と、Salesforce システム管理者ロールの両方が必要です。 [3]\n\n- Slack の「ホーム」タブから、Org 名をクリックしてドロップダウンメニューを開きます。\n- 「ツールと設定」＞「オーガナイゼーションの設定」を選び、Slack 管理者ダッシュボードを開きます。\n- Salesforce 側から送られた接続要求を確認し、承認してエージェントをインストールします。 [3]\n\n### 3. メンバーが利用を開始する\n\n- デスクトップのサイドバーにある「ツール」（または「その他」）＞「エージェント」から、インストール済みエージェントを選択してメッセージを送信します。\n- チャンネルに追加して、他のメンバーと一緒にやり取りすることもできます。 [0]\n\n具体的な設定や運用に合わせて調整するために、次の点を教えてください。\n\n- 想定している 主な用途（営業支援、社内 IT サポート、商品管理など）\n- 現在の 管理権限やライセンス状況（管理者として設定中か、一般ユーザーとして利用予定か）\n\n\n### References\n\n[0] [Agentforce in Slack を使用する](https://slack.com/intl/ja-jp/help/articles/36218786859667-Agentforce-in-Slack-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B) — Agentforce in Slack を使用する. 誰がこの機能を利用できますか? Agentforce エージェントと連携できます。 Agentforce エージェントから適切な情報を取得できるようにします。\n\n[1] [Agentforce in Slack で、スマートに営業活動の成果をアップ](https://slack.com/intl/ja-jp/blog/transformation/sales-agent-slack-productivity) — Slack 環境で利用できることで、システムを切り替えたり、新しいアプリを開いたりする必要がなくなります。Agentforce はデジタルのチームメイトとして、チャンネルで情報を提供し、アクションを実行してくれます\n\n[2] [Agentforce in Slack による回答の迅速化で、Salesforce は IT ...](https://slack.com/intl/ja-jp/blog/productivity/techforce-agent-ai-it-support-slack) — Techforce エージェントは Service Cloud 上で実行され、Slack の「Bring Your Own Channel」機能を使用します。\n\n[3] [エージェントを Slack にリリースする \\- Trailhead \\- Salesforce](https://trailhead.salesforce.com/ja/content/learn/modules/agentforce-configuration-for-slack-deployment/deploy-an-agent-in-slack) — Agentforce Builder から接続要求を設定すると、要求が Slack OrG に表示されます。 エージェントを Slack にリリースすることができます。\n"
+}

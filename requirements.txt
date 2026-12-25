@@ -16,6 +16,7 @@ PyYAML>=6.0.2
 requests==2.34.2  # 観測に使う(引用URLの転送先の解決)。版を固定
 tenacity>=9.0.0
 tzdata>=2024.1  # IANA tz database for zoneinfo (Asia/Tokyo) on all platforms
+python-dotenv>=1.0.0  # 手元の .env から SERPAPI_API_KEY を読む(Gemini のキーの読み方は変えない)
 
 # tests
 pytest>=8.3.0

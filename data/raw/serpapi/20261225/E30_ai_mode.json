@@ -1,0 +1,189 @@
+{
+  "search_metadata": {
+    "id": "6b2e1e62074be26d7117603c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DKPW6zuwLCuZDMSDNZaMQjer53cAVnQqSfyABfMsgcU/6b2e1e62074be26d7117603c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DKPW6zuwLCuZDMSDNZaMQjer53cAVnQqSfyABfMsgcU/6b2e1e62074be26d7117603c.md",
+    "created_at": "2026-12-25 07:42:26 UTC",
+    "processed_at": "2026-12-25 07:42:26 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Einstein+Trust+Layer%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A8%E4%BA%BA%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%81%B9%E3%81%8D%E5%A0%B4%E9%9D%A2%E3%81%AF%E3%81%A9%E3%81%86%E5%88%86%E3%81%91%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/DKPW6zuwLCuZDMSDNZaMQjer53cAVnQqSfyABfMsgcU/6b2e1e62074be26d7117603c.html",
+    "prettify_html_file": "https://serpapi.com/searches/DKPW6zuwLCuZDMSDNZaMQjer53cAVnQqSfyABfMsgcU/6b2e1e62074be26d7117603c.prettify",
+    "total_time_taken": 3.53
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Einstein Trust Layerとは？AIに任せる範囲と人が承認すべき場面はどう分ける？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Einstein Trust Layerは、 [ハイライトの開始] Salesforceの生成AI・エージェント基盤を企業向けに安全に動かすためのセキュリティ・ガバナンス層（ガードレールの集合） [ハイライトの終了] です。機密データの保護や応答の安全性チェック、監査ログの記録などを仕組みとして組み込み、外部LLM利用時のリスクを抑えます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Salesforceの生成AI・エージェント基盤を企業向けに安全に動かすためのセキュリティ・ガバナンス層（ガードレールの集合） [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "主な役割・仕組み"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "データ保護・マスキング：個人情報や機密情報をLLMへ渡す前に伏せ、外部流出を防ぐ設計。"
+        },
+        {
+          "snippet": "安全性・品質ガードレール：有害表現や不適切な出力の検知・抑制（毒性スコア等の制御）。"
+        },
+        {
+          "snippet": "監査と追跡：プロンプトや応答・フィードバックの履歴を保存し、コンプライアンス検証や改善に活用。",
+          "reference_indexes": [
+            0,
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "詳細はSalesforce 信頼できるAI：基本原則やSalesforce Help（監査履歴による Einstein Trust Layer 機能の追跡）、Agentforce Developer Guide（Trust Layer）で確認できます。",
+      "reference_indexes": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "AIに任せる範囲と人が承認すべき場面の分け方"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Trust Layerは「技術的な漏洩・暴走」を減らしてくれますが、業務上の責任・例外判断・対外影響までは肩代わりしません。実務では「可逆性（やり直せるか）」「対外性」「金額・法務リスク」で線引きするのがおすすめです。"
+    },
+    {
+      "type": "heading",
+      "snippet": "AIに任せてよい範囲（自動処理・下書き）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "情報整理・要約：商談メモの要約、問い合わせ履歴の分類、ナレッジ検索のたたき台。"
+        },
+        {
+          "snippet": "社内向けの下書き：返信案の作成、定型レポートのドラフト、タグ付け・ルーティング案。"
+        },
+        {
+          "snippet": "低リスクの定型更新：監査ログで追跡でき、誤りがあってもすぐ差し戻せる内部フィールド補完。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "人が承認すべき場面（Human-in-the-Loop）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対外コミュニケーション：顧客への見積提示、クレーム回答、契約・法務に関わる文面。"
+        },
+        {
+          "snippet": "金銭・権限・データ破壊を伴う操作：値引き承認、返金・請求処理、権限変更、レコード削除や一括更新。"
+        },
+        {
+          "snippet": "グレーゾーン・高影響の判断：ポリシー例外、炎上リスクがあるトピック、マスキングや出力スコアで警告が出たケース。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "運用のコツ"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "最初は「提案のみ」から始める：いきなり自動送信・自動実行せず、承認キュー経由で精度と誤検知率を測る。"
+        },
+        {
+          "snippet": "権限と監査をセットで見る：Salesforce側のロール・項目レベル権限を緩めたままAIに参照させない。"
+        },
+        {
+          "snippet": "承認基準を数値化する：金額上限や対象セグメントを決め、閾値超えは必ず人へエスカレーションする。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "運用の設計をさらに具体化するために、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "対象業務（営業メール作成、カスタマーサポート返信、社内ナレッジ検索など）"
+        },
+        {
+          "snippet": "外部送信の有無（自動送信ありか、下書き保存のみか）"
+        },
+        {
+          "snippet": "規制・業界要件（金融、医療、個人情報保護の厳格さなど）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "これらに合わせて、承認フローのたたき台とチェック項目を作成します。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "信頼できるAI：基本原則 | セールスフォース・ジャパン - Salesforce",
+      "link": "https://www.salesforce.com/jp/artificial-intelligence/trusted-ai/",
+      "snippet": "生成AIに関連するリスクについて先を見越して軽減するように設計されています。具体的には、AIが生成する結果の安全性と精度を向上させながら、データのプライバシーとセキュリティを保護します。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu0cE6_RYpkR3c6HMvQRmRpafPm58UQmwAX5Sy9NNEupAmn2wlK7hLmFfEDjUNUhMgUSS5HlwWH_5JPLAHhCsf6uqfUXGATR2a5UVN"
+    },
+    {
+      "index": 1,
+      "title": "監査履歴による Einstein Trust Layer 機能の追跡 - Salesforce Help",
+      "link": "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_audit_trail_intro.htm&language=ja&release=248&type=5",
+      "snippet": "企業の機密データを外部の LLM へ漏洩しないようにどのように保護しているかを確認できます。また、生成された応答の安全性を検証するためにも使用できます。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 2,
+      "title": "Salesforce Einsteinとは？予測AI・生成AIの主要機能とAgentforceと ...",
+      "link": "https://unisrv.jp/knowledge/article/salesforce-einstein.php",
+      "snippet": "Salesforceが提供するAI機能は、3つの層で捉えると整理しやすくなります。最上位が、目標を与えると自律的に業務を実行する「Agentforce」。 生成の機能とそれを安全に動かす基盤を担う「Einstein」。",
+      "source": "ユニファイド・サービス株式会社",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://unisrv.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLiBQEL_wVBgkxxl8d5Nl3t6MD-Mpx3UwgfXEdCbW_MnKTqmnXF9nBxb5h3Tnquv--POwuKtmEe1DSyoEt4K5jfXurXDQdgxmVx97L"
+    },
+    {
+      "index": 3,
+      "title": "Trust Layer | Get Started | Agentforce Developer Guide",
+      "link": "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html",
+      "snippet": "Review our Einstein Trust Layer documentation in Salesforce Help. Understand Toxicity Confidence Scoring with the Models API. Understand Data Masking with the Mode...",
+      "source": "Salesforce Developers",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://developer.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST6AjRtiC5ARP4b076_fHx-P5gIDEo9elxyTBigxptFPsqXzsG6KmdoYqymkelQq615sN0fC88nFEWkrOdwdOnFZ0BIfC5TRpDKPXI"
+    }
+  ],
+  "reconstructed_markdown": "Einstein Trust Layerは、 \\[ハイライトの開始\\] Salesforceの生成AI・エージェント基盤を企業向けに安全に動かすためのセキュリティ・ガバナンス層（ガードレールの集合） \\[ハイライトの終了\\] です。機密データの保護や応答の安全性チェック、監査ログの記録などを仕組みとして組み込み、外部LLM利用時のリスクを抑えます。 [0] [1] [2]\n\n### 主な役割・仕組み\n\n- データ保護・マスキング：個人情報や機密情報をLLMへ渡す前に伏せ、外部流出を防ぐ設計。\n- 安全性・品質ガードレール：有害表現や不適切な出力の検知・抑制（毒性スコア等の制御）。\n- 監査と追跡：プロンプトや応答・フィードバックの履歴を保存し、コンプライアンス検証や改善に活用。 [0] [1] [3]\n\n詳細はSalesforce 信頼できるAI：基本原則やSalesforce Help（監査履歴による Einstein Trust Layer 機能の追跡）、Agentforce Developer Guide（Trust Layer）で確認できます。 [0] [1] [3]\n\n### AIに任せる範囲と人が承認すべき場面の分け方\n\nTrust Layerは「技術的な漏洩・暴走」を減らしてくれますが、業務上の責任・例外判断・対外影響までは肩代わりしません。実務では「可逆性（やり直せるか）」「対外性」「金額・法務リスク」で線引きするのがおすすめです。\n\n### AIに任せてよい範囲（自動処理・下書き）\n\n- 情報整理・要約：商談メモの要約、問い合わせ履歴の分類、ナレッジ検索のたたき台。\n- 社内向けの下書き：返信案の作成、定型レポートのドラフト、タグ付け・ルーティング案。\n- 低リスクの定型更新：監査ログで追跡でき、誤りがあってもすぐ差し戻せる内部フィールド補完。\n\n### 人が承認すべき場面（Human\\-in\\-the\\-Loop）\n\n- 対外コミュニケーション：顧客への見積提示、クレーム回答、契約・法務に関わる文面。\n- 金銭・権限・データ破壊を伴う操作：値引き承認、返金・請求処理、権限変更、レコード削除や一括更新。\n- グレーゾーン・高影響の判断：ポリシー例外、炎上リスクがあるトピック、マスキングや出力スコアで警告が出たケース。\n\n### 運用のコツ\n\n- 最初は「提案のみ」から始める：いきなり自動送信・自動実行せず、承認キュー経由で精度と誤検知率を測る。\n- 権限と監査をセットで見る：Salesforce側のロール・項目レベル権限を緩めたままAIに参照させない。\n- 承認基準を数値化する：金額上限や対象セグメントを決め、閾値超えは必ず人へエスカレーションする。\n\n運用の設計をさらに具体化するために、次の点を教えてください。\n\n- 対象業務（営業メール作成、カスタマーサポート返信、社内ナレッジ検索など）\n- 外部送信の有無（自動送信ありか、下書き保存のみか）\n- 規制・業界要件（金融、医療、個人情報保護の厳格さなど）\n\nこれらに合わせて、承認フローのたたき台とチェック項目を作成します。\n\n\n### References\n\n[0] [信頼できるAI：基本原則 \\| セールスフォース・ジャパン \\- Salesforce](https://www.salesforce.com/jp/artificial-intelligence/trusted-ai/) — 生成AIに関連するリスクについて先を見越して軽減するように設計されています。具体的には、AIが生成する結果の安全性と精度を向上させながら、データのプライバシーとセキュリティを保護します。\n\n[1] [監査履歴による Einstein Trust Layer 機能の追跡 \\- Salesforce Help](https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_audit_trail_intro.htm&language=ja&release=248&type=5) — 企業の機密データを外部の LLM へ漏洩しないようにどのように保護しているかを確認できます。また、生成された応答の安全性を検証するためにも使用できます。\n\n[2] [Salesforce Einsteinとは？予測AI・生成AIの主要機能とAgentforceと ...](https://unisrv.jp/knowledge/article/salesforce-einstein.php) — Salesforceが提供するAI機能は、3つの層で捉えると整理しやすくなります。最上位が、目標を与えると自律的に業務を実行する「Agentforce」。 生成の機能とそれを安全に動かす基盤を担う「Einstein」。\n\n[3] [Trust Layer \\| Get Started \\| Agentforce Developer Guide](https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html) — Review our Einstein Trust Layer documentation in Salesforce Help. Understand Toxicity Confidence Scoring with the Models API. Understand Data Masking with the Mode...\n"
+}

@@ -1,0 +1,231 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f349d99f41068bb59bc",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/OHvEkv1dyx0NMoc_ZX9esBtk45kPHxXJovD3LE9jrHo/6b2e1f349d99f41068bb59bc.json",
+    "markdown_endpoint": "https://serpapi.com/searches/OHvEkv1dyx0NMoc_ZX9esBtk45kPHxXJovD3LE9jrHo/6b2e1f349d99f41068bb59bc.md",
+    "created_at": "2026-12-25 07:45:56 UTC",
+    "processed_at": "2026-12-25 07:45:56 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&hl=ja&gl=jp&sourceid=chrome&yv=3&cs=0&ei=Mx8ua9u_G8W5kvQP7daKwQY&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%AE%E3%82%B5%E3%83%96%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E5%8D%98%E4%BD%8D%E3%81%A7%E5%88%86%E3%81%91%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%EF%BC%9F%E6%8C%87%E7%A4%BA%E6%96%87%E3%81%AE%E6%9B%B8%E3%81%8D%E5%88%86%E3%81%91%E6%96%B9%E3%82%82&mlro=0a7Yug5KhIAXNCd1XWD5mDKJxSsPsYrBMWXBSJDiqGY-sLuMzh1TYqX2xVx6dYsTMEfaDDBxVtJHamzuZf8zq7Cs_aOQKObvb-Q6Csf-KWUYy2FGXt3nPdCvl8oDdiNBqxoOW_tUNSHDYyM-Wg2DbwaAlXS8KmjMhzd2BQ97yxF2a7s&mlros=-YKraH4XnMQ&mrc=CAA4gANQAWABaABwAZgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwibpduciO6YAxXFnIQIHW2rImgQ54gQ&vet=10ahUKEwibpduciO6YAxXFnIQIHW2rImgQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/OHvEkv1dyx0NMoc_ZX9esBtk45kPHxXJovD3LE9jrHo/6b2e1f349d99f41068bb59bc.html",
+    "total_time_taken": 10.86
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "S0jxPnicjVLNcpswGDz0QXpCvcQ_YGyEZ5iOZOw4JrZDnQTIhZERBhKwbIRt8LHP0lMfpg_Qp6nswjQzufQgaWf3-3b1afT9R5ps335_SuOi2PFhp3M6ndoRY1EatgOWdQivtkFnw1KeB_FXzg55EBpBnLMsbLM1iFPjlYBI7DvwV0xoLYPqaPRAwI0uCBNjXsID0Q_-LXT6b0f7QaPEOtkeuPob_iYrhhmh6Y2f0CFWZkVFb3xBsGFIwd5AUbgtNkzYS-OeBGUJja9AkXD_CnqSPqgZBGsGj5oa2EhaI_VqAGFjOGmAXgM4aID6julL0JR00aVK2Lzguku7SvBfly7XoXBUM7j7wVCAyeWeukgfXCqh8NEkJMzRhRFDQe3dyILBzTjyNf1j6LUL6026ArI0Z0aXaN4h6lvxHXIXIyq7jtnPTGtWrvgD93I8d1y8mpnJ_tZr8fvD_BzLj97eVcrnckA9_jgfb4hp4vK5mE1Jdj68bOB5r424T5a2tVwf1y17MOKbluU8eZUyuXWL3vaBjo4pZCZNFnhfsqXjF0-L1dT0qnnLiRRzfSIodVfQyl7n8Zkq2Na1qpwoROPXS3Oj5Vk5marudm6DLA-MEUJqhBY2chAmCJ_QS4SRhfC3vTjvEUZrhpE99ZBtRmIxZCPAA-KH_GioG1WBRKUq1KAMgx7IoqLaGaoK-DY3ZBCQIoxYXhk8JOKvt-SuDI4hFS8XP1njU7Le0UOQLAceKt3J9s6-mzpKfpdFdl-NbFFZGPJ_lbbbyc8gD0Ua9Unx6639-csfpb0Ivw"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceのサブエージェント（旧トピック）は、 [ハイライトの開始] 「ユーザーの意図（目的）× 必要なアクションのまとまり（ジョブ単位）」 [ハイライトの終了] で分割するのが基本です。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] 「ユーザーの意図（目的）× 必要なアクションのまとまり（ジョブ単位）」 [ハイライトの終了]"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "1つのサブエージェントに多くの役割を詰め込むと、指示文が肥大化して推論の精度が落ち、応答遅延の原因にもなります。以下の基準と書き分けのコツを押さえると、安定して動く設計になります。"
+      },
+      {
+        "type": "heading",
+        "snippet": "サブエージェントを分ける3つの基準"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "サブエージェントは「業務の部署」ではなく、「1回の会話で完結する具体的な目的（ジョブ）」を軸に切り出します。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "目的の独立性（単一のイシューか）\n「返品と交換」のように2つの異なるゴールを1つにまとめず、「返品手続き」と「交換手続き」に分けます。逆に「アカウントの問題」のように抽象度が高すぎる粒度も、ルーティングが迷うため避けます。"
+          },
+          {
+            "snippet": "使うアクション（ツール）と権限の境界\n参照するSalesforceオブジェクトや実行するFlow・Apexが異なる場合は分割します。これにより、不要なツールをLLMに選ばせるリスクや誤操作を防げます（1サブエージェントあたりのアクション数は最大10〜15個以内が目安です）。"
+          },
+          {
+            "snippet": "判断基準・応答トーンの違い\n厳格な本人確認や規定チェックが必要な処理と、ナレッジ検索ベースで柔軟に答えるFAQ対応では、求められる推論の厳密さやモデル選択が異なるため別々にします。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "分割の目安\n1つのエージェントにつきサブエージェントは10〜15個までに抑えるのが推奨されています。これを超える場合は、親エージェント自体を役割別（例：営業支援用とカスタマーサポート用）に分離することを検討してください。"
+      },
+      {
+        "type": "heading",
+        "snippet": "指示文（Instructions）の書き分け方"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceでは、ルーティングから実行まで複数の階層にテキストを設定します。それぞれの「役割」と「読み込まれるタイミング」を意識して書き分けるのがポイントです。",
+        "snippet_links": [
+          {
+            "text": "Agentforce",
+            "link": "https://www.salesforce.com/jp/agentforce/"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "設定箇所",
+            "誰が・いつ読むか",
+            "書くべき内容と書き方のコツ"
+          ],
+          [
+            "1. サブエージェントの説明(Classification Description)",
+            "ルーター（推論エンジン）が、どのサブエージェントに振り分けるか決める時に読む",
+            "「いつこのサブエージェントを選ぶか」のトリガー条件を端的に書きます。例：「ユーザーが注文の配送状況の確認、または配送先の変更を求めた場合に使用します。」"
+          ],
+          [
+            "2. 範囲(Scope)",
+            "サブエージェント自身が、自分の担当領域を把握するために読む",
+            "「何をして、何をしないか」の境界線を定義します。例：「注文データの照会と住所変更のみを担当します。キャンセルや返金には対応しません。」"
+          ],
+          [
+            "3. 指示文(Instructions)",
+            "サブエージェント自身が、具体的な手順を実行する時に読む",
+            "アクションの実行順序・分岐条件・ビジネス用語の定義を書きます。例：「最初に『顧客検証』アクションで本人確認を行い、次に『注文検索』を実行してください。」"
+          ],
+          [
+            "4. アクションの説明",
+            "サブエージェント自身が、どのツールを呼ぶか選ぶ時に読む",
+            "そのツール単体の入出力と用途を書きます。特定のツールに閉じたルールはサブエージェントの指示ではなくこちらに書きます。"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "設定箇所"
+            },
+            {
+              "snippet": "誰が・いつ読むか"
+            },
+            {
+              "snippet": "書くべき内容と書き方のコツ"
+            }
+          ],
+          [
+            {
+              "snippet": "1. サブエージェントの説明(Classification Description)"
+            },
+            {
+              "snippet": "ルーター（推論エンジン）が、どのサブエージェントに振り分けるか決める時に読む"
+            },
+            {
+              "snippet": "「いつこのサブエージェントを選ぶか」のトリガー条件を端的に書きます。例：「ユーザーが注文の配送状況の確認、または配送先の変更を求めた場合に使用します。」"
+            }
+          ],
+          [
+            {
+              "snippet": "2. 範囲(Scope)"
+            },
+            {
+              "snippet": "サブエージェント自身が、自分の担当領域を把握するために読む"
+            },
+            {
+              "snippet": "「何をして、何をしないか」の境界線を定義します。例：「注文データの照会と住所変更のみを担当します。キャンセルや返金には対応しません。」"
+            }
+          ],
+          [
+            {
+              "snippet": "3. 指示文(Instructions)"
+            },
+            {
+              "snippet": "サブエージェント自身が、具体的な手順を実行する時に読む"
+            },
+            {
+              "snippet": "アクションの実行順序・分岐条件・ビジネス用語の定義を書きます。例：「最初に『顧客検証』アクションで本人確認を行い、次に『注文検索』を実行してください。」"
+            }
+          ],
+          [
+            {
+              "snippet": "4. アクションの説明"
+            },
+            {
+              "snippet": "サブエージェント自身が、どのツールを呼ぶか選ぶ時に読む"
+            },
+            {
+              "snippet": "そのツール単体の入出力と用途を書きます。特定のツールに閉じたルールはサブエージェントの指示ではなくこちらに書きます。"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "設定箇所": "1. サブエージェントの説明(Classification Description)",
+            "誰が_いつ読むか": "ルーター（推論エンジン）が、どのサブエージェントに振り分けるか決める時に読む",
+            "書くべき内容と書き方のコツ": "「いつこのサブエージェントを選ぶか」のトリガー条件を端的に書きます。例：「ユーザーが注文の配送状況の確認、または配送先の変更を求めた場合に使用します。」"
+          },
+          {
+            "設定箇所": "2. 範囲(Scope)",
+            "誰が_いつ読むか": "サブエージェント自身が、自分の担当領域を把握するために読む",
+            "書くべき内容と書き方のコツ": "「何をして、何をしないか」の境界線を定義します。例：「注文データの照会と住所変更のみを担当します。キャンセルや返金には対応しません。」"
+          },
+          {
+            "設定箇所": "3. 指示文(Instructions)",
+            "誰が_いつ読むか": "サブエージェント自身が、具体的な手順を実行する時に読む",
+            "書くべき内容と書き方のコツ": "アクションの実行順序・分岐条件・ビジネス用語の定義を書きます。例：「最初に『顧客検証』アクションで本人確認を行い、次に『注文検索』を実行してください。」"
+          },
+          {
+            "設定箇所": "4. アクションの説明",
+            "誰が_いつ読むか": "サブエージェント自身が、どのツールを呼ぶか選ぶ時に読む",
+            "書くべき内容と書き方のコツ": "そのツール単体の入出力と用途を書きます。特定のツールに閉じたルールはサブエージェントの指示ではなくこちらに書きます。"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "指示文をスッキリ保つための実践ルール"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "指示文が長くなるほどAIの指示無視やハルシネーションが起きやすくなります。以下の点に注意して記述してください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "確定的なルールはFlowやApexに逃がす\n「購入から30日以内なら返金可」といった絶対に変えてはいけないビジネスロジックは、プロンプトに書かず、アクション側のFlowの条件分岐に組み込みます。"
+          },
+          {
+            "snippet": "手順は明示的な順序語で書く\n画面上の指示リストの並び順通りには実行されないため、1つの指示ブロック内に「最初に〇〇し、次に△△してください」と順序を明記します。"
+          },
+          {
+            "snippet": "スコープ外（範囲外）の振る舞いを決めておく\n担当外の質問が来たときに無理に答えさせないよう、「スコープ外の要望を受けた場合は、自分で回答せず適切な担当者（または別サブエージェント）へ引き継ぐこと」と明記します。"
+          },
+          {
+            "snippet": "強い否定や命令の乱用を避ける\n「絶対に〜するな」「必ず〜しろ」を多用すると、AIが条件を満たそうとしてループに陥ることがあります。原則として英語での記述が公式推奨ですが、日本語で書く場合も簡潔な肯定文をベースにします。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "現在設計中のエージェントについて、もしよろしければ以下を教えてください。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "想定している業務領域（カスタマーサポート、社内ヘルプデスク、商談支援など）"
+          },
+          {
+            "snippet": "現在迷っている具体的な処理内容"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的なサブエージェントの分割案と、指示文のサンプルを作成できます。"
+      }
+    ]
+  }
+}

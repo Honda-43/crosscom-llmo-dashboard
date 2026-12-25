@@ -1,0 +1,115 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ed4b77a0ac06f010c21",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ifk59D3uLUqhNXYhHWk6RgTwYtF8Wx1H0_k2JX5nDH0/6b2e1ed4b77a0ac06f010c21.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ifk59D3uLUqhNXYhHWk6RgTwYtF8Wx1H0_k2JX5nDH0/6b2e1ed4b77a0ac06f010c21.md",
+    "created_at": "2026-12-25 07:44:20 UTC",
+    "processed_at": "2026-12-25 07:44:20 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=CRM%E3%81%A7%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E5%81%9C%E6%BB%9E%E5%95%86%E8%AB%87%E3%82%92%E8%87%AA%E5%8B%95%E3%81%A7%E6%A4%9C%E7%9F%A5%E3%81%97%E3%81%A6%E5%96%B6%E6%A5%AD%E3%81%AB%E7%9F%A5%E3%82%89%E3%81%9B%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF%E3%81%AF%E4%BD%9C%E3%82%8C%E3%82%8B%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/ifk59D3uLUqhNXYhHWk6RgTwYtF8Wx1H0_k2JX5nDH0/6b2e1ed4b77a0ac06f010c21.html",
+    "prettify_html_file": "https://serpapi.com/searches/ifk59D3uLUqhNXYhHWk6RgTwYtF8Wx1H0_k2JX5nDH0/6b2e1ed4b77a0ac06f010c21.prettify",
+    "total_time_taken": 6.85
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "CRMでパイプラインの停滞商談を自動で検知して営業に知らせる仕組みは作れる？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "[ハイライトの開始] 作れます [ハイライトの終了] 。HubSpot、Salesforce、Pipedriveなどの主要CRMでは、標準のワークフロー／自動化機能とチャット連携（SlackやTeams）を組み合わせるだけで、停滞商談の検知と通知を実装できます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 作れます [ハイライトの終了]"
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "よくある実装パターン"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "CRM標準機能＋チャット通知",
+          "list": [
+            {
+              "snippet": "「最終更新日からX日経過」「現フェーズ滞在がY日超」「クローズ日が近いのに未更新」などを条件に自動実行し、担当者やマネージャーへSlack／Teams通知を送る。"
+            }
+          ]
+        },
+        {
+          "snippet": "CRMのレポート／ダッシュボード＋定期ダイジェスト",
+          "list": [
+            {
+              "snippet": "リアルタイム通知だと鳴りすぎる場合、週次・月次で「要フォロー商談一覧」を自動送信する。"
+            }
+          ]
+        },
+        {
+          "snippet": "iPaaS／API連携（Zapier・Make・Power Automateなど）",
+          "list": [
+            {
+              "snippet": "複数ツール（メール・カレンダー・議事録・CRM）の活動履歴をまとめて判定したい場合や、独自ルールでスコアリングしたい場合に使う。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "検知ルールの設計ポイント"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "判定軸を分ける：全体経過日数だけでなく、「フェーズごとの平均滞留日数」を基準にすると商談サイズの違いを吸収しやすい。"
+        },
+        {
+          "snippet": "除外条件を入れる：クローズ済み（受注・失注）や、次回ミーティングが確定している商談を外してノイズを減らす。"
+        },
+        {
+          "snippet": "通知先を段階化する：初回は担当者へDM、さらに長引いたら上長やチャネルへエスカレーションする。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "運用でコケやすい落とし穴"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "形だけの更新で検知がすり抜ける：メモを1行足しただけで「更新あり」とみなされる設計だと、実態が止まっていても通知されない。"
+        },
+        {
+          "snippet": "通知疲れ：条件が緩すぎるとアラートが無視されるため、最初は対象を絞って運用しながら閾値を調整するのが無難。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "現在お使いのCRMやチャットツールを教えていただければ、具体的な設定手順や自動化構成に落とし込めます。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "使用中の CRM（例：HubSpot、Salesforce、Pipedriveなど）"
+        },
+        {
+          "snippet": "通知先（Slack、Teams、メールなど）"
+        },
+        {
+          "snippet": "想定している 停滞の基準（日数やフェーズ）"
+        }
+      ]
+    }
+  ],
+  "reconstructed_markdown": "\\[ハイライトの開始\\] 作れます \\[ハイライトの終了\\] 。HubSpot、Salesforce、Pipedriveなどの主要CRMでは、標準のワークフロー／自動化機能とチャット連携（SlackやTeams）を組み合わせるだけで、停滞商談の検知と通知を実装できます。\n\n### よくある実装パターン\n\n- CRM標準機能＋チャット通知\n  - 「最終更新日からX日経過」「現フェーズ滞在がY日超」「クローズ日が近いのに未更新」などを条件に自動実行し、担当者やマネージャーへSlack／Teams通知を送る。\n- CRMのレポート／ダッシュボード＋定期ダイジェスト\n  - リアルタイム通知だと鳴りすぎる場合、週次・月次で「要フォロー商談一覧」を自動送信する。\n- iPaaS／API連携（Zapier・Make・Power Automateなど）\n  - 複数ツール（メール・カレンダー・議事録・CRM）の活動履歴をまとめて判定したい場合や、独自ルールでスコアリングしたい場合に使う。\n\n### 検知ルールの設計ポイント\n\n- 判定軸を分ける：全体経過日数だけでなく、「フェーズごとの平均滞留日数」を基準にすると商談サイズの違いを吸収しやすい。\n- 除外条件を入れる：クローズ済み（受注・失注）や、次回ミーティングが確定している商談を外してノイズを減らす。\n- 通知先を段階化する：初回は担当者へDM、さらに長引いたら上長やチャネルへエスカレーションする。\n\n### 運用でコケやすい落とし穴\n\n- 形だけの更新で検知がすり抜ける：メモを1行足しただけで「更新あり」とみなされる設計だと、実態が止まっていても通知されない。\n- 通知疲れ：条件が緩すぎるとアラートが無視されるため、最初は対象を絞って運用しながら閾値を調整するのが無難。\n\n現在お使いのCRMやチャットツールを教えていただければ、具体的な設定手順や自動化構成に落とし込めます。\n\n- 使用中の CRM（例：HubSpot、Salesforce、Pipedriveなど）\n- 通知先（Slack、Teams、メールなど）\n- 想定している 停滞の基準（日数やフェーズ）\n"
+}

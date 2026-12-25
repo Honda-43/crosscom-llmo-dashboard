@@ -1,0 +1,229 @@
+{
+  "search_metadata": {
+    "id": "6b2e20101a9d509cf79d68b6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/vDMAAreF4w-J7Bsim9iJm7a-kWUbWMTsmn6FeDJeXI8/6b2e20101a9d509cf79d68b6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/vDMAAreF4w-J7Bsim9iJm7a-kWUbWMTsmn6FeDJeXI8/6b2e20101a9d509cf79d68b6.md",
+    "created_at": "2026-12-25 07:49:36 UTC",
+    "processed_at": "2026-12-25 07:49:36 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&hl=ja&sourceid=chrome&source=chrome.ob&yv=3&cs=0&ei=DyAua-C4A4abwbkP3NrA4A4&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Agentforce%E3%81%AE%E6%A8%A9%E9%99%90%E3%82%BB%E3%83%83%E3%83%88%E3%81%AF%E4%BD%95%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B%EF%BC%9FAI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%92%E6%B8%A1%E3%81%97%E3%81%A6%E3%81%84%E3%81%84%EF%BC%9F&mlro=0a6carf6y1ntFGRFxiuS5dedJygCtcdzHpibsIdtdXtT-pSy_y_iDA9NE9yvnCWUYfuzaR1cB1b_zqEhQmBF8QRSzb_oc3_SpM5LSxVldESM046KxWNkkvFmfvWPaAFf72me6VdmgfYnKLBsJLsNDEAOxLPQzzAfUJx8gW0KtqNLYg&mlros=hrb8o2Y3rB8&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=90&snr=1&category=search-101&ved=0ahUKEwig_LaFie6YAxWGTTABHVwtEOwQ54gQ&vet=10ahUKEwig_LaFie6YAxWGTTABHVwtEOwQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/vDMAAreF4w-J7Bsim9iJm7a-kWUbWMTsmn6FeDJeXI8/6b2e20101a9d509cf79d68b6.html",
+    "total_time_taken": 8.45
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "UOZYAXicjVPLctowFF3kR7qRVwlgMEZmxtO5AjsJEBJDEsrKI8u2cMEIbIExy35G1131Y_oB_Zoq1J5JJ5vO6HHuvUfn6GpG335sku3699X3lZS7vN9sFkXR4ELwTdRgIm3SvNyyZiw2ecZWn_nG_rrTVmqlWi4OGYuS0GarTKRRFVdRQwRaebQ7GsvtlhYl9rCEA70ZGGDQoAjWT51pBirQLvq2H6eyn9Jwc-0nYZ-0R7IMr32VEP0o1PY28GgrY6H0kdNBWEfgIMdEgBFYyLGQpUbrUmojQi7gMiqA61MucgxEhsjqVmSrjRx80Rkip_sma0FFVpp_OVgJuogMkOXCfZUDXGmrdGWL61KvLn30JzWwapNOBYhTl-rjuPfBwq0t2jVw_21aAetdZ-bbrUCvvXq1hVkBbLwDVYtausmE3aImo1lslvpWurcz95Qc5t0wCkclH0gWnu92SZDfhzL8Ip9vdvPSL_1kCNbUscrjdrB4WcaHM53pjOiBf947Ky8lLvZm83PgC9bx57uH7mR-et2EzvyhZZjj02K6Xh_dND4unii4ca-dRuZrmPJ4uR1PSD6a5NOhA4-nyZN3PkP8MjphvmiN5X46WfLLnXN7lQVYtJedjGAtzZg9ADA4TD1YAFAgBYw4gTGQ2V7tEyAQCALe3RK8IVdTgAdazqgf5UfbiI02pkZo4B7WMetoKZflzrZaWr7NbF1jVEZcZKWdR1T9jBu9pWvHKFQPt3oZO0XC_Ql1k8hcwmlx-_wM5O61kM5j4XUN7immtPX_ojYayU-WRcot9Kn8tW58uvoDXpcTLw"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Agentforceの権限セットでは、「エージェント機能を使うための基本権限（アクセス権・プロンプト実行など）」と、「アクションやデータ参照に必要なオブジェクト・項目・Apex/Flowなどの実行権限」を設定します。 [ハイライトの開始] データアクセスは原則として「最小権限（実際に操作する業務に必要な範囲だけ）」にとどめ、Salesforceの共有ルールやTrust Layerと組み合わせて制御するのが安全です [ハイライトの終了] 。",
+        "snippet_highlighted_words": [
+          "[ハイライトの開始] データアクセスは原則として「最小権限（実際に操作する業務に必要な範囲だけ）」にとどめ、Salesforceの共有ルールやTrust Layerと組み合わせて制御するのが安全です [ハイライトの終了]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. 権限セットで主に設定するもの"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "エージェント利用・機能権限：対象エージェントへのアクセス権や、プロンプトテンプレート実行などの権限セット／権限セットグループ（例：デフォルトエージェント向け案内では「Access Agentforce Default Agent」や「プロンプトテンプレートユーザー」などの割り当てが案内されています）。"
+          },
+          {
+            "snippet": "オブジェクト・項目レベルの権限（FLS）：トピックやアクションが読み書きするオブジェクト（取引先、ケース、商談など）の参照・作成・編集権限と、項目単位の参照可否。"
+          },
+          {
+            "snippet": "アクション実行の前提権限：エージェントが呼び出すFlow、Apexクラス、外部連携などの実行権限（アクションの中身とセットで確認）。"
+          },
+          {
+            "snippet": "レコード共有の整合：権限セット単体で「どの行を見られるか」が決まるわけではないため、組織の共有設定（OWD）、ロール階層、共有ルールと合わせて設計します。",
+            "reference_indexes": [
+              0,
+              1,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "公式の割り当て手順は Agentforce へのアクセス権をユーザーに付与（デフォルト） | Salesforce ヘルプ で確認できます。",
+        "snippet_links": [
+          {
+            "text": "Agentforce へのアクセス権をユーザーに付与（デフォルト） | Salesforce ヘルプ",
+            "link": "https://help.salesforce.com/s/articleView?id=ai.copilot_setup_user_access.htm&language=ja&type=5"
+          }
+        ],
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. AIエージェントにどこまでデータアクセスを渡していい？"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "基本方針は 「実行ユーザー（またはエージェント）の業務スコープ内＋最小権限」 です。",
+        "reference_indexes": [
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "渡してよい範囲（目安）",
+            "list": [
+              {
+                "snippet": "該当トピックの解決に直接必要なオブジェクトと項目（まずは「参照」から始め、更新系は業務要件が明確なものに限定）。"
+              },
+              {
+                "snippet": "通常の業務ユーザーが正当に閲覧できるレコード範囲（共有ルール・制限ルールを反映）。",
+                "reference_indexes": [
+                  0,
+                  4
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              4
+            ]
+          },
+          {
+            "snippet": "慎重に扱う・渡さない方がよい範囲",
+            "list": [
+              {
+                "snippet": "全社横断の機密・個人情報・人事/給与/法務データ（プロンプト経由の意図しない抽出や外部連携リスクがあるため）。"
+              },
+              {
+                "snippet": "一括更新・削除や承認バイパスにつながる権限（エージェントのアクション設計や確認ステップと切り離さない）。"
+              },
+              {
+                "snippet": "「念のため」の広範な参照権限（権限セットを盛るほど、プロンプトインジェクションや誤回答時の影響範囲が広がります）。",
+                "reference_indexes": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "reference_indexes": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. 公開前に押さえておきたいチェックポイント"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "対象オブジェクトの権限と項目レベルセキュリティ（FLS）を揃える。"
+          },
+          {
+            "snippet": "OWD・共有ルール・ロール階層で「想定外のレコード」が混ざらないか確認する。"
+          },
+          {
+            "snippet": "Einstein Trust Layer（機密データマスキング等）やアクションの入力/出力を検証する。",
+            "reference_indexes": [
+              0,
+              2,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的な設計に落とし込むため、以下の点を教えていただければ 権限セット構成案 と NGになりやすい権限例 をまとめられます。"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "エージェント種別（従業員向け、サービス/外部向けなど）"
+          },
+          {
+            "snippet": "扱わせる主なオブジェクトと操作（参照のみ、ケース起票、商談更新など）"
+          },
+          {
+            "snippet": "機密データの有無（個人情報、契約金額、社内秘メモなど）"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Agentforceの権限セットとは？AIエージェントに渡す範囲の ...",
+        "link": "https://cross-com.jp/agentforce-permission-set/",
+        "snippet": "AIエージェントへ権限を渡す前に整える4つの設定. 設定①対象のデータの共有ルールを確認する; 設定②項目単位の参照可否をそろえる; 設定③参照させたい ...",
+        "source": "合同会社クロスコム",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://cross-com.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQEx6FibUZYG84_gJUsS3jDGuPb5ihCaBg7MY3oeFXv-bdcLtpKv6oI1tsxBzLBspSz_Ay8gayysfpcDLC_aMTAWx-C-tPS_bBRmfm2gw"
+      },
+      {
+        "index": 1,
+        "title": "Agentforce へのアクセス権をユーザーに付与（デフォルト）",
+        "link": "https://help.salesforce.com/s/articleView?id=ai.copilot_setup_user_access.htm&language=ja&type=5",
+        "snippet": "# Agentforce へのアクセス権をユーザーに付与（デフォルト） Agentforce へのアクセス権をユーザーに付与（デフォルト） | Salesforce ヘルプ ##### この文章は Salesforce 機械翻訳システムを使用して翻訳されました。詳細はこちらをご参照ください。 英語に切り替える 今はしません ...",
+        "source": "Salesforce",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://help.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 2,
+        "title": "【Salesforce Agentforce入門】AIエージェントの仕組みと作成手順を徹底解説！｜サムとラムのAI活用発信局",
+        "link": "https://note.com/samuraijuku_biz/n/n08b3a08e8d5d",
+        "snippet": "Agentforce: Salesforce内でGUI構築し業務に組み込むAIエージェント構築プラットフォーム; 挨拶を返す簡易エージェント作成手順を解説。 前提・環境設定: Sales/Service CloudライセンスとAgentforceアドオン等が必要; Data Cloud、Einstein、Einstein T...",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNhtP6O0cEKHCvAnI-9viu5WahW34teAfCJAfyw3pAIG-gWTEh4JgWS_PNUBAB6UiLoLQ8rm_IrVnUPdpRZEPA9NkdQoD91ss7xXhyFYc"
+      },
+      {
+        "index": 3,
+        "title": "【動画紹介】Trusted Enterprise Security: Episode 3｜keita",
+        "link": "https://note.com/keitafukui/n/n40b44a7c83be",
+        "snippet": "Implement least privilege access by classifying data, defining user roles, and utilizing Salesforce's layered access controls.",
+        "source": "note",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRimiFTkJJsZG9jXX2IQZqh_qCJBd3eHeIEzYIrOKzHoQrJr5MD9McdN7F4Cf1RsPKE9AKpb6QrJo2m7difFdT9-qWqziq1ubMeqiioijM"
+      },
+      {
+        "index": 4,
+        "title": "Agentforceがユーザーによって挙動が変わる時に確認する権限 ...",
+        "link": "https://qiita.com/ubakichi_sr_mc_ai_06/items/b223e5f65787e3bb3d99",
+        "snippet": "## 権限・共有設定を切り分ける実践ステップ 原因の見当がついたところで、実際に何を順番に確認すればいいかを見ていきます。 Salesforce公式のレコードアクセストラブルシューティング手順を、Agentforceの文脈に合わせて並べ直しました。 オブジェクト権限を確認する:設定の「ユーザー」から対象ユーザーを開き、「概要...",
+        "source": "Qiita",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://qiita.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRENlluENZDSNvbSSEhQQ9CJDMO06gv5mPKi2onq5kkJIDeKUg-RzeLbS-t00YtxKiZf1gYqmYN6Q3kCVDbg8WrxOgIBA"
+      },
+      {
+        "index": 5,
+        "title": "[Salesforce] Essential Settings You Must Configure Before ...",
+        "link": "https://www.youtube.com/watch?v=YMZLNY9Lfq8",
+        "snippet": "Agentforceを安全に使うには、Salesforceの権限設定とアクションの中身まで確認し、想定外の情報漏洩を防ぐことが重要です。",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTycT0DlgDVB2g6qzMaPvIJNBPOHaQySqNRe6MyJKrV2jg0EmWuI4Wjy-Mb3tlergKO3qnxe-e_Aj8D1zYIVtHj_8oltWr13zUY4TGt7uo"
+      }
+    ]
+  }
+}

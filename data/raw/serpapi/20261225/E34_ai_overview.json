@@ -1,0 +1,244 @@
+{
+  "search_metadata": {
+    "id": "6b2e1ee7b7c28cad834371f5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/2o-3JMfMrBOs6eVzpJWP0J1rg4u6sz5W82Zg8hrCUdo/6b2e1ee7b7c28cad834371f5.json",
+    "markdown_endpoint": "https://serpapi.com/searches/2o-3JMfMrBOs6eVzpJWP0J1rg4u6sz5W82Zg8hrCUdo/6b2e1ee7b7c28cad834371f5.md",
+    "created_at": "2026-12-25 07:44:39 UTC",
+    "processed_at": "2026-12-25 07:44:39 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?gl=jp&sourceid=chrome&source=chrome.ob&hl=ja&yv=3&cs=0&ei=5h4ua6jxLdLk1e8P0rLaoAc&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=CRM%E3%81%A7%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E5%81%9C%E6%BB%9E%E5%95%86%E8%AB%87%E3%82%92%E8%87%AA%E5%8B%95%E3%81%A7%E6%A4%9C%E7%9F%A5%E3%81%97%E3%81%A6%E5%96%B6%E6%A5%AD%E3%81%AB%E7%9F%A5%E3%82%89%E3%81%9B%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF%E3%81%AF%E4%BD%9C%E3%82%8C%E3%82%8B%EF%BC%9F&mlro=0a71AO8CrQs4HdOelfV-orQkqa-Jnk_ZBMhokbCZrC5m78guwl9bbEQDKfpQ-BrtCaUdnW3gNM-w6xZp27qd2rW9Q_IAEw0zS4unKFLeCoS0O5wP4GjcX7o2xpHtaIxQ5WytQLQsubFb26p3kh9R2mjt9l5JFWfcYkguUrkknF552w&mlros=hO7FC4mrqpM&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=4f428a4d487818c3&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwio_JH4h-6YAxVScvUHHVKZFnQQ54gQ&vet=10ahUKEwio_JH4h-6YAxVScvUHHVKZFnQQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/2o-3JMfMrBOs6eVzpJWP0J1rg4u6sz5W82Zg8hrCUdo/6b2e1ee7b7c28cad834371f5.html",
+    "total_time_taken": 8.39
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "oFU1DHicjVJJkpswFF3kHtmJVXsAi8lVqpSEIW4P7VZ3uZ32hsKAwWYQFtjYvcxZssphcoDkMpGJqQyrLFT6__333n-l0ucv6S5Pvr_L4qoqymGvV9d1N2IsSsOuz7KeV15yv7dlacn9-EOUon0hlezI_XAXID_mLAtv_a3rso0UC5onXU5oIPkl6kvhDqkxPHra_jwLZokcGo99PvMY9qXGH7nbrBpmXpDeubtgSJRJdQnuXAGwYRhIB2Q9zYE9AIYMsN4UA2DKTaEADFukHWHz3xEZtHIb2Oq1MC1ga4AQYDaIKUAN2AbABBj6TW4qV0S0GDcqcqX9jqFd_a8-OjAdgNvRLYbgaI2z2KI1ZBXgUTsif6sUYJitnLSIKGCTUL2SiQgAbxzitD5Owxk1MX6prD_kDiCW2CJlKWeo7-kyXhgWpyUcB4sw3b50GKfJwetM8sRdk3nMko215paa6UZ0rFNzs7HpaLotaIfwyvKWQb4aRA_zTq2d14WiHwKFr0zq3mO77r89w2M-dWahxZ77C7V-hB_3_iedKediXHn3Z6quLhWd0fK4cTaKVgyS2HxSsn1lpurEWW391yQ6LnmS5I6qKnWTuUTxQncsmPFDMZcy7iMLYxjhB4pXGHuY1HgSETzF5Okg7hkmeMMIpuNXTEeROAxTLJW-54blCcEtVAwPBtDQDdnwB1IWVZcCQSiVOUey5HtVGDF-QWXoic_ekfuydAoD8XDxcmrXO-ZOxjDuaK_4_PLsn5bj8ct07eSUqjCiglkh-b-o3e7uq89DsS1wvepb0n3_4yfDoAc6"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "はい、ほとんどの主要なCRMには標準の自動化機能（ワークフロー機能）が備わっており、ノーコードで簡単に作れます。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "私であれば、まずは「最終活動日（または最終更新日）からの経過日数」をトリガーにして、チャットツール（SlackやTeams）へ自動メンションする仕組みから構築します。メール通知よりも見落とされにくく、その場で上長やチームメンバーとフォロー方針を相談しやすいためです。"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "具体的な構築ステップと、主なCRMでの設定方法の目安は以下の通りです。"
+      },
+      {
+        "type": "heading",
+        "snippet": "構築の3ステップ"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "「停滞」の定義を決める",
+            "list": [
+              {
+                "snippet": "例：「商談ステージが『提案中』のまま、最終活動日から7日間更新がない」"
+              },
+              {
+                "snippet": "ステージごとにリードタイムが異なる場合は、ステージ別（例：初回接触は3日、見積提出後は10日など）に日数を分けると精度が上がります。"
+              }
+            ]
+          },
+          {
+            "snippet": "検知トリガー（条件）を設定する",
+            "list": [
+              {
+                "snippet": "CRMの標準項目である「最終活動日」「ステージ変更日」「次回予定日（が空欄、または過去の日付）」などを組み合わせて条件を作成します。"
+              }
+            ]
+          },
+          {
+            "snippet": "通知アクションを設定する",
+            "list": [
+              {
+                "snippet": "条件を満たした瞬間に、担当者本人（必要に応じてマネージャーもCC）へ通知を飛ばします。"
+              },
+              {
+                "snippet": "通知メッセージには「商談名」「金額」「停滞日数」「CRMの直接リンク」を含めると、営業担当者がすぐに行動に移せます。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "主要CRMでの実現方法"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "お使いのツールによって機能の名称が異なりますが、基本的な考え方は同じです。"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "CRMツール",
+            "使用する主な機能",
+            "通知先の連携例"
+          ],
+          [
+            "Salesforce",
+            "フロー（Record-Triggered Flow / Schedule-Triggered Flow）",
+            "Slack連携、メールアラート、Chatter通知"
+          ],
+          [
+            "HubSpot",
+            "ワークフロー（取引ベースのワークフロー）",
+            "Slack通知、アプリ内通知、タスク自動作成"
+          ],
+          [
+            "Zoho CRM",
+            "ワークフロールール / スケジュール機能",
+            "Zoho Cliq、Slack、メール通知"
+          ],
+          [
+            "Pipedrive",
+            "ワークフロー自動化（Workflow Automation）",
+            "Slack、Microsoft Teams、メール"
+          ],
+          [
+            "kintone",
+            "リマインダー通知（標準機能）または外部連携プラグイン",
+            "メール、Slack / Teams（Webhook等）"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "CRMツール"
+            },
+            {
+              "snippet": "使用する主な機能"
+            },
+            {
+              "snippet": "通知先の連携例"
+            }
+          ],
+          [
+            {
+              "snippet": "Salesforce"
+            },
+            {
+              "snippet": "フロー（Record-Triggered Flow / Schedule-Triggered Flow）"
+            },
+            {
+              "snippet": "Slack連携、メールアラート、Chatter通知"
+            }
+          ],
+          [
+            {
+              "snippet": "HubSpot"
+            },
+            {
+              "snippet": "ワークフロー（取引ベースのワークフロー）"
+            },
+            {
+              "snippet": "Slack通知、アプリ内通知、タスク自動作成"
+            }
+          ],
+          [
+            {
+              "snippet": "Zoho CRM"
+            },
+            {
+              "snippet": "ワークフロールール / スケジュール機能"
+            },
+            {
+              "snippet": "Zoho Cliq、Slack、メール通知"
+            }
+          ],
+          [
+            {
+              "snippet": "Pipedrive"
+            },
+            {
+              "snippet": "ワークフロー自動化（Workflow Automation）"
+            },
+            {
+              "snippet": "Slack、Microsoft Teams、メール"
+            }
+          ],
+          [
+            {
+              "snippet": "kintone"
+            },
+            {
+              "snippet": "リマインダー通知（標準機能）または外部連携プラグイン"
+            },
+            {
+              "snippet": "メール、Slack / Teams（Webhook等）"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "crmツール": "Salesforce",
+            "使用する主な機能": "フロー（Record-Triggered Flow / Schedule-Triggered Flow）",
+            "通知先の連携例": "Slack連携、メールアラート、Chatter通知"
+          },
+          {
+            "crmツール": "HubSpot",
+            "使用する主な機能": "ワークフロー（取引ベースのワークフロー）",
+            "通知先の連携例": "Slack通知、アプリ内通知、タスク自動作成"
+          },
+          {
+            "crmツール": "Zoho CRM",
+            "使用する主な機能": "ワークフロールール / スケジュール機能",
+            "通知先の連携例": "Zoho Cliq、Slack、メール通知"
+          },
+          {
+            "crmツール": "Pipedrive",
+            "使用する主な機能": "ワークフロー自動化（Workflow Automation）",
+            "通知先の連携例": "Slack、Microsoft Teams、メール"
+          },
+          {
+            "crmツール": "kintone",
+            "使用する主な機能": "リマインダー通知（標準機能）または外部連携プラグイン",
+            "通知先の連携例": "メール、Slack / Teams（Webhook等）"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "運用を定着させるためのコツ"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "通知の頻度を抑える：毎日同じアラートが鳴り続けると「通知疲れ」を起こして無視されるようになります。「停滞7日目で本人に通知、14日目でマネージャーにも通知」のように段階をつけるのがおすすめです。"
+          },
+          {
+            "snippet": "「次回アクション日」の入力を必須化する：「更新がない」ことよりも、「次の予定が決まっていない（または過ぎている）」状態を検知する方が、実質的な放置案件を正確に拾えます。"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "よろしければ、以下の点を教えていただけますか？"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "ご利用中のCRMツール名（Salesforce、HubSpotなど）"
+          },
+          {
+            "snippet": "通知を送りたいツール（Slack、Teams、メールなど）"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "ご使用の環境に合わせた具体的な設定手順をご案内できます。"
+      }
+    ]
+  }
+}

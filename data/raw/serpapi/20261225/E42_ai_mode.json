@@ -1,0 +1,103 @@
+{
+  "search_metadata": {
+    "id": "6b2e1f86a6cfac2338f448d9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/pkchZnEc2Rx5TuBfAPBtJdWk1HTDVl1ApXms3aInPEA/6b2e1f86a6cfac2338f448d9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/pkchZnEc2Rx5TuBfAPBtJdWk1HTDVl1ApXms3aInPEA/6b2e1f86a6cfac2338f448d9.md",
+    "created_at": "2026-12-25 07:47:18 UTC",
+    "processed_at": "2026-12-25 07:47:18 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=%E5%96%B6%E6%A5%AD%E4%BC%9A%E8%AD%B0%E3%81%8C%E6%95%B0%E5%AD%97%E3%81%AE%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%81%A7%E9%95%B7%E5%BC%95%E3%81%8F%E3%80%82%E4%BC%9A%E8%AD%B0%E3%81%AE%E5%A4%96%E3%81%A7%E6%95%B0%E5%AD%97%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/pkchZnEc2Rx5TuBfAPBtJdWk1HTDVl1ApXms3aInPEA/6b2e1f86a6cfac2338f448d9.html",
+    "prettify_html_file": "https://serpapi.com/searches/pkchZnEc2Rx5TuBfAPBtJdWk1HTDVl1ApXms3aInPEA/6b2e1f86a6cfac2338f448d9.prettify",
+    "total_time_taken": 1.98
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "営業会議が数字の読み上げで長引く。会議の外で数字を確認できるようにする方法は？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "[ハイライトの開始] 数字の読み上げをやめて「事前共有＋ダッシュボード化」に切り替え [ハイライトの終了] 、会議では差分とアクションだけを扱うようにするのが一番効きます。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] 数字の読み上げをやめて「事前共有＋ダッシュボード化」に切り替え [ハイライトの終了]"
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "1. 会議の外で数字を確認する仕組み"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "BI・スプレッドシートの常時共有: CRMや会計ソフトの数字を自動で集約し、担当者別・案件別の進捗をいつでも見られる状態にする。"
+        },
+        {
+          "snippet": "チャットへの自動ダイジェスト配信: 毎朝・毎週の決まった時間に、前日比や目標達成率をSlack/Teams等へ自動投稿する。"
+        },
+        {
+          "snippet": "事前確認のルール化（例：開始2時間前まで）: メンバーが各自で数字を見て、質問や懸念を事前スレッドに書き込む。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "2. 会議の進行を「読み上げゼロ」に変える"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "アジェンダの固定: 「数字の報告」枠をなくし、「未達要因」「詰まっている商談」「支援依頼」だけに絞る。"
+        },
+        {
+          "snippet": "例外管理（Exception）: 目標達成・順調な案件はスキップし、赤信号（遅延・失注リスク）だけを取り上げる。"
+        },
+        {
+          "snippet": "画面共有の主役交代: 読み上げ用のスライドではなく、リアルタイムの集計表を開いたまま議論する。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "3. 導入の進め方（まずは小さく）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "次回から「数字の読み上げ禁止」を宣言する。"
+        },
+        {
+          "snippet": "確認用URLを1つに集約し、会議招集文に貼る。"
+        },
+        {
+          "snippet": "会議後、認識ズレが起きた数字だけ「どの指標が見づらかったか」を回収してダッシュボードを直す。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "今の運用に合わせて具体案に落とし込むため、以下を教えてください:"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "使っているツール構成（CRM、SFA、スプレッドシート、BI、チャットなど）"
+        },
+        {
+          "snippet": "会議の頻度と参加人数"
+        },
+        {
+          "snippet": "特に時間がかかる数字の種類（売上、商談数、粗利、活動量など）"
+        }
+      ]
+    }
+  ],
+  "reconstructed_markdown": "\\[ハイライトの開始\\] 数字の読み上げをやめて「事前共有＋ダッシュボード化」に切り替え \\[ハイライトの終了\\] 、会議では差分とアクションだけを扱うようにするのが一番効きます。\n\n### 1. 会議の外で数字を確認する仕組み\n\n- BI・スプレッドシートの常時共有: CRMや会計ソフトの数字を自動で集約し、担当者別・案件別の進捗をいつでも見られる状態にする。\n- チャットへの自動ダイジェスト配信: 毎朝・毎週の決まった時間に、前日比や目標達成率をSlack/Teams等へ自動投稿する。\n- 事前確認のルール化（例：開始2時間前まで）: メンバーが各自で数字を見て、質問や懸念を事前スレッドに書き込む。\n\n### 2. 会議の進行を「読み上げゼロ」に変える\n\n- アジェンダの固定: 「数字の報告」枠をなくし、「未達要因」「詰まっている商談」「支援依頼」だけに絞る。\n- 例外管理（Exception）: 目標達成・順調な案件はスキップし、赤信号（遅延・失注リスク）だけを取り上げる。\n- 画面共有の主役交代: 読み上げ用のスライドではなく、リアルタイムの集計表を開いたまま議論する。\n\n### 3. 導入の進め方（まずは小さく）\n\n- 次回から「数字の読み上げ禁止」を宣言する。\n- 確認用URLを1つに集約し、会議招集文に貼る。\n- 会議後、認識ズレが起きた数字だけ「どの指標が見づらかったか」を回収してダッシュボードを直す。\n\n今の運用に合わせて具体案に落とし込むため、以下を教えてください:\n\n- 使っているツール構成（CRM、SFA、スプレッドシート、BI、チャットなど）\n- 会議の頻度と参加人数\n- 特に時間がかかる数字の種類（売上、商談数、粗利、活動量など）\n"
+}

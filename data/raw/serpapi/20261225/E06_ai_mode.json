@@ -1,0 +1,271 @@
+{
+  "search_metadata": {
+    "id": "6b2e1bdd93a73f43424b2ea4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/vHiUqybTceYHa9dlSjqRo289mnvL5PKNNspFp49fMWA/6b2e1bdd93a73f43424b2ea4.json",
+    "markdown_endpoint": "https://serpapi.com/searches/vHiUqybTceYHa9dlSjqRo289mnvL5PKNNspFp49fMWA/6b2e1bdd93a73f43424b2ea4.md",
+    "created_at": "2026-12-25 07:31:41 UTC",
+    "processed_at": "2026-12-25 07:31:41 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+RAG%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%94%B9%E5%96%84%E6%96%B9%E6%B3%95%E3%81%AF%EF%BC%9F&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/vHiUqybTceYHa9dlSjqRo289mnvL5PKNNspFp49fMWA/6b2e1bdd93a73f43424b2ea4.html",
+    "prettify_html_file": "https://serpapi.com/searches/vHiUqybTceYHa9dlSjqRo289mnvL5PKNNspFp49fMWA/6b2e1bdd93a73f43424b2ea4.prettify",
+    "total_time_taken": 5.42
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce RAGの精度が上がらない原因と改善方法は？",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "[ハイライトの開始] AgentforceのRAG精度が上がらない主な原因は、「検索対象データの品質・構造の問題」「チャンキングや検索インデックス（Retriever）の設定不足」「トピック／指示文（Instructions）と検索結果の噛み合わなさ」の3つに集約されます [ハイライトの終了] 。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] AgentforceのRAG精度が上がらない主な原因は、「検索対象データの品質・構造の問題」「チャンキングや検索インデックス（Retriever）の設定不足」「トピック／指示文（Instructions）と検索結果の噛み合わなさ」の3つに集約されます [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "SalesforceのAgentforceは、Data Cloud（Data 360）の検索インデックスやRetriever、Agentforce Data Library（ADL）を組み合わせてグラウンディングを行うため、プロンプト修正だけでは限界が出やすいです。",
+      "reference_indexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "主な原因と改善策"
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "領域",
+          "よくある原因",
+          "具体的な改善策"
+        ],
+        [
+          "データ品質・前処理",
+          "古いナレッジ・重複記事が混在、PDFの表や画像が崩れて抽出、部署・製品名の表記ゆれ",
+          "参照元の棚卸し・アーカイブ、見出しや箇条書きを活かした整形、用語集・別名の統一"
+        ],
+        [
+          "チャンキング・メタデータ",
+          "規定のまま分割して文脈が途切れる、製品・権限・地域などの絞り込み属性が欠落",
+          "トピック単位での分割調整、メタデータ付与とフィルタ設計"
+        ],
+        [
+          "検索（Index / Retriever）",
+          "型番・固有名詞・略語がベクトル類似度だけで拾えない、取得件数や閾値が不適切",
+          "ハイブリッド検索の活用、Retrieverの返却件数・条件の見直し、手動構築への切替検討"
+        ],
+        [
+          "エージェント設計",
+          "トピックのルーティングが曖昧、回答時の引用ルールや「分からない時の挙動」が未定義",
+          "トピックの責務分離、検索結果ベースでの回答制約、参照元がない場合のフォールバック指示"
+        ],
+        [
+          "権限・最新性",
+          "同期遅延で最新改定が未反映、アクセス制御で本来参照すべきレコードが除外",
+          "取り込みスケジュールと共有・権限設定の確認、テストユーザーでの検証"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "領域"
+          },
+          {
+            "snippet": "よくある原因"
+          },
+          {
+            "snippet": "具体的な改善策"
+          }
+        ],
+        [
+          {
+            "snippet": "データ品質・前処理"
+          },
+          {
+            "snippet": "古いナレッジ・重複記事が混在、PDFの表や画像が崩れて抽出、部署・製品名の表記ゆれ"
+          },
+          {
+            "snippet": "参照元の棚卸し・アーカイブ、見出しや箇条書きを活かした整形、用語集・別名の統一"
+          }
+        ],
+        [
+          {
+            "snippet": "チャンキング・メタデータ"
+          },
+          {
+            "snippet": "規定のまま分割して文脈が途切れる、製品・権限・地域などの絞り込み属性が欠落"
+          },
+          {
+            "snippet": "トピック単位での分割調整、メタデータ付与とフィルタ設計"
+          }
+        ],
+        [
+          {
+            "snippet": "検索（Index / Retriever）"
+          },
+          {
+            "snippet": "型番・固有名詞・略語がベクトル類似度だけで拾えない、取得件数や閾値が不適切"
+          },
+          {
+            "snippet": "ハイブリッド検索の活用、Retrieverの返却件数・条件の見直し、手動構築への切替検討"
+          }
+        ],
+        [
+          {
+            "snippet": "エージェント設計"
+          },
+          {
+            "snippet": "トピックのルーティングが曖昧、回答時の引用ルールや「分からない時の挙動」が未定義"
+          },
+          {
+            "snippet": "トピックの責務分離、検索結果ベースでの回答制約、参照元がない場合のフォールバック指示"
+          }
+        ],
+        [
+          {
+            "snippet": "権限・最新性"
+          },
+          {
+            "snippet": "同期遅延で最新改定が未反映、アクセス制御で本来参照すべきレコードが除外"
+          },
+          {
+            "snippet": "取り込みスケジュールと共有・権限設定の確認、テストユーザーでの検証"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "領域": "データ品質・前処理",
+          "よくある原因": "古いナレッジ・重複記事が混在、PDFの表や画像が崩れて抽出、部署・製品名の表記ゆれ",
+          "具体的な改善策": "参照元の棚卸し・アーカイブ、見出しや箇条書きを活かした整形、用語集・別名の統一"
+        },
+        {
+          "領域": "チャンキング・メタデータ",
+          "よくある原因": "規定のまま分割して文脈が途切れる、製品・権限・地域などの絞り込み属性が欠落",
+          "具体的な改善策": "トピック単位での分割調整、メタデータ付与とフィルタ設計"
+        },
+        {
+          "領域": "検索（Index / Retriever）",
+          "よくある原因": "型番・固有名詞・略語がベクトル類似度だけで拾えない、取得件数や閾値が不適切",
+          "具体的な改善策": "ハイブリッド検索の活用、Retrieverの返却件数・条件の見直し、手動構築への切替検討"
+        },
+        {
+          "領域": "エージェント設計",
+          "よくある原因": "トピックのルーティングが曖昧、回答時の引用ルールや「分からない時の挙動」が未定義",
+          "具体的な改善策": "トピックの責務分離、検索結果ベースでの回答制約、参照元がない場合のフォールバック指示"
+        },
+        {
+          "領域": "権限・最新性",
+          "よくある原因": "同期遅延で最新改定が未反映、アクセス制御で本来参照すべきレコードが除外",
+          "具体的な改善策": "取り込みスケジュールと共有・権限設定の確認、テストユーザーでの検証"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "切り分けの進め方（おすすめ順）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "検索（Retrieval）単体の確認\n回答文ではなく「Retrieverが正しいチャンクを上位に返しているか」をまず確認します。ここで外れているなら、プロンプト調整は後回しにします。"
+        },
+        {
+          "snippet": "失敗パターンの分類\n「該当文書がない」「別バージョンの文書がヒット」「表や数値が欠損」「複数トピックで迷子」のどれに偏るかを集計します。"
+        },
+        {
+          "snippet": "アーキテクチャの選択見直し\nKnowledge記事やアップロードファイル中心ならAgentforce Data Library（ADL）で素早く始め、カスタムDMOや高度な絞り込み・業務ロジックが絡む場合はData Cloud側の手動構築（検索インデックス／Retriever設計）を検討します。",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "参考として、Salesforce サクセスナビの「Agentforce」におけるRAG活用解説 や TrailheadのRAG Best Practicesモジュール で仕組みと設計指針を確認できます。",
+      "reference_indexes": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "切り分けを具体化するために、以下の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "データソースの種類（Salesforce Knowledge、PDF/Word、カスタムオブジェクトなど）"
+        },
+        {
+          "snippet": "主な失敗パターン（誤回答、見落とし、古い情報、権限エラーなど）"
+        },
+        {
+          "snippet": "構成方式（Agentforce Data Library 利用か Data Cloud 手動構築か）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "状況に合わせて、優先度の高い修正順と設定チェック項目を整理します。"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "【Agentforce RAG精度向上】自前や一般的なRAGと何が違う？ - note",
+      "link": "https://note.com/honda_crosscom/n/nc9486347a1b7",
+      "snippet": "実は、AgentforceのRAGは、一般的なRAGの仕組みをベースとしつつも、企業が安全かつ高精度にAIを活用するための独自アーキテクチャを持っています。",
+      "source": "note",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGdpl_YIR9kdY9nO0v2ts_eS9XmpF_iZSm8O7MwzXGBoZ7SQq_Ma-pFZenUsykugVdXYokZ8qi68ybAW4-ncdzT6DWov9bSa0eKgpD"
+    },
+    {
+      "index": 1,
+      "title": "「 Agentforce 」における RAG 活用｜Data 360 - サクセスナビ",
+      "link": "https://successjp.salesforce.com/article/NAI-001139",
+      "snippet": "Agentforceを利用する方へ、社内ナレッジ活用のための設定方法を解説します。Data 360の検索インデックスとレトリーバーの役割が理解できます。|Salesforce サクセスナビ.",
+      "source": "Salesforce サクセスナビ",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://successjp.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTUlzm5hONVXTipE4XzI7d_3_l8_npYt-i6DumFXJ6UqgEIUoD9wgsq7iVv4xY9oWl68g521JiiqJ43Pe4Arnj6K-QoR6bvaKnFuTX"
+    },
+    {
+      "index": 2,
+      "title": "RAG Best Practices for Reliable Retrieval and Answers - Trailhead",
+      "link": "https://trailhead.salesforce.com/content/learn/modules/advanced-rag-with-data-360-and-agentforce/discover-rag-best-practices",
+      "snippet": "RAG best practices guide explains how clean content and curation improve retrieval accuracy for grounded agents. Learn why hybrid search, tuned chunking.",
+      "source": "Trailhead",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://trailhead.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7kGgGxcdIGn56N7Ad2SRCd5V-E9F3Asg9ZcaLn5z5JrPti_Iii-shLm9Jki7MLcX7aG6UvjHtAFNJ-i3hFip_yHADImjtetDaNWEu"
+    },
+    {
+      "index": 3,
+      "title": "【実装事例あり】Agentforce×RAGで実現するM&Aマッチングの ...",
+      "link": "https://frogwell.co.jp/blogs/agentforce-rag/",
+      "snippet": "Salesforce Data Cloudのベクトル検索機能を活用し、売り手企業の情報をベースに類似度の高い買い手企業候補を自動抽出します。",
+      "source": "フロッグウェル株式会社",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://frogwell.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwUp5ZYlx8bU4Juhuh_tf83SUTaK662-yEir1iMsgvNUbttyh6-RQaIf-XTt1jRlg5Lnx5voMdCkBIJnUM_l4HPcVa"
+    }
+  ],
+  "reconstructed_markdown": "\\[ハイライトの開始\\] AgentforceのRAG精度が上がらない主な原因は、「検索対象データの品質・構造の問題」「チャンキングや検索インデックス（Retriever）の設定不足」「トピック／指示文（Instructions）と検索結果の噛み合わなさ」の3つに集約されます \\[ハイライトの終了\\] 。 [0] [1] [2]\n\nSalesforceのAgentforceは、Data Cloud（Data 360）の検索インデックスやRetriever、Agentforce Data Library（ADL）を組み合わせてグラウンディングを行うため、プロンプト修正だけでは限界が出やすいです。 [0] [1] [2] [3]\n\n### 主な原因と改善策\n\n| 領域 | よくある原因 | 具体的な改善策 |\n| --- | --- | --- |\n| データ品質・前処理 | 古いナレッジ・重複記事が混在、PDFの表や画像が崩れて抽出、部署・製品名の表記ゆれ | 参照元の棚卸し・アーカイブ、見出しや箇条書きを活かした整形、用語集・別名の統一 |\n| チャンキング・メタデータ | 規定のまま分割して文脈が途切れる、製品・権限・地域などの絞り込み属性が欠落 | トピック単位での分割調整、メタデータ付与とフィルタ設計 |\n| 検索（Index / Retriever） | 型番・固有名詞・略語がベクトル類似度だけで拾えない、取得件数や閾値が不適切 | ハイブリッド検索の活用、Retrieverの返却件数・条件の見直し、手動構築への切替検討 |\n| エージェント設計 | トピックのルーティングが曖昧、回答時の引用ルールや「分からない時の挙動」が未定義 | トピックの責務分離、検索結果ベースでの回答制約、参照元がない場合のフォールバック指示 |\n| 権限・最新性 | 同期遅延で最新改定が未反映、アクセス制御で本来参照すべきレコードが除外 | 取り込みスケジュールと共有・権限設定の確認、テストユーザーでの検証 |\n\n### 切り分けの進め方（おすすめ順）\n\n- 検索（Retrieval）単体の確認\n回答文ではなく「Retrieverが正しいチャンクを上位に返しているか」をまず確認します。ここで外れているなら、プロンプト調整は後回しにします。\n- 失敗パターンの分類\n「該当文書がない」「別バージョンの文書がヒット」「表や数値が欠損」「複数トピックで迷子」のどれに偏るかを集計します。\n- アーキテクチャの選択見直し\nKnowledge記事やアップロードファイル中心ならAgentforce Data Library（ADL）で素早く始め、カスタムDMOや高度な絞り込み・業務ロジックが絡む場合はData Cloud側の手動構築（検索インデックス／Retriever設計）を検討します。 [0] [1] [2]\n\n参考として、Salesforce サクセスナビの「Agentforce」におけるRAG活用解説 や TrailheadのRAG Best Practicesモジュール で仕組みと設計指針を確認できます。 [1] [2]\n\n切り分けを具体化するために、以下の点を教えてください。\n\n- データソースの種類（Salesforce Knowledge、PDF/Word、カスタムオブジェクトなど）\n- 主な失敗パターン（誤回答、見落とし、古い情報、権限エラーなど）\n- 構成方式（Agentforce Data Library 利用か Data Cloud 手動構築か）\n\n状況に合わせて、優先度の高い修正順と設定チェック項目を整理します。\n\n\n### References\n\n[0] [【Agentforce RAG精度向上】自前や一般的なRAGと何が違う？ \\- note](https://note.com/honda_crosscom/n/nc9486347a1b7) — 実は、AgentforceのRAGは、一般的なRAGの仕組みをベースとしつつも、企業が安全かつ高精度にAIを活用するための独自アーキテクチャを持っています。\n\n[1] [「 Agentforce 」における RAG 活用｜Data 360 \\- サクセスナビ](https://successjp.salesforce.com/article/NAI-001139) — Agentforceを利用する方へ、社内ナレッジ活用のための設定方法を解説します。Data 360の検索インデックスとレトリーバーの役割が理解できます。\\|Salesforce サクセスナビ.\n\n[2] [RAG Best Practices for Reliable Retrieval and Answers \\- Trailhead](https://trailhead.salesforce.com/content/learn/modules/advanced-rag-with-data-360-and-agentforce/discover-rag-best-practices) — RAG best practices guide explains how clean content and curation improve retrieval accuracy for grounded agents. Learn why hybrid search, tuned chunking.\n\n[3] [【実装事例あり】Agentforce×RAGで実現するM&Aマッチングの ...](https://frogwell.co.jp/blogs/agentforce-rag/) — Salesforce Data Cloudのベクトル検索機能を活用し、売り手企業の情報をベースに類似度の高い買い手企業候補を自動抽出します。\n"
+}

@@ -1,0 +1,248 @@
+{
+  "search_metadata": {
+    "id": "6b2e1c611a9d50c327d6a4de",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xqmryH5vknL5Qujf-GaaEyhU3ef1-H2kg8PBYL8oAEA/6b2e1c611a9d50c327d6a4de.json",
+    "markdown_endpoint": "https://serpapi.com/searches/xqmryH5vknL5Qujf-GaaEyhU3ef1-H2kg8PBYL8oAEA/6b2e1c611a9d50c327d6a4de.md",
+    "created_at": "2026-12-25 07:33:53 UTC",
+    "processed_at": "2026-12-25 07:33:53 UTC",
+    "google_ai_mode_url": "https://www.google.com/search?q=Agentforce+Vibes%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E6%96%99%E9%87%91%E3%83%BB%E5%AF%BE%E5%BF%9CIDE%E3%82%92%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84&udm=50&gl=jp&hl=ja",
+    "raw_html_file": "https://serpapi.com/searches/xqmryH5vknL5Qujf-GaaEyhU3ef1-H2kg8PBYL8oAEA/6b2e1c611a9d50c327d6a4de.html",
+    "prettify_html_file": "https://serpapi.com/searches/xqmryH5vknL5Qujf-GaaEyhU3ef1-H2kg8PBYL8oAEA/6b2e1c611a9d50c327d6a4de.prettify",
+    "total_time_taken": 2.91
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "q": "Agentforce Vibesとは？使い方・料金・対応IDEを知りたい",
+    "hl": "ja",
+    "gl": "jp",
+    "device": "desktop"
+  },
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce Vibesは、 [ハイライトの開始] Salesforce Platform向けのバイブコーディング（自然言語ベースのエージェント型開発）ソリューション [ハイライトの終了] です。コードベースやスキーマ、メタデータをAgentforce Trust Layer内で保護しつつ、AIエージェントやアプリ、テストコードなどの計画・実装・検証を支援します。",
+      "snippet_highlighted_words": [
+        "[ハイライトの開始] Salesforce Platform向けのバイブコーディング（自然言語ベースのエージェント型開発）ソリューション [ハイライトの終了]"
+      ],
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "主な特徴・できること"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "自然言語からのコード生成：新機能、連携、AIエージェント、アプリ全体の構築を計画・実装。"
+        },
+        {
+          "snippet": "Reactアプリの生成：UIやデータモデルの変更を可視化しながら、スタンドアロンまたは組み込みのReactアプリを作成。"
+        },
+        {
+          "snippet": "インライン補完・コード説明：プロジェクトの文脈やメタデータを踏まえた自動補完と、行単位のロジック解説。"
+        },
+        {
+          "snippet": "Code Analyzer連携：バグ、ランタイム効率、セキュリティ脆弱性の早期検出と自動修正。"
+        },
+        {
+          "snippet": "MCPサポート：Salesforce DX MCP Serverや、GitHub MCPサーバー・Figma MCPサーバーなどの外部ツール連携。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "使い方（流れ）"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "環境を用意する：対応IDE（Agentforce Vibes IDEまたはVS Code）を準備し、拡張機能や開発環境を接続する。"
+        },
+        {
+          "snippet": "自然言語で指示する：実装したい機能やエージェント要件をプロンプトで伝え、計画・生成を進める。"
+        },
+        {
+          "snippet": "補完・確認・修正する：インライン補完やコード説明で中身を把握し、Code Analyzerで品質・セキュリティを確認しながら仕上げる。",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "対応IDE"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "公式案内で確認できる対応環境は以下の通りです。",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Visual Studio Code（VS Code）（拡張機能経由で利用）",
+          "reference_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "料金"
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Agentforce Vibesの料金ページでは、主に以下の体系が案内されています（変更される場合があるため、詳細は要確認）。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "table",
+      "table": [
+        [
+          "プラン / 方式",
+          "料金目安",
+          "概要"
+        ],
+        [
+          "Salesforce Foundation",
+          "0円（$0）",
+          "無料トライアル・開始向け"
+        ],
+        [
+          "Flexクレジット",
+          "60,000円 / 100,000クレジット（$500）",
+          "アクション／クレジット単位の従量課金系"
+        ],
+        [
+          "定額料金",
+          "15,000円 / ユーザー / 月（$125）",
+          "複数AIモデル対応で月間コストを予測しやすい枠"
+        ]
+      ],
+      "detailed": [
+        [
+          {
+            "snippet": "プラン / 方式"
+          },
+          {
+            "snippet": "料金目安"
+          },
+          {
+            "snippet": "概要"
+          }
+        ],
+        [
+          {
+            "snippet": "Salesforce Foundation"
+          },
+          {
+            "snippet": "0円（$0）"
+          },
+          {
+            "snippet": "無料トライアル・開始向け"
+          }
+        ],
+        [
+          {
+            "snippet": "Flexクレジット"
+          },
+          {
+            "snippet": "60,000円 / 100,000クレジット（$500）"
+          },
+          {
+            "snippet": "アクション／クレジット単位の従量課金系"
+          }
+        ],
+        [
+          {
+            "snippet": "定額料金"
+          },
+          {
+            "snippet": "15,000円 / ユーザー / 月（$125）"
+          },
+          {
+            "snippet": "複数AIモデル対応で月間コストを予測しやすい枠"
+          }
+        ]
+      ],
+      "formatted": [
+        {
+          "プラン_方式": "Salesforce Foundation",
+          "料金目安": "0円（$0）",
+          "概要": "無料トライアル・開始向け"
+        },
+        {
+          "プラン_方式": "Flexクレジット",
+          "料金目安": "60,000円 / 100,000クレジット（$500）",
+          "概要": "アクション／クレジット単位の従量課金系"
+        },
+        {
+          "プラン_方式": "定額料金",
+          "料金目安": "15,000円 / ユーザー / 月（$125）",
+          "概要": "複数AIモデル対応で月間コストを予測しやすい枠"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "※FAQ上は、無料枠（Salesforce Foundationsの無料Flex CreditやDeveloper Edition組織など）での検証や、AIモデル種別による料金差がない旨が案内されています。",
+      "reference_indexes": [
+        1
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "導入検討に合わせてさらに絞り込むなら、次の点を教えてください。"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "利用形態（個人検証・Developer Editionか、本番／チーム開発か）"
+        },
+        {
+          "snippet": "想定する開発対象（Apex／LWC中心か、ReactアプリやMCP連携まで含むか）"
+        },
+        {
+          "snippet": "課金希望（コスト予測重視の定額か、利用量に応じたFlexクレジットか）"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "エンタープライズ向けバイブコーディング – Agentforce Vibes | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/",
+      "snippet": "Agentforce Vibes: Salesforce Platform向けバイブコーディングソリューション(自然言語からコード生成. Agentforce Vibes IDEやVS Codeで利用可能。",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzbXxMCRSdWu0SyMzCovXDv1_EN-8TPXBPJElrE5FZROFgCzBjI6xGYJsG2lttc89iYyKu_3ZPZxNwIQ1vZl4UeNnXQI_Pr8_EELwV"
+    },
+    {
+      "index": 1,
+      "title": "Agentforce Vibesの料金 | セールスフォース・ジャパン",
+      "link": "https://www.salesforce.com/jp/agentforce/developers/vibe-coding/pricing/",
+      "snippet": "Agentforce Vibesの料金: Salesforce Foundation …",
+      "source": "Salesforce",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.salesforce.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnBXZuB8jx1uzXhOyOLZlETENR7ocvk4R7jvryigg7Y4Hyzq52rb-gnz02plMDMKqxlXb0DjkFf_mU1LB07F9NCrk"
+    }
+  ],
+  "reconstructed_markdown": "Agentforce Vibesは、 \\[ハイライトの開始\\] Salesforce Platform向けのバイブコーディング（自然言語ベースのエージェント型開発）ソリューション \\[ハイライトの終了\\] です。コードベースやスキーマ、メタデータをAgentforce Trust Layer内で保護しつつ、AIエージェントやアプリ、テストコードなどの計画・実装・検証を支援します。 [0]\n\n### 主な特徴・できること\n\n- 自然言語からのコード生成：新機能、連携、AIエージェント、アプリ全体の構築を計画・実装。\n- Reactアプリの生成：UIやデータモデルの変更を可視化しながら、スタンドアロンまたは組み込みのReactアプリを作成。\n- インライン補完・コード説明：プロジェクトの文脈やメタデータを踏まえた自動補完と、行単位のロジック解説。\n- Code Analyzer連携：バグ、ランタイム効率、セキュリティ脆弱性の早期検出と自動修正。\n- MCPサポート：Salesforce DX MCP Serverや、GitHub MCPサーバー・Figma MCPサーバーなどの外部ツール連携。 [0]\n\n### 使い方（流れ）\n\n- 環境を用意する：対応IDE（Agentforce Vibes IDEまたはVS Code）を準備し、拡張機能や開発環境を接続する。\n- 自然言語で指示する：実装したい機能やエージェント要件をプロンプトで伝え、計画・生成を進める。\n- 補完・確認・修正する：インライン補完やコード説明で中身を把握し、Code Analyzerで品質・セキュリティを確認しながら仕上げる。 [0]\n\n### 対応IDE\n\n公式案内で確認できる対応環境は以下の通りです。 [0]\n\n- Visual Studio Code（VS Code）（拡張機能経由で利用） [0]\n\n### 料金\n\nAgentforce Vibesの料金ページでは、主に以下の体系が案内されています（変更される場合があるため、詳細は要確認）。 [1]\n\n| プラン / 方式 | 料金目安 | 概要 |\n| --- | --- | --- |\n| Salesforce Foundation | 0円（$0） | 無料トライアル・開始向け |\n| Flexクレジット | 60,000円 / 100,000クレジット（$500） | アクション／クレジット単位の従量課金系 |\n| 定額料金 | 15,000円 / ユーザー / 月（$125） | 複数AIモデル対応で月間コストを予測しやすい枠 |\n\n※FAQ上は、無料枠（Salesforce Foundationsの無料Flex CreditやDeveloper Edition組織など）での検証や、AIモデル種別による料金差がない旨が案内されています。 [1]\n\n導入検討に合わせてさらに絞り込むなら、次の点を教えてください。\n\n- 利用形態（個人検証・Developer Editionか、本番／チーム開発か）\n- 想定する開発対象（Apex／LWC中心か、ReactアプリやMCP連携まで含むか）\n- 課金希望（コスト予測重視の定額か、利用量に応じたFlexクレジットか）\n\n\n### References\n\n[0] [エンタープライズ向けバイブコーディング – Agentforce Vibes \\| セールスフォース・ジャパン](https://www.salesforce.com/jp/agentforce/developers/vibe-coding/) — Agentforce Vibes: Salesforce Platform向けバイブコーディングソリューション\\(自然言語からコード生成. Agentforce Vibes IDEやVS Codeで利用可能。\n\n[1] [Agentforce Vibesの料金 \\| セールスフォース・ジャパン](https://www.salesforce.com/jp/agentforce/developers/vibe-coding/pricing/) — Agentforce Vibesの料金: Salesforce Foundation …\n"
+}
