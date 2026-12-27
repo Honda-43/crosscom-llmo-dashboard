@@ -852,17 +852,17 @@ def test_the_site_changes_of_12_23_are_in_the_long_term_confounder_list(capsys):
 
 
 def test_the_wordpress_move_of_12_21_is_marked_as_after_the_data(capsys):
-    # 2026-12-21 の WordPress の移行(I-89)。観測は 12/01 で終わっているので「判定のデータより後」を付ける
+    # 2026-12-21 の WordPress の移行(I-89)と、移行で消えた 12/13 の変更(I-90)・12/27 の復旧(I-91)。観測は 12/01 で終わっているので「判定のデータより後」を付ける
     import interventions
     rows = interventions.load()
     r = next(r for r in rows if r["intervention_id"] == "I-89")
-    assert (str(r["date"]), r["scope"], r["touches_pool46"]) == ("2026-12-21", "サイト全体", "要確認")
+    assert (str(r["date"]), r["scope"], r["touches_pool46"]) == ("2026-12-21", "サイト全体", "~~要確認~~ no")
     summarize.print_site_wide_interventions("2026-09-15:2026-09-28", "2026-10-06:2026-12-28", rows)
     lines = [x for x in capsys.readouterr().out.splitlines() if x.startswith("  - ")]
     marked = {x.split("｜")[1] for x in lines if x.endswith("｜" + summarize.AFTER_DATA_MARK)}
     listed = {x.split("｜")[1] for x in lines}
     by_id = {r["intervention_id"]: r for r in rows}
-    assert "I-89" in marked
+    assert {"I-89", "I-90", "I-91"} <= marked
     assert marked == {i for i in listed if by_id[i]["date"] and str(by_id[i]["date"]) > "2026-12-01"}
     # 短期判定(〜11/1)には載らず、印も出ない
     summarize.print_site_wide_interventions("2026-09-15:2026-09-28", "2026-10-06:2026-11-01", rows)
