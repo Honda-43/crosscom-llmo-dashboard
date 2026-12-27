@@ -1276,6 +1276,16 @@ def group_by_scope(rows):
     return sorted(groups.items(), key=lambda kv: (not touches(kv[1]), kv[1][0]["date"], kv[0]))
 
 
+AFTER_DATA_MARK = "判定のデータより後"
+
+
+def after_data(row, end):
+    """長期判定の期間には入るが、実際に取れた最後の観測（EFFECTIVE_AFTER_END）より後に始まった介入か（2026-12-27）。
+    観測はその前に終わっているので判定の数字に影響しない。end（date）は判定のアフターの最終日。"""
+    return (end.isoformat() >= NO_OBSERVATION_FROM and row.get("date") is not None
+            and row["date"].isoformat() > EFFECTIVE_AFTER_END)
+
+
 def _line(r, date_text=None):
     return (f"  - {date_text or r.get('raw_date', '')}｜{r['intervention_id']}｜{r['description']}"
             f"｜scope={r.get('scope', '')}｜touches_pool46={r.get('touches_pool46', '')}")
@@ -1295,7 +1305,7 @@ def print_site_wide_interventions(before, after, rows=None):
         mark = "（プール46本に触れる行あり）" if any(str(r.get("touches_pool46", "")).strip() == "yes" for r in group) else ""
         print(f"- {key}{mark}")
         for r in group:
-            print(_line(r))
+            print(_line(r) + (f"｜{AFTER_DATA_MARK}" if after_data(r, end) else ""))
     if undated:
         print("- 日付不確定（期間と重なるか判定できない）")
         for r in undated:
